@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-11-28T17:35:14Z** · sources checked: 81 · failed: 4 · new items this run: 0
+Last run: **2026-11-28T18:17:29Z** · sources checked: 81 · failed: 4 · new items this run: 0
 
-## New items, last 48 hours (24)
+## New items, last 48 hours (23)
 
 ### Medium priority sources
 
@@ -32,7 +32,6 @@ Last run: **2026-11-28T17:35:14Z** · sources checked: 81 · failed: 4 · new it
 | 2026-11-27 | Computer Weekly — IT security | [Young British men lose £11bn in the ‘Moneysphere’](https://www.computerweekly.com/news/366655520/Young-British-men-lose-11bn-in-the-Moneysphere) |
 | 2026-11-27 | Computer Weekly — IT security | [Investigation underway into DWP cyber security incident as services taken offline](https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline) |
 | 2026-11-27 | Autorité de protection des données (Belgium) | [Sous la loupe : communiquer des e-mails à titre de preuve](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/11/27/sous-la-loupe-communiquer-des-e-mails-a-titre-de-preuve) |
-| 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/blog/business-value-of-a-data-program/) |
 | 2026-11-25 | EPIC — Electronic Privacy Information Center | [NetChoice Destined to Lose New Lawsuits Against Vermont Age-Appropriate Design Code, New York SAFE for Kids](https://epic.org/netchoice-destined-to-lose-new-lawsuits-against-vermont-age-appropriate-design-code-new-york-safe-for-kids/) |
 | 2026-11-25 | EPIC — Electronic Privacy Information Center | [EPIC Sues ODNI for FISC Opinion Describing “Major Compliance Problems” With Section 702](https://epic.org/epic-sues-odni-for-fisc-opinion-describing-major-compliance-problems-with-section-702/) |
 | 2026-11-25 | EPIC — Electronic Privacy Information Center | [EPIC Calls on State Department to Abandon Plans to Repurpose Passport Data for Voter Verification](https://epic.org/epic-calls-on-state-department-to-abandon-plans-to-repurpose-passport-data-for-voter-verification/) |
@@ -40,10 +39,10 @@ Last run: **2026-11-28T17:35:14Z** · sources checked: 81 · failed: 4 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 2× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
-- **ISO — News** — failed 15× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 2× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **Autorité de protection des données (Belgium)** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='www.autoriteprotectiondonnees.be', port=443): Max retries exceeded with url: /citoyen/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.autoriteprotectiondonnees.be', port=443) at 0x75d5a4ac7ed0>, 'Connection to www.autoriteprotectiondonne`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 3× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 16× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 3× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 

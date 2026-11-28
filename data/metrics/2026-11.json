@@ -1,21 +1,21 @@
 {
  "month": "2026-11",
- "updated": "2026-11-28T17:35:25Z",
+ "updated": "2026-11-28T18:18:30Z",
  "portal": {
   "published_total": 174,
   "published_this_month": 131,
   "published_this_month_by_importance": {
+   "2": 21,
    "3": 87,
    "4": 22,
-   "2": 21,
    "5": 1
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 821,
-  "runs": 300,
-  "runs_with_failed_sources": 242,
+  "runs": 301,
+  "runs_with_failed_sources": 243,
   "triage_decisions": {
    "drafted": 147,
    "skipped": 647,
