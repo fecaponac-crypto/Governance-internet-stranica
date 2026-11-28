@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-11-28T18:17:29Z** · sources checked: 81 · failed: 4 · new items this run: 0
+Last run: **2026-11-28T21:17:27Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
 ## New items, last 48 hours (23)
 
@@ -39,10 +39,9 @@ Last run: **2026-11-28T18:17:29Z** · sources checked: 81 · failed: 4 · new it
 
 ## Source problems
 
-- **Autorité de protection des données (Belgium)** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='www.autoriteprotectiondonnees.be', port=443): Max retries exceeded with url: /citoyen/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.autoriteprotectiondonnees.be', port=443) at 0x75d5a4ac7ed0>, 'Connection to www.autoriteprotectiondonne`
-- **AZOP — Croatian Personal Data Protection Agency** — failed 3× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **ISO — News** — failed 16× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 3× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
+- **ISO — News** — failed 17× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
