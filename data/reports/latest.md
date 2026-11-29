@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-11-29T18:17:25Z** · sources checked: 81 · failed: 4 · new items this run: 0
+Last run: **2026-11-29T21:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
 ## New items, last 48 hours (2)
 
@@ -13,10 +13,7 @@ Last run: **2026-11-29T18:17:25Z** · sources checked: 81 · failed: 4 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **European Data Protection Supervisor (EDPS)** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.edps.europa.eu/feed/news_en`
-- **ISO — News** — failed 27× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 28× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
