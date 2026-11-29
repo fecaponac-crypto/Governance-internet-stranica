@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-11-29T03:17:44Z",
+ "updated": "2026-11-29T06:17:40Z",
  "portal": {
   "published_total": 174,
   "published_this_month": 131,
@@ -14,8 +14,8 @@
  },
  "pipeline": {
   "items_collected": 821,
-  "runs": 305,
-  "runs_with_failed_sources": 247,
+  "runs": 306,
+  "runs_with_failed_sources": 248,
   "triage_decisions": {
    "drafted": 147,
    "skipped": 647,
@@ -24,7 +24,7 @@
   },
   "ai_spend_usd": 38.8719,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 3
  },
  "editor": {
   "drafts_published": 132,
@@ -34,8 +34,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1000,
-  "visits": 900,
+  "page_views": 1010,
+  "visits": 910,
   "bots_excluded": true,
   "by_day": [
    {
@@ -142,6 +142,11 @@
     "date": "2026-11-27",
     "page_views": 10,
     "visits": 10
+   },
+   {
+    "date": "2026-11-29",
+    "page_views": 10,
+    "visits": 10
    }
   ],
   "top_pages": [
@@ -174,15 +179,15 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/)",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/monday-signal/2026-11-16/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/opinion/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/category/ai-governance/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/institutions/edpb/",
     "page_views": 20
    }
   ],
@@ -231,7 +236,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 840
+    "page_views": 850
    },
    {
     "refererHost": "datagovernancesignal.com",
