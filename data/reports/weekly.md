@@ -1,7 +1,7 @@
 Data Governance Signal — week 22 Nov – 28 Nov 2026
 
-Visits:      158  (+98% on the week before: 80)
-Page views:  161  (+101% on the week before: 80)
+Visits:      158  (-12% on the week before: 180)
+Page views:  161  (-27% on the week before: 220)
 
 Most read:
     16  /news/cnil-publishes-guide-on-gdpr-roles-in-parcel-delivery-saying-carriers/

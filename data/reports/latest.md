@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-11-29T00:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-11-29T03:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (23)
+## New items, last 48 hours (21)
 
 ### Medium priority sources
 
@@ -16,8 +16,6 @@ Last run: **2026-11-29T00:17:31Z** · sources checked: 81 · failed: 2 · new it
 | 2026-11-27 | CNIL (France) | [IA en contexte de soins : accompagner le bon usage avec le guide CNIL et HAS](https://www.cnil.fr/fr/ia-en-soins-guide-has-cnil) |
 | 2026-11-27 | Euractiv | [Commission asked to improve transparency of bloc’s standards-writing](https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/) |
 | 2026-11-27 | AZOP — Croatian Personal Data Protection Agency | [Predstavnica Agencije izabrana za prvu potpredsjednicu Odbora Konvencije 108 Vijeća Europe](https://azop.hr/predstavnica-agencije-izabrana-za-prvu-potpredsjednicu-odbora-konvencije-108-vijeca-europe/) |
-| 2026-11-27 | CDO Magazine | [US Federal News Bureau Department of War Adopts AI-Aided System for Classification and Declassification Management](https://www.cdomagazine.tech/us-federal-news-bureau/department-of-war-adopts-ai-aided-system-for-classification-and-declassification-management) |
-| 2026-11-27 | CDO Magazine | [Artificial Intelligence Survey Finds Federal Agencies Lack Visibility Into AI Use and Data Access](https://www.cdomagazine.tech/aiml/survey-finds-federal-agencies-lack-visibility-into-ai-use-and-data-access) |
 | 2026-11-24 | European Data Protection Supervisor (EDPS) | ['Shaping the future of data protection: EDPS and DPOs meet in Amsterdam'](https://www.edps.europa.eu/press-publications/press-news/news/2026/shaping-future-data-protection-edps-and-dpos-meet-amsterdam) |
 
 ### Low priority sources
@@ -39,8 +37,7 @@ Last run: **2026-11-29T00:17:31Z** · sources checked: 81 · failed: 2 · new it
 
 ## Source problems
 
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
-- **ISO — News** — failed 19× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 20× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
