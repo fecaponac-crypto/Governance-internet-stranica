@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2026-11-29T06:17:37Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-11-29T07:31:51Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$38.87** of $45 budget (809 calls)
 
