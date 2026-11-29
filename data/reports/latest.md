@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-11-29T09:17:31Z** · sources checked: 81 · failed: 3 · new items this run: 0
+Last run: **2026-11-29T12:17:24Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
 ## New items, last 48 hours (19)
 
@@ -35,9 +35,9 @@ Last run: **2026-11-29T09:17:31Z** · sources checked: 81 · failed: 3 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 3× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **ISO — News** — failed 23× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 3× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 4× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 24× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 4× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 
