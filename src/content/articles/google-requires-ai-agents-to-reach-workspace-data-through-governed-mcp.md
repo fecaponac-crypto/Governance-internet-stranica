@@ -1,6 +1,6 @@
 ---
 title: "Google requires AI agents to reach Workspace data through governed MCP servers and CLI from February 2027"
-date: 2026-11-27
+date: 2026-11-25
 dek: "A new Workspace AI Tools Addendum steers external agents away from REST APIs, requires dedicated OAuth client IDs and bars model training on customer data, according to Google."
 whyItMatters: "Organisations whose staff or vendors connect AI agents to Workspace through REST APIs should plan to move those integrations to the MCP servers or CLI, since Google says technical enforcement of the requirement begins on 1 February 2027. Because Google says MCP calls are checked against classification labels and DLP rules, the effectiveness of these controls depends on how consistently sensitive content is labelled. Governance teams should also register each agent as a distinct identity with an owner, scoped access and audit logging, and check that third-party agent providers can meet the addendum's storage, training and deletion terms."
 categories: [ai-governance, security, platforms]
@@ -14,7 +14,7 @@ status:
   detail: "REST API restriction enforced from 1 February 2027; some controls still coming soon"
 whatToCheck:
   - "Inventory AI agents and integrations that access Workspace data via REST APIs and plan their move to the MCP servers or CLI before 1 February 2027."
-  - "Verify that Drive and Gmail classification labels and DLP rules cover sensitive content, since Google says agent calls are checked against them."
+  - "Verify that your Workspace classification labels and DLP rules cover sensitive content, since Google says agent calls are checked against them."
   - "Review contracts with external AI agent providers against the addendum's bans on raw storage and model training and its deletion requirements."
 deadlines:
   - date: 2027-02-01
