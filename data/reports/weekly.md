@@ -1,29 +1,30 @@
-Data Governance Signal — week 21 Nov – 27 Nov 2026
+Data Governance Signal — week 22 Nov – 28 Nov 2026
 
-Visits:      183  (-4% on the week before: 190)
-Page views:  186  (-26% on the week before: 250)
+Visits:      158  (+98% on the week before: 80)
+Page views:  161  (+101% on the week before: 80)
 
 Most read:
-    20  /news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/
-    17  /
     16  /news/cnil-publishes-guide-on-gdpr-roles-in-parcel-delivery-saying-carriers/
-    14  /news/gao-sets-out-16-policy-options-on-ai-and-cybersecurity-flagging-data-q/
-     6  /news/german-dpas-publish-third-version-of-technical-requirements-for-hospit/
+    15  /news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/
+    14  /
+     8  /news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/
+     7  /news/gao-sets-out-16-policy-options-on-ai-and-cybersecurity-flagging-data-q/
 
 Countries:
-    57  US
-    18  CN
-    13  SG
-    10  AE
+    46  US
+    16  SG
+    15  CN
      9  VN
+     7  ID
 
 Where visitors came from:
-   179  (direct)
+   153  (direct)
      3  datagovernancesignal.com
      2  www.google.com
      2  www.facebook.com
+     1  114.114.114.114
 
-Published this week: 29 stories
+Published this week: 27 stories
   - Advocate General says dynamic IP addresses can be personal data but deliberately provoked GDPR claims fail
   - Belgian DPA warns of scams after press reports theft of data on up to 1.2 million Flemish residents
   - CalPrivacy executive director Tom Kemp to step down as agency pursues new opt-out signal rules
@@ -37,9 +38,9 @@ Published this week: 29 stories
   - EPIC sues ODNI to obtain FISC opinion that recertified Section 702 surveillance
   - EPIC urges US State Department to withdraw plan to share passport records for voter eligibility checks
   - FinCEN takes some systems offline after unauthorised access in cybersecurity incident
-  - GAO sets out 16 policy options on AI and cybersecurity, flagging data quality and governance gaps
   - German DPAs bar credit checks before customers pick a payment method and clarify scope of new § 37a BDSG
-  … and 14 more
+  - German DPAs publish third version of technical requirements for hospital information systems
+  … and 12 more
 
 Figures are Cloudflare Web Analytics estimates (sampled, bots excluded).
 Month so far: https://github.com/fecaponac-crypto/Governance-internet-stranica/blob/claude/data-intelligence-portal-plan-v46ux0/data/reports/traffic.md
