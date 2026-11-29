@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-11-29T12:17:24Z** · sources checked: 81 · failed: 3 · new items this run: 0
+Last run: **2026-11-29T15:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (19)
+## New items, last 48 hours (12)
 
 ### Medium priority sources
 
@@ -12,10 +12,6 @@ Last run: **2026-11-29T12:17:24Z** · sources checked: 81 · failed: 3 · new it
 | 2026-11-27 | CDO Magazine | [US Federal News Bureau US Commerce Department Establishes On-Demand Pathway for American SI Export Consortia](https://www.cdomagazine.tech/us-federal-news-bureau/us-commerce-department-establishes-on-demand-pathway-for-american-si-export-consortia) |
 | 2026-11-27 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Barclays, Philip Morris International U.S., and New Balance](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-barclays-philip-morris-international-u-s-and-new-balance) |
 | 2026-11-27 | Alation Blog | [November 27, 2026 What Is Conversational Analytics? A Complete Guide Conversational analytics promises answers to any question. Without governed definitions, it can deliver confident wrong… Read More](https://www.alation.com/blog/what-is-conversational-analytics/) |
-| 2026-11-27 | CDO Magazine | [Leadership Moves Schreiber Foods Names Blair Tritt Vice President of Data, AI & Venturing](https://www.cdomagazine.tech/leadership-moves/schreiber-foods-names-blair-tritt-vice-president-of-data-ai-venturing) |
-| 2026-11-27 | Euractiv | [Commission asked to improve transparency of bloc’s standards-writing](https://www.rapporteur.com/news/commission-asked-to-improve-transparency-of-blocs-standards-writing/) |
-| 2026-11-27 | AZOP — Croatian Personal Data Protection Agency | [Predstavnica Agencije izabrana za prvu potpredsjednicu Odbora Konvencije 108 Vijeća Europe](https://azop.hr/predstavnica-agencije-izabrana-za-prvu-potpredsjednicu-odbora-konvencije-108-vijeca-europe/) |
-| 2026-11-24 | European Data Protection Supervisor (EDPS) | ['Shaping the future of data protection: EDPS and DPOs meet in Amsterdam'](https://www.edps.europa.eu/press-publications/press-news/news/2026/shaping-future-data-protection-edps-and-dpos-meet-amsterdam) |
 
 ### Low priority sources
 
@@ -28,16 +24,11 @@ Last run: **2026-11-29T12:17:24Z** · sources checked: 81 · failed: 3 · new it
 | 2026-11-27 | Computer Weekly — IT security | [Resilience takes centre stage as applications move to the edge](https://www.computerweekly.com/opinion/Resilience-takes-centre-stage-as-applications-move-to-the-edge) |
 | 2026-11-27 | Computer Weekly — IT security | [Young British men lose £11bn in the ‘Moneysphere’](https://www.computerweekly.com/news/366655520/Young-British-men-lose-11bn-in-the-Moneysphere) |
 | 2026-11-27 | Computer Weekly — IT security | [Investigation underway into DWP cyber security incident as services taken offline](https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline) |
-| 2026-11-25 | EPIC — Electronic Privacy Information Center | [NetChoice Destined to Lose New Lawsuits Against Vermont Age-Appropriate Design Code, New York SAFE for Kids](https://epic.org/netchoice-destined-to-lose-new-lawsuits-against-vermont-age-appropriate-design-code-new-york-safe-for-kids/) |
-| 2026-11-25 | EPIC — Electronic Privacy Information Center | [EPIC Sues ODNI for FISC Opinion Describing “Major Compliance Problems” With Section 702](https://epic.org/epic-sues-odni-for-fisc-opinion-describing-major-compliance-problems-with-section-702/) |
-| 2026-11-25 | EPIC — Electronic Privacy Information Center | [EPIC Calls on State Department to Abandon Plans to Repurpose Passport Data for Voter Verification](https://epic.org/epic-calls-on-state-department-to-abandon-plans-to-repurpose-passport-data-for-voter-verification/) |
 | 2026-11-18 | McKinsey Insights | [What is cloud computing? -test1](https://www.mckinsey.com/our-people/what-is-cloud-computing1-for-product-testing-only---hidden-from-search) |
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 4× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **ISO — News** — failed 24× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 4× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 25× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

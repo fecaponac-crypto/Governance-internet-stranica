@@ -1,8 +1,8 @@
 # Traffic — 2026-11
 
-Updated 2026-11-29T12:17:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-11-29T15:17:39Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**910 visits · 1010 page views** this month (bots excluded)
+**920 visits · 1020 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -29,37 +29,37 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-11-24 | 30 | 30 |
 | 2026-11-26 | 20 | 20 |
 | 2026-11-27 | 10 | 10 |
-| 2026-11-29 | 10 | 10 |
+| 2026-11-29 | 20 | 20 |
 
 ## Top pages
 
 - /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 120
 - / — 120
 - /category/privacy/ — 90
+- /news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/ — 70
 - /category/security/ — 60
-- /news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/ — 60
 - /review/2026-11/ — 50
 - /news/digitaleurope-urges-eu-to-limit-strict-cloud-sovereignty-rules-to-sens/ — 30
-- /opinion/ — 20
-- /category/ai-governance/ — 20
 - /institutions/edpb/ — 20
+- /opinion/ — 20
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/) — 20
 
 ## Countries
 
 - US — 530
 - CN — 70
 - HR — 60
-- SE — 40
 - GB — 40
+- SE — 40
+- NL — 20
+- CL — 20
 - BR — 20
 - CA — 20
 - HK — 20
-- CL — 20
-- AR — 20
 
 ## Referrers
 
-- (direct) — 850
+- (direct) — 860
 - datagovernancesignal.com — 100
 - www.google.com — 20
 - m.baidu.com — 10

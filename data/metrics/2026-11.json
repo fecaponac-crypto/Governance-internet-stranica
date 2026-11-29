@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-11-29T12:17:35Z",
+ "updated": "2026-11-29T15:17:39Z",
  "portal": {
   "published_total": 177,
   "published_this_month": 134,
@@ -14,8 +14,8 @@
  },
  "pipeline": {
   "items_collected": 821,
-  "runs": 309,
-  "runs_with_failed_sources": 251,
+  "runs": 310,
+  "runs_with_failed_sources": 252,
   "triage_decisions": {
    "drafted": 147,
    "skipped": 647,
@@ -24,7 +24,7 @@
   },
   "ai_spend_usd": 38.8719,
   "sources_active": 81,
-  "sources_failing_now": 3
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 135,
@@ -34,8 +34,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1010,
-  "visits": 910,
+  "page_views": 1020,
+  "visits": 920,
   "bots_excluded": true,
   "by_day": [
    {
@@ -145,8 +145,8 @@
    },
    {
     "date": "2026-11-29",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -163,11 +163,11 @@
     "page_views": 90
    },
    {
-    "requestPath": "/category/security/",
-    "page_views": 60
+    "requestPath": "/news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/",
+    "page_views": 70
    },
    {
-    "requestPath": "/news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/",
+    "requestPath": "/category/security/",
     "page_views": 60
    },
    {
@@ -179,15 +179,15 @@
     "page_views": 30
    },
    {
+    "requestPath": "/institutions/edpb/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/opinion/",
     "page_views": 20
    },
    {
-    "requestPath": "/category/ai-governance/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/institutions/edpb/",
+    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/)",
     "page_views": 20
    }
   ],
@@ -205,12 +205,20 @@
     "page_views": 60
    },
    {
+    "countryName": "GB",
+    "page_views": 40
+   },
+   {
     "countryName": "SE",
     "page_views": 40
    },
    {
-    "countryName": "GB",
-    "page_views": 40
+    "countryName": "NL",
+    "page_views": 20
+   },
+   {
+    "countryName": "CL",
+    "page_views": 20
    },
    {
     "countryName": "BR",
@@ -223,20 +231,12 @@
    {
     "countryName": "HK",
     "page_views": 20
-   },
-   {
-    "countryName": "CL",
-    "page_views": 20
-   },
-   {
-    "countryName": "AR",
-    "page_views": 20
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 850
+    "page_views": 860
    },
    {
     "refererHost": "datagovernancesignal.com",
