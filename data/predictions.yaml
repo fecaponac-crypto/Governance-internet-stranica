@@ -279,3 +279,102 @@
   due: 2027-02-28
   confidence: 75
   status: open
+- id: 2026-11-30-1
+  claim: SAP will not publicly report evidence of unauthorised access to customer business data from its GitHub incident by 25 January 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Labels become the lock: Google ties AI agent access to classification'
+    url: https://datagovernancesignal.com/monday-signal/2026-11-30/
+  made: 2026-11-30
+  due: 2027-01-25
+  confidence: 70
+  status: open
+- id: 2026-11-30-2
+  claim: Google will not announce a postponement of the 1 February 2027 start of technical enforcement of its Workspace AI Tools Addendum MCP/CLI requirement before that date.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Labels become the lock: Google ties AI agent access to classification'
+    url: https://datagovernancesignal.com/monday-signal/2026-11-30/
+  made: 2026-11-30
+  due: 2027-02-01
+  confidence: 75
+  status: open
+- id: 2026-11-30-3
+  claim: The European Parliament will not adopt its negotiating position on the Digital Omnibus by 31 March 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Labels become the lock: Google ties AI agent access to classification'
+    url: https://datagovernancesignal.com/monday-signal/2026-11-30/
+  made: 2026-11-30
+  due: 2027-03-31
+  confidence: 55
+  status: open
+- id: 2026-11-30-4
+  claim: The CJEU will deliver judgment in Case C-654/25 by 30 June 2027 and hold that no non-material damage arises from deliberately provoked, automated infringements.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Labels become the lock: Google ties AI agent access to classification'
+    url: https://datagovernancesignal.com/monday-signal/2026-11-30/
+  made: 2026-11-30
+  due: 2027-06-30
+  confidence: 45
+  status: open
+- id: 2026-11-30-5
+  claim: Google will begin technical enforcement of the requirement for AI agents to connect via Workspace MCP servers or CLI on 1 February 2027.
+  by: Google (Yulie Kwon Kim)
+  role: VP, Product - Workspace
+  quote: Our new Workspace AI Tools Addendum now requires AI agents to connect through the Workspace MCP servers or CLI instead of traditional REST APIs (technical enforcement begins on February 1, 2027).
+  source:
+    title: 'Built for trust and control: New AI agent protections and developer tools in Google Workspace'
+    url: https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace
+  made: 2026-11-30
+  due: 2027-02-01
+  status: open
+- id: 2026-11-30-6
+  claim: Billing for usage quotas for external AI agents in Workspace will begin on 1 April 2027.
+  by: Google (Yulie Kwon Kim)
+  role: VP, Product - Workspace
+  quote: usage quotas (billing begins on April 1, 2027)
+  source:
+    title: 'Built for trust and control: New AI agent protections and developer tools in Google Workspace'
+    url: https://workspace.google.com/blog/product-announcements/built-for-trust-and-control-new-ai-agent-protections-and-developer-tools-in-google-workspace
+  made: 2026-11-30
+  due: 2027-04-01
+  status: open
+- id: 2026-11-30-7
+  claim: The European Parliament will adopt its final position on the Digital Omnibus in the first quarter of 2027.
+  by: Michael McGrath
+  role: European Commissioner for Democracy, Justice, the Rule of Law and Consumer Protection
+  quote: McGrath said, ideally, European Parliament will enter its final stance "in the first quarter of next year.
+  source:
+    title: McGrath unpacks European Commission's stance on digital rulebook updates
+    url: https://iapp.org/news/a/mcgrath-unpacks-european-commissions-stance-on-digital-rulebook-updates
+  made: 2026-11-30
+  due: 2027-03-31
+  status: open
+- id: 2026-11-30-8
+  claim: Parliamentary negotiations on the Digital Omnibus will extend beyond the February 2027 deadline.
+  by: Kai Zenner
+  role: Head of Office and Digital Policy Advisor to MEP Axel Voss
+  quote: said he expects parliamentary negotiations to extend beyond the oft-cited February 2027 deadline.
+  source:
+    title: McGrath unpacks European Commission's stance on digital rulebook updates
+    url: https://iapp.org/news/a/mcgrath-unpacks-european-commissions-stance-on-digital-rulebook-updates
+  made: 2026-11-30
+  due: 2027-02-28
+  status: open
+- id: 2026-11-30-9
+  claim: The Belgian APD will soon publish a comprehensive thematic dossier on data leaks on its website.
+  by: Autorité de protection des données (Belgium)
+  role: Belgian data protection authority
+  quote: L’Autorité de protection des données publiera prochainement un dossier thématique complet dédié aux fuites de données sur son site internet.
+  source:
+    title: 'Données de 1,2 million de Flamands volées : soyez vigilants'
+    url: https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/11/25/donnees-de-12-million-de-flamands-volees-soyez-vigilants
+  made: 2026-11-30
+  due: 2027-01-31
+  status: open
