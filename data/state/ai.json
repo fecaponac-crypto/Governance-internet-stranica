@@ -581,6 +581,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0c42b5cc1cd57cf3": {
+   "at": "2026-11-30T12:17:37Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Training/event promotion for GDPR basics; event promotion is not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0c4370c1340a189a": {
    "at": "2026-11-16T18:17:45Z",
    "categories": [
@@ -1370,6 +1379,19 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/45",
    "primary_found": false,
    "reason": "Dutch DPA publishes its enforcement policy on how it uses enforcement instruments against GDPR non-compliance; practical regulator guidance affecting organisations.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "1cd636ce3a205dbf": {
+   "at": "2026-11-30T12:17:37Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Meta agreeing to change Instagram and Facebook complaint processes to avoid an EU fine under the DSA is a concrete change to reporting mechanisms, though the excerpt is brief and source reliability is moderate.",
    "relevant": true,
    "same_story_as": null
   },
@@ -2945,6 +2967,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog marketing content rather than genuine launch or research.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "3cadee6cfb1cac63": {
+   "at": "2026-11-30T12:17:37Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment news with no governance angle; hiring/leadership moves are not relevant.",
    "relevant": false,
    "same_story_as": null
   },
@@ -4859,6 +4890,15 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor blog comparing CMMC and NIS2 with marketing framing; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6351c0715a480195": {
+   "at": "2026-11-30T12:17:37Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Regulator hosting a briefing for a foreign delegation; no concrete change for how organisations govern data.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7757,6 +7797,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a262c58a744adb4f": {
+   "at": "2026-11-30T12:17:37Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Policy blueprint on industrial AI with no concrete data governance obligations; statement is general industrial policy.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a2fdbddfba95b03a": {
    "at": "2026-11-26T15:17:38Z",
    "categories": [
@@ -9445,6 +9496,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Conference notes/interview profile without a concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c4f1f57f71efcab5": {
+   "at": "2026-11-30T12:17:37Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Industrial AI blueprint press release; competitiveness policy without concrete consequences for data governance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12580,8 +12642,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 814,
-   "usd": 39.2427
+   "calls": 815,
+   "usd": 39.2437
   }
  }
 }
