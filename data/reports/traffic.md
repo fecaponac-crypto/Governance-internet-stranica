@@ -1,69 +1,66 @@
 # Traffic — 2026-11
 
-Updated 2026-11-30T18:18:56Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-11-30T21:18:32Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**950 visits · 1050 page views** this month (bots excluded)
+**1020 visits · 1070 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 | Day | Visits | Page views |
 |---|---:|---:|
-| 2026-11-02 | 30 | 30 |
-| 2026-11-03 | 30 | 30 |
-| 2026-11-04 | 10 | 10 |
-| 2026-11-05 | 330 | 340 |
-| 2026-11-06 | 70 | 70 |
-| 2026-11-08 | 10 | 10 |
+| 2026-11-01 | 10 | 10 |
+| 2026-11-02 | 20 | 20 |
+| 2026-11-03 | 20 | 20 |
+| 2026-11-04 | 50 | 60 |
+| 2026-11-05 | 480 | 480 |
+| 2026-11-06 | 50 | 50 |
 | 2026-11-09 | 20 | 20 |
-| 2026-11-10 | 20 | 40 |
+| 2026-11-10 | 0 | 20 |
+| 2026-11-11 | 10 | 10 |
 | 2026-11-12 | 40 | 40 |
-| 2026-11-13 | 10 | 20 |
-| 2026-11-14 | 30 | 50 |
-| 2026-11-16 | 30 | 50 |
-| 2026-11-18 | 20 | 20 |
-| 2026-11-19 | 40 | 50 |
-| 2026-11-20 | 70 | 80 |
-| 2026-11-21 | 20 | 20 |
+| 2026-11-14 | 20 | 40 |
+| 2026-11-15 | 10 | 10 |
+| 2026-11-18 | 40 | 40 |
+| 2026-11-19 | 20 | 20 |
+| 2026-11-20 | 10 | 10 |
 | 2026-11-22 | 30 | 30 |
 | 2026-11-23 | 30 | 30 |
-| 2026-11-24 | 30 | 30 |
-| 2026-11-26 | 20 | 20 |
-| 2026-11-27 | 10 | 10 |
-| 2026-11-29 | 20 | 20 |
-| 2026-11-30 | 30 | 30 |
+| 2026-11-24 | 20 | 20 |
+| 2026-11-25 | 30 | 30 |
+| 2026-11-26 | 50 | 50 |
+| 2026-11-30 | 60 | 60 |
 
 ## Top pages
 
-- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 120
-- / — 120
-- /category/privacy/ — 90
-- /news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/ — 70
-- /category/security/ — 60
-- /review/2026-11/ — 50
+- / — 210
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 160
+- /category/privacy/ — 120
+- /category/security/ — 50
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 40
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/) — 30
+- /enforcement/ — 30
 - /news/digitaleurope-urges-eu-to-limit-strict-cloud-sovereignty-rules-to-sens/ — 30
-- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/) — 20
-- /institutions/edpb/ — 20
-- /news/cnil-fines-unnamed-company-5-million-for-storing-customer-passwords-in/ — 20
+- /news/cppa-staff-propose-naming-global-privacy-control-in-ccpa-opt-out-signa/ — 20
+- /news/x-suspends-training-ai-on-data-collected-by-its-grok-agent-after-irish/ — 20
 
 ## Countries
 
-- US — 550
-- CN — 70
-- HR — 60
-- GB — 50
-- SE — 40
+- US — 560
+- CN — 80
+- AU — 50
+- SG — 40
+- GB — 40
+- HR — 40
+- SE — 20
 - NL — 20
-- CL — 20
-- BR — 20
 - CA — 20
-- HK — 20
+- IE — 20
 
 ## Referrers
 
-- (direct) — 890
-- datagovernancesignal.com — 100
-- www.google.com — 20
-- m.baidu.com — 10
+- (direct) — 960
+- datagovernancesignal.com — 50
+- www.google.com — 30
+- claude.ai — 10
 - teams.public.onecdn.static.microsoft — 10
 - www.facebook.com — 10
-- www.linkedin.com — 10

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-11-30T18:17:51Z** · sources checked: 81 · failed: 1 · new items this run: 4
+Last run: **2026-11-30T21:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 6
 
-## New items, last 48 hours (21)
+## New items, last 48 hours (27)
 
 ### High priority sources
 
@@ -28,21 +28,27 @@ Last run: **2026-11-30T18:17:51Z** · sources checked: 81 · failed: 1 · new it
 | 2026-11-30 | Snowflake Blog | [Open Data Sharing: Why Open Standards Matter \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-30 | Euractiv | [INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk](https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
+| 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-11-30 | Center for Data Innovation | [Agentic Commerce Needs Better Fraud Controls, Not More Friction](https://datainnovation.org/2026/11/agentic-commerce-needs-better-fraud-controls-not-more-friction/) |
+| 2026-11-30 | MIT Technology Review | [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/) |
 | 2026-11-30 | Gaia-X | [MicelioData GX becomes a Gaia-X Qualified Project!](https://gaia-x.eu/miceliodata-gx-becomes-a-gaia-x-qualified-project/) |
+| 2026-11-30 | Computer Weekly — IT security | [Are defenders prepared for nation-state-level attacks?](https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks) |
 | 2026-11-30 | Monte Carlo Blog | [Monte Carlo Innovation Roundup: November 2026](https://montecarlo.ai/blog-roundup-november-2026) |
+| 2026-11-30 | Computer Weekly — IT security | [Government warns UK may face more disruption as it confirms AI attack on DWP](https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP) |
 | 2026-11-30 | LfDI Baden-Württemberg (Germany) | [Aufsicht über die Privatwirtschaft föderal konzentrieren statt im Bund zentralisieren](https://www.baden-wuerttemberg.datenschutz.de/aufsicht-ueber-die-privatwirtschaft-foederal-konzentrieren-statt-im-bund-zentralisieren/) |
+| 2026-11-30 | Computer Weekly — IT security | [Second open source AI hacking tool pulled from distribution](https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution) |
 | 2026-11-30 | Data Engineering Weekly | [Data Engineering Weekly #298](https://www.dataengineeringweekly.com/p/data-engineering-weekly-298) |
 | 2026-11-30 | Computer Weekly — IT security | [Governing agentic AI, now and in the future](https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future) |
 | 2026-11-26 | Center for Security and Emerging Technology (CSET) | [China’s Soft Espionage: The Technology Transfers That Don’t Make Headlines](https://cset.georgetown.edu/article/chinas-soft-espionage-the-technology-transfers-that-dont-make-headlines/) |
 
 ## Source problems
 
-- **Datatilsynet (Norway)** — failed 1× in a row: `ConnectionError: HTTPSConnectionPool(host='www.datatilsynet.no', port=443): Max retries exceeded with url: /aktuelt/ (Caused by NewConnectionError("HTTPSConnection(host='www.datatilsynet.no', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))`
+_None._
 
 ## Check manually (weekly)
 

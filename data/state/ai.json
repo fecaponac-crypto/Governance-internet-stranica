@@ -91,6 +91,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "0183dc47174dd61c": {
+   "at": "2026-11-30T21:17:40Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion piece on agentic commerce fraud controls; generic commentary without a concrete new development or actionable governance guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "019c38508747d604": {
    "at": "2026-11-17T21:17:41Z",
    "categories": [
@@ -690,6 +701,22 @@
    "importance": 3,
    "of": "california-privacy-regulator-fines-hertz-1-55-million-over-ignored-opt",
    "reason": "CalPrivacy CCPA fine over opt-out and online tracking, practical enforcement lesson for tracking governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "0e090f56162d348e": {
+   "at": "2026-11-30T21:17:40Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/204",
+   "primary_found": false,
+   "reason": "Government confirms AI-enabled attack on DWP forcing services offline; significant public-sector security incident with data protection implications.",
    "relevant": true,
    "same_story_as": null
   },
@@ -2647,6 +2674,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "33b04dab055fab4f": {
+   "at": "2026-11-30T21:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Collibra vendor blog marketing on pharma governance; not a genuine launch, acquisition or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "34121b18d19a4981": {
    "at": "2026-11-19T09:17:49Z",
    "categories": [],
@@ -3122,6 +3160,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic thought-leadership headline with no concrete, actionable content shown in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "3f01dd2ef14acfcd": {
+   "at": "2026-11-30T21:17:40Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "AI in mathematics story with no data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -4635,6 +4684,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor blog on shadow AI detection; generic vendor thought-leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5a1e6eb7016dc467": {
+   "at": "2026-11-30T21:17:40Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Open source AI hacking tool withdrawn; security tooling news with little data governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9016,6 +9076,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "bc5e2a5257a16253": {
+   "at": "2026-11-30T21:17:40Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership on defender readiness; no concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "bc7e7db1a56fa591": {
    "at": "2026-11-03T15:18:34Z",
    "categories": [
@@ -12747,8 +12818,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 820,
-   "usd": 39.3483
+   "calls": 824,
+   "usd": 39.5932
   }
  }
 }
