@@ -1,6 +1,6 @@
 # Traffic — 2026-11
 
-Updated 2026-11-30T15:18:15Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-11-30T18:18:56Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **950 visits · 1050 page views** this month (bots excluded)
 

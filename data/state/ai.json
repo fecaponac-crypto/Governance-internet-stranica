@@ -3382,6 +3382,17 @@
    "relevant": false,
    "same_story_as": "item:2f951fdbb728f7d2"
   },
+  "4225bd1ef9384b16": {
+   "at": "2026-11-30T18:18:51Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Law-firm year-in-review of VPPA litigation trends; trend commentary without a new concrete development for practitioners.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "425dd59d0406bc99": {
    "at": "2026-11-30T15:17:45Z",
    "categories": [
@@ -6178,6 +6189,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7bb91098111a18d8": {
+   "at": "2026-11-30T18:18:51Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "IAPP analysis on how privacy law applies to AI agents; expert commentary with some practitioner relevance but largely opinion, rated worth knowing.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "7c00fde86c67d50c": {
    "at": "2026-11-16T03:17:39Z",
    "categories": [],
@@ -7208,6 +7231,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor-style buyer checklist for Postgres managed services; generic vendor marketing with no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "95b808b6208ecdc2": {
+   "at": "2026-11-30T18:18:51Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog promoting its own data sharing product; marketing, not relevant.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10428,6 +10462,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d44c8395e21d1809": {
+   "at": "2026-11-30T18:18:51Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Foreign technology transfer and espionage op-ed; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d4ada841d2b8716e": {
    "at": "2026-11-27T15:17:37Z",
    "categories": [
@@ -12704,8 +12747,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 819,
-   "usd": 39.3474
+   "calls": 820,
+   "usd": 39.3483
   }
  }
 }

@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-11-30T15:17:34Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-11-30T18:17:51Z** · sources checked: 81 · failed: 1 · new items this run: 4
 
-## New items, last 48 hours (17)
+## New items, last 48 hours (21)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-11-30 | IAPP — International Association of Privacy Professionals | [The ADM moment: Why privacy law, not AI law, will govern AI agents](https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents) |
 | 2026-11-30 | European Commission — Press Corner | [Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618) |
 | 2026-11-30 | Autoriteit Persoonsgegevens (Netherlands) | [Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen](https://autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen) |
 | 2026-11-30 | European Commission — Press Corner | [President von der Leyen receives Blueprint to power Europe's economy with industrial AI](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617) |
@@ -16,6 +17,7 @@ Last run: **2026-11-30T15:17:34Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
 | 2026-11-30 | Ataccama Blog | [Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one](https://www.ataccama.com/news/ataccama-and-deloitte-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one) |
 | 2026-11-30 | CDO Magazine | [Leadership Moves Battelle Taps David Blum as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/battelle-taps-david-blum-as-chief-information-officer) |
 | 2026-11-30 | AZOP — Croatian Personal Data Protection Agency | [AZOP održao predavanja ukrajinskoj delegaciji o zaštiti osobnih podataka i digitalizaciji](https://azop.hr/azop-odrzao-predavanja-ukrajinskoj-delegaciji-o-zastiti-osobnih-podataka-i-digitalizaciji/) |
@@ -23,6 +25,7 @@ Last run: **2026-11-30T15:17:34Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-30 | Euractiv | [Meta dodges EU fine by overhauling content reporting tools](https://www.rapporteur.com/news/meta-dodges-eu-fine-by-overhauling-content-reporting-tools/) |
 | 2026-11-30 | AEPD — Spanish Data Protection Agency | [La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa) |
 | 2026-11-30 | DATAVERSITY | [Agents Can Change Course – Governance Needs to Follow Them When They Do](https://www.dataversity.net/articles/agents-can-change-course-governance-needs-to-follow-them-when-they-do/) |
+| 2026-11-30 | Snowflake Blog | [Open Data Sharing: Why Open Standards Matter \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-30 | Euractiv | [INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk](https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
 
@@ -35,10 +38,11 @@ Last run: **2026-11-30T15:17:34Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-30 | LfDI Baden-Württemberg (Germany) | [Aufsicht über die Privatwirtschaft föderal konzentrieren statt im Bund zentralisieren](https://www.baden-wuerttemberg.datenschutz.de/aufsicht-ueber-die-privatwirtschaft-foederal-konzentrieren-statt-im-bund-zentralisieren/) |
 | 2026-11-30 | Data Engineering Weekly | [Data Engineering Weekly #298](https://www.dataengineeringweekly.com/p/data-engineering-weekly-298) |
 | 2026-11-30 | Computer Weekly — IT security | [Governing agentic AI, now and in the future](https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future) |
+| 2026-11-26 | Center for Security and Emerging Technology (CSET) | [China’s Soft Espionage: The Technology Transfers That Don’t Make Headlines](https://cset.georgetown.edu/article/chinas-soft-espionage-the-technology-transfers-that-dont-make-headlines/) |
 
 ## Source problems
 
-_None._
+- **Datatilsynet (Norway)** — failed 1× in a row: `ConnectionError: HTTPSConnectionPool(host='www.datatilsynet.no', port=443): Max retries exceeded with url: /aktuelt/ (Caused by NewConnectionError("HTTPSConnection(host='www.datatilsynet.no', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))`
 
 ## Check manually (weekly)
 
