@@ -1,8 +1,8 @@
 # Traffic — 2026-11
 
-Updated 2026-11-30T03:17:39Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-11-30T06:17:41Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**930 visits · 1030 page views** this month (bots excluded)
+**940 visits · 1040 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -30,7 +30,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-11-26 | 20 | 20 |
 | 2026-11-27 | 10 | 10 |
 | 2026-11-29 | 20 | 20 |
-| 2026-11-30 | 10 | 10 |
+| 2026-11-30 | 20 | 20 |
 
 ## Top pages
 
@@ -41,13 +41,13 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /category/security/ — 60
 - /review/2026-11/ — 50
 - /news/digitaleurope-urges-eu-to-limit-strict-cloud-sovereignty-rules-to-sens/ — 30
-- /news/cnil-fines-unnamed-company-5-million-for-storing-customer-passwords-in/ — 20
-- /institutions/edpb/ — 20
 - /opinion/ — 20
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/) — 20
+- /institutions/edpb/ — 20
 
 ## Countries
 
-- US — 540
+- US — 550
 - CN — 70
 - HR — 60
 - GB — 40
@@ -60,7 +60,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 870
+- (direct) — 880
 - datagovernancesignal.com — 100
 - www.google.com — 20
 - m.baidu.com — 10
