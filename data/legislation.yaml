@@ -102,8 +102,8 @@
   kind: Act
   stage: Adopted
   stageDate: 2024-12-13
-  stageNote: "Published on 13 December 2024 and due to apply from 1 December 2026; a bill to postpone this to 15 October 2027 (Boletín 18.623-07) has passed the Senate and is before the Chamber of Deputies."
-  summary: "Overhauls Chile's data protection framework and creates a Personal Data Protection Agency; a pending bill would move its start date and the appointment of the agency's board."
+  stageNote: "Published on 13 December 2024; Law 21.855 (published 23 November 2026) moved its application date from 1 December 2026 to 15 October 2027."
+  summary: "Overhauls Chile's data protection framework and creates a Personal Data Protection Agency with a five-member board; applies from 15 October 2027."
 - id: eu-digital-fairness-act
   name: EU Digital Fairness Act (proposed regulation, COM(2026) 1100)
   short: Digital Fairness Act
