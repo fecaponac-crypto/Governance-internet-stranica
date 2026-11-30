@@ -58,13 +58,23 @@ const follow = [
   ...(data.deadlines.length ? [{ href: '/deadlines/', label: 'Key dates', kind: 'Calendar' }] : []),
 ];
 
+// Last change we made: an added update or a logged correction.
+const modified = [data.date, data.updated, ...corrections.map((c) => c.data.date)]
+  .filter((d): d is Date => Boolean(d))
+  .reduce((a, b) => (b > a ? b : a));
+
 const jsonLd = {
   '@context': 'https://schema.org',
   '@type': 'NewsArticle',
   headline: data.title,
   description: data.dek,
   datePublished: isoDate(data.date),
+  dateModified: isoDate(modified),
+  author: data.byline
+    ? { '@type': 'Person', name: data.byline.name, ...(data.byline.role && { jobTitle: data.byline.role }) }
+    : { '@type': 'Organization', name: SITE.name, url: SITE.url },
   publisher: { '@type': 'Organization', name: SITE.name, url: SITE.url },
+  mainEntityOfPage: new URL(Astro.url.pathname, SITE.url).href,
   isBasedOn: data.sources.map((s) => s.url),
   image: cardAbsoluteUrl(article),
   ...(institutions.length && { about: institutions.map((i) => ({ '@type': 'Organization', name: i.name, url: i.url })) }),
@@ -98,6 +108,7 @@ const jsonLd = {
       }
       <div class="facts" data-pagefind-ignore>
         <time datetime={isoDate(data.date)}>{formatDate(data.date)}</time>
+        {data.updated && <span>Updated <time datetime={isoDate(data.updated)}>{formatDate(data.updated)}</time></span>}
         <span>{data.format === 'News' ? data.type : data.format}</span>
         {data.region && <span>{data.region}</span>}
         <Importance level={data.importance} />

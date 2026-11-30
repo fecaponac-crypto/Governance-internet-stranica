@@ -1,0 +1,38 @@
+name: Notify search engines (IndexNow)
+
+# After a push that publishes, updates or removes a story, tell Bing and other IndexNow
+# search engines which pages changed (pipeline/indexnow.py). Google reads the sitemap instead.
+on:
+  push:
+    branches: [claude/data-intelligence-portal-plan-v46ux0]
+    paths: ['src/content/**', 'data/legislation.yaml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: indexnow
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+          cache: pip
+          cache-dependency-path: pipeline/requirements.txt
+
+      - name: Install dependencies
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Send changed pages
+        run: |
+          python pipeline/indexnow.py "${{ github.event.before }}" "${{ github.sha }}" | tee indexnow.log
+          python -c "import json,sys; s=json.loads(open('indexnow.log').read().strip().splitlines()[-1]); sys.exit(1 if s.get('failed') else 0)"

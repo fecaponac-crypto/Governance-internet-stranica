@@ -1,6 +1,7 @@
 ---
 title: "Chilean bill to delay data protection law to 15 October 2027 passes Senate, wins general committee backing"
 date: 2026-11-10
+updated: 2026-11-30
 dek: "The bill would move Law 21.719's entry into force from the original 1 December 2026 and address the appointment date and number of the new agency's board members. It now goes to the Chamber's Finance Committee."
 whyItMatters: "The postponement is now law (Law 21.855, published 23 November 2026), so Law 21.719 applies from 15 October 2027 rather than 1 December 2026. The author sees the possible extra time as an opportunity to put in place internal processes that are developed and verified. He also notes that the law's obligations require a deep and detailed analysis of processing activities, which may need to be run as a cross-organisational project."
 categories: [regulation, privacy]

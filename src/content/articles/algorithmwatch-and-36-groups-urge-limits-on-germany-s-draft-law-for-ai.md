@@ -1,6 +1,7 @@
 ---
 title: "AlgorithmWatch and 36 groups urge limits on Germany's draft law for AI in asylum and visa decisions"
 date: 2026-11-16
+updated: 2026-11-23
 dek: "Ahead of a Bundestag hearing, civil society groups want anonymisation by default, no blanket use of asylum files for AI training, and binding fundamental rights impact assessments."
 whyItMatters: "The demands describe controls that apply to any public-sector AI built on case files: anonymisation by default, purpose limits on reusing legacy records for training, documented AI influence per decision, and ongoing impact assessment with regulator involvement. Teams running AI on sensitive administrative data can use the list to test whether their training-data inventories, vendor selection criteria and decision logs would stand up to similar scrutiny. Whether the Bundestag tightens the bill will indicate how Germany expects public bodies to govern AI training on sensitive records."
 categories: [ai-governance, privacy, regulation]

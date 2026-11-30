@@ -3,6 +3,11 @@ import { defineConfig } from 'astro/config';
 import { fileURLToPath } from 'node:url';
 import sitemap from '@astrojs/sitemap';
 import * as pagefind from 'pagefind';
+import { lastmodMap } from './src/utils/lastmod.mjs';
+
+const SITE_URL = 'https://datagovernancesignal.com';
+// <lastmod> per page, so search engines recrawl stories we update or correct.
+const LASTMOD = lastmodMap(fileURLToPath(new URL('.', import.meta.url)), SITE_URL);
 
 /**
  * Builds the Pagefind search index as part of `astro build`, so search works
@@ -28,12 +33,20 @@ function pagefindIndex() {
 }
 
 export default defineConfig({
-  site: 'https://datagovernancesignal.com',
+  site: SITE_URL,
   trailingSlash: 'always',
   // Removed duplicates: the old address sends readers to the story we kept.
   redirects: {
     '/news/us-court-blocks-dhs-and-doj-from-sending-likely-noncitizen-voter-lists-to/':
       '/news/us-court-halts-dhs-and-doj-transmission-of-likely-noncitizen-voter-lis/',
   },
-  integrations: [sitemap(), pagefindIndex()],
+  integrations: [
+    sitemap({
+      serialize(item) {
+        const lastmod = LASTMOD[item.url];
+        return lastmod ? { ...item, lastmod } : item;
+      },
+    }),
+    pagefindIndex(),
+  ],
 });

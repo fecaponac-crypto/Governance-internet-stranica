@@ -22,6 +22,8 @@ const articles = defineCollection({
     title: z.string(),
     // Original publication date of the news (not our publication date).
     date: z.coerce.date(),
+    // When we last added new facts (an "Update" paragraph); shown as "Updated" and sent to search engines.
+    updated: z.coerce.date().optional(),
     // One-sentence standfirst shown on cards and under the headline.
     dek: z.string(),
     whyItMatters: z.string(),

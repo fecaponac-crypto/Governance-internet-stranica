@@ -355,6 +355,8 @@ Na `/enforcement/` iznad tablice stoji blok „The tracker in numbers”: sluča
 - [x] `SITE.preview = false`, ukloniti probne članke (`sample: true`) — automatski 30. 10. u 12:00
 - [x] `robots.txt`: dopustiti indeksiranje + Sitemap — automatski (generira se iz `SITE.preview`)
 - [x] Google Search Console: domena potvrđena, sitemap poslan 29. 10. 2026.
+- [x] **Datumi izmjena za tražilice (30. 11. 2026.):** sitemap ima `<lastmod>` za svaku vijest, kolumnu i mišljenje (najkasniji od: `date`, `updated`, datum ispravka u `data/corrections.yaml`); stranice s popisima (naslovnica, News, trackeri) nose datum najnovije vijesti (`src/utils/lastmod.mjs`). Vijest u JSON-LD-u ima `dateModified`, `author` (redakcija ili byline) i `mainEntityOfPage`. **Kad vijesti dodamo „Update”, u front matter upisujemo `updated: GGGG-MM-DD`** — na stranici se tada prikazuje „Updated …”.
+- [x] **IndexNow (30. 11. 2026.):** nakon svakog pusha koji objavi, izmijeni ili ukloni vijest (`.github/workflows/indexnow.yml` → `pipeline/indexnow.py`) skripta čeka da nove stranice budu uživo i šalje popis Bingu i ostalim IndexNow tražilicama. Ključ je javan po dizajnu: `public/29730fab06a23b0f6a127fe672f78a91.txt`. Google ne koristi IndexNow; on čita sitemap s `lastmod`.
 - [ ] Privacy: identitet voditelja obrade (GDPR čl. 13 traži ime/naziv i kontakt; s pseudonimom otvoreno pitanje — vidi bilješku urednika)
 - [x] odabrati i spojiti newsletter servis (obrazac za prijavu) — Buttondown, 25. 10.
 - [x] About: kratki opis urednika (pseudonim The Steward)
