@@ -1584,6 +1584,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "205ff8cba934a35d": {
+   "at": "2026-11-30T06:17:36Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Interview with the co-rapporteur of the EU cloud (CAIDA) legislation on sovereign audit risks, a pending law that would change cloud and data obligations; rated notable.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "208f613d0e391a04": {
    "at": "2026-11-17T18:17:58Z",
    "categories": [
@@ -8523,6 +8535,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b647fb48f274e530": {
+   "at": "2026-11-30T06:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic newsletter with no specific governance news in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b66f2264c3976205": {
    "at": "2026-10-26T18:18:09Z",
    "categories": [
@@ -12509,8 +12530,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 809,
-   "usd": 38.8719
+   "calls": 811,
+   "usd": 39.1455
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-11-30T03:17:39Z",
+ "updated": "2026-11-30T06:17:41Z",
  "portal": {
   "published_total": 177,
   "published_this_month": 134,
@@ -13,18 +13,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 821,
-  "runs": 316,
-  "runs_with_failed_sources": 258,
+  "items_collected": 823,
+  "runs": 317,
+  "runs_with_failed_sources": 259,
   "triage_decisions": {
    "drafted": 147,
-   "skipped": 647,
-   "failed": 23,
+   "skipped": 648,
+   "failed": 24,
    "duplicate": 6
   },
-  "ai_spend_usd": 38.8719,
+  "ai_spend_usd": 39.1455,
   "sources_active": 81,
-  "sources_failing_now": 3
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 135,
@@ -34,8 +34,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1030,
-  "visits": 930,
+  "page_views": 1040,
+  "visits": 940,
   "bots_excluded": true,
   "by_day": [
    {
@@ -150,8 +150,8 @@
    },
    {
     "date": "2026-11-30",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -184,22 +184,22 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/cnil-fines-unnamed-company-5-million-for-storing-customer-passwords-in/",
+    "requestPath": "/opinion/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/)",
     "page_views": 20
    },
    {
     "requestPath": "/institutions/edpb/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/opinion/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 540
+    "page_views": 550
    },
    {
     "countryName": "CN",
@@ -241,7 +241,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 870
+    "page_views": 880
    },
    {
     "refererHost": "datagovernancesignal.com",

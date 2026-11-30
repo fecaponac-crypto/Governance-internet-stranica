@@ -1,15 +1,16 @@
 # Drafts report
 
-Last run: **2026-11-30T03:17:37Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-11-30T06:17:36Z** · candidates 2 · scored 2 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$38.87** of $45 budget (809 calls)
+AI spend this month: **$39.15** of $45 budget (811 calls)
 
 ## This run
 
-_No drafts this run._
+- ❌ [INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk](https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/) — source not readable: HTTP 403
 
 ## Recently skipped by triage
 
+- (1) Generic newsletter with no specific governance news in the excerpt.
 - (1) US Commerce export consortia pathway for SI (systems integrator) exports is trade policy without a data governance angle.
 - (1) Investment scam survey; fraud news without a data governance, privacy or AI governance angle.
 - (2) Practical lineage guidance on dbt data lineage at model and column level; vendor/open-source platform blog offering usable how-to content, rated modestly.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (1) Executive appointment announcement; hiring/people news without governance substance.
 - (1) Brief Belgian DPA explainer on using emails as evidence with no excerpt; too thin to judge as substantive news.
 - (2) Department of War adopting AI-aided classification and declassification management touches information governance and AI use in handling sensitive data; modest practitioner interest.
-- (1) Vendor-style how-to piece on choosing a platform; generic vendor marketing with no concrete news and no new development.
