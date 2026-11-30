@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-11-30T13:46:27Z** · sources checked: 81 · failed: 0 · new items this run: 2
+Last run: **2026-11-30T15:17:34Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (14)
+## New items, last 48 hours (17)
 
 ### High priority sources
 
@@ -30,6 +30,9 @@ Last run: **2026-11-30T13:46:27Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-11-30 | Gaia-X | [MicelioData GX becomes a Gaia-X Qualified Project!](https://gaia-x.eu/miceliodata-gx-becomes-a-gaia-x-qualified-project/) |
+| 2026-11-30 | Monte Carlo Blog | [Monte Carlo Innovation Roundup: November 2026](https://montecarlo.ai/blog-roundup-november-2026) |
+| 2026-11-30 | LfDI Baden-Württemberg (Germany) | [Aufsicht über die Privatwirtschaft föderal konzentrieren statt im Bund zentralisieren](https://www.baden-wuerttemberg.datenschutz.de/aufsicht-ueber-die-privatwirtschaft-foederal-konzentrieren-statt-im-bund-zentralisieren/) |
 | 2026-11-30 | Data Engineering Weekly | [Data Engineering Weekly #298](https://www.dataengineeringweekly.com/p/data-engineering-weekly-298) |
 | 2026-11-30 | Computer Weekly — IT security | [Governing agentic AI, now and in the future](https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future) |
 

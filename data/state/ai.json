@@ -2250,6 +2250,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "2a27fd4a2808b90a": {
+   "at": "2026-11-30T15:17:45Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Gaia-X project status announcement for a textile data space; promotional, limited governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "2aeef20a7ae4c479": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [],
@@ -3370,6 +3381,23 @@
    "reason": "Duplicate of item 3; same story as the CISA report release.",
    "relevant": false,
    "same_story_as": "item:2f951fdbb728f7d2"
+  },
+  "425dd59d0406bc99": {
+   "at": "2026-11-30T15:17:45Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "german-state-data-protection-authorities-report-majority-backing-for-k",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/203",
+   "primary_found": false,
+   "reason": "German state data protection authority argues against centralising private-sector supervision in the federal government; a live policy debate on who enforces data protection law, though not yet a legislative step.",
+   "relevant": true,
+   "same_story_as": null
   },
   "4263a7b764999ced": {
    "at": "2026-11-20T15:17:44Z",
@@ -8915,6 +8943,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "bb422358e5ba50c0": {
+   "at": "2026-11-30T15:17:45Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Monthly vendor product roundup from Monte Carlo; vendor marketing rather than a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "bb67a2597c8824d5": {
    "at": "2026-11-04T21:18:28Z",
    "categories": [
@@ -12665,8 +12704,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 816,
-   "usd": 39.2445
+   "calls": 819,
+   "usd": 39.3474
   }
  }
 }
