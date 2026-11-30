@@ -1,6 +1,6 @@
 {
  "month": "2026-11",
- "updated": "2026-11-30T06:17:41Z",
+ "updated": "2026-11-30T09:18:24Z",
  "portal": {
   "published_total": 177,
   "published_this_month": 134,
@@ -13,18 +13,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 823,
-  "runs": 317,
+  "items_collected": 827,
+  "runs": 318,
   "runs_with_failed_sources": 259,
   "triage_decisions": {
-   "drafted": 147,
-   "skipped": 648,
+   "drafted": 148,
+   "skipped": 651,
    "failed": 24,
    "duplicate": 6
   },
-  "ai_spend_usd": 39.1455,
+  "ai_spend_usd": 39.2427,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 0
  },
  "editor": {
   "drafts_published": 135,
@@ -34,39 +34,39 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1040,
-  "visits": 940,
+  "page_views": 1030,
+  "visits": 980,
   "bots_excluded": true,
   "by_day": [
    {
+    "date": "2026-11-01",
+    "page_views": 10,
+    "visits": 10
+   },
+   {
     "date": "2026-11-02",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-11-03",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-11-04",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 60,
+    "visits": 50
    },
    {
     "date": "2026-11-05",
-    "page_views": 340,
-    "visits": 330
+    "page_views": 480,
+    "visits": 480
    },
    {
     "date": "2026-11-06",
-    "page_views": 70,
-    "visits": 70
-   },
-   {
-    "date": "2026-11-08",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 50,
+    "visits": 50
    },
    {
     "date": "2026-11-09",
@@ -75,8 +75,13 @@
    },
    {
     "date": "2026-11-10",
-    "page_views": 40,
-    "visits": 20
+    "page_views": 20,
+    "visits": 0
+   },
+   {
+    "date": "2026-11-11",
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-11-12",
@@ -84,39 +89,29 @@
     "visits": 40
    },
    {
-    "date": "2026-11-13",
-    "page_views": 20,
+    "date": "2026-11-14",
+    "page_views": 40,
+    "visits": 20
+   },
+   {
+    "date": "2026-11-15",
+    "page_views": 10,
     "visits": 10
    },
    {
-    "date": "2026-11-14",
-    "page_views": 50,
-    "visits": 30
-   },
-   {
-    "date": "2026-11-16",
-    "page_views": 50,
-    "visits": 30
-   },
-   {
     "date": "2026-11-18",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-11-19",
-    "page_views": 50,
+    "page_views": 40,
     "visits": 40
    },
    {
-    "date": "2026-11-20",
-    "page_views": 80,
-    "visits": 70
-   },
-   {
-    "date": "2026-11-21",
+    "date": "2026-11-19",
     "page_views": 20,
     "visits": 20
+   },
+   {
+    "date": "2026-11-20",
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-11-22",
@@ -130,23 +125,18 @@
    },
    {
     "date": "2026-11-24",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-11-25",
     "page_views": 30,
     "visits": 30
    },
    {
     "date": "2026-11-26",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-11-27",
-    "page_views": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-11-29",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 50,
+    "visits": 50
    },
    {
     "date": "2026-11-30",
@@ -156,58 +146,66 @@
   ],
   "top_pages": [
    {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
-    "page_views": 120
+    "requestPath": "/",
+    "page_views": 210
    },
    {
-    "requestPath": "/",
-    "page_views": 120
+    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
+    "page_views": 160
    },
    {
     "requestPath": "/category/privacy/",
-    "page_views": 90
-   },
-   {
-    "requestPath": "/news/global-privacy-assembly-adopts-resolution-setting-11-data-protection-p/",
-    "page_views": 70
+    "page_views": 120
    },
    {
     "requestPath": "/category/security/",
-    "page_views": 60
+    "page_views": 50
    },
    {
-    "requestPath": "/review/2026-11/",
-    "page_views": 50
+    "requestPath": "/enforcement/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/)",
+    "page_views": 30
    },
    {
     "requestPath": "/news/digitaleurope-urges-eu-to-limit-strict-cloud-sovereignty-rules-to-sens/",
     "page_views": 30
    },
    {
-    "requestPath": "/opinion/",
+    "requestPath": "/news/cppa-staff-propose-naming-global-privacy-control-in-ccpa-opt-out-signa/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/)",
+    "requestPath": "/news/independent-test-finds-deepseek-model-can-bypass-shutdown-and-leave-fi/",
     "page_views": 20
    },
    {
-    "requestPath": "/institutions/edpb/",
+    "requestPath": "/news/x-suspends-training-ai-on-data-collected-by-its-grok-agent-after-irish/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 550
+    "page_views": 530
    },
    {
     "countryName": "CN",
-    "page_views": 70
+    "page_views": 80
+   },
+   {
+    "countryName": "AU",
+    "page_views": 50
    },
    {
     "countryName": "HR",
-    "page_views": 60
+    "page_views": 40
+   },
+   {
+    "countryName": "SG",
+    "page_views": 40
    },
    {
     "countryName": "GB",
@@ -215,56 +213,36 @@
    },
    {
     "countryName": "SE",
-    "page_views": 40
+    "page_views": 20
    },
    {
     "countryName": "NL",
     "page_views": 20
    },
    {
-    "countryName": "CL",
-    "page_views": 20
-   },
-   {
-    "countryName": "BR",
+    "countryName": "IE",
     "page_views": 20
    },
    {
     "countryName": "CA",
-    "page_views": 20
-   },
-   {
-    "countryName": "HK",
     "page_views": 20
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 880
+    "page_views": 940
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 100
+    "page_views": 50
    },
    {
     "refererHost": "www.google.com",
-    "page_views": 20
-   },
-   {
-    "refererHost": "m.baidu.com",
-    "page_views": 10
-   },
-   {
-    "refererHost": "teams.public.onecdn.static.microsoft",
-    "page_views": 10
+    "page_views": 30
    },
    {
     "refererHost": "www.facebook.com",
-    "page_views": 10
-   },
-   {
-    "refererHost": "www.linkedin.com",
     "page_views": 10
    }
   ]

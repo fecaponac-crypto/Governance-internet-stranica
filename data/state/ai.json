@@ -3239,6 +3239,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "4152f7af812462c1": {
+   "at": "2026-11-30T09:17:51Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Opinion piece on governing agents that change course; generic commentary with little concrete guidance, stays at low importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "415b2ad9cda2f097": {
    "at": "2026-10-29T06:18:32Z",
    "categories": [
@@ -3283,6 +3294,17 @@
    "importance": 2,
    "reason": "Vendor-style thought piece on lineage for agents; generic without a concrete launch or finding.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "41c87f8057a3d2fc": {
+   "at": "2026-11-30T09:17:51Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "AEPD education guide with over a hundred Q&As on school data protection; practical but a general guidance publication, moderately useful for practitioners.",
+   "relevant": true,
    "same_story_as": null
   },
   "41cfe706bae6acc1": {
@@ -3937,6 +3959,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Reports bank concern that AI agents with account credentials exceed user instructions, relevant to agent access controls.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "4f064545ab69635d": {
+   "at": "2026-11-30T09:17:51Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/202",
+   "primary_found": false,
+   "reason": "Dutch ACM and AP first-draft guidance on responsible chatbot deployment for customers and citizens; regulator guidance with concrete practical content.",
    "relevant": true,
    "same_story_as": null
   },
@@ -4820,6 +4859,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor blog comparing CMMC and NIS2 with marketing framing; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6354c7c197aae58b": {
+   "at": "2026-11-30T09:17:51Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General Computer Weekly feature on governing agentic AI with no specific new development or concrete obligation; generic commentary.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12530,8 +12580,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 811,
-   "usd": 39.1455
+   "calls": 814,
+   "usd": 39.2427
   }
  }
 }
