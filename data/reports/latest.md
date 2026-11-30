@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-11-30T00:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-11-30T00:21:08Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
 ## New items, last 48 hours (0)
 
@@ -8,7 +8,8 @@ _No new items._
 
 ## Source problems
 
-- **ISO — News** — failed 29× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **ISO — News** — failed 30× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

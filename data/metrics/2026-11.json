@@ -1,21 +1,21 @@
 {
  "month": "2026-11",
- "updated": "2026-11-30T00:17:43Z",
+ "updated": "2026-11-30T00:21:21Z",
  "portal": {
   "published_total": 177,
   "published_this_month": 134,
   "published_this_month_by_importance": {
-   "2": 21,
    "3": 88,
    "4": 24,
+   "2": 21,
    "5": 1
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 821,
-  "runs": 314,
-  "runs_with_failed_sources": 256,
+  "runs": 315,
+  "runs_with_failed_sources": 257,
   "triage_decisions": {
    "drafted": 147,
    "skipped": 647,
@@ -24,7 +24,7 @@
   },
   "ai_spend_usd": 38.8719,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
   "drafts_published": 135,
