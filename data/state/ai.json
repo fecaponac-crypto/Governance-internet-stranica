@@ -11890,6 +11890,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f2c102b413f903fa": {
+   "at": "2026-11-30T13:46:38Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog promoting its own ChatGPT integration; marketing rather than a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f2c68fc33fdbc84e": {
    "at": "2026-11-24T11:10:42Z",
    "categories": [],
@@ -12035,6 +12046,18 @@
    "importance": 1,
    "reason": "Opinion column on privacy promises without new concrete development; generic thought-leadership.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "f704bbebefc8d956": {
+   "at": "2026-11-30T13:46:38Z",
+   "categories": [
+    "market",
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor-partner launch of data readiness accelerators with governance features; a genuine product launch but mostly vendor marketing, so low importance.",
+   "relevant": true,
    "same_story_as": null
   },
   "f722e4fbc3155f58": {
@@ -12642,8 +12665,8 @@
    "usd": 4.6571
   },
   "2026-11": {
-   "calls": 815,
-   "usd": 39.2437
+   "calls": 816,
+   "usd": 39.2445
   }
  }
 }
