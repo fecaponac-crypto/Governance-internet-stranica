@@ -20,7 +20,7 @@ sources:
   - name: "Computer Weekly"
     title: "Investigation underway into DWP cyber security incident as services taken offline"
     url: "https://www.computerweekly.com/news/366655538/Investigation-underway-into-DWP-cyber-security-incident-as-services-taken-offline"
-related: [tfl-breach-exposes-data-of-about-265-000-oyster-photocard-holders-incl, uk-ncsc-reports-marked-rise-in-ai-assisted-attacks-using-repurposed-re]
+related: [uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene, tfl-breach-exposes-data-of-about-265-000-oyster-photocard-holders-incl, uk-ncsc-reports-marked-rise-in-ai-assisted-attacks-using-repurposed-re]
 card:
   figure: "DWP"
   caption: "Some online benefit and pension services taken offline after a cyber incident"
