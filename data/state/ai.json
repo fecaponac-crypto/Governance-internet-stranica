@@ -1090,6 +1090,17 @@
    "relevant": false,
    "same_story_as": "google-makes-lookml-metric-definitions-and-lineage-generally-available"
   },
+  "144115f7de6229a6": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing for Collibra integration.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "145d9618b9cb72f8": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [
@@ -1413,6 +1424,18 @@
    "primary_found": false,
    "reason": "Singapore financial-services AI risk management guidance from IAPP; concrete supervisory expectations for AI governance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "1b1109107b792c15": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "CISA response to agentic offensive frameworks; same underlying story as item 1, original CISA source is preferred there but this is a duplicate reporting of the same CISA alert.",
+   "relevant": false,
    "same_story_as": null
   },
   "1b18c8522f68d4a4": {
@@ -1957,6 +1980,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Event roundtable coverage with no concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "2441fe634db6e22f": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Consumer media feature quoting EPIC; no new development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -3690,6 +3724,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "44b79e9e598787cb": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy complaint to FTC about YouTube kids ad targeting; a request, not a decision.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "44c3382f9aef8185": {
    "at": "2026-11-05T09:18:28Z",
    "categories": [],
@@ -3818,6 +3863,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor marketing piece on healthcare data for a CMS rule; not a news development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "484f2a0fbe401ddf": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing on integrated risk management.",
    "relevant": false,
    "same_story_as": null
   },
@@ -4076,6 +4132,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Political coverage of midterm tech policy; general commentary without a concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "4cc99999f34a35e4": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Retail surveillance pricing coverage; overlaps with existing NYC surveillance pricing ban story.",
    "relevant": false,
    "same_story_as": null
   },
@@ -4634,6 +4701,17 @@
    "importance": 2,
    "reason": "Coverage of stakeholder concerns over proposed AI rules on human review; background on regulatory debate, lower importance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "57e8b99945e8a314": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview-style thought leadership on AI literacy; no concrete governance development.",
+   "relevant": false,
    "same_story_as": null
   },
   "57f4de218359eeb0": {
@@ -6011,6 +6089,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "72ecb9e294c2e079": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog conference roundup; no genuine launch by the publisher itself.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7356dbc1142b9a6b": {
    "at": "2026-11-09T15:19:19Z",
    "categories": [],
@@ -6047,6 +6136,18 @@
    "importance": 2,
    "reason": "Generic opinion on centralised versus decentralised AI governance models; some operating-model value but no concrete guidance visible.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "7573a8da486c9d50": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Covers CISA warning on agentic offensive frameworks; overlaps with existing NCSC AI-assisted attacks coverage and CISA item [6], so treated as duplicate of that story rather than new coverage.",
+   "relevant": false,
    "same_story_as": null
   },
   "7604b3529de79a89": {
@@ -6323,6 +6424,17 @@
    "reason": "Vendor blog on catalog tool landscape; it is a how-to style vendor piece rather than news, though close to the metadata topic.",
    "relevant": false,
    "same_story_as": null
+  },
+  "79f1faf5add20ed6": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Same Character.AI chat logs bankruptcy story already covered.",
+   "relevant": false,
+   "same_story_as": "us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch"
   },
   "7a11eabd2cfef4de": {
    "at": "2026-11-09T09:18:38Z",
@@ -6652,6 +6764,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7fd544ad9b708b44": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se",
+   "reason": "Italian Garante fine for undisclosed automatic geolocation of workers; concrete employee monitoring enforcement.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "7ff857081a7cd6bb": {
    "at": "2026-11-16T15:17:47Z",
    "categories": [
@@ -6775,6 +6899,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Law-firm analysis of Virginia privacy litigation trends; no new discrete development and not actionable news beyond commentary.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "81e7e82dc11be703": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy lawsuit seeking FISA ruling release; limited governance practice angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9050,6 +9185,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b66418eba9c48f7d": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Government cyberattack outages; limited governance angle beyond general incident reporting.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b66f2264c3976205": {
    "at": "2026-10-26T18:18:09Z",
    "categories": [
@@ -10027,6 +10173,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Executive appointment announcement; hiring news is not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c661634858101d4c": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Consumer media commentary quoting EPIC; no new development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12352,6 +12509,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f1ea8014c62704d7": {
+   "at": "2026-12-01T21:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy case summary on SAVE citizenship data lawsuit; related to existing voter-list court halt story.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f21d181d927a455c": {
    "at": "2026-11-12T09:17:32Z",
    "categories": [
@@ -13200,8 +13368,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 19,
-   "usd": 0.9853
+   "calls": 22,
+   "usd": 1.0914
   }
  }
 }

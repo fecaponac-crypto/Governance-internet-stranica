@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-01T18:17:31Z** · sources checked: 81 · failed: 0 · new items this run: 9
+Last run: **2026-12-01T21:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 15
 
-## New items, last 48 hours (59)
+## New items, last 48 hours (74)
 
 ### High priority sources
 
@@ -19,6 +19,9 @@ Last run: **2026-12-01T18:17:31Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | CDO Magazine | [Change & Literacy AI Literacy Must Be Taught and Retaught: Richard Leaton on Preparing Workforces for Enterprise AI](https://www.cdomagazine.tech/change-literacy/ai-literacy-must-be-taught-and-retaught-richard-leaton-on-preparing-workforces-for-enterprise-ai) |
+| 2026-12-01 | CDO Magazine | [US Federal News Bureau CISA Warns of Agentic AI Frameworks Accelerating Cyberattacks Across US Networks](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warns-of-agentic-ai-frameworks-accelerating-cyberattacks-across-us-networks) |
+| 2026-12-01 | OneTrust Blog | [Scale Innovation: How Integrated Risk Management Supports Business Strategy Technology Risk & Compliance](https://www.onetrust.com/blog/scale-innovation-how-integrated-risk-management-supports-business-strategy/) |
 | 2026-12-01 | SiliconANGLE — Big Data | [AWS buys into DuckDB’s big idea: Not every analytics job needs a cluster](https://siliconangle.com/2026/12/01/duckdb-aws-make-case-single-node-analytics-ducklabs-cubeconversations/) |
 | 2026-12-01 | Euractiv | [EU ministers step up call for European cloud sovereignty](https://www.rapporteur.com/news/eu-ministers-step-up-call-for-european-cloud-sovereignty/) |
 | 2026-12-01 | CDO Magazine | [AI Governance Governing Enterprise AI in Banking: Identity, Controls, and Business Value](https://www.cdomagazine.tech/ai-governance/governing-enterprise-ai-in-banking-identity-controls-and-business-value) |
@@ -45,6 +48,7 @@ Last run: **2026-12-01T18:17:31Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-30 | Euractiv | [INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk](https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
 | 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
+| 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 | 2026-11-27 | European Data Protection Supervisor (EDPS) | [Human Intervention Checklist Helper](https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper) |
 | 2026-11-24 | European Data Protection Supervisor (EDPS) | [Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam](https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam) |
 
@@ -52,11 +56,15 @@ Last run: **2026-12-01T18:17:31Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | Monte Carlo Blog | [AWS re:Invent 2026 Keynote Roundup: Everything AWS Shipped for Agents](https://montecarlo.ai/blog-aws-reinvent-2026-keynote) |
+| 2026-12-01 | The Record (Recorded Future News) | [Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers) |
+| 2026-12-01 | The Record (Recorded Future News) | [Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site) |
 | 2026-12-01 | Monte Carlo Blog | [AWS Context just gave your agents a map. Who’s maintaining the roads?](https://montecarlo.ai/blog-aws-context) |
 | 2026-12-01 | Google Cloud Blog — Data Analytics | [Process your PDFs for scalable search and analytics with BigQuery document AI](https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/) |
 | 2026-12-01 | Google Cloud Blog — Data Analytics | [Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/) |
 | 2026-12-01 | Google Cloud Blog — Data Analytics | [From borderless data to borderless context: context engineering for cross-cloud agents](https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/) |
 | 2026-12-01 | Precisely Blog | [Modernize your data, scale your AI: what’s new with AWS and Precisely](https://www.precisely.com/blog/ai-ready-data/modernize-your-data-scale-your-ai-whats-new-with-aws-and-precisely/) |
+| 2026-12-01 | Computer Weekly — IT security | [Cisa responding to AOF-enabled cyber attacks across the US](https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US) |
 | 2026-12-01 | Precisely Blog | [The latest AI readiness trends from the field](https://www.precisely.com/blog/ai-ready-data/the-latest-ai-readiness-trends-from-the-field/) |
 | 2026-12-01 | MIT Technology Review | [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/) |
 | 2026-12-01 | Modern Data 101 | [Every AI Breakdown Begins with a Data Product Gap](https://moderndata101.substack.com/p/ai-breakdown-begins-with-data) |
@@ -76,7 +84,14 @@ Last run: **2026-12-01T18:17:31Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-30 | Computer Weekly — IT security | [Second open source AI hacking tool pulled from distribution](https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution) |
 | 2026-11-30 | Data Engineering Weekly | [Data Engineering Weekly #298](https://www.dataengineeringweekly.com/p/data-engineering-weekly-298) |
 | 2026-11-30 | Computer Weekly — IT security | [Governing agentic AI, now and in the future](https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future) |
+| 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
+| 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
+| 2026-11-27 | EPIC — Electronic Privacy Information Center | [CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong](https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/) |
 | 2026-11-26 | Center for Security and Emerging Technology (CSET) | [China’s Soft Espionage: The Technology Transfers That Don’t Make Headlines](https://cset.georgetown.edu/article/chinas-soft-espionage-the-technology-transfers-that-dont-make-headlines/) |
+| 2026-11-26 | EPIC — Electronic Privacy Information Center | [Wisevoter: Groups Urge FTC to Probe YouTube Ads to Kids](https://epic.org/wisevoter-groups-urge-ftc-to-probe-youtube-ads-to-kids/) |
+| 2026-11-25 | EPIC — Electronic Privacy Information Center | [The Washington Times: Grocery stores roll out digital price tags as fears of surveillance pricing grow](https://epic.org/the-washington-times-grocery-stores-roll-out-digital-price-tags-as-fears-of-surveillance-pricing-grow/) |
+| 2026-11-25 | EPIC — Electronic Privacy Information Center | [AI Weekly: Character.AI Chat Logs for 20M Users Enter Chapter 11 Sale](https://epic.org/ai-weekly-character-ai-chat-logs-for-20m-users-enter-chapter-11-sale/) |
+| 2026-11-24 | EPIC — Electronic Privacy Information Center | [TIME: How AI Is Changing What Companies Know About Their Customers](https://epic.org/time-how-ai-is-changing-what-companies-know-about-their-customers/) |
 
 ## Source problems
 

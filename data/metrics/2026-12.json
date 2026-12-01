@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-01T18:19:05Z",
+ "updated": "2026-12-01T21:18:02Z",
  "portal": {
   "published_total": 184,
   "published_this_month": 4,
@@ -11,15 +11,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 32,
-  "runs": 8,
+  "items_collected": 47,
+  "runs": 9,
   "runs_with_failed_sources": 1,
   "triage_decisions": {
    "failed": 2,
-   "skipped": 25,
-   "drafted": 5
+   "skipped": 39,
+   "drafted": 5,
+   "duplicate": 1
   },
-  "ai_spend_usd": 0.9853,
+  "ai_spend_usd": 1.0914,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -31,28 +32,24 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 27,
-  "visits": 25,
+  "page_views": 28,
+  "visits": 26,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 27,
-    "visits": 25
+    "page_views": 28,
+    "visits": 26
    }
   ],
   "top_pages": [
    {
+    "requestPath": "/",
+    "page_views": 4
+   },
+   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 3
-   },
-   {
-    "requestPath": "/",
-    "page_views": 3
-   },
-   {
-    "requestPath": "/category/regulation/",
-    "page_views": 2
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
@@ -71,6 +68,10 @@
     "page_views": 2
    },
    {
+    "requestPath": "/category/regulation/",
+    "page_views": 2
+   },
+   {
     "requestPath": "/news/uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene/",
     "page_views": 2
    },
@@ -79,7 +80,7 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "requestPath": "/news/spain-s-aepd-sets-out-dpo-independence-guidance-flagging-conflicts-wit/",
     "page_views": 1
    }
   ],
@@ -109,26 +110,26 @@
     "page_views": 2
    },
    {
+    "countryName": "CN",
+    "page_views": 2
+   },
+   {
     "countryName": "IE",
     "page_views": 1
    },
    {
+    "countryName": "ID",
+    "page_views": 1
+   },
+   {
     "countryName": "IQ",
-    "page_views": 1
-   },
-   {
-    "countryName": "CO",
-    "page_views": 1
-   },
-   {
-    "countryName": "CN",
     "page_views": 1
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 25
+    "page_views": 26
    },
    {
     "refererHost": "datagovernancesignal.com",
