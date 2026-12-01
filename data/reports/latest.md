@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-11-30T21:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 6
+Last run: **2026-12-01T00:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (27)
+## New items, last 48 hours (30)
 
 ### High priority sources
 
@@ -17,6 +17,8 @@ Last run: **2026-11-30T21:17:24Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | CDO Magazine | [Artificial Intelligence Ataccama and Deloitte Launch AWS Accelerators to Prepare Data for AI](https://www.cdomagazine.tech/aiml/ataccama-and-deloitte-launch-aws-accelerators-to-prepare-data-for-ai) |
+| 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
 | 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
 | 2026-11-30 | Ataccama Blog | [Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one](https://www.ataccama.com/news/ataccama-and-deloitte-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one) |
 | 2026-11-30 | CDO Magazine | [Leadership Moves Battelle Taps David Blum as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/battelle-taps-david-blum-as-chief-information-officer) |
@@ -34,6 +36,7 @@ Last run: **2026-11-30T21:17:24Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-11-30 | The Record (Recorded Future News) | [Ghana warns of cyberattacks on financial system amid banking disruptions](https://therecord.media/ghana-cyberattack-financial-system) |
 | 2026-11-30 | Center for Data Innovation | [Agentic Commerce Needs Better Fraud Controls, Not More Friction](https://datainnovation.org/2026/11/agentic-commerce-needs-better-fraud-controls-not-more-friction/) |
 | 2026-11-30 | MIT Technology Review | [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/) |
 | 2026-11-30 | Gaia-X | [MicelioData GX becomes a Gaia-X Qualified Project!](https://gaia-x.eu/miceliodata-gx-becomes-a-gaia-x-qualified-project/) |

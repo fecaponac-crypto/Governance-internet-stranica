@@ -1,20 +1,22 @@
 # Drafts report
 
-Last run: **2026-11-30T21:17:40Z** · candidates 6 · scored 6 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-01T00:17:42Z** · candidates 3 · scored 3 · selected 3 · drafted 3 · failed 0 · queued for next run 0
 
-AI spend this month: **$39.59** of $45 budget (824 calls)
+AI spend this month: **$0.42** of $45 budget (9 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **UK government confirms AI-enabled cyber attack forced DWP to take benefit services offline** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/204
+- ℹ️ not fact-checked **Ataccama and Deloitte Central Europe launch AWS accelerators to prepare life sciences and manufacturing data for AI** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/205
+- ℹ️ not fact-checked **Hackers breached US Air Force's Cloud One multi-cloud platform via control plane, Reuters reports** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/206
+- ℹ️ not fact-checked **Bank of Ghana confirms cyberattacks on financial sector as banks face week-long service outages** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/207
 
 ## Recently skipped by triage
 
 - (1) Opinion piece on agentic commerce fraud controls; generic commentary without a concrete new development or actionable governance guidance.
-- (1) AI in mathematics story with no data governance angle.
-- (1) Generic thought-leadership on defender readiness; no concrete governance development.
-- (2) Open source AI hacking tool withdrawn; security tooling news with little data governance consequence.
 - (2) Collibra vendor blog marketing on pharma governance; not a genuine launch, acquisition or research finding.
+- (1) AI in mathematics story with no data governance angle.
+- (2) Open source AI hacking tool withdrawn; security tooling news with little data governance consequence.
+- (1) Generic thought-leadership on defender readiness; no concrete governance development.
 - (1) Law-firm year-in-review of VPPA litigation trends; trend commentary without a new concrete development for practitioners.
 - (2) IAPP analysis on how privacy law applies to AI agents; expert commentary with some practitioner relevance but largely opinion, rated worth knowing.
 - (1) Vendor blog promoting its own data sharing product; marketing, not relevant.

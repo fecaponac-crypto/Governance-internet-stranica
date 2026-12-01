@@ -1,0 +1,59 @@
+{
+ "month": "2026-12",
+ "updated": "2026-12-01T00:19:13Z",
+ "portal": {
+  "published_total": 180,
+  "published_this_month": 0,
+  "published_this_month_by_importance": {},
+  "sample_articles": 0
+ },
+ "pipeline": {
+  "items_collected": 3,
+  "runs": 1,
+  "runs_with_failed_sources": 0,
+  "triage_decisions": {
+   "drafted": 3
+  },
+  "ai_spend_usd": 0.4157,
+  "sources_active": 81,
+  "sources_failing_now": 0
+ },
+ "editor": {
+  "drafts_published": 0,
+  "drafts_rejected": 0
+ },
+ "newsletter": {
+  "confirmed_subscribers": 1
+ },
+ "web": {
+  "page_views": 1,
+  "visits": 1,
+  "bots_excluded": true,
+  "by_day": [
+   {
+    "date": "2026-12-01",
+    "page_views": 1,
+    "visits": 1
+   }
+  ],
+  "top_pages": [
+   {
+    "requestPath": "/news/tdwi-survey-finds-unstructured-data-is-the-top-governance-challenge-fo/",
+    "page_views": 1
+   }
+  ],
+  "countries": [
+   {
+    "countryName": "US",
+    "page_views": 1
+   }
+  ],
+  "referrers": [
+   {
+    "refererHost": "(direct)",
+    "page_views": 1
+   }
+  ]
+ },
+ "feedback": null
+}

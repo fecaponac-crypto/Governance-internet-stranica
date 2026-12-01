@@ -3875,6 +3875,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "4b1ccd6c04d9a3de": {
+   "at": "2026-12-01T00:17:42Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/206",
+   "primary_found": false,
+   "reason": "Reported breach of US Air Force cloud platform with multi-cloud security implications; relevant to security posture and data access governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "4b4b8357bb6643a1": {
    "at": "2026-11-16T18:17:45Z",
    "categories": [
@@ -8687,6 +8703,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b4ac4b64127006b2": {
+   "at": "2026-12-01T00:17:42Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "bank-of-ghana-confirms-cyberattacks-on-financial-sector-as-banks-face",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/207",
+   "primary_found": false,
+   "reason": "Central bank warning of cyberattacks impacting dozens of banks in Ghana; notable financial sector security event.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b4c609e59ffbb15e": {
    "at": "2026-10-30T15:18:31Z",
    "categories": [],
@@ -8694,6 +8726,24 @@
    "importance": 1,
    "reason": "Immune gene dataset; scientific research without governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "b5124a39db4d2374": {
+   "at": "2026-12-01T00:17:42Z",
+   "categories": [
+    "mdm",
+    "platforms",
+    "market"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ataccama-and-deloitte-central-europe-launch-aws-accelerators-to-prepar",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/205",
+   "primary_found": true,
+   "reason": "Vendor partnership launching accelerators to prepare data for AI; concrete data quality/preparation offering from Ataccama, a governance vendor, so relevant as a market launch but modest importance.",
+   "relevant": true,
    "same_story_as": null
   },
   "b563bf2e7c4a0fa0": {
@@ -12820,6 +12870,10 @@
   "2026-11": {
    "calls": 824,
    "usd": 39.5932
+  },
+  "2026-12": {
+   "calls": 9,
+   "usd": 0.4157
   }
  }
 }
