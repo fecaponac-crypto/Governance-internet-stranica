@@ -28,7 +28,7 @@ sources:
   - name: "IAPP"
     title: "The Garante's recent 805M euro sanction on the ePrivacy Directive"
     url: "https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive"
-related: []
+related: [italy-s-garante-fines-meta-805-million-over-facebook-app-s-access-to-a]
 card:
   figure: "€805m"
   caption: "Garante fine on Meta over Facebook's access to Android photo galleries"
