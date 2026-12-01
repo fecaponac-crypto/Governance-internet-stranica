@@ -32,7 +32,7 @@ sources:
     title: "Facebook: il Garante Privacy sanziona Meta per 805 milioni di euro"
     url: "https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10321080"
     primary: true
-related: [cnil-fines-fnac-entities-eur-7-million-over-app-tracker-that-ignored-u]
+related: [rocco-panetta-says-garante-s-805m-meta-fine-shows-eprivacy-device-acce, cnil-fines-fnac-entities-eur-7-million-over-app-tracker-that-ignored-u]
 card:
   figure: "€805m"
   caption: "Garante fine on Meta over Facebook app's access to Android photo galleries"
