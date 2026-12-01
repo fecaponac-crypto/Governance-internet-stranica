@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-01T15:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 8
+Last run: **2026-12-01T18:17:31Z** · sources checked: 81 · failed: 0 · new items this run: 9
 
-## New items, last 48 hours (50)
+## New items, last 48 hours (59)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | IAPP — International Association of Privacy Professionals | [The Garante's recent 805M euro sanction on the ePrivacy Directive](https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive) |
 | 2026-12-01 | Garante per la protezione dei dati personali (Italy) | [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064) |
 | 2026-11-30 | IAPP — International Association of Privacy Professionals | [The ADM moment: Why privacy law, not AI law, will govern AI agents](https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents) |
 | 2026-11-30 | European Commission — Press Corner | [Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618) |
@@ -18,6 +19,8 @@ Last run: **2026-12-01T15:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | SiliconANGLE — Big Data | [AWS buys into DuckDB’s big idea: Not every analytics job needs a cluster](https://siliconangle.com/2026/12/01/duckdb-aws-make-case-single-node-analytics-ducklabs-cubeconversations/) |
+| 2026-12-01 | Euractiv | [EU ministers step up call for European cloud sovereignty](https://www.rapporteur.com/news/eu-ministers-step-up-call-for-european-cloud-sovereignty/) |
 | 2026-12-01 | CDO Magazine | [AI Governance Governing Enterprise AI in Banking: Identity, Controls, and Business Value](https://www.cdomagazine.tech/ai-governance/governing-enterprise-ai-in-banking-identity-controls-and-business-value) |
 | 2026-12-01 | Alation Blog | [December 2, 2026 Microsoft Is Retiring Purview Data Governance: How to Plan for Your Whole Data Estate Purview Data Governance retires in November 2027. Here’s how to plan governance across Fabric and every platform… Read More](https://www.alation.com/blog/microsoft-purview-data-governance-retirement/) |
 | 2026-12-01 | Forrester Blogs | [Commvault SHIFT 2026: You Can’t Reboot A Business Without Its Identities](https://www.forrester.com/blogs/commvault-shift-2026-identity-resilience-business-continuity/) |
@@ -29,6 +32,7 @@ Last run: **2026-12-01T15:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | European Parliament — Press releases | [Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services](https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/) |
 | 2026-12-01 | CDO Magazine | [Artificial Intelligence Ataccama and Deloitte Launch AWS Accelerators to Prepare Data for AI](https://www.cdomagazine.tech/aiml/ataccama-and-deloitte-launch-aws-accelerators-to-prepare-data-for-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
+| 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
 | 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
 | 2026-11-30 | Ataccama Blog | [Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one](https://www.ataccama.com/news/ataccama-and-deloitte-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one) |
 | 2026-11-30 | CDO Magazine | [Leadership Moves Battelle Taps David Blum as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/battelle-taps-david-blum-as-chief-information-officer) |
@@ -48,6 +52,11 @@ Last run: **2026-12-01T15:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | Monte Carlo Blog | [AWS Context just gave your agents a map. Who’s maintaining the roads?](https://montecarlo.ai/blog-aws-context) |
+| 2026-12-01 | Google Cloud Blog — Data Analytics | [Process your PDFs for scalable search and analytics with BigQuery document AI](https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/) |
+| 2026-12-01 | Google Cloud Blog — Data Analytics | [Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/) |
+| 2026-12-01 | Google Cloud Blog — Data Analytics | [From borderless data to borderless context: context engineering for cross-cloud agents](https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/) |
+| 2026-12-01 | Precisely Blog | [Modernize your data, scale your AI: what’s new with AWS and Precisely](https://www.precisely.com/blog/ai-ready-data/modernize-your-data-scale-your-ai-whats-new-with-aws-and-precisely/) |
 | 2026-12-01 | Precisely Blog | [The latest AI readiness trends from the field](https://www.precisely.com/blog/ai-ready-data/the-latest-ai-readiness-trends-from-the-field/) |
 | 2026-12-01 | MIT Technology Review | [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/) |
 | 2026-12-01 | Modern Data 101 | [Every AI Breakdown Begins with a Data Product Gap](https://moderndata101.substack.com/p/ai-breakdown-begins-with-data) |

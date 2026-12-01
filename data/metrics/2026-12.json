@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-01T15:17:49Z",
+ "updated": "2026-12-01T18:19:05Z",
  "portal": {
   "published_total": 184,
   "published_this_month": 4,
@@ -11,15 +11,15 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 23,
-  "runs": 7,
+  "items_collected": 32,
+  "runs": 8,
   "runs_with_failed_sources": 1,
   "triage_decisions": {
    "failed": 2,
-   "drafted": 4,
-   "skipped": 17
+   "skipped": 25,
+   "drafted": 5
   },
-  "ai_spend_usd": 0.5118,
+  "ai_spend_usd": 0.9853,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -31,31 +31,31 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 24,
-  "visits": 24,
+  "page_views": 27,
+  "visits": 25,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 24,
-    "visits": 24
+    "page_views": 27,
+    "visits": 25
    }
   ],
   "top_pages": [
-   {
-    "requestPath": "/",
-    "page_views": 3
-   },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 3
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "requestPath": "/",
+    "page_views": 3
+   },
+   {
+    "requestPath": "/category/regulation/",
     "page_views": 2
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
     "page_views": 2
    },
    {
@@ -63,11 +63,7 @@
     "page_views": 2
    },
    {
-    "requestPath": "/category/regulation/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene/",
+    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
     "page_views": 2
    },
    {
@@ -75,18 +71,22 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
+    "requestPath": "/news/uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene/",
     "page_views": 2
    },
    {
-    "requestPath": "/legislation/california-ai-transparency-laws/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
     "page_views": 1
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 7
+    "page_views": 8
    },
    {
     "countryName": "NL",
@@ -94,6 +94,10 @@
    },
    {
     "countryName": "VN",
+    "page_views": 3
+   },
+   {
+    "countryName": "FR",
     "page_views": 3
    },
    {
@@ -105,11 +109,11 @@
     "page_views": 2
    },
    {
-    "countryName": "FR",
+    "countryName": "IE",
     "page_views": 1
    },
    {
-    "countryName": "IE",
+    "countryName": "IQ",
     "page_views": 1
    },
    {
@@ -119,16 +123,16 @@
    {
     "countryName": "CN",
     "page_views": 1
-   },
-   {
-    "countryName": "ID",
-    "page_views": 1
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 24
+    "page_views": 25
+   },
+   {
+    "refererHost": "datagovernancesignal.com",
+    "page_views": 2
    }
   ]
  },
