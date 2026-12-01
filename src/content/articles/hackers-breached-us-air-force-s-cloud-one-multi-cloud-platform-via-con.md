@@ -11,11 +11,14 @@ type: "Announcement"
 region: "US"
 status:
   stage: "Unconfirmed"
-  detail: "Based on Reuters and AP reports; investigation continuing"
+  detail: "Reported by Reuters; the Air Force neither confirms nor denies the breach"
 sources:
   - name: "CDO Magazine"
     title: "Hackers breach US Air Force's Cloud One platform, raising multi-cloud security concerns"
     url: "https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns"
+  - name: "CBS News"
+    title: "U.S. Air Force cloud platform breached by hackers, report says"
+    url: "https://www.cbsnews.com/news/u-s-air-force-cloud-platform-breached-by-hackers/"
 related: [sap-confirms-cyber-incident-after-reports-hackers-accessed-its-github, report-says-accenture-contractor-connected-personal-claude-code-agent]
 card:
   figure: "Control plane"
@@ -26,6 +29,6 @@ Hackers breached Cloud One, the US Air Force's main cloud-computing platform, ac
 
 Reuters reported that the attackers exploited a software vulnerability to reach the platform's **control plane**, which one source compared to a "universal remote". The Air Force paused migration of back-office applications, blocked updates to applications already on the platform and brought in US Cyber Command. Reuters could not establish whether data was stolen.
 
-According to an Associated Press report on 28 November, the incident occurred in early 2026, did not affect mission-critical or classified systems and was mitigated by the Pentagon's Cyber Defense Command, with the investigation continuing.
+The Air Force told CBS News it does not comment on the security posture or vulnerabilities of specific networks, neither confirming nor denying the breach. The Defense Department said its systems are safe and that it will maintain all mission-critical operations. Leidos, Cloud One's main contractor since May, declined to comment on the hack.
 
-*Editor's note: This article relies on a single secondary source, CDO Magazine, summarising Reuters and Associated Press reports.*
+*Editor's note: This article relies on secondary coverage of a Reuters report based on unnamed sources; the Air Force has not confirmed the breach.*
