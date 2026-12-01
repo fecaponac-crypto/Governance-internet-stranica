@@ -1,15 +1,18 @@
 {
  "month": "2026-12",
- "updated": "2026-12-01T05:49:19Z",
+ "updated": "2026-12-01T06:17:46Z",
  "portal": {
-  "published_total": 180,
-  "published_this_month": 0,
-  "published_this_month_by_importance": {},
+  "published_total": 183,
+  "published_this_month": 3,
+  "published_this_month_by_importance": {
+   "2": 1,
+   "3": 2
+  },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 3,
-  "runs": 3,
+  "runs": 4,
   "runs_with_failed_sources": 0,
   "triage_decisions": {
    "drafted": 3
@@ -19,21 +22,21 @@
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 0,
+  "drafts_published": 3,
   "drafts_rejected": 0
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 12,
-  "visits": 12,
+  "page_views": 15,
+  "visits": 15,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 12,
-    "visits": 12
+    "page_views": 15,
+    "visits": 15
    }
   ],
   "top_pages": [
@@ -46,12 +49,20 @@
     "page_views": 2
    },
    {
+    "requestPath": "/news/hackers-",
+    "page_views": 2
+   },
+   {
     "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 2
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
     "page_views": 2
+   },
+   {
+    "requestPath": "/legislation/california-ai-transparency-laws/",
+    "page_views": 1
    },
    {
     "requestPath": "/news/tdwi-survey-finds-unstructured-data-is-the-top-governance-challenge-fo/",
@@ -73,7 +84,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 3
+    "page_views": 4
    },
    {
     "countryName": "SG",
@@ -92,18 +103,26 @@
     "page_views": 1
    },
    {
+    "countryName": "IE",
+    "page_views": 1
+   },
+   {
     "countryName": "AE",
     "page_views": 1
    },
    {
     "countryName": "ID",
     "page_views": 1
+   },
+   {
+    "countryName": "NL",
+    "page_views": 1
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 12
+    "page_views": 15
    }
   ]
  },
