@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-01T09:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-01T12:17:32Z** · sources checked: 81 · failed: 1 · new items this run: 12
 
-## New items, last 48 hours (30)
+## New items, last 48 hours (42)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | Garante per la protezione dei dati personali (Italy) | [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064) |
 | 2026-11-30 | IAPP — International Association of Privacy Professionals | [The ADM moment: Why privacy law, not AI law, will govern AI agents](https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents) |
 | 2026-11-30 | European Commission — Press Corner | [Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618) |
 | 2026-11-30 | Autoriteit Persoonsgegevens (Netherlands) | [Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen](https://autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen) |
@@ -17,6 +18,11 @@ Last run: **2026-12-01T09:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | CDO Magazine | [Leadership Moves DataSpring Appoints Rahul Tiwari Chief Data and Analytics Officer](https://www.cdomagazine.tech/leadership-moves/dataspring-appoints-rahul-tiwari-chief-data-and-analytics-officer) |
+| 2026-12-01 | Council of the EU — Press releases | [Keynote speech by the President of the Eurogroup, Kyriakos Pierrakakis, at London Business School, 30 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-london-business-school-30-november-2026/) |
+| 2026-12-01 | SiliconANGLE — Big Data | [Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform](https://siliconangle.com/2026/12/01/dell-adds-nvidia-gpu-acceleration-and-agent-access-controls-to-its-ai-data-platform/) |
+| 2026-12-01 | noyb — European Center for Digital Rights | [GDPRhub Academy: noyb launches GDPR learning platform](https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform) |
+| 2026-12-01 | European Parliament — Press releases | [Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services](https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/) |
 | 2026-12-01 | CDO Magazine | [Artificial Intelligence Ataccama and Deloitte Launch AWS Accelerators to Prepare Data for AI](https://www.cdomagazine.tech/aiml/ataccama-and-deloitte-launch-aws-accelerators-to-prepare-data-for-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
 | 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
@@ -36,6 +42,12 @@ Last run: **2026-12-01T09:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | Modern Data 101 | [Every AI Breakdown Begins with a Data Product Gap](https://moderndata101.substack.com/p/ai-breakdown-begins-with-data) |
+| 2026-12-01 | MIT Technology Review | [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/) |
+| 2026-12-01 | MIT Technology Review | [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) |
+| 2026-12-01 | Computer Weekly — IT security | [Why data sovereignty doesn’t require ditching your SaaS apps](https://www.computerweekly.com/opinion/Why-data-sovereignty-doesnt-require-ditching-your-SaaS-apps) |
+| 2026-12-01 | The Record (Recorded Future News) | [AI ‘encryption-breaking’ discovery is not a threat, cryptographers say](https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat) |
+| 2026-12-01 | The Record (Recorded Future News) | [Cyberattack on British government was AI-enabled, Prime Minister says](https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM) |
 | 2026-11-30 | The Record (Recorded Future News) | [Ghana warns of cyberattacks on financial system amid banking disruptions](https://therecord.media/ghana-cyberattack-financial-system) |
 | 2026-11-30 | Center for Data Innovation | [Agentic Commerce Needs Better Fraud Controls, Not More Friction](https://datainnovation.org/2026/11/agentic-commerce-needs-better-fraud-controls-not-more-friction/) |
 | 2026-11-30 | MIT Technology Review | [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/) |
@@ -51,7 +63,7 @@ Last run: **2026-12-01T09:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
-_None._
+- **European Data Protection Supervisor (EDPS)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.edps.europa.eu/feed/news_en`
 
 ## Check manually (weekly)
 

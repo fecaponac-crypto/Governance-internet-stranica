@@ -973,6 +973,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "1355d6084edaf323": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/208",
+   "primary_found": false,
+   "reason": "Italian DPA fine over employee geolocation exceeding EUR 2 million; concrete enforcement on workplace monitoring.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "13a101261912a42e": {
    "at": "2026-11-02T15:18:39Z",
    "categories": [],
@@ -1574,6 +1590,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Newsletter teaser with only topic keywords and no concrete detail; not a standalone story.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "1fe677b311ea42c6": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor product announcement with agent access controls; treated as vendor marketing rather than a genuine launch of note.",
    "relevant": false,
    "same_story_as": null
   },
@@ -3026,6 +3053,17 @@
    "importance": 1,
    "reason": "Executive appointment news with no governance angle; hiring/leadership moves are not relevant.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "3d0556e307e7bd86": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EU trade committee backing digital trade agreement with South Korea, including cross-border data and cloud provisions; modest practitioner impact.",
+   "relevant": true,
    "same_story_as": null
   },
   "3d194c3cde7bb488": {
@@ -5824,6 +5862,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7261810b54961219": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Learning platform launch by noyb; educational product, not governance news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "72957cab726e0334": {
    "at": "2026-11-04T15:19:16Z",
    "categories": [
@@ -5994,6 +6041,17 @@
    "primary_found": true,
    "reason": "State attorney general lawsuit over inadequate security and monitoring of AI model testing; enforcement relevant to AI governance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "7764f2bc0ac12403": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Reports that AI cryptographic discovery poses no immediate threat; limited governance relevance and overlaps with index 5.",
+   "relevant": false,
    "same_story_as": null
   },
   "778df958173a08d8": {
@@ -6546,6 +6604,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "810a757d663d03f1": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Speech on AI and financial stability; no concrete data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "81204e04abb97f01": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -6962,6 +7029,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog thought-leadership on homegrown monitoring; no genuine launch or research.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "8d6b0c1910fdc9a9": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Generic opinion piece on data products for AI with no concrete practitioner guidance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8997,6 +9075,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b9746b27ea3a98a9": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment news, hiring-type item.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b9e5b84fd60f4e96": {
    "at": "2026-11-18T20:35:55Z",
    "categories": [
@@ -10686,6 +10773,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d795f34684ade4cf": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "security",
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same DWP AI-enabled cyber-attack story already covered in existing article.",
+   "relevant": true,
+   "same_story_as": "uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene"
+  },
   "d8268953054e9098": {
    "at": "2026-10-24T16:54:01Z",
    "categories": [
@@ -11245,6 +11344,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e238c675d14d5537": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Cryptography research commentary; limited direct governance consequence and overlaps with index 10.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e2731c1f7634fc56": {
    "at": "2026-11-18T14:08:30Z",
    "categories": [
@@ -11585,6 +11695,15 @@
    "importance": 2,
    "reason": "Employee data breach linked to a cloud provider; limited governance consequence.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "e8f2d0d889744bbd": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor-style sponsored advice on data sovereignty without concrete news.",
+   "relevant": false,
    "same_story_as": null
   },
   "e90ca542343c425e": {
@@ -12420,6 +12539,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f9c7bc1db09b58d3": {
+   "at": "2026-12-01T12:17:48Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Network infrastructure vendor-style piece without a governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f9cc03fb7f579fc7": {
    "at": "2026-10-30T18:02:32Z",
    "categories": [
@@ -12872,8 +13000,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 9,
-   "usd": 0.4157
+   "calls": 12,
+   "usd": 0.5107
   }
  }
 }
