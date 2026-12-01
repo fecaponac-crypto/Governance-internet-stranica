@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-01T00:19:13Z",
+ "updated": "2026-12-01T03:17:34Z",
  "portal": {
   "published_total": 180,
   "published_this_month": 0,
@@ -9,7 +9,7 @@
  },
  "pipeline": {
   "items_collected": 3,
-  "runs": 1,
+  "runs": 2,
   "runs_with_failed_sources": 0,
   "triage_decisions": {
    "drafted": 3
@@ -26,32 +26,72 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1,
-  "visits": 1,
+  "page_views": 9,
+  "visits": 9,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 1,
-    "visits": 1
+    "page_views": 9,
+    "visits": 9
    }
   ],
   "top_pages": [
    {
+    "requestPath": "/news/uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 2
+   },
+   {
     "requestPath": "/news/tdwi-survey-finds-unstructured-data-is-the-top-governance-challenge-fo/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/nist-opens-comment-on-draft-adversarial-machine-learning-taxonomy-focu/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/",
     "page_views": 1
    }
   ],
   "countries": [
    {
     "countryName": "US",
+    "page_views": 3
+   },
+   {
+    "countryName": "SG",
+    "page_views": 2
+   },
+   {
+    "countryName": "VN",
+    "page_views": 1
+   },
+   {
+    "countryName": "FR",
+    "page_views": 1
+   },
+   {
+    "countryName": "AE",
+    "page_views": 1
+   },
+   {
+    "countryName": "ID",
     "page_views": 1
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 1
+    "page_views": 9
    }
   ]
  },

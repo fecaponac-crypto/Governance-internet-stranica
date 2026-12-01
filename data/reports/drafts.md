@@ -1,14 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-01T00:17:42Z** · candidates 3 · scored 3 · selected 3 · drafted 3 · failed 0 · queued for next run 0
+Last run: **2026-12-01T03:17:33Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$0.42** of $45 budget (9 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Ataccama and Deloitte Central Europe launch AWS accelerators to prepare life sciences and manufacturing data for AI** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/205
-- ℹ️ not fact-checked **Hackers breached US Air Force's Cloud One multi-cloud platform via control plane, Reuters reports** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/206
-- ℹ️ not fact-checked **Bank of Ghana confirms cyberattacks on financial sector as banks face week-long service outages** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/207
+_No drafts this run._
 
 ## Recently skipped by triage
 
