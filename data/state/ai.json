@@ -208,6 +208,19 @@
    "relevant": false,
    "same_story_as": "ftc-orders-nine-airlines-ride-hail-delivery-and-retail-firms-to-explai"
   },
+  "03ce095fcab85a11": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 283 characters readable",
+   "importance": 3,
+   "reason": "EDPS official tool for documenting human intervention in automated decisions, practical for AI oversight documentation.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "04ddf2e8ebf77369": {
    "at": "2026-11-19T06:17:40Z",
    "categories": [
@@ -2493,6 +2506,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "2e5078e555e2a546": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "metadata",
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Same Purview Data Governance retirement story already covered in existing articles; vendor blog commentary adds no new fact.",
+   "relevant": false,
+   "same_story_as": "microsoft-to-retire-purview-data-governance-ending-support-on-12-novem"
+  },
   "2f951fdbb728f7d2": {
    "at": "2026-11-20T11:44:38Z",
    "categories": [
@@ -3961,6 +3986,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Opinion piece on child protection proposals; no concrete new development, and overlaps pending EU Kids Act coverage.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "4bbe7ffed680353d": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event meeting report on EDPS-DPO network; no concrete regulatory consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7012,6 +7048,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8c3cc3ae0853c828": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "EU countries and Commissioner warn against facial recognition on smart glasses; regulator-level policy development with privacy implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8c78703ef3377ba5": {
    "at": "2026-10-29T09:18:31Z",
    "categories": [],
@@ -8154,6 +8203,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic newsletter issue with no specific news content or governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "a70bae1beb49f58a": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor event-related marketing post on disaster recovery and identities.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9470,6 +9530,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "bfcb99626570f6f9": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General tech newsletter roundup; cryptography research item lacks a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "bfce0b34e5cba38f": {
    "at": "2026-11-19T06:17:40Z",
    "categories": [
@@ -9736,6 +9807,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Founders' letter with generic thought-leadership on agents and data infrastructure; no concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c4112ebde204146e": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor (Precisely) blog summarising field conversations; largely marketing-adjacent with limited actionable guidance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12682,6 +12764,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "fb458d74775791fd": {
+   "at": "2026-12-01T15:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic CDO Magazine thought-leadership on banking AI governance with no concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fb9389653ce80578": {
    "at": "2026-11-11T17:10:58Z",
    "categories": [
@@ -13000,8 +13093,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 12,
-   "usd": 0.5107
+   "calls": 13,
+   "usd": 0.5118
   }
  }
 }

@@ -1,31 +1,31 @@
 # Traffic — 2026-12
 
-Updated 2026-12-01T12:18:24Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-01T15:17:49Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**22 visits · 22 page views** this month (bots excluded)
+**24 visits · 24 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 | Day | Visits | Page views |
 |---|---:|---:|
-| 2026-12-01 | 22 | 22 |
+| 2026-12-01 | 24 | 24 |
 
 ## Top pages
 
 - / — 3
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 3
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 2
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 2
+- /news/hackers- — 2
+- /category/regulation/ — 2
+- /news/uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene/ — 2
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 2
 - /news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/ — 2
-- /news/uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene/ — 2
-- /category/regulation/ — 2
-- /news/hackers- — 2
-- /news/spain-s-aepd-sets-out-dpo-independence-guidance-flagging-conflicts-wit/ — 1
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 1
+- /legislation/california-ai-transparency-laws/ — 1
 
 ## Countries
 
-- US — 5
+- US — 7
 - NL — 3
 - VN — 3
 - SG — 3
@@ -38,4 +38,4 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 22
+- (direct) — 24

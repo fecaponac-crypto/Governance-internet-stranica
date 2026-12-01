@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-01T12:17:32Z** · sources checked: 81 · failed: 1 · new items this run: 12
+Last run: **2026-12-01T15:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 8
 
-## New items, last 48 hours (42)
+## New items, last 48 hours (50)
 
 ### High priority sources
 
@@ -18,6 +18,10 @@ Last run: **2026-12-01T12:17:32Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | CDO Magazine | [AI Governance Governing Enterprise AI in Banking: Identity, Controls, and Business Value](https://www.cdomagazine.tech/ai-governance/governing-enterprise-ai-in-banking-identity-controls-and-business-value) |
+| 2026-12-01 | Alation Blog | [December 2, 2026 Microsoft Is Retiring Purview Data Governance: How to Plan for Your Whole Data Estate Purview Data Governance retires in November 2027. Here’s how to plan governance across Fabric and every platform… Read More](https://www.alation.com/blog/microsoft-purview-data-governance-retirement/) |
+| 2026-12-01 | Forrester Blogs | [Commvault SHIFT 2026: You Can’t Reboot A Business Without Its Identities](https://www.forrester.com/blogs/commvault-shift-2026-identity-resilience-business-continuity/) |
+| 2026-12-01 | Euractiv | [Virkkunen warns against facial recognition on smart glasses](https://www.rapporteur.com/news/virkkunen-warns-against-facial-recognition-on-smart-glasses/) |
 | 2026-12-01 | CDO Magazine | [Leadership Moves DataSpring Appoints Rahul Tiwari Chief Data and Analytics Officer](https://www.cdomagazine.tech/leadership-moves/dataspring-appoints-rahul-tiwari-chief-data-and-analytics-officer) |
 | 2026-12-01 | Council of the EU — Press releases | [Keynote speech by the President of the Eurogroup, Kyriakos Pierrakakis, at London Business School, 30 November 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/01/keynote-speech-by-the-president-of-the-eurogroup-kyriakos-pierrakakis-at-london-business-school-30-november-2026/) |
 | 2026-12-01 | SiliconANGLE — Big Data | [Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform](https://siliconangle.com/2026/12/01/dell-adds-nvidia-gpu-acceleration-and-agent-access-controls-to-its-ai-data-platform/) |
@@ -37,11 +41,15 @@ Last run: **2026-12-01T12:17:32Z** · sources checked: 81 · failed: 1 · new it
 | 2026-11-30 | Euractiv | [INTERVIEW: Key cloud lawmaker recognises sovereign audit ‘loophole’ risk](https://www.rapporteur.com/news/interview-key-cloud-lawmaker-recognises-sovereign-audit-loophole-risk/) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
 | 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
+| 2026-11-27 | European Data Protection Supervisor (EDPS) | [Human Intervention Checklist Helper](https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper) |
+| 2026-11-24 | European Data Protection Supervisor (EDPS) | [Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam](https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | Precisely Blog | [The latest AI readiness trends from the field](https://www.precisely.com/blog/ai-ready-data/the-latest-ai-readiness-trends-from-the-field/) |
+| 2026-12-01 | MIT Technology Review | [The Download: AI’s impacts on cryptography and medicine](https://www.technologyreview.com/2026/12/01/1150269/the-download-anthropic-cryptography-ai-medicine/) |
 | 2026-12-01 | Modern Data 101 | [Every AI Breakdown Begins with a Data Product Gap](https://moderndata101.substack.com/p/ai-breakdown-begins-with-data) |
 | 2026-12-01 | MIT Technology Review | [Raising the stakes for enterprise networks with AI modernization](https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/) |
 | 2026-12-01 | MIT Technology Review | [Anthropic’s bombshell cryptography breakthrough is kind of fine, actually](https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/) |
@@ -63,7 +71,7 @@ Last run: **2026-12-01T12:17:32Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **European Data Protection Supervisor (EDPS)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.edps.europa.eu/feed/news_en`
+_None._
 
 ## Check manually (weekly)
 

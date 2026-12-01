@@ -415,3 +415,4 @@
 {"run": "2026-12-01T06:17:33Z", "seconds": 10, "sources": 81, "failed": 0, "fetched": 8068, "too_old": 6980, "known": 1088, "filtered": 0, "new": 0, "baseline": 0}
 {"run": "2026-12-01T09:17:28Z", "seconds": 12, "sources": 81, "failed": 0, "fetched": 8068, "too_old": 6980, "known": 1077, "filtered": 11, "new": 0, "baseline": 0}
 {"run": "2026-12-01T12:17:32Z", "seconds": 14, "sources": 81, "failed": 1, "fetched": 8060, "too_old": 6973, "known": 1053, "filtered": 22, "new": 12, "baseline": 0}
+{"run": "2026-12-01T15:17:28Z", "seconds": 12, "sources": 81, "failed": 0, "fetched": 8072, "too_old": 6977, "known": 1068, "filtered": 19, "new": 8, "baseline": 0}
