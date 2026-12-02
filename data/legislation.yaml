@@ -21,8 +21,15 @@
   jurisdiction: EU
   kind: Regulation
   stage: Applies
-  stageNote: "Obligations apply in phases; the AI Office's enforcement powers for general-purpose AI models apply since 2 August 2026."
+  stageNote: "Obligations apply in phases; the AI Office's enforcement powers for general-purpose AI models apply since 2 August 2026. The AI Omnibus moved the high-risk rules to 2 December 2027 and 2 August 2028 (European Commission, IP/26/1714)."
   summary: "EU-wide rules for AI systems by risk level and for general-purpose AI models, enforced by national authorities and, for general-purpose models, by the European Commission's AI Office."
+  dates:
+    - date: 2026-12-02
+      what: "AI Act: AI Omnibus prohibitions on AI systems that generate non-consensual sexually explicit content and child sexual abuse material apply"
+    - date: 2027-12-02
+      what: "AI Act: rules on high-risk AI systems apply (postponed by the AI Omnibus)"
+    - date: 2028-08-02
+      what: "AI Act: rules on high-risk AI systems integrated into regulated products apply (postponed by the AI Omnibus)"
 - id: colorado-admt-act
   name: Colorado Automated Decision-Making Technology Act (SB 26-189)
   short: Colorado ADMT Act
