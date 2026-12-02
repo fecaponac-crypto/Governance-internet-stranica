@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2026-12-02T02:39:40Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-02T03:17:39Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$1.09** of $45 budget (24 calls)
 
@@ -10,8 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) HTEC research on retailers measuring AI value is a research finding on AI governance and business value of governed AI investment; modest practitioner relevance.
 - (1) Earnings and stock movement news for MongoDB with no governance, data quality or master data angle.
+- (2) HTEC research on retailers measuring AI value is a research finding on AI governance and business value of governed AI investment; modest practitioner relevance.
 - (2) Funding round for a data governance/protection startup (data tracking and protection), a genuine market funding item.
 - (1) Vendor blog post on its own architecture; marketing rather than a genuine launch or research finding.
 - (1) Vendor product marketing for Collibra integration.
