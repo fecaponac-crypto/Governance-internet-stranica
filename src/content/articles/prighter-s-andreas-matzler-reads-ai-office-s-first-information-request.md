@@ -16,7 +16,7 @@ type: "Enforcement"
 region: "EU"
 status:
   stage: "Investigation"
-  detail: "first requests sent 24 August 2026; no decisions reported"
+  detail: "First requests sent 24 August 2026, according to the author; no decisions reported"
 deadlines:
   - date: 2026-12-02
     what: "AI Omnibus prohibitions on AI generating non-consensual sexual content and CSAM apply from this date"
@@ -32,7 +32,7 @@ sources:
   - name: "IAPP"
     title: "Takeaways for GPAI providers from the AI Office's first requests for information"
     url: "https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information"
-related: []
+related: [eu-ai-office-first-ai-act-information-requests]
 card:
   figure: "24 Aug 2026"
   caption: "AI Office sent its first formal information requests to GPAI model providers"
@@ -43,3 +43,7 @@ Writing for the IAPP, Andreas Mätzler, founder and partner at Prighter, says th
 According to Mätzler, the requests assume providers have checked the GPAI and systemic-risk criteria, drafted the required documentation, appointed a representative and signed the GPAI Code of Practice or met its three chapters another way. Providers of models with systemic risk received extra questions on **Article 55** obligations.
 
 The Commission's July announcement confirms that GPAI providers must document information for authorities and downstream providers, adopt a copyright policy and publish a training-content summary. The AI Office also launched complaint and whistleblower tools and a channel for downstream providers.
+
+These baseline requests came before the requests on security, external evaluation and model use that Executive Vice-President Henna Virkkunen [announced in October](/news/eu-ai-office-first-ai-act-information-requests/) after incidents involving AI agents.
+
+*Editor's note: The account of the August requests comes from the author, whose firm represents GPAI providers; most of his IAPP article is available to members only.*
