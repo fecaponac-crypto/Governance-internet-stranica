@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-02T12:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 4
+Last run: **2026-12-02T15:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 8
 
-## New items, last 48 hours (74)
+## New items, last 48 hours (80)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | IAPP — International Association of Privacy Professionals | [What privacy leads must ask before allowing generative AI in settlement, mediation contexts](https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts) |
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Solemn undertaking ceremony at the Court of Justice of the European Union](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260174en.pdf) |
 | 2026-12-02 | European Data Protection Board (EDPB) | [Template for Cross-Regulatory Cooperation Agreements](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en) |
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Judgments of the General Court in Cases T-180/25 Ineos Manufacturing Deutschland v Commission and T-182/25 Dow Olefinverbund GmbH v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) |
@@ -19,6 +20,9 @@ Last run: **2026-12-02T12:17:27Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | CDO Magazine | [Artificial Intelligence Beta and Honest: Amy Ritualo and Deloitte on the State Department’s 2026 Playbook for Scaling StateChat to 62,000 Users](https://www.cdomagazine.tech/aiml/beta-and-honest-amy-ritualo-and-deloitte-on-the-state-departments-2026-playbook-for-scaling-statechat-to-62000-users) |
+| 2026-12-02 | CDO Magazine | [AI Governance Why Data Governance Alone Is No Longer Enough in the AI Era](https://www.cdomagazine.tech/ai-governance/why-data-governance-alone-is-no-longer-enough-in-the-ai-era) |
+| 2026-12-02 | Forrester Blogs | [You Can See Everything … And Still Understand Nothing: Why Visibility In AI Governance Is Not Control](https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/) |
 | 2026-12-02 | CDO Magazine | [Leadership Moves AikBank Names Mirko Mišković Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/aikbank-names-mirko-miskovic-chief-data-officer) |
 | 2026-12-02 | Tech Policy Press | [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai) |
 | 2026-12-02 | DATAVERSITY | [AI Readiness in Life Sciences: Who Should Define Data Quality?](https://www.dataversity.net/articles/ai-readiness-in-life-sciences-who-should-define-data-quality/) |
@@ -44,9 +48,7 @@ Last run: **2026-12-02T12:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
 | 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
 | 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
-| 2026-11-30 | Ataccama Blog | [Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one](https://www.ataccama.com/news/ataccama-and-deloitte-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one) |
 | 2026-11-30 | Snowflake Blog | [Open Data Sharing: Why Open Standards Matter \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing) |
-| 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
 | 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 | 2026-11-27 | European Data Protection Supervisor (EDPS) | [Human Intervention Checklist Helper](https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper) |
@@ -56,6 +58,10 @@ Last run: **2026-12-02T12:17:27Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | Autorité de protection des données (Belgium) | [L’APD s’engage pour une IA respectueuse de la vie privée dans l’éducation](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/02/lapd-sengage-pour-une-ia-respectueuse-de-la-vie-privee-dans-leducation) |
+| 2026-12-02 | LfDI Baden-Württemberg (Germany) | [Landesdatenschutzaufsichten kritisieren Eckpunktepapier der Bundesregierung](https://www.baden-wuerttemberg.datenschutz.de/landesdatenschutzaufsichten-kritisieren-eckpunktepapier-der-bundesregierung/) |
+| 2026-12-02 | The Record (Recorded Future News) | [German public transportation apps disrupted for week after suspected cyberattack](https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted) |
+| 2026-12-02 | Computer Weekly — IT security | [Data dive: Mapping UK nuclear’s hyperscaler dependence](https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence) |
 | 2026-12-01 | Monte Carlo Blog | [The architecture behind agent trust: how Monte Carlo is built](https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built) |
 | 2026-12-01 | OECD.AI — Policy Observatory blog | [Governing agentic AI: early findings from the HAIP 2.0 reporting framework](https://wp.oecd.ai/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework/) |
 | 2026-12-01 | Monte Carlo Blog | [AWS re:Invent 2026 Keynote Roundup: Everything AWS Shipped for Agents](https://montecarlo.ai/blog-aws-reinvent-2026-keynote) |

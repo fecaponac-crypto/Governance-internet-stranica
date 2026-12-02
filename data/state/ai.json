@@ -187,6 +187,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "03936593fd28ea14": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Case-study style vendor/consultancy promotion of a government AI rollout with no clear data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "039df5a113eb098a": {
    "at": "2026-10-27T21:18:11Z",
    "categories": [],
@@ -561,6 +572,19 @@
    "importance": 1,
    "reason": "Chip export and geopolitics commentary; no direct data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "0b05f508efb80698": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "german-state-data-protection-authorities-report-majority-backing-for-k",
+   "reason": "German state data protection authorities criticise federal government reform proposals for GDPR, a pending legislative pushback relevant to data obligations.",
+   "relevant": true,
    "same_story_as": null
   },
   "0b3e4fe439350b54": {
@@ -3862,6 +3886,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "45f8b4bd6721f89b": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ellen-kim-argues-ai-governance-must-extend-to-mediation-and-settlement",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/211",
+   "primary_found": false,
+   "reason": "IAPP practical guidance for privacy leads on generative AI use in settlement and mediation, giving usable governance questions.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "460686b6b1c6fef0": {
    "at": "2026-11-16T21:17:43Z",
    "categories": [
@@ -4973,6 +5014,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5b073ec3c2923f8a": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Analyst blog opinion on AI governance metrics; thought-leadership without concrete usable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5b2b846f720adbce": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -5661,6 +5713,18 @@
    "importance": 1,
    "reason": "Vendor blog educational explainer on agentic observability; generic thought leadership and vendor marketing.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "6add2cecc39d4005": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Belgian DPA commitment to privacy-respecting AI in education; regulator guidance with a practical angle, though details are thin from the title alone.",
+   "relevant": true,
    "same_story_as": null
   },
   "6b32941e8800f533": {
@@ -8225,6 +8289,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "9f0cdfc69103d6f8": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership opinion piece without concrete new information.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9f5d52cb571c1532": {
    "at": "2026-11-02T18:18:48Z",
    "categories": [
@@ -10313,6 +10388,17 @@
    "reason": "Same CNIL EUR 7 million Fnac fine already covered by existing article; this is the noyb source report on the same story.",
    "relevant": false,
    "same_story_as": "cnil-fines-fnac-entities-eur-7-million-over-app-tracker-that-ignored-u"
+  },
+  "c6d583237c467278": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Data journalism on infrastructure dependence; not a governance development for practitioners.",
+   "relevant": false,
+   "same_story_as": null
   },
   "c76b9a2be9bd670f": {
    "at": "2026-11-09T15:19:19Z",
@@ -12795,6 +12881,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "f44e1daaaf0a5d73": {
+   "at": "2026-12-02T15:17:42Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Cyber incident at a German transport ticketing provider; a security event with limited governance angle.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "f531d5814433b4bc": {
    "at": "2026-11-11T21:17:32Z",
    "categories": [
@@ -13504,8 +13601,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 29,
-   "usd": 1.3364
+   "calls": 34,
+   "usd": 1.5413
   }
  }
 }
