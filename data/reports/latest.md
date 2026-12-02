@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-01T21:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 15
+Last run: **2026-12-02T00:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 3
 
-## New items, last 48 hours (74)
+## New items, last 48 hours (77)
 
 ### High priority sources
 
@@ -19,6 +19,7 @@ Last run: **2026-12-01T21:17:25Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | SiliconANGLE — Big Data | [Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/) |
 | 2026-12-01 | CDO Magazine | [Change & Literacy AI Literacy Must Be Taught and Retaught: Richard Leaton on Preparing Workforces for Enterprise AI](https://www.cdomagazine.tech/change-literacy/ai-literacy-must-be-taught-and-retaught-richard-leaton-on-preparing-workforces-for-enterprise-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau CISA Warns of Agentic AI Frameworks Accelerating Cyberattacks Across US Networks](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warns-of-agentic-ai-frameworks-accelerating-cyberattacks-across-us-networks) |
 | 2026-12-01 | OneTrust Blog | [Scale Innovation: How Integrated Risk Management Supports Business Strategy Technology Risk & Compliance](https://www.onetrust.com/blog/scale-innovation-how-integrated-risk-management-supports-business-strategy/) |
@@ -56,6 +57,8 @@ Last run: **2026-12-01T21:17:25Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-01 | Monte Carlo Blog | [The architecture behind agent trust: how Monte Carlo is built](https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built) |
+| 2026-12-01 | OECD.AI — Policy Observatory blog | [Governing agentic AI: early findings from the HAIP 2.0 reporting framework](https://wp.oecd.ai/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework/) |
 | 2026-12-01 | Monte Carlo Blog | [AWS re:Invent 2026 Keynote Roundup: Everything AWS Shipped for Agents](https://montecarlo.ai/blog-aws-reinvent-2026-keynote) |
 | 2026-12-01 | The Record (Recorded Future News) | [Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers) |
 | 2026-12-01 | The Record (Recorded Future News) | [Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site) |
@@ -95,7 +98,7 @@ Last run: **2026-12-01T21:17:25Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
-_None._
+- **DataHub Blog (open source metadata platform)** — failed 1× in a row: `HTTPError: 522 Server Error: <none> for url: https://blog.datahubproject.io/feed`
 
 ## Check manually (weekly)
 

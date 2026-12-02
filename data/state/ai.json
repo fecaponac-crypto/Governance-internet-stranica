@@ -1162,6 +1162,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1562737a0b0b0107": {
+   "at": "2026-12-02T00:18:22Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 0 characters readable",
+   "importance": 3,
+   "reason": "OECD policy observatory early findings on governing agentic AI under the HAIP reporting framework; practical governance guidance from an authoritative source.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "158b813e74c39557": {
    "at": "2026-11-19T20:41:02Z",
    "categories": [
@@ -9887,6 +9899,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c17356894ce50c43": {
+   "at": "2026-12-02T00:18:22Z",
+   "categories": [
+    "market",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Funding round for a data governance/protection startup (data tracking and protection), a genuine market funding item.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c177f4f17626c6bb": {
    "at": "2026-11-25T21:17:45Z",
    "categories": [
@@ -12309,6 +12333,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ee58f51374a8d552": {
+   "at": "2026-12-02T00:18:22Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog post on its own architecture; marketing rather than a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ee9ca87322f34d8f": {
    "at": "2026-11-03T12:19:15Z",
    "categories": [],
@@ -13368,8 +13403,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 22,
-   "usd": 1.0914
+   "calls": 23,
+   "usd": 1.0922
   }
  }
 }
