@@ -2972,6 +2972,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "37dac8834acd5e00": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Database product feature update; not a governance-relevant launch in substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "38579abb46719dc0": {
    "at": "2026-11-02T22:44:52Z",
    "categories": [
@@ -5788,6 +5799,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "6c527bd61796b2d8": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic industry feature on agentic AI in healthcare without governance-specific news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "6cb56aee252d8fd5": {
    "at": "2026-11-14T10:30:12Z",
    "categories": [],
@@ -7279,6 +7301,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "88e8cae7c37328a8": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog explainer on a job role; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "89ab5b4ce90b3bbc": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [
@@ -8011,6 +8044,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "99b7367dee012738": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic newsletter/column from AI Governance Center without a concrete development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "99f02896c3308e1c": {
    "at": "2026-11-26T15:17:38Z",
    "categories": [
@@ -8297,6 +8341,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic thought-leadership opinion piece without concrete new information.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "9f3ad90ae3c933ae": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Workshop event blog post; event promotion/recap without new regulatory consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8953,6 +9008,23 @@
    "importance": 1,
    "reason": "Research model and chemistry dataset release has no concrete data governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "ae737d2d329bc213": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "prighter-s-andreas-matzler-reads-ai-office-s-first-information-request",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/212",
+   "primary_found": true,
+   "reason": "AI Office first requests for information to GPAI providers is concrete regulatory practice under the AI Act with compliance implications.",
+   "relevant": true,
    "same_story_as": null
   },
   "ae7900ce6e923367": {
@@ -10206,6 +10278,17 @@
    "reason": "GAO identifying data and governance gaps in AI-driven cybersecurity is a government oversight finding with practical governance implications.",
    "relevant": true,
    "same_story_as": null
+  },
+  "c2eda72457ef5388": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor comparison marketing on an already covered Purview retirement story.",
+   "relevant": false,
+   "same_story_as": "microsoft-to-retire-purview-data-governance-ending-support-on-12-novem"
   },
   "c315ec0e685c30d6": {
    "at": "2026-11-25T15:17:34Z",
@@ -12223,6 +12306,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e87920ef2aab8f83": {
+   "at": "2026-12-02T18:17:41Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion column on EU AI regulation without new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e89d9c2ca015e4e8": {
    "at": "2026-11-13T15:17:40Z",
    "categories": [
@@ -13601,8 +13695,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 34,
-   "usd": 1.5413
+   "calls": 37,
+   "usd": 1.6601
   }
  }
 }

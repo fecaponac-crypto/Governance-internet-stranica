@@ -1,28 +1,27 @@
 # Drafts report
 
-Last run: **2026-12-02T15:17:42Z** · candidates 8 · scored 8 · selected 2 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-02T18:17:41Z** · candidates 8 · scored 8 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$1.54** of $45 budget (34 calls)
+AI spend this month: **$1.66** of $45 budget (37 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Ellen Kim argues AI governance must extend to mediation and settlement talks to protect confidential data** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/211
-- ↩️ Not drafted, already covered: [Landesdatenschutzaufsichten kritisieren Eckpunktepapier der Bundesregierung](https://www.baden-wuerttemberg.datenschutz.de/landesdatenschutzaufsichten-kritisieren-eckpunktepapier-der-bundesregierung/) repeats `german-state-data-protection-authorities-report-majority-backing-for-k`
+- ℹ️ not fact-checked **Prighter's Andreas Mätzler reads AI Office's first information requests as end of GPAI grace period** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/212
 
 ## Recently skipped by triage
 
-- (2) Belgian DPA commitment to privacy-respecting AI in education; regulator guidance with a practical angle, though details are thin from the title alone.
+- (1) Generic newsletter/column from AI Governance Center without a concrete development.
+- (1) Generic industry feature on agentic AI in healthcare without governance-specific news.
+- (1) Vendor blog explainer on a job role; not news.
+- (1) Opinion column on EU AI regulation without new development.
+- (1) Vendor comparison marketing on an already covered Purview retirement story.
+- (1) Database product feature update; not a governance-relevant launch in substance.
+- (1) Workshop event blog post; event promotion/recap without new regulatory consequence.
 - (1) Case-study style vendor/consultancy promotion of a government AI rollout with no clear data governance consequence.
-- (1) Generic thought-leadership opinion piece without concrete new information.
 - (2) Analyst blog opinion on AI governance metrics; thought-leadership without concrete usable guidance.
-- (2) Cyber incident at a German transport ticketing provider; a security event with limited governance angle.
+- (2) Belgian DPA commitment to privacy-respecting AI in education; regulator guidance with a practical angle, though details are thin from the title alone.
+- (1) Generic thought-leadership opinion piece without concrete new information.
 - (1) Data journalism on infrastructure dependence; not a governance development for practitioners.
+- (2) Cyber incident at a German transport ticketing provider; a security event with limited governance angle.
 - (1) Court ceremony for new European prosecutors; no data governance angle.
 - (1) Leadership appointment announcement; hiring/people news without governance substance.
-- (1) Newsletter roundup with only a headline teaser; insufficient detail to judge a specific governance development.
-- (1) Court ruling on greenhouse gas emission allowances; no data governance angle.
-- (2) Specialist media piece on who should define data quality for AI readiness in life sciences; practical angle but generic opinion, so rated worth knowing.
-- (1) Earnings and stock movement news for MongoDB with no governance, data quality or master data angle.
-- (2) HTEC research on retailers measuring AI value is a research finding on AI governance and business value of governed AI investment; modest practitioner relevance.
-- (2) Funding round for a data governance/protection startup (data tracking and protection), a genuine market funding item.
-- (1) Vendor blog post on its own architecture; marketing rather than a genuine launch or research finding.
