@@ -744,6 +744,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "0e628a6a58f48e21": {
+   "at": "2026-12-02T09:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup with only a headline teaser; insufficient detail to judge a specific governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0e9b5250c7701f5a": {
    "at": "2026-12-01T18:17:45Z",
    "categories": [
@@ -2585,6 +2594,15 @@
    "reason": "Same Purview Data Governance retirement story already covered in existing articles; vendor blog commentary adds no new fact.",
    "relevant": false,
    "same_story_as": "microsoft-to-retire-purview-data-governance-ending-support-on-12-novem"
+  },
+  "2f0734ba47a5d759": {
+   "at": "2026-12-02T09:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Court ruling on greenhouse gas emission allowances; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
   },
   "2f951fdbb728f7d2": {
    "at": "2026-11-20T11:44:38Z",
@@ -8845,6 +8863,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ae7e50944239b1b9": {
+   "at": "2026-12-02T09:17:39Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Specialist media piece on who should define data quality for AI readiness in life sciences; practical angle but generic opinion, so rated worth knowing.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "aebb92750bf4d374": {
    "at": "2026-11-25T08:39:46Z",
    "categories": [
@@ -13426,8 +13455,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 24,
-   "usd": 1.0929
+   "calls": 25,
+   "usd": 1.0937
   }
  }
 }

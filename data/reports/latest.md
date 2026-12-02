@@ -1,24 +1,26 @@
 # Inflow report
 
-Last run: **2026-12-02T06:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-02T09:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (77)
+## New items, last 48 hours (76)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | Court of Justice of the EU — Press releases | [Judgments of the General Court in Cases T-180/25 Ineos Manufacturing Deutschland v Commission and T-182/25 Dow Olefinverbund GmbH v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) |
 | 2026-12-01 | IAPP — International Association of Privacy Professionals | [The Garante's recent 805M euro sanction on the ePrivacy Directive](https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive) |
 | 2026-12-01 | Garante per la protezione dei dati personali (Italy) | [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064) |
 | 2026-11-30 | IAPP — International Association of Privacy Professionals | [The ADM moment: Why privacy law, not AI law, will govern AI agents](https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents) |
 | 2026-11-30 | European Commission — Press Corner | [Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618) |
-| 2026-11-30 | Autoriteit Persoonsgegevens (Netherlands) | [Chatbot moet klanten en burgers helpen, niet van het kastje naar de muur sturen](https://autoriteitpersoonsgegevens.nl/actueel/chatbot-moet-klanten-en-burgers-helpen-niet-van-het-kastje-naar-de-muur-sturen) |
 | 2026-11-30 | European Commission — Press Corner | [President von der Leyen receives Blueprint to power Europe's economy with industrial AI](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | DATAVERSITY | [AI Readiness in Life Sciences: Who Should Define Data Quality?](https://www.dataversity.net/articles/ai-readiness-in-life-sciences-who-should-define-data-quality/) |
+| 2026-12-02 | Euractiv | [THE HACK: No more AI ‘nudifiers’?](https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/) |
 | 2026-12-02 | CDO Magazine | [AI Governance HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows](https://www.cdomagazine.tech/ai-governance/htec-research-finds-retailers-struggling-to-measure-ai-value-as-investment-grows) |
 | 2026-12-02 | SiliconANGLE — Big Data | [MongoDB beats expectations but its stock tanks on slower growth rate](https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/) |
 | 2026-12-01 | SiliconANGLE — Big Data | [Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/) |
@@ -45,8 +47,6 @@ Last run: **2026-12-02T06:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-30 | AZOP — Croatian Personal Data Protection Agency | [AZOP održao predavanja ukrajinskoj delegaciji o zaštiti osobnih podataka i digitalizaciji](https://azop.hr/azop-odrzao-predavanja-ukrajinskoj-delegaciji-o-zastiti-osobnih-podataka-i-digitalizaciji/) |
 | 2026-11-30 | AZOP — Croatian Personal Data Protection Agency | [Edukacija o osnovama GDPR-a u suradnji s Državnom školom javne uprave – 8.12.2026.](https://azop.hr/edukacija-o-osnovama-gdpr-a-u-suradnji-s-drzavnom-skolom-javne-uprave-8-12-2026/) |
 | 2026-11-30 | Euractiv | [Meta dodges EU fine by overhauling content reporting tools](https://www.rapporteur.com/news/meta-dodges-eu-fine-by-overhauling-content-reporting-tools/) |
-| 2026-11-30 | AEPD — Spanish Data Protection Agency | [La AEPD publica una nueva guía para la comunidad educativa con más de un centenar de preguntas y respuestas](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-una-nueva-guia-para-la-comunidad-educativa) |
-| 2026-11-30 | DATAVERSITY | [Agents Can Change Course – Governance Needs to Follow Them When They Do](https://www.dataversity.net/articles/agents-can-change-course-governance-needs-to-follow-them-when-they-do/) |
 | 2026-11-30 | Snowflake Blog | [Open Data Sharing: Why Open Standards Matter \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
 | 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
@@ -86,7 +86,6 @@ Last run: **2026-12-02T06:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-30 | Computer Weekly — IT security | [Government warns UK may face more disruption as it confirms AI attack on DWP](https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP) |
 | 2026-11-30 | LfDI Baden-Württemberg (Germany) | [Aufsicht über die Privatwirtschaft föderal konzentrieren statt im Bund zentralisieren](https://www.baden-wuerttemberg.datenschutz.de/aufsicht-ueber-die-privatwirtschaft-foederal-konzentrieren-statt-im-bund-zentralisieren/) |
 | 2026-11-30 | Computer Weekly — IT security | [Second open source AI hacking tool pulled from distribution](https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution) |
-| 2026-11-30 | Computer Weekly — IT security | [Governing agentic AI, now and in the future](https://www.computerweekly.com/feature/Governing-agentic-AI-now-and-in-the-future) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
 | 2026-11-27 | EPIC — Electronic Privacy Information Center | [CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong](https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/) |

@@ -1,21 +1,21 @@
 # Traffic — 2026-12
 
-Updated 2026-12-02T06:17:40Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-02T09:17:45Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**40 visits · 42 page views** this month (bots excluded)
+**44 visits · 46 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 | Day | Visits | Page views |
 |---|---:|---:|
 | 2026-12-01 | 29 | 31 |
-| 2026-12-02 | 11 | 11 |
+| 2026-12-02 | 15 | 15 |
 
 ## Top pages
 
-- /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 9
+- /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 12
 - / — 6
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 4
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 5
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 2
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 2
 - /news/hackers- — 2
@@ -27,17 +27,17 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 ## Countries
 
 - US — 10
-- SG — 5
+- SG — 6
+- AE — 4
+- NL — 4
 - VN — 4
-- AE — 3
 - FR — 3
-- NL — 3
-- DE — 2
+- CO — 2
+- IQ — 2
 - CN — 2
 - ID — 2
-- CO — 2
 
 ## Referrers
 
-- (direct) — 40
+- (direct) — 44
 - datagovernancesignal.com — 2

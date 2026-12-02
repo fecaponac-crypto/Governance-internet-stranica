@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-02T06:17:40Z",
+ "updated": "2026-12-02T09:17:45Z",
  "portal": {
   "published_total": 185,
   "published_this_month": 5,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 52,
-  "runs": 13,
+  "items_collected": 55,
+  "runs": 14,
   "runs_with_failed_sources": 2,
   "triage_decisions": {
    "failed": 3,
-   "skipped": 43,
+   "skipped": 46,
    "drafted": 5,
    "duplicate": 1
   },
-  "ai_spend_usd": 1.0929,
+  "ai_spend_usd": 1.0937,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 42,
-  "visits": 40,
+  "page_views": 46,
+  "visits": 44,
   "bots_excluded": true,
   "by_day": [
    {
@@ -44,14 +44,14 @@
    },
    {
     "date": "2026-12-02",
-    "page_views": 11,
-    "visits": 11
+    "page_views": 15,
+    "visits": 15
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 9
+    "page_views": 12
    },
    {
     "requestPath": "/",
@@ -59,7 +59,7 @@
    },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 4
+    "page_views": 5
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
@@ -97,26 +97,30 @@
    },
    {
     "countryName": "SG",
-    "page_views": 5
+    "page_views": 6
+   },
+   {
+    "countryName": "AE",
+    "page_views": 4
+   },
+   {
+    "countryName": "NL",
+    "page_views": 4
    },
    {
     "countryName": "VN",
     "page_views": 4
    },
    {
-    "countryName": "AE",
-    "page_views": 3
-   },
-   {
     "countryName": "FR",
     "page_views": 3
    },
    {
-    "countryName": "NL",
-    "page_views": 3
+    "countryName": "CO",
+    "page_views": 2
    },
    {
-    "countryName": "DE",
+    "countryName": "IQ",
     "page_views": 2
    },
    {
@@ -126,16 +130,12 @@
    {
     "countryName": "ID",
     "page_views": 2
-   },
-   {
-    "countryName": "CO",
-    "page_views": 2
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 40
+    "page_views": 44
    },
    {
     "refererHost": "datagovernancesignal.com",
