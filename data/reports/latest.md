@@ -1,24 +1,26 @@
 # Inflow report
 
-Last run: **2026-12-02T09:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-02T12:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 4
 
-## New items, last 48 hours (76)
+## New items, last 48 hours (74)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | Court of Justice of the EU — Press releases | [Solemn undertaking ceremony at the Court of Justice of the European Union](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260174en.pdf) |
+| 2026-12-02 | European Data Protection Board (EDPB) | [Template for Cross-Regulatory Cooperation Agreements](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en) |
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Judgments of the General Court in Cases T-180/25 Ineos Manufacturing Deutschland v Commission and T-182/25 Dow Olefinverbund GmbH v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) |
 | 2026-12-01 | IAPP — International Association of Privacy Professionals | [The Garante's recent 805M euro sanction on the ePrivacy Directive](https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive) |
 | 2026-12-01 | Garante per la protezione dei dati personali (Italy) | [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064) |
 | 2026-11-30 | IAPP — International Association of Privacy Professionals | [The ADM moment: Why privacy law, not AI law, will govern AI agents](https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents) |
-| 2026-11-30 | European Commission — Press Corner | [Press statement by President von der Leyen with Jim Hagemann Snabe, Special Envoy for Industrial AI at the European Commission, on the 'Europe's Industrial AI opportunity' blueprint](https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2618) |
-| 2026-11-30 | European Commission — Press Corner | [President von der Leyen receives Blueprint to power Europe's economy with industrial AI](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2617) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | CDO Magazine | [Leadership Moves AikBank Names Mirko Mišković Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/aikbank-names-mirko-miskovic-chief-data-officer) |
+| 2026-12-02 | Tech Policy Press | [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai) |
 | 2026-12-02 | DATAVERSITY | [AI Readiness in Life Sciences: Who Should Define Data Quality?](https://www.dataversity.net/articles/ai-readiness-in-life-sciences-who-should-define-data-quality/) |
 | 2026-12-02 | Euractiv | [THE HACK: No more AI ‘nudifiers’?](https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/) |
 | 2026-12-02 | CDO Magazine | [AI Governance HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows](https://www.cdomagazine.tech/ai-governance/htec-research-finds-retailers-struggling-to-measure-ai-value-as-investment-grows) |
@@ -43,10 +45,6 @@ Last run: **2026-12-02T09:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
 | 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
 | 2026-11-30 | Ataccama Blog | [Ataccama and Deloitte Central Europe launch accelerators running on AWS to help enterprises make data AI-ready from day one](https://www.ataccama.com/news/ataccama-and-deloitte-launch-accelerators-running-on-aws-to-help-enterprises-make-data-ai-ready-from-day-one) |
-| 2026-11-30 | CDO Magazine | [Leadership Moves Battelle Taps David Blum as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/battelle-taps-david-blum-as-chief-information-officer) |
-| 2026-11-30 | AZOP — Croatian Personal Data Protection Agency | [AZOP održao predavanja ukrajinskoj delegaciji o zaštiti osobnih podataka i digitalizaciji](https://azop.hr/azop-odrzao-predavanja-ukrajinskoj-delegaciji-o-zastiti-osobnih-podataka-i-digitalizaciji/) |
-| 2026-11-30 | AZOP — Croatian Personal Data Protection Agency | [Edukacija o osnovama GDPR-a u suradnji s Državnom školom javne uprave – 8.12.2026.](https://azop.hr/edukacija-o-osnovama-gdpr-a-u-suradnji-s-drzavnom-skolom-javne-uprave-8-12-2026/) |
-| 2026-11-30 | Euractiv | [Meta dodges EU fine by overhauling content reporting tools](https://www.rapporteur.com/news/meta-dodges-eu-fine-by-overhauling-content-reporting-tools/) |
 | 2026-11-30 | Snowflake Blog | [Open Data Sharing: Why Open Standards Matter \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-mcp-now-available-as-an-openai-plugin) |
 | 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |

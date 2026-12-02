@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-02T09:17:45Z",
+ "updated": "2026-12-02T12:18:36Z",
  "portal": {
   "published_total": 185,
   "published_this_month": 5,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 55,
-  "runs": 14,
+  "items_collected": 59,
+  "runs": 15,
   "runs_with_failed_sources": 2,
   "triage_decisions": {
-   "failed": 3,
-   "skipped": 46,
-   "drafted": 5,
+   "failed": 4,
+   "skipped": 48,
+   "drafted": 6,
    "duplicate": 1
   },
-  "ai_spend_usd": 1.0937,
+  "ai_spend_usd": 1.3364,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -50,44 +50,16 @@
   ],
   "top_pages": [
    {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 12
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "page_views": 20
    },
    {
     "requestPath": "/",
-    "page_views": 6
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 5
-   },
-   {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 2
+    "page_views": 10
    },
    {
     "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/hackers-",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/category/regulation/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/feed.xml",
-    "page_views": 2
+    "page_views": 10
    }
   ],
   "countries": [

@@ -2188,6 +2188,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "26aa287d7e0bc7a3": {
+   "at": "2026-12-02T12:17:41Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 364 characters readable",
+   "importance": 3,
+   "reason": "EDPB template for cross-regulatory cooperation agreements is regulator guidance affecting how privacy and other regulators coordinate on data; excerpt is thin, so rated notable.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "27049e4c7071800e": {
    "at": "2026-11-19T18:17:45Z",
    "categories": [],
@@ -7648,6 +7661,24 @@
    "relevant": true,
    "same_story_as": null
   },
+  "93af5e16140d99a9": {
+   "at": "2026-12-02T12:17:41Z",
+   "categories": [
+    "regulation",
+    "privacy",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "council-s-data-omnibus-text-could-ease-ai-training-on-smart-glasses-fo",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/210",
+   "primary_found": false,
+   "reason": "Digital Omnibus GDPR changes could let Meta train AI on smart glasses footage, a major pending EU file affecting personal data use for AI.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "93fbaf4d045f4012": {
    "at": "2026-11-03T17:06:07Z",
    "categories": [
@@ -7772,6 +7803,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor case study on internal AI agents; marketing content.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "966763a8c6a923ab": {
+   "at": "2026-12-02T12:17:41Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Court ceremony for new European prosecutors; no data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12776,6 +12816,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f5a038dbc90c1ca3": {
+   "at": "2026-12-02T12:17:41Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Leadership appointment announcement; hiring/people news without governance substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f60c93d192ad00cf": {
    "at": "2026-11-19T18:17:45Z",
    "categories": [],
@@ -13455,8 +13504,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 25,
-   "usd": 1.0937
+   "calls": 29,
+   "usd": 1.3364
   }
  }
 }
