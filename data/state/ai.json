@@ -903,6 +903,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "1264dbf91ab382fa": {
+   "at": "2026-12-02T21:17:41Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "accenture-and-foxconn-confirm-breaches-after-ransomware-claims-as-nove",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/213",
+   "primary_found": true,
+   "reason": "Confirmed breaches at Accenture and Foxconn after ransomware claims; a notable data security incident, though not directly tied to an existing draft.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "127277a0ff047bba": {
    "at": "2026-11-05T09:18:28Z",
    "categories": [],
@@ -13695,8 +13711,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 37,
-   "usd": 1.6601
+   "calls": 40,
+   "usd": 1.7972
   }
  }
 }

@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-02T18:18:20Z",
+ "updated": "2026-12-02T21:18:16Z",
  "portal": {
-  "published_total": 186,
-  "published_this_month": 6,
+  "published_total": 188,
+  "published_this_month": 8,
   "published_this_month_by_importance": {
-   "2": 1,
-   "3": 4,
+   "2": 2,
+   "3": 5,
    "4": 1
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 75,
-  "runs": 17,
+  "items_collected": 76,
+  "runs": 18,
   "runs_with_failed_sources": 2,
   "triage_decisions": {
    "skipped": 61,
    "failed": 4,
    "duplicate": 2,
-   "drafted": 8
+   "drafted": 9
   },
-  "ai_spend_usd": 1.6601,
+  "ai_spend_usd": 1.7972,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 6,
+  "drafts_published": 8,
   "drafts_rejected": 0
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 49,
-  "visits": 45,
+  "page_views": 50,
+  "visits": 46,
   "bots_excluded": true,
   "by_day": [
    {
@@ -44,8 +44,8 @@
    },
    {
     "date": "2026-12-02",
-    "page_views": 18,
-    "visits": 16
+    "page_views": 19,
+    "visits": 17
    }
   ],
   "top_pages": [
@@ -55,7 +55,7 @@
    },
    {
     "requestPath": "/",
-    "page_views": 8
+    "page_views": 9
    },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
@@ -112,6 +112,10 @@
     "page_views": 4
    },
    {
+    "countryName": "CN",
+    "page_views": 3
+   },
+   {
     "countryName": "FR",
     "page_views": 3
    },
@@ -120,22 +124,18 @@
     "page_views": 2
    },
    {
-    "countryName": "DE",
-    "page_views": 2
-   },
-   {
     "countryName": "IQ",
     "page_views": 2
    },
    {
-    "countryName": "CN",
+    "countryName": "CO",
     "page_views": 2
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 45
+    "page_views": 46
    },
    {
     "refererHost": "datagovernancesignal.com",

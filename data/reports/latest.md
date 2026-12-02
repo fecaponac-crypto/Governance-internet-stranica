@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-02T18:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 8
+Last run: **2026-12-02T21:17:21Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (82)
 
 ### High priority sources
 
@@ -16,7 +16,6 @@ Last run: **2026-12-02T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Judgments of the General Court in Cases T-180/25 Ineos Manufacturing Deutschland v Commission and T-182/25 Dow Olefinverbund GmbH v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) |
 | 2026-12-01 | IAPP — International Association of Privacy Professionals | [The Garante's recent 805M euro sanction on the ePrivacy Directive](https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive) |
 | 2026-12-01 | Garante per la protezione dei dati personali (Italy) | [Geolocalizzazione dei lavoratori, il Garante sanziona Sicuritalia per oltre 2 milioni di euro](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326064) |
-| 2026-11-30 | IAPP — International Association of Privacy Professionals | [The ADM moment: Why privacy law, not AI law, will govern AI agents](https://iapp.org/news/a/the-adm-moment-why-privacy-law-not-ai-law-will-govern-ai-agents) |
 
 ### Medium priority sources
 
@@ -54,8 +53,6 @@ Last run: **2026-12-02T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | CDO Magazine | [Artificial Intelligence Ataccama and Deloitte Launch AWS Accelerators to Prepare Data for AI](https://www.cdomagazine.tech/aiml/ataccama-and-deloitte-launch-aws-accelerators-to-prepare-data-for-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
 | 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
-| 2026-11-30 | Privacy World (Squire Patton Boggs) | [2026 Year in Review: Video Privacy Protection Act Litigation Trends](https://www.privacyworld.blog/2026/11/2026-year-in-review-video-privacy-protection-act-litigation-trends/) |
-| 2026-11-30 | Snowflake Blog | [Open Data Sharing: Why Open Standards Matter \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/en/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 | 2026-11-27 | European Data Protection Supervisor (EDPS) | [Human Intervention Checklist Helper](https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper) |
@@ -65,6 +62,7 @@ Last run: **2026-12-02T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | The Record (Recorded Future News) | [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://therecord.media/accenture-foxconn-ransomware-cyber) |
 | 2026-12-02 | Center for Data Innovation | [The EU’s Regulatory Reflex Means It Will Always Play Catch-Up on AI](https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/) |
 | 2026-12-02 | Autorité de protection des données (Belgium) | [L’APD s’engage pour une IA respectueuse de la vie privée dans l’éducation](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/02/lapd-sengage-pour-une-ia-respectueuse-de-la-vie-privee-dans-leducation) |
 | 2026-12-02 | LfDI Baden-Württemberg (Germany) | [Landesdatenschutzaufsichten kritisieren Eckpunktepapier der Bundesregierung](https://www.baden-wuerttemberg.datenschutz.de/landesdatenschutzaufsichten-kritisieren-eckpunktepapier-der-bundesregierung/) |
@@ -98,7 +96,6 @@ Last run: **2026-12-02T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
 | 2026-11-27 | EPIC — Electronic Privacy Information Center | [CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong](https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/) |
-| 2026-11-26 | Center for Security and Emerging Technology (CSET) | [China’s Soft Espionage: The Technology Transfers That Don’t Make Headlines](https://cset.georgetown.edu/article/chinas-soft-espionage-the-technology-transfers-that-dont-make-headlines/) |
 | 2026-11-26 | EPIC — Electronic Privacy Information Center | [Wisevoter: Groups Urge FTC to Probe YouTube Ads to Kids](https://epic.org/wisevoter-groups-urge-ftc-to-probe-youtube-ads-to-kids/) |
 | 2026-11-25 | EPIC — Electronic Privacy Information Center | [The Washington Times: Grocery stores roll out digital price tags as fears of surveillance pricing grow](https://epic.org/the-washington-times-grocery-stores-roll-out-digital-price-tags-as-fears-of-surveillance-pricing-grow/) |
 | 2026-11-25 | EPIC — Electronic Privacy Information Center | [AI Weekly: Character.AI Chat Logs for 20M Users Enter Chapter 11 Sale](https://epic.org/ai-weekly-character-ai-chat-logs-for-20m-users-enter-chapter-11-sale/) |

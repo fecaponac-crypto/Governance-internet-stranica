@@ -1,22 +1,22 @@
 # Drafts report
 
-Last run: **2026-12-02T18:17:41Z** · candidates 8 · scored 8 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-02T21:17:41Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$1.66** of $45 budget (37 calls)
+AI spend this month: **$1.80** of $45 budget (40 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Prighter's Andreas Mätzler reads AI Office's first information requests as end of GPAI grace period** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/212
+- ℹ️ not fact-checked **Accenture and Foxconn confirm breaches after ransomware claims as November attacks hit a record** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/213
 
 ## Recently skipped by triage
 
-- (1) Generic newsletter/column from AI Governance Center without a concrete development.
+- (1) Database product feature update; not a governance-relevant launch in substance.
 - (1) Generic industry feature on agentic AI in healthcare without governance-specific news.
 - (1) Vendor blog explainer on a job role; not news.
-- (1) Opinion column on EU AI regulation without new development.
-- (1) Vendor comparison marketing on an already covered Purview retirement story.
-- (1) Database product feature update; not a governance-relevant launch in substance.
+- (1) Generic newsletter/column from AI Governance Center without a concrete development.
 - (1) Workshop event blog post; event promotion/recap without new regulatory consequence.
+- (1) Vendor comparison marketing on an already covered Purview retirement story.
+- (1) Opinion column on EU AI regulation without new development.
 - (1) Case-study style vendor/consultancy promotion of a government AI rollout with no clear data governance consequence.
 - (2) Analyst blog opinion on AI governance metrics; thought-leadership without concrete usable guidance.
 - (2) Belgian DPA commitment to privacy-respecting AI in education; regulator guidance with a practical angle, though details are thin from the title alone.

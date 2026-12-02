@@ -1,24 +1,28 @@
 Data Governance Signal — week 25 Nov – 1 Dec 2026
 
-Visits:      130  (-46% on the week before: 240)
-Page views:  130  (-50% on the week before: 260)
+Visits:      164  (-32% on the week before: 240)
+Page views:  169  (-35% on the week before: 260)
 
 Most read:
-    30  /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/
-    20  /
-    10  /news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/
-    10  /category/privacy/
-    10  /news/imy-opens-inquiry-into-swedish-public-employment-service-s-ai-tool-for/
+    23  /
+    18  /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/
+    13  /news/cnil-publishes-guide-on-gdpr-roles-in-parcel-delivery-saying-carriers/
+    12  /news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/
+     9  /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/
 
 Countries:
-    50  US
-    20  VN
-    10  CN
-    10  GB
-    10  PE
+    51  US
+    16  SG
+    14  CN
+    11  VN
+     9  NL
 
 Where visitors came from:
-   130  (direct)
+   156  (direct)
+     5  teams.public.onecdn.static.microsoft
+     5  datagovernancesignal.com
+     1  114.114.114.114
+     1  claude.ai
 
 Published this week: 27 stories
   - Ataccama and Deloitte Central Europe launch AWS accelerators to prepare life sciences and manufacturing data for AI
