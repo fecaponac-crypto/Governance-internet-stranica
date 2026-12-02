@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-02T00:18:28Z",
+ "updated": "2026-12-02T02:39:44Z",
  "portal": {
   "published_total": 185,
   "published_this_month": 5,
@@ -12,18 +12,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 50,
-  "runs": 10,
+  "items_collected": 52,
+  "runs": 11,
   "runs_with_failed_sources": 2,
   "triage_decisions": {
    "failed": 3,
-   "skipped": 41,
+   "skipped": 43,
    "drafted": 5,
    "duplicate": 1
   },
-  "ai_spend_usd": 1.0922,
+  "ai_spend_usd": 1.0929,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 0
  },
  "editor": {
   "drafts_published": 5,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 35,
-  "visits": 33,
+  "page_views": 41,
+  "visits": 39,
   "bots_excluded": true,
   "by_day": [
    {
@@ -44,11 +44,15 @@
    },
    {
     "date": "2026-12-02",
-    "page_views": 4,
-    "visits": 4
+    "page_views": 10,
+    "visits": 10
    }
   ],
   "top_pages": [
+   {
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "page_views": 9
+   },
    {
     "requestPath": "/",
     "page_views": 6
@@ -56,10 +60,6 @@
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 4
-   },
-   {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 3
    },
    {
     "requestPath": "/category/regulation/",
@@ -78,15 +78,15 @@
     "page_views": 2
    },
    {
-    "requestPath": "/feed.xml",
-    "page_views": 2
-   },
-   {
     "requestPath": "/news/hackers-",
     "page_views": 2
    },
    {
     "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/feed.xml",
     "page_views": 2
    }
   ],
@@ -97,14 +97,14 @@
    },
    {
     "countryName": "SG",
-    "page_views": 4
+    "page_views": 5
    },
    {
     "countryName": "VN",
     "page_views": 4
    },
    {
-    "countryName": "NL",
+    "countryName": "AE",
     "page_views": 3
    },
    {
@@ -112,11 +112,11 @@
     "page_views": 3
    },
    {
-    "countryName": "AE",
+    "countryName": "NL",
     "page_views": 3
    },
    {
-    "countryName": "ID",
+    "countryName": "DE",
     "page_views": 2
    },
    {
@@ -124,18 +124,18 @@
     "page_views": 2
    },
    {
-    "countryName": "IQ",
-    "page_views": 1
+    "countryName": "ID",
+    "page_views": 2
    },
    {
     "countryName": "CO",
-    "page_views": 1
+    "page_views": 2
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 33
+    "page_views": 39
    },
    {
     "refererHost": "datagovernancesignal.com",

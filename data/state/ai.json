@@ -3820,6 +3820,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "45c302a7d874c9ca": {
+   "at": "2026-12-02T02:39:40Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Earnings and stock movement news for MongoDB with no governance, data quality or master data angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "460686b6b1c6fef0": {
    "at": "2026-11-16T21:17:43Z",
    "categories": [
@@ -7604,6 +7615,18 @@
    "error": "card_caption longer than 90 characters",
    "importance": 3,
    "reason": "EDPS fact-finding investigation into Europol data processing; regulator enforcement affecting data governance, notable.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "93ad57c2f9b87a9f": {
+   "at": "2026-12-02T02:39:40Z",
+   "categories": [
+    "ai-governance",
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "HTEC research on retailers measuring AI value is a research finding on AI governance and business value of governed AI investment; modest practitioner relevance.",
    "relevant": true,
    "same_story_as": null
   },
@@ -13403,8 +13426,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 23,
-   "usd": 1.0922
+   "calls": 24,
+   "usd": 1.0929
   }
  }
 }

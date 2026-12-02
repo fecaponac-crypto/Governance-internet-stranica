@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-02T00:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 3
+Last run: **2026-12-02T02:39:26Z** · sources checked: 81 · failed: 0 · new items this run: 2
 
-## New items, last 48 hours (77)
+## New items, last 48 hours (79)
 
 ### High priority sources
 
@@ -19,6 +19,8 @@ Last run: **2026-12-02T00:17:28Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-02 | CDO Magazine | [AI Governance HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows](https://www.cdomagazine.tech/ai-governance/htec-research-finds-retailers-struggling-to-measure-ai-value-as-investment-grows) |
+| 2026-12-02 | SiliconANGLE — Big Data | [MongoDB beats expectations but its stock tanks on slower growth rate](https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/) |
 | 2026-12-01 | SiliconANGLE — Big Data | [Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/) |
 | 2026-12-01 | CDO Magazine | [Change & Literacy AI Literacy Must Be Taught and Retaught: Richard Leaton on Preparing Workforces for Enterprise AI](https://www.cdomagazine.tech/change-literacy/ai-literacy-must-be-taught-and-retaught-richard-leaton-on-preparing-workforces-for-enterprise-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau CISA Warns of Agentic AI Frameworks Accelerating Cyberattacks Across US Networks](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warns-of-agentic-ai-frameworks-accelerating-cyberattacks-across-us-networks) |
@@ -98,7 +100,7 @@ Last run: **2026-12-02T00:17:28Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **DataHub Blog (open source metadata platform)** — failed 1× in a row: `HTTPError: 522 Server Error: <none> for url: https://blog.datahubproject.io/feed`
+_None._
 
 ## Check manually (weekly)
 

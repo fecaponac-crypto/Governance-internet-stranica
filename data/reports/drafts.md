@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-02T00:18:22Z** · candidates 3 · scored 3 · selected 1 · drafted 0 · failed 1 · queued for next run 0
+Last run: **2026-12-02T02:39:40Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$1.09** of $45 budget (23 calls)
+AI spend this month: **$1.09** of $45 budget (24 calls)
 
 ## This run
 
-- ❌ [Governing agentic AI: early findings from the HAIP 2.0 reporting framework](https://wp.oecd.ai/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework/) — source not readable: only 0 characters readable
+_No drafts this run._
 
 ## Recently skipped by triage
 
+- (2) HTEC research on retailers measuring AI value is a research finding on AI governance and business value of governed AI investment; modest practitioner relevance.
+- (1) Earnings and stock movement news for MongoDB with no governance, data quality or master data angle.
 - (2) Funding round for a data governance/protection startup (data tracking and protection), a genuine market funding item.
 - (1) Vendor blog post on its own architecture; marketing rather than a genuine launch or research finding.
 - (1) Vendor product marketing for Collibra integration.
@@ -23,5 +25,3 @@ AI spend this month: **$1.09** of $45 budget (23 calls)
 - (2) Covers CISA warning on agentic offensive frameworks; overlaps with existing NCSC AI-assisted attacks coverage and CISA item [6], so treated as duplicate of that story rather than new coverage.
 - (2) Same Character.AI chat logs bankruptcy story already covered.
 - (2) Advocacy lawsuit seeking FISA ruling release; limited governance practice angle.
-- (1) Government cyberattack outages; limited governance angle beyond general incident reporting.
-- (1) Consumer media commentary quoting EPIC; no new development.
