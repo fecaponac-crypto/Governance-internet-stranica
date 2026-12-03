@@ -14,7 +14,7 @@ status:
   detail: "Personal agent registration scheduled for GA on 8 December; enterprise agents targeted for February"
 whatToCheck:
   - "Identify all personal and integration-based agents currently accessing your Salesforce org so they can be registered before 8 March 2027."
-  - "Review the permissions of users whose identities personal agents will inherit, and define individual access scopes for enterprise agents."
+  - "Review the permissions of users whose identities personal agents will inherit, and define individual access scopes for each registered agent."
   - "Confirm that no agent is configured as an ordinary integration, which Salesforce says its terms do not permit."
 deadlines:
   - date: 2026-12-08
@@ -37,7 +37,7 @@ card:
 
 Salesforce has announced that any software acting as an agent on its platform must register and identify itself as an agent **on every request**, whether it connects through the Salesforce MCP Server, a customer-built MCP server or the APIs directly. According to Salesforce, presenting an agent as an ordinary integration to avoid registration is not permitted under its terms.
 
-Personal agents sign in with an individual's identity and can do only what that person can do. Enterprise agents, acting for the organisation, will carry their own identities and be metered on actions at $0.01 or $0.10 each. Every registered agent gets its own identity, scoped access and a record of its actions; Salesforce says agent registration replaces the External Client App setup.
+Personal agents sign in with an individual's identity and can do only what that person can do. Enterprise agents, acting for the organisation, will carry their own identities. Their actions are priced at $0.01 for a standard create, read, update or delete on one object (2 Flex Credits) and $0.10 for anything more complex (20 Flex Credits), but Salesforce says it does not meter agent usage today and will give at least 30 days' written notice before it starts. Every registered agent gets its own identity, scoped access and a record of its actions; Salesforce says agent registration replaces the External Client App setup.
 
 Personal agents and registration were scheduled for general availability on 8 December, with **existing personal agents to be registered by 8 March 2027**. Enterprise and partner agents are targeted for February.
 
