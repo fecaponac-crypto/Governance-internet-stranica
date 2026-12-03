@@ -1,6 +1,6 @@
 ---
 title: "CalPrivacy fines FedEx $2.975m for denying data sharing and failing to honour opt-out signals"
-date: 2026-12-03
+date: 2026-11-10
 dek: "The Board's decision also imposes quarterly tracker inventories and opt-out testing. It came amid five California CCPA actions in three weeks that, according to Squire Patton Boggs, totalled almost $7.5 million."
 whyItMatters: "The order treats opt-outs as a configuration and data-flow problem, not a disclosure exercise. Privacy teams need an accurate, regularly refreshed inventory of trackers and their recipients, linked to contracts and to opt-out settings. Privacy notices must match what tags actually transmit, and cookie banners used for opt-outs must state how they apply to sales and sharing. Repeatable testing evidence, rather than vendor assurances, is becoming the expected standard, including for B2B-facing websites."
 categories: [privacy, regulation, metadata]
@@ -35,7 +35,7 @@ sources:
   - name: "Privacy World (Squire Patton Boggs)"
     title: "No Opt-Out November: CalPrivacy and California OAG lodge $7.5 million in fines for opt-out failures over three-week span"
     url: "https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/"
-related: []
+related: [california-privacy-regulator-fines-hertz-1-55-million-over-ignored-opt, california-attorney-general-settles-with-lyft-for-1-8-million-over-mis]
 card:
   figure: "$2.975m"
   caption: "CalPrivacy fine on FedEx for CCPA opt-out and disclosure failures"
