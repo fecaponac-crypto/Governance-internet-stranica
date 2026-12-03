@@ -34,6 +34,6 @@ Datalere, a Denver data consultancy, has published a two-part guide by Abdul Fah
 
 The framework organises metadata into **three streams**: metadata ingested from source systems, metadata contributed by stewards and experts, and metadata derived by the platform, such as lineage. These streams are arranged in five layers. Datalere says custodians and developers should own ingested metadata, while owners and stewards own curated content. Where definitions conflict, it suggests scoping each one to a domain and recording its acceptable use.
 
-The guide also sets out how agents can reach metadata: through MCP tools, free-text-to-SQL or catalog APIs. It closes with six steps and recommends a pilot of **90 days or less**.
+The guide also sets out how agents can reach metadata: through MCP tools, free-text-to-SQL or catalog APIs. Panellist Shannon Prince suggested running the first effort as a pilot of **90 days or less**.
 
 *Editor's note: Both sources are the consultancy's own articles, which also promote its services and those of its event co-host OvalEdge.*
