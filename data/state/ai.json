@@ -14089,8 +14089,13 @@
   "inbox-b34a26ee85a14c70": {
    "at": "2026-12-03T15:35:17Z",
    "categories": [],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir",
+   "flagged": 0,
    "importance": 5,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/223",
+   "primary_found": false,
    "reason": "Picked by the editor (data/inbox.yaml)",
    "relevant": true,
    "same_story_as": null
@@ -14120,8 +14125,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 78,
-   "usd": 3.7426
+   "calls": 80,
+   "usd": 3.8424
   }
  }
 }

@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-03T15:35:17Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-03T15:37:33Z** · candidates 0 · scored 0 · selected 0 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$3.74** of $45 budget (78 calls)
+AI spend this month: **$3.84** of $45 budget (80 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [Italy's Garante fines four companies EUR 120,000 over a Wall Street English email marketing chain](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326980) repeats `italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se`
+- ℹ️ not fact-checked **Garante fines four firms €120,000 over marketing emails sent using third-party lists without consent checks** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/223
 
 ## Recently skipped by triage
 
