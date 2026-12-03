@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-02T21:17:41Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-03T00:17:39Z** · candidates 3 · scored 3 · selected 2 · drafted 2 · failed 0 · queued for next run 0
 
-AI spend this month: **$1.80** of $45 budget (40 calls)
+AI spend this month: **$2.06** of $45 budget (45 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Accenture and Foxconn confirm breaches after ransomware claims as November attacks hit a record** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/213
+- ℹ️ not fact-checked **FDIC seeks comment on overhauling bank IT examinations for agentic SI, quantum and third-party risks** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/214
+- ℹ️ not fact-checked **AWS makes Context business-data map generally available and previews Greenlight rules engine for AI agents** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/215
 
 ## Recently skipped by triage
 
+- (1) Vendor analyst-recognition announcement; award-style marketing without a concrete governance development.
 - (1) Database product feature update; not a governance-relevant launch in substance.
 - (1) Generic industry feature on agentic AI in healthcare without governance-specific news.
 - (1) Vendor blog explainer on a job role; not news.
@@ -24,4 +26,3 @@ AI spend this month: **$1.80** of $45 budget (40 calls)
 - (1) Data journalism on infrastructure dependence; not a governance development for practitioners.
 - (2) Cyber incident at a German transport ticketing provider; a security event with limited governance angle.
 - (1) Court ceremony for new European prosecutors; no data governance angle.
-- (1) Leadership appointment announcement; hiring/people news without governance substance.

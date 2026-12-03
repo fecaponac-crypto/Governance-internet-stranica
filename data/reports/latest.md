@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-02T21:17:21Z** · sources checked: 81 · failed: 0 · new items this run: 1
+Last run: **2026-12-03T00:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (82)
+## New items, last 48 hours (79)
 
 ### High priority sources
 
@@ -21,6 +21,8 @@ Last run: **2026-12-02T21:17:21Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | CDO Magazine | [US Federal News Bureau FDIC Seeks Input on Bank IT Examinations, With Focus on AI and Emerging Technology Risks](https://www.cdomagazine.tech/us-federal-news-bureau/fdic-seeks-input-on-bank-it-examinations-with-focus-on-ai-and-emerging-technology-risks) |
+| 2026-12-03 | CDO Magazine | [Artificial Intelligence AWS Adds Data Context, Automated Reasoning and Agent Identities for Enterprise AI](https://www.cdomagazine.tech/aiml/aws-adds-data-context-automated-reasoning-and-agent-identities-for-enterprise-ai) |
 | 2026-12-02 | CDO Magazine | [Artificial Intelligence What It Takes To Move Agentic AI Into Production in Healthcare and Clinical Research](https://www.cdomagazine.tech/aiml/what-it-takes-to-move-agentic-ai-into-production-in-healthcare-and-clinical-research) |
 | 2026-12-02 | Alation Blog | [December 2, 2026 What Is a Data Product Manager? Learn about the role of data product managers, what they do, how they contribute to data-driven success, and how data has evolved into a valuable strategic asset for organizations. Read More](https://www.alation.com/blog/what-is-a-data-product-manager/) |
 | 2026-12-02 | Ataccama Blog | [Life after Purview Data Governance: A buyer’s comparison of Ataccama, Atlan, Alation, Collibra, and Informatica](https://www.ataccama.com/blog/life-after-purview-data-governance-a-buyers-comparison-of-ataccama-atlan-alation-collibra-and-informatica) |
@@ -35,6 +37,7 @@ Last run: **2026-12-02T21:17:21Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-02 | Euractiv | [THE HACK: No more AI ‘nudifiers’?](https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/) |
 | 2026-12-02 | CDO Magazine | [AI Governance HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows](https://www.cdomagazine.tech/ai-governance/htec-research-finds-retailers-struggling-to-measure-ai-value-as-investment-grows) |
 | 2026-12-02 | SiliconANGLE — Big Data | [MongoDB beats expectations but its stock tanks on slower growth rate](https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/) |
+| 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
 | 2026-12-01 | SiliconANGLE — Big Data | [Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/) |
 | 2026-12-01 | CDO Magazine | [Change & Literacy AI Literacy Must Be Taught and Retaught: Richard Leaton on Preparing Workforces for Enterprise AI](https://www.cdomagazine.tech/change-literacy/ai-literacy-must-be-taught-and-retaught-richard-leaton-on-preparing-workforces-for-enterprise-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau CISA Warns of Agentic AI Frameworks Accelerating Cyberattacks Across US Networks](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warns-of-agentic-ai-frameworks-accelerating-cyberattacks-across-us-networks) |
@@ -53,7 +56,6 @@ Last run: **2026-12-02T21:17:21Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | CDO Magazine | [Artificial Intelligence Ataccama and Deloitte Launch AWS Accelerators to Prepare Data for AI](https://www.cdomagazine.tech/aiml/ataccama-and-deloitte-launch-aws-accelerators-to-prepare-data-for-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
 | 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
-| 2026-11-30 | Collibra Blog | [Pharma and Life Sciences need to build a governance foundation to reap the AI rewards](https://www.collibra.com/blog/pharma-and-life-sciences-need-to-build-a-governance-foundation-to-reap-the-ai-rewards) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 | 2026-11-27 | European Data Protection Supervisor (EDPS) | [Human Intervention Checklist Helper](https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper) |
 | 2026-11-24 | European Data Protection Supervisor (EDPS) | [Blogpost - Shaping the future of data protection: EDPS and DPOs meet in Amsterdam](https://www.edps.europa.eu/press-publications/press-news/news/2026/blogpost-shaping-future-data-protection-edps-and-dpos-meet-amsterdam) |
@@ -88,11 +90,6 @@ Last run: **2026-12-02T21:17:21Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | The Record (Recorded Future News) | [AI ‘encryption-breaking’ discovery is not a threat, cryptographers say](https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat) |
 | 2026-12-01 | The Record (Recorded Future News) | [Cyberattack on British government was AI-enabled, Prime Minister says](https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM) |
 | 2026-11-30 | The Record (Recorded Future News) | [Ghana warns of cyberattacks on financial system amid banking disruptions](https://therecord.media/ghana-cyberattack-financial-system) |
-| 2026-11-30 | Center for Data Innovation | [Agentic Commerce Needs Better Fraud Controls, Not More Friction](https://datainnovation.org/2026/11/agentic-commerce-needs-better-fraud-controls-not-more-friction/) |
-| 2026-11-30 | MIT Technology Review | [AI has helped crack the No. 1 problem in math. What now?](https://www.technologyreview.com/2026/11/30/1150179/ai-has-helped-crack-the-no-1-problem-in-math-what-now/) |
-| 2026-11-30 | Computer Weekly — IT security | [Are defenders prepared for nation-state-level attacks?](https://www.computerweekly.com/opinion/Are-defenders-prepared-for-nation-state-level-attacks) |
-| 2026-11-30 | Computer Weekly — IT security | [Government warns UK may face more disruption as it confirms AI attack on DWP](https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP) |
-| 2026-11-30 | Computer Weekly — IT security | [Second open source AI hacking tool pulled from distribution](https://www.computerweekly.com/news/366655425/Second-open-source-AI-hacking-tool-pulled-from-distribution) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
 | 2026-11-27 | EPIC — Electronic Privacy Information Center | [CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong](https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/) |

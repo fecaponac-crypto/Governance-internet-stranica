@@ -7456,6 +7456,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8d0467dc5ae2facf": {
+   "at": "2026-12-03T00:17:39Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/214",
+   "primary_found": true,
+   "reason": "FDIC request for input on bank IT examinations with focus on AI and emerging technology risks is a regulator consultation with concrete implications for bank AI governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8d0911146468c9f1": {
    "at": "2026-10-30T18:02:32Z",
    "categories": [
@@ -8992,6 +9009,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ad87044f7833c01c": {
+   "at": "2026-12-03T00:17:39Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor analyst-recognition announcement; award-style marketing without a concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "adb5f0ac1636b4a6": {
    "at": "2026-10-28T18:18:33Z",
    "categories": [
@@ -9488,6 +9516,24 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor product launch of headless MDM with concrete relevance to golden records and stewardship in agentic workflows; genuine launch, so relevant but modest importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "b6eca734147996c3": {
+   "at": "2026-12-03T00:17:39Z",
+   "categories": [
+    "metadata",
+    "ai-governance",
+    "market"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "aws-makes-context-business-data-map-generally-available-and-previews-g",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/215",
+   "primary_found": true,
+   "reason": "AWS product launch adding data context and agent identities for enterprise AI is a significant governance-relevant platform release, though reported via a short listing.",
    "relevant": true,
    "same_story_as": null
   },
@@ -13711,8 +13757,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 40,
-   "usd": 1.7972
+   "calls": 45,
+   "usd": 2.0608
   }
  }
 }
