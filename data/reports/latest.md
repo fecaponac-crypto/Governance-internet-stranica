@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-03T15:17:35Z** · sources checked: 81 · failed: 0 · new items this run: 16
+Last run: **2026-12-03T15:34:20Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
 ## New items, last 48 hours (86)
 
@@ -107,7 +107,7 @@ Last run: **2026-12-03T15:17:35Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
-_None._
+- **ISO — News** — failed 1× in a row: `ReadTimeout: HTTPSConnectionPool(host='www.iso.org', port=443): Read timed out. (read timeout=25)`
 
 ## Check manually (weekly)
 
