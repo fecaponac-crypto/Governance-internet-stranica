@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-03T02:24:48Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-03T03:17:44Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$2.41** of $45 budget (51 calls)
 
 ## This run
 
-- ✅ (✏️ 1 corrected automatically) **CalPrivacy fines FedEx $2.975m for denying data sharing and failing to honour opt-out signals** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/216
+_No drafts this run._
 
 ## Recently skipped by triage
 
