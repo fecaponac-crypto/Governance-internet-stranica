@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-03T00:18:32Z",
+ "updated": "2026-12-03T02:25:56Z",
  "portal": {
   "published_total": 189,
   "published_this_month": 9,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 79,
-  "runs": 19,
+  "items_collected": 81,
+  "runs": 20,
   "runs_with_failed_sources": 2,
   "triage_decisions": {
-   "skipped": 62,
+   "skipped": 63,
    "failed": 4,
    "duplicate": 2,
-   "drafted": 11
+   "drafted": 12
   },
-  "ai_spend_usd": 2.0608,
+  "ai_spend_usd": 2.4078,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,26 +33,72 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 0,
-  "visits": 0,
+  "page_views": 56,
+  "visits": 51,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 31,
+    "visits": 29
+   },
+   {
+    "date": "2026-12-02",
+    "page_views": 21,
+    "visits": 19
    },
    {
     "date": "2026-12-03",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 4,
+    "visits": 3
    }
   ],
-  "top_pages": [],
+  "top_pages": [
+   {
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "page_views": 12
+   },
+   {
+    "requestPath": "/",
+    "page_views": 9
+   },
+   {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 6
+   },
+   {
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 3
+   },
+   {
+    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/ataccama-and-deloitte-central-europe-launch-aws-accelerators-to-prepar/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/hackers-",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/feed.xml",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/category/regulation/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 2
+   }
+  ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 12
+    "page_views": 13
    },
    {
     "countryName": "SG",
@@ -60,10 +106,6 @@
    },
    {
     "countryName": "NL",
-    "page_views": 4
-   },
-   {
-    "countryName": "CN",
     "page_views": 4
    },
    {
@@ -75,12 +117,12 @@
     "page_views": 4
    },
    {
-    "countryName": "FR",
-    "page_views": 3
+    "countryName": "CN",
+    "page_views": 4
    },
    {
-    "countryName": "ID",
-    "page_views": 2
+    "countryName": "FR",
+    "page_views": 3
    },
    {
     "countryName": "JP",
@@ -89,16 +131,20 @@
    {
     "countryName": "IQ",
     "page_views": 2
+   },
+   {
+    "countryName": "ID",
+    "page_views": 2
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 49
+    "page_views": 51
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 4
+    "page_views": 5
    }
   ]
  },

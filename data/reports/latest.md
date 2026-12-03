@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-03T00:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-03T02:24:30Z** · sources checked: 81 · failed: 0 · new items this run: 2
 
-## New items, last 48 hours (79)
+## New items, last 48 hours (78)
 
 ### High priority sources
 
@@ -21,6 +21,8 @@ Last run: **2026-12-03T00:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | SiliconANGLE — Big Data | [Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss](https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/) |
+| 2026-12-03 | Privacy World (Squire Patton Boggs) | [No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span](https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/) |
 | 2026-12-03 | CDO Magazine | [US Federal News Bureau FDIC Seeks Input on Bank IT Examinations, With Focus on AI and Emerging Technology Risks](https://www.cdomagazine.tech/us-federal-news-bureau/fdic-seeks-input-on-bank-it-examinations-with-focus-on-ai-and-emerging-technology-risks) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence AWS Adds Data Context, Automated Reasoning and Agent Identities for Enterprise AI](https://www.cdomagazine.tech/aiml/aws-adds-data-context-automated-reasoning-and-agent-identities-for-enterprise-ai) |
 | 2026-12-02 | CDO Magazine | [Artificial Intelligence What It Takes To Move Agentic AI Into Production in Healthcare and Clinical Research](https://www.cdomagazine.tech/aiml/what-it-takes-to-move-agentic-ai-into-production-in-healthcare-and-clinical-research) |
@@ -53,8 +55,6 @@ Last run: **2026-12-03T00:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | SiliconANGLE — Big Data | [Dell adds Nvidia GPU acceleration and agent access controls to its AI Data Platform](https://siliconangle.com/2026/12/01/dell-adds-nvidia-gpu-acceleration-and-agent-access-controls-to-its-ai-data-platform/) |
 | 2026-12-01 | noyb — European Center for Digital Rights | [GDPRhub Academy: noyb launches GDPR learning platform](https://noyb.eu/en/gdprhub-academy-noyb-launches-gdpr-learning-platform) |
 | 2026-12-01 | European Parliament — Press releases | [Press release - Digital deal with South Korea: MEPs back easier online shopping, cloud services](https://www.europarl.europa.eu/news/en/press-room/20261130IPR49180/) |
-| 2026-12-01 | CDO Magazine | [Artificial Intelligence Ataccama and Deloitte Launch AWS Accelerators to Prepare Data for AI](https://www.cdomagazine.tech/aiml/ataccama-and-deloitte-launch-aws-accelerators-to-prepare-data-for-ai) |
-| 2026-12-01 | CDO Magazine | [US Federal News Bureau Hackers Breach US Air Force’s Cloud One Platform, Raising Multi-Cloud Security Concerns](https://www.cdomagazine.tech/us-federal-news-bureau/hackers-breach-us-air-forces-cloud-one-platform-raising-multi-cloud-security-concerns) |
 | 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 | 2026-11-27 | European Data Protection Supervisor (EDPS) | [Human Intervention Checklist Helper](https://www.edps.europa.eu/press-publications/press-news/news/2026/human-intervention-checklist-helper) |
@@ -89,7 +89,6 @@ Last run: **2026-12-03T00:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | Computer Weekly — IT security | [Why data sovereignty doesn’t require ditching your SaaS apps](https://www.computerweekly.com/opinion/Why-data-sovereignty-doesnt-require-ditching-your-SaaS-apps) |
 | 2026-12-01 | The Record (Recorded Future News) | [AI ‘encryption-breaking’ discovery is not a threat, cryptographers say](https://therecord.media/anthropic-quantum-cryptographic-attack-not-a-threat) |
 | 2026-12-01 | The Record (Recorded Future News) | [Cyberattack on British government was AI-enabled, Prime Minister says](https://therecord.media/cyberattack-on-dwp-was-AI-enabled-says-PM) |
-| 2026-11-30 | The Record (Recorded Future News) | [Ghana warns of cyberattacks on financial system amid banking disruptions](https://therecord.media/ghana-cyberattack-financial-system) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
 | 2026-11-27 | EPIC — Electronic Privacy Information Center | [CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong](https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/) |
