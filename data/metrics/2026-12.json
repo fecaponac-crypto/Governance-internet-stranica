@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-03T12:18:35Z",
+ "updated": "2026-12-03T15:21:14Z",
  "portal": {
   "published_total": 193,
   "published_this_month": 13,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 93,
-  "runs": 24,
+  "items_collected": 109,
+  "runs": 25,
   "runs_with_failed_sources": 2,
   "triage_decisions": {
-   "skipped": 72,
+   "skipped": 83,
    "failed": 4,
-   "duplicate": 3,
-   "drafted": 14
+   "duplicate": 4,
+   "drafted": 18
   },
-  "ai_spend_usd": 2.6999,
+  "ai_spend_usd": 3.641,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 67,
-  "visits": 62,
+  "page_views": 68,
+  "visits": 63,
   "bots_excluded": true,
   "by_day": [
    {
@@ -49,8 +49,8 @@
    },
    {
     "date": "2026-12-03",
-    "page_views": 15,
-    "visits": 14
+    "page_views": 16,
+    "visits": 15
    }
   ],
   "top_pages": [
@@ -71,11 +71,11 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
+    "requestPath": "/news/ataccama-and-deloitte-central-europe-launch-aws-accelerators-to-prepar/",
     "page_views": 2
    },
    {
-    "requestPath": "/category/regulation/",
+    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
     "page_views": 2
    },
    {
@@ -83,11 +83,11 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/hackers-",
+    "requestPath": "/category/regulation/",
     "page_views": 2
    },
    {
-    "requestPath": "/news/ataccama-and-deloitte-central-europe-launch-aws-accelerators-to-prepar/",
+    "requestPath": "/news/hackers-",
     "page_views": 2
    },
    {
@@ -98,7 +98,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 14
+    "page_views": 15
    },
    {
     "countryName": "CN",
@@ -140,7 +140,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 62
+    "page_views": 63
    },
    {
     "refererHost": "datagovernancesignal.com",

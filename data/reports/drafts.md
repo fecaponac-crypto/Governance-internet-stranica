@@ -1,28 +1,31 @@
 # Drafts report
 
-Last run: **2026-12-03T12:17:42Z** · candidates 9 · scored 9 · selected 2 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-03T15:18:07Z** · candidates 16 · scored 16 · selected 5 · drafted 4 · failed 0 · queued for next run 0
 
-AI spend this month: **$2.70** of $45 budget (59 calls)
+AI spend this month: **$3.64** of $45 budget (76 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [E-mail marketing indesiderato, il Garante Privacy sanziona per 120mila euro le società coinvolte](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326980) repeats `italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se`
-- ℹ️ not fact-checked **Sweden's IMY investigates camera surveillance with audio recording at a hairdresser, tattoo studio and hotel** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/218
+- ↩️ Not drafted, already covered: [EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority](https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/) repeats `edpb-picks-automated-decision-making-in-recruitment-as-2027-coordinate`
+- ✅ (✏️ 2 corrected automatically) **CISA warns attackers are using agentic offensive frameworks to speed up intrusions against US organisations** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/219
+- ℹ️ not fact-checked **Canada says AI-enabled threat actors gained unauthorised access to government networks** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/220
+- ℹ️ not fact-checked **Datalere's Abdul Fahad Noori sets out a metadata architecture and ownership model for AI agents** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/221
+- ℹ️ not fact-checked **Datalere sets out how to build a governed metadata architecture that AI agents can query** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/222
 
 ## Recently skipped by triage
 
-- (2) Norwegian regulator announces supervision of customer loyalty clubs; regulator action on personal data use, though brief and low detail.
-- (1) Executive appointment; hiring news is not relevant.
-- (1) Workshop participation report; event promotion without governance consequence.
-- (1) Association annual recap; general update without concrete governance guidance.
+- (1) Vendor blog thought-leadership on energy data maturity; generic, no concrete governance guidance.
+- (1) Generic thought-leadership with no excerpt or concrete news.
+- (1) Award announcement and vendor marketing.
+- (1) Podcast promotion, no substantive news.
+- (2) Session replay class action proceeding; litigation with practical privacy angle but modest impact.
+- (2) NetChoice Georgia age-verification litigation procedural step; related to existing age-verification coverage but a distinct case.
+- (2) Court allows negligence claims against PowerSchool subcontractors; breach liability with governance implications.
+- (1) Vendor blog generic opinion on AI governance without concrete guidance.
+- (1) Opinion tip column without concrete actionable news.
+- (1) Event recap promotion of a past CNIL event.
+- (2) Dutch DPA blog on AI camera glasses and surveillance; opinion from regulator, limited new obligations.
 - (1) Newsletter roundup with no substantive data governance angle.
-- (1) Encryption threat coverage is security-adjacent but thin; excerpt offers no concrete governance consequence.
-- (1) Generic thought-leadership piece on AI governance and data fundamentals; no concrete new fact.
-- (1) Generic DMBOK opinion piece without concrete new guidance or news.
-- (1) Webinar promotion/recording announcement; event content not news.
-- (1) Snowflake earnings and stock movement is financial news without a direct data governance angle.
-- (1) Vendor analyst-recognition announcement; award-style marketing without a concrete governance development.
-- (1) Database product feature update; not a governance-relevant launch in substance.
-- (1) Generic industry feature on agentic AI in healthcare without governance-specific news.
-- (1) Vendor blog explainer on a job role; not news.
-- (1) Generic newsletter/column from AI Governance Center without a concrete development.
+- (1) Association annual recap; general update without concrete governance guidance.
+- (1) Workshop participation report; event promotion without governance consequence.
+- (1) Executive appointment; hiring news is not relevant.

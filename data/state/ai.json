@@ -680,6 +680,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0c8e6b0d838605cf": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event recap promotion of a past CNIL event.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0c8f2fc6f67e2488": {
    "at": "2026-11-10T15:17:39Z",
    "categories": [
@@ -699,6 +708,18 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Norwegian DPA fine for publishing personal data without lawful basis, a concrete enforcement decision.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "0d247b073bc752e0": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Dutch DPA blog on AI camera glasses and surveillance; opinion from regulator, limited new obligations.",
    "relevant": true,
    "same_story_as": null
   },
@@ -2991,6 +3012,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "376d7b2f3e102883": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog generic opinion on AI governance without concrete guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3790207784711e45": {
    "at": "2026-11-06T16:47:30Z",
    "categories": [
@@ -3170,6 +3202,17 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/199",
    "primary_found": true,
    "reason": "DWP cyber incident taking services offline; public-sector security incident with data handling implications, though details are limited.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "3ae177f8ad46ccdb": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Court allows negligence claims against PowerSchool subcontractors; breach liability with governance implications.",
    "relevant": true,
    "same_story_as": null
   },
@@ -3381,6 +3424,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "3ebbad4565a58781": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Podcast promotion, no substantive news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3ef3a61c284281ef": {
    "at": "2026-11-16T09:17:49Z",
    "categories": [],
@@ -3471,6 +3523,17 @@
    "reason": "CalPrivacy Board advancing rulemaking on opt-out preference signals is a legislative/regulatory step affecting obligations; however it appears to report the same story as the existing CPPA staff proposal draft, so it is treated as duplicate.",
    "relevant": true,
    "same_story_as": "cppa-staff-propose-naming-global-privacy-control-in-ccpa-opt-out-signa"
+  },
+  "401a1383ff70ced4": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Session replay class action proceeding; litigation with practical privacy angle but modest impact.",
+   "relevant": true,
+   "same_story_as": null
   },
   "4032504080016abc": {
    "at": "2026-10-30T00:18:24Z",
@@ -3987,6 +4050,19 @@
    "importance": 1,
    "reason": "Generic opinion-style piece on auditability with no concrete development evident.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "4712a5dbf9b3993f": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "edpb-picks-automated-decision-making-in-recruitment-as-2027-coordinate",
+   "reason": "EDPB selects Article 22 automated decision-making in recruitment as 2027 coordinated enforcement focus; practitioners should prepare.",
+   "relevant": true,
    "same_story_as": null
   },
   "473014bd0fabddf7": {
@@ -5784,6 +5860,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog educational explainer on agentic observability; generic thought leadership and vendor marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6aa5a493e3d063eb": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Award announcement and vendor marketing.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7599,6 +7686,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8df705eb0becdf46": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog thought-leadership on energy data maturity; generic, no concrete governance guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "8e3fe7a3306c8c07": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -8295,6 +8393,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9c3fec586ae45656": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "metadata",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "datalere-s-abdul-fahad-noori-sets-out-a-metadata-architecture-and-owne",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/221",
+   "primary_found": false,
+   "reason": "Specialist analyst piece on metadata architecture for AI agents with concrete ownership and reference architecture guidance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9c3ff8631470ba96": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [
@@ -8624,6 +8739,22 @@
    "importance": 1,
    "reason": "Medicinal product labelling ruling has no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "a23759da65882c2c": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 20,
+   "decision": "drafted",
+   "draft": "cisa-warns-attackers-are-using-agentic-offensive-frameworks-to-speed-u",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/219",
+   "primary_found": true,
+   "reason": "CISA alert on threat actors using agentic offensive frameworks; security posture relevant to practitioners.",
+   "relevant": true,
    "same_story_as": null
   },
   "a24184b811c4f93d": {
@@ -10510,6 +10641,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c40c2f0172d8c31e": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "metadata",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "datalere-sets-out-how-to-build-a-governed-metadata-architecture-that-a",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/222",
+   "primary_found": true,
+   "reason": "Part 2 of Eckerson series with practical guidance on metadata platforms and connecting agents.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c4112ebde204146e": {
    "at": "2026-12-01T15:17:41Z",
    "categories": [
@@ -11610,6 +11758,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d82ca7eebd56a4cf": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "canada-says-ai-enabled-threat-actors-gained-unauthorised-access-to-gov",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/220",
+   "primary_found": true,
+   "reason": "Government of Canada confirms attacks using agentic AI tools; notable security development.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d83c981844396cc6": {
    "at": "2026-11-02T21:18:27Z",
    "categories": [
@@ -12053,6 +12217,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "General macroeconomic forecast without data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "e03fa814f3981d4f": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion tip column without concrete actionable news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12682,6 +12857,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "eaf06c1546f6a950": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "NetChoice Georgia age-verification litigation procedural step; related to existing age-verification coverage but a distinct case.",
+   "relevant": true,
+   "same_story_as": "netchoice-sues-indiana-over-social-media-age-verification-and-parental"
+  },
   "eb8929526ea89042": {
    "at": "2026-11-18T18:17:57Z",
    "categories": [
@@ -13073,6 +13259,15 @@
    "primary_found": false,
    "reason": "Berlin DPA decision finding political microtargeting illegal; enforcement with practical consent and profiling implications.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "f24172dab6ec98fe": {
+   "at": "2026-12-03T15:18:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership with no excerpt or concrete news.",
+   "relevant": false,
    "same_story_as": null
   },
   "f25def9a3bd14e95": {
@@ -13916,8 +14111,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 59,
-   "usd": 2.6999
+   "calls": 76,
+   "usd": 3.641
   }
  }
 }
