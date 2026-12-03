@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-03T09:17:36Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-03T12:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 9
 
-## New items, last 48 hours (81)
+## New items, last 48 hours (90)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | Garante per la protezione dei dati personali (Italy) | [E-mail marketing indesiderato, il Garante Privacy sanziona per 120mila euro le società coinvolte](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326980) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [Takeaways for GPAI providers from the AI Office's first requests for information](https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [Notes from the AI Governance Center: Finding the middle road](https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [What privacy leads must ask before allowing generative AI in settlement, mediation contexts](https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts) |
@@ -21,7 +22,12 @@ Last run: **2026-12-03T09:17:36Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | Datatilsynet (Norway) | [Datatilsynet varsler tilsyn med kundeklubber](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/datatilsynet-varsler-tilsyn-med-kundeklubber/) |
+| 2026-12-03 | CDO Magazine | [Leadership Moves Ralph Lauren Appoints Julie De Moyer Global Head of AI](https://www.cdomagazine.tech/leadership-moves/ralph-lauren-appoints-julie-de-moyer-global-head-of-ai) |
+| 2026-12-03 | AZOP — Croatian Personal Data Protection Agency | [Radionica o zaštiti podataka za međunarodne organizacije u Strasbourgu: predstavnica AZOP-a o zaštiti pojedinaca u doba umjetne inteligencije](https://azop.hr/radionica-o-zastiti-podataka-za-medunarodne-organizacija-u-strasbourgu-predstavnica-azop-a-o-zastiti-pojedinaca-u-doba-umjetne-inteligencije/) |
+| 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar kamerabevakning med ljudupptagning inom frisör, tatuering och hotell](https://www.imy.se/nyheter/imy-granskar-kamerabevakning-med-ljudupptagning-inom-frisor-tatuering-och-hotell/) |
 | 2026-12-03 | AEPD — Spanish Data Protection Agency | [La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones) |
+| 2026-12-03 | Euractiv | [FIREPOWER: NATO doing well on AI, data sharing, Rutte says](https://www.rapporteur.com/news/firepower-nato-doing-well-on-ai-data-sharing-rutte-says/) |
 | 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Nytt på IMY Play: Webbinarium om sociala medier och GDPR i LSS-verksamhet](https://www.imy.se/nyheter/nytt-pa-imy-play-webbinarium-om-sociala-medier-och-gdpr-i-lss-verksamhet/) |
 | 2026-12-03 | DATAVERSITY | [Mind the Gap: Accountability – Rethinking the DMBOK Wheel](https://www.dataversity.net/articles/mind-the-gap-accountability-rethinking-the-dmbok-wheel/) |
 | 2026-12-03 | SiliconANGLE — Big Data | [Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss](https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/) |
@@ -67,6 +73,9 @@ Last run: **2026-12-03T09:17:36Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | International Data Spaces Association | [Standards published, adoption under way, network growing. IDSA’s 2026 in review](https://internationaldataspaces.org/standards-published-adoption-under-way-network-growing-idsas-2026-in-review/) |
+| 2026-12-03 | Computer Weekly — IT security | [Tech companies warn of threat to encryption from AI and quantum computing](https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing) |
+| 2026-12-02 | InformationWeek | [Close the AI governance gap by fixing data fundamentals](https://www.informationweek.com/data-management/close-the-ai-governance-gap-by-fixing-data-fundamentals) |
 | 2026-12-02 | The Record (Recorded Future News) | [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://therecord.media/accenture-foxconn-ransomware-cyber) |
 | 2026-12-02 | Center for Data Innovation | [The EU’s Regulatory Reflex Means It Will Always Play Catch-Up on AI](https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/) |
 | 2026-12-02 | Autorité de protection des données (Belgium) | [L’APD s’engage pour une IA respectueuse de la vie privée dans l’éducation](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/02/lapd-sengage-pour-une-ia-respectueuse-de-la-vie-privee-dans-leducation) |

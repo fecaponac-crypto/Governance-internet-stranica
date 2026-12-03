@@ -1315,6 +1315,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "17b2194abb06c3a8": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup with no substantive data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "17ef4919ead4cb16": {
    "at": "2026-10-29T09:18:31Z",
    "categories": [],
@@ -1384,6 +1393,22 @@
    "reason": "Same FTC inquiry into personal-data pricing covered by existing article ftc-orders-nine-airlines-ride-hail-delivery-and-retail-firms-to-explai.",
    "relevant": false,
    "same_story_as": "ftc-orders-nine-airlines-ride-hail-delivery-and-retail-firms-to-explai"
+  },
+  "19ac6b4b52e04ae3": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/218",
+   "primary_found": false,
+   "reason": "Swedish regulator launches audits of camera surveillance with audio recording covering employees and customers; concrete privacy enforcement.",
+   "relevant": true,
+   "same_story_as": null
   },
   "19d3f30dbaeb0425": {
    "at": "2026-10-29T00:18:36Z",
@@ -5428,6 +5453,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "6594f99d5f9136a0": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Association annual recap; general update without concrete governance guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "65ee2a7efc923159": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -6554,6 +6588,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "78ebe931be45b0d0": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Workshop participation report; event promotion without governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7968b43f44c2e8e1": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -7635,6 +7678,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "90d55aaa29f2a3bb": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment; hiring news is not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "90dffca30a2b6575": {
    "at": "2026-11-04T15:19:16Z",
    "categories": [
@@ -8337,6 +8389,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Roundtable series promotion, a webinar/event-type item with no new regulatory or governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "9e28ac1e256a83a3": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Encryption threat coverage is security-adjacent but thin; excerpt offers no concrete governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10707,6 +10768,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c9b4917f87b44430": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership piece on AI governance and data fundamentals; no concrete new fact.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c9c39e0d72549637": {
    "at": "2026-11-03T17:06:07Z",
    "categories": [
@@ -12146,6 +12216,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e35024f543e1e01c": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Norwegian regulator announces supervision of customer loyalty clubs; regulator action on personal data use, though brief and low detail.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e39a2f42a5da657c": {
    "at": "2026-11-12T09:17:32Z",
    "categories": [
@@ -12894,6 +12975,18 @@
    "importance": 1,
    "reason": "Generic analyst blog on cloud operations for AI.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "f0ff5a71ffc905ef": {
+   "at": "2026-12-03T12:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se",
+   "reason": "Italian DPA fine of EUR 120k on unsolicited email marketing companies; concrete enforcement with privacy consequences.",
+   "relevant": true,
    "same_story_as": null
   },
   "f11098c507607eb0": {
@@ -13823,8 +13916,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 54,
-   "usd": 2.5053
+   "calls": 59,
+   "usd": 2.6999
   }
  }
 }
