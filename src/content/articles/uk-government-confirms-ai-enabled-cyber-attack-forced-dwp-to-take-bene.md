@@ -24,7 +24,7 @@ sources:
   - name: "Computer Weekly"
     title: "Government warns UK may face more disruption as it confirms AI attack on DWP"
     url: "https://www.computerweekly.com/news/366655376/Government-warns-UK-may-face-more-disruption-as-it-confirms-AI-attack-on-DWP"
-related: [dwp-takes-some-online-services-offline-after-cyber-incident-as-investi, uk-ncsc-reports-marked-rise-in-ai-assisted-attacks-using-repurposed-re]
+related: [uk-plans-ransomware-payment-ban-for-public-sector-and-critical-infrast, dwp-takes-some-online-services-offline-after-cyber-incident-as-investi, uk-ncsc-reports-marked-rise-in-ai-assisted-attacks-using-repurposed-re]
 card:
   figure: "24 hours"
   caption: "Reporting deadline for serious attacks under the bill the government may extend to itself"
