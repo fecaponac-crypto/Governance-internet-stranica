@@ -226,7 +226,10 @@ def already_covered(d: dict, others: list[dict], editor_pick: bool = False) -> d
             recent = abs((today - date.fromisoformat(str(o.get("date") or today.isoformat())[:10])).days) <= SAME_TOPIC_DAYS
         except ValueError:
             recent = True
-        if shared and recent and overlap >= SAME_TOPIC_TITLE and not editor_pick:
+        # Two enforcement actions with different case keys (action, date, authority) are different
+        # stories even when the same regulator and similar words ("fines", "EUR") appear in both titles.
+        other_case = bool(case and o.get("case") and o.get("case") != case)
+        if shared and recent and overlap >= SAME_TOPIC_TITLE and not editor_pick and not other_case:
             return o
     return None
 

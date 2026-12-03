@@ -659,6 +659,18 @@ class SameTopicDuplicateTest(unittest.TestCase):
         # Same topic long ago: only the strict title rule applies.
         old = {**dfa, "date": "2025-01-01"}
         self.assertIsNone(draft.already_covered(new_dfa, [old]))
+        # Two different enforcement actions by the same regulator are not the same story.
+        today_iso = today
+        sicuritalia = {"slug": "sicuritalia", "title": "Italy's Garante fines Sicuritalia EUR 2.055 million for geolocating security guards for nearly nine years",
+                       "date": today_iso, "institutions": ["garante"], "legislation": [], "case": "Fine|2026-11-25|garante per la protezione d"}
+        email = {"title": "Italy's Garante fines companies EUR 120,000 for nearly a million unwanted marketing emails",
+                 "institutions": ["garante"], "legislation": [],
+                 "enforcement": {"action": "Fine", "date": "2026-12-02", "authority": "Garante per la protezione dei dati personali"}}
+        from ingest import jaccard, title_tokens
+        self.assertGreaterEqual(jaccard(title_tokens(email["title"]), title_tokens(sicuritalia["title"])), draft.SAME_TOPIC_TITLE)
+        self.assertIsNone(draft.already_covered(email, [sicuritalia]))
+        # Without an enforcement record on the new draft, the shared-topic rule still applies.
+        self.assertEqual(draft.already_covered({**email, "enforcement": None}, [sicuritalia])["slug"], "sicuritalia")
         # An editor's pick is stopped only by the strong signals, not by a shared topic.
         self.assertIsNone(draft.already_covered(new_dfa, [dfa, edpb], editor_pick=True))
         same_case = {"slug": "c", "title": "Unrelated", "case": "Fine|2026-11-01|cnil", "date": today}
