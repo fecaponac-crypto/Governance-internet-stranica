@@ -474,8 +474,8 @@ class AlreadyCoveredTest(RunTest):
         other = {"slug": "other", "title": "noyb complaint behind CNIL's EUR 7 million fine on Fnac app tracker"}
         self.assertEqual(draft.already_covered(d, [other, kept])["slug"], "kept")
         self.assertIsNone(draft.already_covered(d, [other]))
-        e = {"action": "Fine", "date": "2026-10-29", "authority": "CNIL (French DPA)"}
-        same_case = {"slug": "c", "title": "Something else entirely", "case": "Fine|2026-10-29|cnil (french dpa)"}
+        e = {"action": "Fine", "date": "2026-10-29", "authority": "CNIL (French DPA)", "parties": "Fnac"}
+        same_case = {"slug": "c", "title": "Something else entirely", "case": "Fine|2026-10-29|cnil (french dpa)|fnac"}
         self.assertEqual(draft.already_covered({"title": "Unrelated words here", "enforcement": e}, [same_case])["slug"], "c")
 
 
@@ -662,10 +662,11 @@ class SameTopicDuplicateTest(unittest.TestCase):
         # Two different enforcement actions by the same regulator are not the same story.
         today_iso = today
         sicuritalia = {"slug": "sicuritalia", "title": "Italy's Garante fines Sicuritalia EUR 2.055 million for geolocating security guards for nearly nine years",
-                       "date": today_iso, "institutions": ["garante"], "legislation": [], "case": "Fine|2026-11-25|garante per la protezione d"}
+                       "date": today_iso, "institutions": ["garante"], "legislation": [], "case": "Fine|2026-11-25|garante per la protezione d|sicuritalia spa"}
         email = {"title": "Italy's Garante fines companies EUR 120,000 for nearly a million unwanted marketing emails",
                  "institutions": ["garante"], "legislation": [],
-                 "enforcement": {"action": "Fine", "date": "2026-12-02", "authority": "Garante per la protezione dei dati personali"}}
+                 "enforcement": {"action": "Fine", "date": "2026-11-25", "authority": "Garante per la protezione dei dati personali",
+                                 "parties": "Across, Ediscom, WSE Italy and Ad Media"}}
         from ingest import jaccard, title_tokens
         self.assertGreaterEqual(jaccard(title_tokens(email["title"]), title_tokens(sicuritalia["title"])), draft.SAME_TOPIC_TITLE)
         self.assertIsNone(draft.already_covered(email, [sicuritalia]))
@@ -673,8 +674,8 @@ class SameTopicDuplicateTest(unittest.TestCase):
         self.assertEqual(draft.already_covered({**email, "enforcement": None}, [sicuritalia])["slug"], "sicuritalia")
         # An editor's pick is stopped only by the strong signals, not by a shared topic.
         self.assertIsNone(draft.already_covered(new_dfa, [dfa, edpb], editor_pick=True))
-        same_case = {"slug": "c", "title": "Unrelated", "case": "Fine|2026-11-01|cnil", "date": today}
-        pick = {"title": "Different words", "enforcement": {"action": "Fine", "date": "2026-11-01", "authority": "CNIL"}}
+        same_case = {"slug": "c", "title": "Unrelated", "case": "Fine|2026-11-01|cnil|acme", "date": today}
+        pick = {"title": "Different words", "enforcement": {"action": "Fine", "date": "2026-11-01", "authority": "CNIL", "parties": "Acme"}}
         self.assertEqual(draft.already_covered(pick, [same_case], editor_pick=True)["slug"], "c")
 
 

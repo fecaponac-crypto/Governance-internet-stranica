@@ -14089,9 +14089,8 @@
   "inbox-b34a26ee85a14c70": {
    "at": "2026-12-03T15:35:17Z",
    "categories": [],
-   "decision": "duplicate",
+   "decision": "selected",
    "importance": 5,
-   "of": "italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se",
    "reason": "Picked by the editor (data/inbox.yaml)",
    "relevant": true,
    "same_story_as": null

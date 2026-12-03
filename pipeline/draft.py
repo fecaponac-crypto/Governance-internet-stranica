@@ -189,7 +189,7 @@ def existing_articles() -> list[dict]:
         e = meta.get("enforcement") or {}
         out.append({"slug": path.stem, "title": meta["title"], "date": str(meta["date"]),
                     "institutions": meta.get("institutions") or [], "legislation": meta.get("legislation") or [],
-                    "case": f"{e.get('action')}|{e.get('date')}|{str(e.get('authority', ''))[:25].lower()}" if e else None})
+                    "case": case_key(e) if e else None})
     return out
 
 
@@ -201,9 +201,17 @@ SAME_TOPIC_TITLE = 0.22
 SAME_TOPIC_DAYS = 21
 
 
+def case_key(e: dict) -> str:
+    """Identifies one enforcement step: action, date, authority and parties (two decisions by the same
+    regulator on the same day, e.g. the Garante's Sicuritalia and email-marketing fines of 25 Nov 2026,
+    are different cases)."""
+    return (f"{e.get('action')}|{e.get('date')}|{str(e.get('authority') or '')[:25].lower()}"
+            f"|{str(e.get('parties') or '')[:25].lower()}")
+
+
 def already_covered_key(d: dict) -> str | None:
     e = d.get("enforcement")
-    return f"{e['action']}|{e['date']}|{e['authority'][:25].lower()}" if e else None
+    return case_key(e) if e else None
 
 
 def already_covered(d: dict, others: list[dict], editor_pick: bool = False) -> dict | None:
