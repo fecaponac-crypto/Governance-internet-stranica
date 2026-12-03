@@ -2976,6 +2976,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "356c289b136167c5": {
+   "at": "2026-12-03T21:17:36Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing for a data catalog product; not a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "357fa5943f2603b0": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -3032,6 +3043,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog how-to on metadata frameworks; generic guidance, not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "36ff22d05f71cc7e": {
+   "at": "2026-12-03T21:17:36Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vague expert commentary on agentic AI threats with no concrete new development; generic thought-leadership.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8914,6 +8936,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "a3e19be2f8be70e7": {
+   "at": "2026-12-03T21:17:36Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion column with no concrete new development or actionable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a3e5e3993999079e": {
    "at": "2026-10-26T18:18:09Z",
    "categories": [],
@@ -10032,6 +10065,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor marketing and analyst recognition announcement, not a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "b962760b6eed5b3b": {
+   "at": "2026-12-03T21:17:36Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Personal methodology essay with no news angle or concrete governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12446,6 +12490,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e19aee14897f0ab8": {
+   "at": "2026-12-03T21:17:36Z",
+   "categories": [
+    "regulation",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "uk-plans-ransomware-payment-ban-for-public-sector-and-critical-infrast",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/226",
+   "primary_found": true,
+   "reason": "Government revives proposed legal ban on public sector ransomware payments ahead of national cyber plan; a pending policy with obligations for public bodies.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e1aa350a77667a40": {
    "at": "2026-11-18T18:17:57Z",
    "categories": [
@@ -13746,6 +13807,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "f89aa6f74560ba6f": {
+   "at": "2026-12-03T21:17:36Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Event report from a reputable privacy think tank reviewing data protection trends; background value for practitioners, not news-driven.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "f8e0e0fab5bb015f": {
    "at": "2026-11-12T11:18:33Z",
    "categories": [
@@ -14273,8 +14345,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 89,
-   "usd": 4.3867
+   "calls": 93,
+   "usd": 4.6198
   }
  }
 }

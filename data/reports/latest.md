@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-03T18:17:35Z** · sources checked: 81 · failed: 1 · new items this run: 12
+Last run: **2026-12-03T21:17:25Z** · sources checked: 81 · failed: 1 · new items this run: 6
 
-## New items, last 48 hours (89)
+## New items, last 48 hours (95)
 
 ### High priority sources
 
@@ -27,6 +27,8 @@ Last run: **2026-12-03T18:17:35Z** · sources checked: 81 · failed: 1 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-03 | CDO Magazine | [US Federal News Bureau CISA Warning: Expert Calls for Greater C-Suite Accountability Against Agentic AI Threats](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warning-expert-calls-for-greater-c-suite-accountability-against-agentic-ai-threats) |
+| 2026-12-03 | Future of Privacy Forum | [The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium](https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Enterprise AI’s Missing Layer: TigerGraph’s Rajeev Shrivastava on Persistent, Governed Relationships](https://www.cdomagazine.tech/aiml/enterprise-ais-missing-layer-tigergraphs-rajeev-shrivastava-on-persistent-governed-relationships) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Microsoft Links AI-Assisted Intrusion to ISP Breach, Exposing Risks to Subscriber Data](https://www.cdomagazine.tech/aiml/microsoft-links-ai-assisted-intrusion-to-isp-breach-exposing-risks-to-subscriber-data) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Salesforce Will Require AI Agents to Register and Identify Themselves](https://www.cdomagazine.tech/aiml/salesforce-will-require-ai-agents-to-register-and-identify-themselves) |
@@ -60,6 +62,8 @@ Last run: **2026-12-03T18:17:35Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-02 | Tech Policy Press | [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai) |
 | 2026-12-02 | DATAVERSITY | [AI Readiness in Life Sciences: Who Should Define Data Quality?](https://www.dataversity.net/articles/ai-readiness-in-life-sciences-who-should-define-data-quality/) |
 | 2026-12-02 | Euractiv | [THE HACK: No more AI ‘nudifiers’?](https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/) |
+| 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
+| 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 | 2026-12-02 | CDO Magazine | [AI Governance HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows](https://www.cdomagazine.tech/ai-governance/htec-research-finds-retailers-struggling-to-measure-ai-value-as-investment-grows) |
 | 2026-12-02 | SiliconANGLE — Big Data | [MongoDB beats expectations but its stock tanks on slower growth rate](https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
@@ -73,10 +77,12 @@ Last run: **2026-12-03T18:17:35Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | DataHub Blog (open source metadata platform) | [Data Catalog for AI: How Teams Use One Before, During, and After an AI Initiative](https://datahub.com/blog/data-catalog-for-ai/) |
 | 2026-12-03 | Precisely Blog | [Policyholder retention starts with communication quality](https://www.precisely.com/blog/cat-customer-engagement/policyholder-retention-starts-with-communication-quality/) |
 | 2026-12-03 | Google Cloud Blog — Data Analytics | [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/) |
 | 2026-12-03 | Precisely Blog | [Congratulations to the 2026 AI-Ready Data Award winners](https://www.precisely.com/blog/ai-ready-data/congratulations-to-the-2026-ai-ready-data-award-winners/) |
 | 2026-12-03 | Modern Data 101 | [Why Modern Data Leaders Evolve Data Like Software](https://moderndata101.substack.com/p/evolve-data-like-software) |
+| 2026-12-03 | Computer Weekly — IT security | [UK public sector ransomware payment ban resurfaces](https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces) |
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Threat Actors Using Agentic Offensive Frameworks for Cyber-Attacks](https://www.dataprivacyandsecurityinsider.com/2026/12/threat-actors-using-agentic-offensive-frameworks-for-cyber-attacks/) |
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Bass Pro Shops and Cabela’s Session Replay Lawsuit Moves to Discovery](https://www.dataprivacyandsecurityinsider.com/2026/12/bass-pro-shops-and-cabelas-session-replay-lawsuit-moves-to-discovery/) |
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [NetChoice Asks Eleventh Circuit to Keep Georgia’s Social Media Age-Verification Law on Hold](https://www.dataprivacyandsecurityinsider.com/2026/12/netchoice-asks-eleventh-circuit-to-keep-georgias-social-media-age-verification-law-on-hold/) |
@@ -110,7 +116,7 @@ Last run: **2026-12-03T18:17:35Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **ISO — News** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

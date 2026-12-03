@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-03T18:19:50Z",
+ "updated": "2026-12-03T21:18:21Z",
  "portal": {
-  "published_total": 198,
-  "published_this_month": 18,
+  "published_total": 200,
+  "published_this_month": 20,
   "published_this_month_by_importance": {
    "2": 3,
-   "3": 12,
-   "4": 3
+   "3": 13,
+   "4": 4
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 121,
-  "runs": 28,
-  "runs_with_failed_sources": 4,
+  "items_collected": 127,
+  "runs": 29,
+  "runs_with_failed_sources": 5,
   "triage_decisions": {
-   "skipped": 93,
+   "skipped": 98,
    "failed": 4,
    "duplicate": 4,
-   "drafted": 21
+   "drafted": 22
   },
-  "ai_spend_usd": 4.3867,
+  "ai_spend_usd": 4.6198,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 18,
+  "drafts_published": 20,
   "drafts_rejected": 1
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 73,
-  "visits": 67,
+  "page_views": 76,
+  "visits": 70,
   "bots_excluded": true,
   "by_day": [
    {
@@ -49,8 +49,8 @@
    },
    {
     "date": "2026-12-03",
-    "page_views": 21,
-    "visits": 19
+    "page_views": 24,
+    "visits": 22
    }
   ],
   "top_pages": [
@@ -75,11 +75,11 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
+    "requestPath": "/news/hackers-",
     "page_views": 2
    },
    {
-    "requestPath": "/news/hackers-",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 2
    },
    {
@@ -87,11 +87,11 @@
     "page_views": 2
    },
    {
-    "requestPath": "/category/regulation/",
+    "requestPath": "/news/accenture-and-foxconn-confirm-breaches-after-ransomware-claims-as-nove/",
     "page_views": 2
    },
    {
-    "requestPath": "/news/accenture-and-foxconn-confirm-breaches-after-ransomware-claims-as-nove/",
+    "requestPath": "/category/regulation/",
     "page_views": 2
    }
   ],
@@ -109,16 +109,20 @@
     "page_views": 7
    },
    {
-    "countryName": "AE",
+    "countryName": "NL",
     "page_views": 4
    },
    {
-    "countryName": "NL",
+    "countryName": "AE",
     "page_views": 4
    },
    {
     "countryName": "VN",
     "page_views": 4
+   },
+   {
+    "countryName": "CA",
+    "page_views": 3
    },
    {
     "countryName": "FR",
@@ -129,10 +133,6 @@
     "page_views": 2
    },
    {
-    "countryName": "ID",
-    "page_views": 2
-   },
-   {
     "countryName": "JP",
     "page_views": 2
    }
@@ -140,7 +140,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 66
+    "page_views": 68
    },
    {
     "refererHost": "datagovernancesignal.com",
@@ -148,7 +148,7 @@
    },
    {
     "refererHost": "go.bsky.app",
-    "page_views": 1
+    "page_views": 2
    }
   ]
  },
