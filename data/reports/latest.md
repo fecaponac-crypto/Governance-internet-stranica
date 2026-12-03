@@ -1,13 +1,17 @@
 # Inflow report
 
-Last run: **2026-12-03T15:37:21Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-03T18:17:35Z** · sources checked: 81 · failed: 1 · new items this run: 12
 
-## New items, last 48 hours (86)
+## New items, last 48 hours (89)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Implementing India's digital governance agenda](https://iapp.org/news/a/notes-from-the-asia-pacific-region-implementing-indias-digital-governance-agenda) |
+| 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber](https://iapp.org/news/a/notes-from-the-iapp-europe-new-digital-initiatives-ai-litigation-and-developments-in-cyber) |
+| 2026-12-03 | IAPP — International Association of Privacy Professionals | [US House subcommittee weighs AI policy options amid growing cyber incidents](https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents) |
+| 2026-12-03 | IAPP — International Association of Privacy Professionals | [The EU's push to lead in AI robotics gains steam](https://iapp.org/news/a/the-eus-push-to-lead-in-ai-robotics-gains-steam) |
 | 2026-12-03 | Inside Privacy (Covington & Burling) | [EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority](https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/) |
 | 2026-12-03 | Garante per la protezione dei dati personali (Italy) | [E-mail marketing indesiderato, il Garante Privacy sanziona per 120mila euro le società coinvolte](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326980) |
 | 2026-12-03 | Autoriteit Persoonsgegevens (Netherlands) | [Blog: ‘Van gluurbril naar hulpbril’](https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril) |
@@ -17,13 +21,18 @@ Last run: **2026-12-03T15:37:21Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Solemn undertaking ceremony at the Court of Justice of the European Union](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260174en.pdf) |
 | 2026-12-02 | European Data Protection Board (EDPB) | [Template for Cross-Regulatory Cooperation Agreements](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en) |
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Judgments of the General Court in Cases T-180/25 Ineos Manufacturing Deutschland v Commission and T-182/25 Dow Olefinverbund GmbH v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) |
-| 2026-12-01 | IAPP — International Association of Privacy Professionals | [The Garante's recent 805M euro sanction on the ePrivacy Directive](https://iapp.org/news/a/the-garante-s-recent-805m-euro-sanction-on-the-e-privacy-directive) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-03 | CDO Magazine | [Artificial Intelligence Enterprise AI’s Missing Layer: TigerGraph’s Rajeev Shrivastava on Persistent, Governed Relationships](https://www.cdomagazine.tech/aiml/enterprise-ais-missing-layer-tigergraphs-rajeev-shrivastava-on-persistent-governed-relationships) |
+| 2026-12-03 | CDO Magazine | [Artificial Intelligence Microsoft Links AI-Assisted Intrusion to ISP Breach, Exposing Risks to Subscriber Data](https://www.cdomagazine.tech/aiml/microsoft-links-ai-assisted-intrusion-to-isp-breach-exposing-risks-to-subscriber-data) |
+| 2026-12-03 | CDO Magazine | [Artificial Intelligence Salesforce Will Require AI Agents to Register and Identify Themselves](https://www.cdomagazine.tech/aiml/salesforce-will-require-ai-agents-to-register-and-identify-themselves) |
+| 2026-12-03 | CDO Magazine | [Talent Development The Rise of the AI Product Owner: More Than a New Title](https://www.cdomagazine.tech/talent-development/the-rise-of-the-ai-product-owner-more-than-a-new-title) |
+| 2026-12-03 | Alation Blog | [December 3, 2026 Why Former Gartner Analyst Malcolm Hawker Says Context Needs a Truth Layer A model can know what a customer is and still miscount them. CDO Malcolm Hawker explains the missing half of the AI… Read More](https://www.alation.com/blog/context-vs-truth-ai-trust/) |
+| 2026-12-03 | Data Protection Report (Norton Rose Fulbright) | [The year AI changed discovery: eDiscovery lessons from 2026](https://www.dataprotectionreport.com/2026/12/the-year-ai-changed-discovery-ediscovery-lessons-from-2026/) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Data Is Your Unique Advantage in the Age of AI](https://www.cdomagazine.tech/aiml/data-is-your-unique-advantage-in-the-age-of-ai) |
 | 2026-12-03 | Databricks Blog | [A data-driven approach to AI governance](https://www.databricks.com/blog/data-driven-approach-ai-governance) |
 | 2026-12-03 | Datatilsynet (Norway) | [Datatilsynet varsler tilsyn med kundeklubber](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/datatilsynet-varsler-tilsyn-med-kundeklubber/) |
@@ -58,15 +67,14 @@ Last run: **2026-12-03T15:37:21Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | CDO Magazine | [Change & Literacy AI Literacy Must Be Taught and Retaught: Richard Leaton on Preparing Workforces for Enterprise AI](https://www.cdomagazine.tech/change-literacy/ai-literacy-must-be-taught-and-retaught-richard-leaton-on-preparing-workforces-for-enterprise-ai) |
 | 2026-12-01 | CDO Magazine | [US Federal News Bureau CISA Warns of Agentic AI Frameworks Accelerating Cyberattacks Across US Networks](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warns-of-agentic-ai-frameworks-accelerating-cyberattacks-across-us-networks) |
 | 2026-12-01 | OneTrust Blog | [Scale Innovation: How Integrated Risk Management Supports Business Strategy Technology Risk & Compliance](https://www.onetrust.com/blog/scale-innovation-how-integrated-risk-management-supports-business-strategy/) |
-| 2026-12-01 | SiliconANGLE — Big Data | [AWS buys into DuckDB’s big idea: Not every analytics job needs a cluster](https://siliconangle.com/2026/12/01/duckdb-aws-make-case-single-node-analytics-ducklabs-cubeconversations/) |
-| 2026-12-01 | Euractiv | [EU ministers step up call for European cloud sovereignty](https://www.rapporteur.com/news/eu-ministers-step-up-call-for-european-cloud-sovereignty/) |
-| 2026-12-01 | Collibra Blog | [Your AI agents started acting. Did your governance?](https://www.collibra.com/blog/your-ai-agents-started-acting-did-your-governance) |
 | 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | Precisely Blog | [Policyholder retention starts with communication quality](https://www.precisely.com/blog/cat-customer-engagement/policyholder-retention-starts-with-communication-quality/) |
+| 2026-12-03 | Google Cloud Blog — Data Analytics | [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/) |
 | 2026-12-03 | Precisely Blog | [Congratulations to the 2026 AI-Ready Data Award winners](https://www.precisely.com/blog/ai-ready-data/congratulations-to-the-2026-ai-ready-data-award-winners/) |
 | 2026-12-03 | Modern Data 101 | [Why Modern Data Leaders Evolve Data Like Software](https://moderndata101.substack.com/p/evolve-data-like-software) |
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Threat Actors Using Agentic Offensive Frameworks for Cyber-Attacks](https://www.dataprivacyandsecurityinsider.com/2026/12/threat-actors-using-agentic-offensive-frameworks-for-cyber-attacks/) |
@@ -91,11 +99,6 @@ Last run: **2026-12-03T15:37:21Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-01 | Monte Carlo Blog | [AWS re:Invent 2026 Keynote Roundup: Everything AWS Shipped for Agents](https://montecarlo.ai/blog-aws-reinvent-2026-keynote) |
 | 2026-12-01 | The Record (Recorded Future News) | [Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers) |
 | 2026-12-01 | The Record (Recorded Future News) | [Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site) |
-| 2026-12-01 | Monte Carlo Blog | [AWS Context just gave your agents a map. Who’s maintaining the roads?](https://montecarlo.ai/blog-aws-context) |
-| 2026-12-01 | Google Cloud Blog — Data Analytics | [Process your PDFs for scalable search and analytics with BigQuery document AI](https://cloud.google.com/blog/products/data-analytics/document-intelligence-in-bigquery-with-parse-chunk-and-search/) |
-| 2026-12-01 | Google Cloud Blog — Data Analytics | [Turn unstructured data into structured SQL insights with BigQuery AI.AGG (now GA)](https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai/) |
-| 2026-12-01 | Google Cloud Blog — Data Analytics | [From borderless data to borderless context: context engineering for cross-cloud agents](https://cloud.google.com/blog/products/data-analytics/from-borderless-data-to-borderless-context/) |
-| 2026-12-01 | Precisely Blog | [Modernize your data, scale your AI: what’s new with AWS and Precisely](https://www.precisely.com/blog/ai-ready-data/modernize-your-data-scale-your-ai-whats-new-with-aws-and-precisely/) |
 | 2026-12-01 | Computer Weekly — IT security | [Cisa responding to AOF-enabled cyber attacks across the US](https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
 | 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
@@ -107,7 +110,7 @@ Last run: **2026-12-03T15:37:21Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
-_None._
+- **ISO — News** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

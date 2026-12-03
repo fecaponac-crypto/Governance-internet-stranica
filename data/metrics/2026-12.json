@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-03T15:38:03Z",
+ "updated": "2026-12-03T18:19:50Z",
  "portal": {
-  "published_total": 197,
-  "published_this_month": 17,
+  "published_total": 198,
+  "published_this_month": 18,
   "published_this_month_by_importance": {
    "2": 3,
-   "3": 11,
+   "3": 12,
    "4": 3
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 109,
-  "runs": 27,
-  "runs_with_failed_sources": 3,
+  "items_collected": 121,
+  "runs": 28,
+  "runs_with_failed_sources": 4,
   "triage_decisions": {
-   "skipped": 83,
+   "skipped": 93,
    "failed": 4,
    "duplicate": 4,
-   "drafted": 19
+   "drafted": 21
   },
-  "ai_spend_usd": 3.8424,
+  "ai_spend_usd": 4.3867,
   "sources_active": 81,
-  "sources_failing_now": 0
+  "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 17,
+  "drafts_published": 18,
   "drafts_rejected": 1
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 68,
-  "visits": 63,
+  "page_views": 73,
+  "visits": 67,
   "bots_excluded": true,
   "by_day": [
    {
@@ -49,8 +49,8 @@
    },
    {
     "date": "2026-12-03",
-    "page_views": 16,
-    "visits": 15
+    "page_views": 21,
+    "visits": 19
    }
   ],
   "top_pages": [
@@ -71,19 +71,11 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/ataccama-and-deloitte-central-europe-launch-aws-accelerators-to-prepar/",
-    "page_views": 2
+    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "page_views": 3
    },
    {
     "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/accenture-and-foxconn-confirm-breaches-after-ransomware-claims-as-nove/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/category/regulation/",
     "page_views": 2
    },
    {
@@ -91,22 +83,30 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/category/regulation/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/accenture-and-foxconn-confirm-breaches-after-ransomware-claims-as-nove/",
     "page_views": 2
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 15
+    "page_views": 17
    },
    {
     "countryName": "CN",
-    "page_views": 12
+    "page_views": 14
    },
    {
     "countryName": "SG",
-    "page_views": 6
+    "page_views": 7
    },
    {
     "countryName": "AE",
@@ -140,11 +140,15 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 63
+    "page_views": 66
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 5
+    "page_views": 6
+   },
+   {
+    "refererHost": "go.bsky.app",
+    "page_views": 1
    }
   ]
  },

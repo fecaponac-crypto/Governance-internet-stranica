@@ -554,6 +554,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "097f2cac53a0589a": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor customer story on AI adoption; marketing rather than governance news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0ab7d7b15551c6c5": {
    "at": "2026-11-16T09:17:49Z",
    "categories": [],
@@ -758,6 +769,18 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/78",
    "primary_found": false,
    "reason": "Commission preliminary DSA findings against TikTok recommender system; relevant as regulatory enforcement touching algorithmic data use, though primarily platform regulation.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "0dbe1f38a37800ca": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "US House subcommittee weighing AI policy options; legislative discussion without a binding step.",
    "relevant": true,
    "same_story_as": null
   },
@@ -5470,6 +5493,28 @@
    "relevant": true,
    "same_story_as": null
   },
+  "648bcf2d243a470d": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "eDiscovery Day commentary; legal discovery, not data governance news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "64af69130b665e32": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog promoting a thought-leadership interview.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "64c2e0d61a25f189": {
    "at": "2026-11-18T09:18:25Z",
    "categories": [
@@ -6733,6 +6778,17 @@
    "relevant": false,
    "same_story_as": "us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch"
   },
+  "7a0bd294151fe4c3": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Career and talent commentary without governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7a11eabd2cfef4de": {
    "at": "2026-11-09T09:18:38Z",
    "categories": [
@@ -7364,6 +7420,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "84c1e8b6505a67dd": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing content on communications quality.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "85e4c86ea0825b34": {
    "at": "2026-11-27T12:17:45Z",
    "categories": [
@@ -7855,6 +7922,18 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Conference highlights on context management with practical lessons from named enterprises; touches metadata and context for AI, though it reads partly as event recap.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "920d99ce39d81fad": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EU AI robotics policy push; background policy trend.",
    "relevant": true,
    "same_story_as": null
   },
@@ -9006,6 +9085,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a7d087f0dea38a2c": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "regulation",
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Regional roundup on India's digital governance agenda; background-level relevance with limited concrete detail in title.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a7d6c4ecfb0f1c1e": {
    "at": "2026-11-04T09:18:36Z",
    "categories": [],
@@ -9361,6 +9452,19 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/183",
    "primary_found": true,
    "reason": "TDWI research survey (179 organisations) on governing unstructured and diverse data for AI; a significant research finding relevant to governance practice, though published via a vendor blog.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "af44356875f3700c": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "regulation",
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Roundup of European digital initiatives, AI litigation and cyber developments; general overview with little concrete detail.",
    "relevant": true,
    "same_story_as": null
   },
@@ -10771,6 +10875,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c5d5790cf08b2b69": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "claims": 17,
+   "decision": "drafted",
+   "draft": "salesforce-to-require-every-ai-agent-to-register-and-identify-itself-o",
+   "flagged": 2,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/225",
+   "primary_found": true,
+   "reason": "Salesforce requiring AI agents to register and identify themselves; concrete agent governance practice.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c661634858101d4c": {
    "at": "2026-12-01T21:17:34Z",
    "categories": [
@@ -11437,6 +11558,22 @@
    "importance": 1,
    "reason": "Vendor blog on product engineering for feeds; vendor marketing/how-to, not a launch or research.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "d1790077e751da3f": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "microsoft-links-isp-subscriber-data-intrusion-to-ai-assisted-penetrati",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/224",
+   "primary_found": true,
+   "reason": "AI-assisted intrusion exposing ISP subscriber data; breach with data-protection consequences.",
+   "relevant": true,
    "same_story_as": null
   },
   "d1baa174808f5c2e": {
@@ -12586,6 +12723,17 @@
    "primary_found": true,
    "reason": "Correction of millions of federal SSA database records is a practical data quality remediation with governance implications, though details are thin.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "e6f8bd468470ad6c": {
+   "at": "2026-12-03T18:17:47Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview with a vendor executive; generic thought-leadership.",
+   "relevant": false,
    "same_story_as": null
   },
   "e714003212bdaa48": {
@@ -14125,8 +14273,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 80,
-   "usd": 3.8424
+   "calls": 89,
+   "usd": 4.3867
   }
  }
 }
