@@ -5092,6 +5092,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "5b626f3c112868fa": {
+   "at": "2026-12-03T09:17:51Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic DMBOK opinion piece without concrete new guidance or news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5b6b071b8091e2d5": {
    "at": "2026-10-29T00:18:36Z",
    "categories": [
@@ -7308,6 +7319,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "87b34df88d9bceeb": {
+   "at": "2026-12-03T09:17:51Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/217",
+   "primary_found": false,
+   "reason": "AEPD regulator guidance on biometric data for facility access control; concrete practical guidance for organisations on GDPR compliance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8815af7e70941b21": {
    "at": "2026-11-13T18:17:41Z",
    "categories": [],
@@ -8556,6 +8584,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Policy blueprint on industrial AI with no concrete data governance obligations; statement is general industrial policy.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "a2a2258256daf693": {
+   "at": "2026-12-03T09:17:51Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Webinar promotion/recording announcement; event content not news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -13784,8 +13823,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 51,
-   "usd": 2.4078
+   "calls": 54,
+   "usd": 2.5053
   }
  }
 }

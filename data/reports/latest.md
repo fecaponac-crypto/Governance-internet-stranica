@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-03T06:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-03T09:17:36Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (78)
+## New items, last 48 hours (81)
 
 ### High priority sources
 
@@ -21,6 +21,9 @@ Last run: **2026-12-03T06:17:27Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-03 | AEPD — Spanish Data Protection Agency | [La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones) |
+| 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Nytt på IMY Play: Webbinarium om sociala medier och GDPR i LSS-verksamhet](https://www.imy.se/nyheter/nytt-pa-imy-play-webbinarium-om-sociala-medier-och-gdpr-i-lss-verksamhet/) |
+| 2026-12-03 | DATAVERSITY | [Mind the Gap: Accountability – Rethinking the DMBOK Wheel](https://www.dataversity.net/articles/mind-the-gap-accountability-rethinking-the-dmbok-wheel/) |
 | 2026-12-03 | SiliconANGLE — Big Data | [Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss](https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/) |
 | 2026-12-03 | Privacy World (Squire Patton Boggs) | [No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span](https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/) |
 | 2026-12-03 | CDO Magazine | [US Federal News Bureau FDIC Seeks Input on Bank IT Examinations, With Focus on AI and Emerging Technology Risks](https://www.cdomagazine.tech/us-federal-news-bureau/fdic-seeks-input-on-bank-it-examinations-with-focus-on-ai-and-emerging-technology-risks) |

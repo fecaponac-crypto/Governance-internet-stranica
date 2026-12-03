@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-03T06:18:04Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-03T09:17:51Z** · candidates 3 · scored 3 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$2.41** of $45 budget (51 calls)
+AI spend this month: **$2.51** of $45 budget (54 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **Spain's AEPD publishes guide on biometric access control, tightening necessity and consent tests** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/217
 
 ## Recently skipped by triage
 
+- (1) Webinar promotion/recording announcement; event content not news.
+- (1) Generic DMBOK opinion piece without concrete new guidance or news.
 - (1) Snowflake earnings and stock movement is financial news without a direct data governance angle.
 - (1) Vendor analyst-recognition announcement; award-style marketing without a concrete governance development.
 - (1) Database product feature update; not a governance-relevant launch in substance.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (2) Analyst blog opinion on AI governance metrics; thought-leadership without concrete usable guidance.
 - (2) Belgian DPA commitment to privacy-respecting AI in education; regulator guidance with a practical angle, though details are thin from the title alone.
 - (1) Generic thought-leadership opinion piece without concrete new information.
-- (1) Data journalism on infrastructure dependence; not a governance development for practitioners.
-- (2) Cyber incident at a German transport ticketing provider; a security event with limited governance angle.
