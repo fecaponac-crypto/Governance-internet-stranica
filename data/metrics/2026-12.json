@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-04T03:17:39Z",
+ "updated": "2026-12-04T04:22:09Z",
  "portal": {
   "published_total": 201,
   "published_this_month": 21,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 128,
-  "runs": 31,
-  "runs_with_failed_sources": 7,
+  "runs": 32,
+  "runs_with_failed_sources": 8,
   "triage_decisions": {
    "skipped": 99,
    "failed": 4,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 104,
-  "visits": 98,
+  "page_views": 109,
+  "visits": 103,
   "bots_excluded": true,
   "by_day": [
    {
@@ -54,8 +54,8 @@
    },
    {
     "date": "2026-12-04",
-    "page_views": 24,
-    "visits": 24
+    "page_views": 29,
+    "visits": 29
    }
   ],
   "top_pages": [
@@ -69,7 +69,7 @@
    },
    {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 9
+    "page_views": 11
    },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
@@ -80,7 +80,7 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/cisa-warns-attackers-are-using-agentic-offensive-frameworks-to-speed-u/",
+    "requestPath": "/news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/",
     "page_views": 3
    },
    {
@@ -88,26 +88,26 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
+    "requestPath": "/news/cisa-warns-attackers-are-using-agentic-offensive-frameworks-to-speed-u/",
+    "page_views": 3
+   },
+   {
+    "requestPath": "/category/data-quality/",
     "page_views": 3
    },
    {
     "requestPath": "/news/european-commission-preliminarily-finds-tiktok-s-for-you-algorithm-bre/",
     "page_views": 3
-   },
-   {
-    "requestPath": "/category/regulation/",
-    "page_views": 2
    }
   ],
   "countries": [
    {
     "countryName": "CN",
-    "page_views": 19
+    "page_views": 21
    },
    {
     "countryName": "US",
-    "page_views": 19
+    "page_views": 20
    },
    {
     "countryName": "SG",
@@ -130,22 +130,22 @@
     "page_views": 4
    },
    {
+    "countryName": "ID",
+    "page_views": 4
+   },
+   {
     "countryName": "CA",
     "page_views": 4
    },
    {
     "countryName": "IQ",
     "page_views": 3
-   },
-   {
-    "countryName": "JP",
-    "page_views": 3
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 96
+    "page_views": 101
    },
    {
     "refererHost": "datagovernancesignal.com",
