@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-04T18:19:00Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-04T21:17:42Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **122 visits · 128 page views** this month (bots excluded)
 
@@ -20,11 +20,11 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 13
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 10
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 5
-- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
-- /category/data-quality/ — 3
 - /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/ — 3
 - /news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/ — 3
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
 - /news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/ — 3
+- /news/european-commission-preliminarily-finds-tiktok-s-for-you-algorithm-bre/ — 3
 
 ## Countries
 

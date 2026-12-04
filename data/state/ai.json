@@ -2785,6 +2785,17 @@
    "relevant": false,
    "same_story_as": "microsoft-to-retire-purview-data-governance-ending-support-on-12-novem"
   },
+  "2e6d38ef5508dbe7": {
+   "at": "2026-12-04T21:17:38Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog with customer examples; marketing-style content rather than genuine launch or research, though it has some practical catalogue measurement angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "2f0734ba47a5d759": {
    "at": "2026-12-02T09:17:39Z",
    "categories": [],
@@ -4479,6 +4490,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor blog thought-leadership on data quality; vendor marketing without new facts.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "4cb38488af2bd259": {
+   "at": "2026-12-04T21:17:38Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Community event promotion/discussion piece, not news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11296,6 +11318,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c87204ddcdca92d8": {
+   "at": "2026-12-04T21:17:38Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event-style interview/community piece about StateChat adoption; thought-leadership with no concrete new governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c8825654dd3df142": {
    "at": "2026-11-16T12:17:41Z",
    "categories": [
@@ -14599,6 +14632,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ff6ab676d23a74b7": {
+   "at": "2026-12-04T21:17:38Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Community event promotion/discussion piece, not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ff8c4388280a062e": {
    "at": "2026-11-24T21:17:40Z",
    "categories": [
@@ -14696,8 +14740,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 108,
-   "usd": 5.1369
+   "calls": 109,
+   "usd": 5.1377
   }
  }
 }

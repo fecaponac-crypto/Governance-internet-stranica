@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-04T18:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 11
+Last run: **2026-12-04T21:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 4
 
-## New items, last 48 hours (93)
+## New items, last 48 hours (88)
 
 ### High priority sources
 
@@ -19,14 +19,15 @@ Last run: **2026-12-04T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | Inside Privacy (Covington & Burling) | [EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority](https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/) |
 | 2026-12-03 | Garante per la protezione dei dati personali (Italy) | [E-mail marketing indesiderato, il Garante Privacy sanziona per 120mila euro le società coinvolte](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326980) |
 | 2026-12-03 | Autoriteit Persoonsgegevens (Netherlands) | [Blog: ‘Van gluurbril naar hulpbril’](https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril) |
-| 2026-12-02 | IAPP — International Association of Privacy Professionals | [Takeaways for GPAI providers from the AI Office's first requests for information](https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information) |
-| 2026-12-02 | IAPP — International Association of Privacy Professionals | [Notes from the AI Governance Center: Finding the middle road](https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-04 | CDO Magazine | [Artificial Intelligence Enterprise AI Adoption: Amy Ritualo and Adita Karkera on Earning Trust and Scaling StateChat to 62,000 Users](https://www.cdomagazine.tech/aiml/enterprise-ai-adoption-amy-ritualo-and-adita-karkera-on-earning-trust-and-scaling-statechat-to-62000-users) |
+| 2026-12-04 | CDO Magazine | [Community When AI Knows Your Business, Who Controls What It Can Do? Phoenix Executives Explore the Next Challenge](https://www.cdomagazine.tech/community/when-ai-knows-your-business-who-controls-what-it-can-do-phoenix-executives-explore-the-next-challenge) |
+| 2026-12-04 | CDO Magazine | [Community AI Is Ready to Act. Is Enterprise Data Ready? New York Executives Confront the Trust Challenge](https://www.cdomagazine.tech/community/ai-is-ready-to-act-is-enterprise-data-ready-new-york-executives-confront-the-trust-challenge) |
 | 2026-12-04 | Privacy World (Squire Patton Boggs) | [MAKING SENSE OF THE MAJOR CHANGES FOR MINORS ONLINE](https://www.privacyworld.blog/2026/12/making-sense-of-the-major-changes-for-minors-online/) |
 | 2026-12-04 | Databricks Blog | [How to read Unity Catalog Iceberg tables on GCP](https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp) |
 | 2026-12-04 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Ralph Lauren, Dun & Bradstreet, and Battelle](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-ralph-lauren-dun-bradstreet-and-battelle) |
@@ -64,11 +65,6 @@ Last run: **2026-12-04T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | Privacy World (Squire Patton Boggs) | [No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span](https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/) |
 | 2026-12-03 | CDO Magazine | [US Federal News Bureau FDIC Seeks Input on Bank IT Examinations, With Focus on AI and Emerging Technology Risks](https://www.cdomagazine.tech/us-federal-news-bureau/fdic-seeks-input-on-bank-it-examinations-with-focus-on-ai-and-emerging-technology-risks) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence AWS Adds Data Context, Automated Reasoning and Agent Identities for Enterprise AI](https://www.cdomagazine.tech/aiml/aws-adds-data-context-automated-reasoning-and-agent-identities-for-enterprise-ai) |
-| 2026-12-02 | CDO Magazine | [Artificial Intelligence What It Takes To Move Agentic AI Into Production in Healthcare and Clinical Research](https://www.cdomagazine.tech/aiml/what-it-takes-to-move-agentic-ai-into-production-in-healthcare-and-clinical-research) |
-| 2026-12-02 | Alation Blog | [December 2, 2026 What Is a Data Product Manager? Learn about the role of data product managers, what they do, how they contribute to data-driven success, and how data has evolved into a valuable strategic asset for organizations. Read More](https://www.alation.com/blog/what-is-a-data-product-manager/) |
-| 2026-12-02 | Ataccama Blog | [Life after Purview Data Governance: A buyer’s comparison of Ataccama, Atlan, Alation, Collibra, and Informatica](https://www.ataccama.com/blog/life-after-purview-data-governance-a-buyers-comparison-of-ataccama-atlan-alation-collibra-and-informatica) |
-| 2026-12-02 | SiliconANGLE — Big Data | [AWS adapts its Aurora database to the demands of AI agents](https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/) |
-| 2026-12-02 | European Data Protection Supervisor (EDPS) | [International Organisations Workshop 2026: Supervisor's blog post](https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
@@ -77,6 +73,7 @@ Last run: **2026-12-04T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | DataHub Blog (open source metadata platform) | [Data Catalog Examples: Six Questions Real Teams Answered (and What They Measured)](https://datahub.com/blog/data-catalog-examples/) |
 | 2026-12-04 | The Record (Recorded Future News) | [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation) |
 | 2026-12-04 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-584/) |
 | 2026-12-04 | Center for Data Innovation | [5 Q’s with Albert Solana, Chief of Staff at Qilimanjaro](https://datainnovation.org/2026/12/5-qs-with-albert-solana-chief-of-staff-at-qilimanjaro/) |
@@ -108,8 +105,6 @@ Last run: **2026-12-04T18:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | Eckerson Group | [Metadata Governance for AI Agents, Part 1: Designing the Architecture](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-1-designing-the-architecture?feed=true) |
 | 2026-12-02 | InformationWeek | [Close the AI governance gap by fixing data fundamentals](https://www.informationweek.com/data-management/close-the-ai-governance-gap-by-fixing-data-fundamentals) |
 | 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
-| 2026-12-02 | The Record (Recorded Future News) | [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://therecord.media/accenture-foxconn-ransomware-cyber) |
-| 2026-12-02 | Center for Data Innovation | [The EU’s Regulatory Reflex Means It Will Always Play Catch-Up on AI](https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/) |
 | 2026-12-02 | Eckerson Group | [Metadata Governance for AI Agents, Part 2: Capturing Metadata and Connecting Agents](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-2-capturing-metadata-and-connecting-agents?feed=true) |
 
 ## Source problems

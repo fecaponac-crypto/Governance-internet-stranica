@@ -1,32 +1,32 @@
 {
  "month": "2026-12",
- "updated": "2026-12-04T18:19:00Z",
+ "updated": "2026-12-04T21:17:42Z",
  "portal": {
-  "published_total": 203,
-  "published_this_month": 23,
+  "published_total": 204,
+  "published_this_month": 24,
   "published_this_month_by_importance": {
    "2": 5,
    "3": 14,
-   "4": 4
+   "4": 5
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 160,
-  "runs": 38,
+  "items_collected": 164,
+  "runs": 39,
   "runs_with_failed_sources": 11,
   "triage_decisions": {
-   "skipped": 128,
+   "skipped": 132,
    "failed": 4,
    "drafted": 25,
    "duplicate": 4
   },
-  "ai_spend_usd": 5.1369,
+  "ai_spend_usd": 5.1377,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 23,
+  "drafts_published": 24,
   "drafts_rejected": 1
  },
  "newsletter": {
@@ -80,14 +80,6 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
-    "page_views": 3
-   },
-   {
-    "requestPath": "/category/data-quality/",
-    "page_views": 3
-   },
-   {
     "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 3
    },
@@ -96,7 +88,15 @@
     "page_views": 3
    },
    {
+    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
+    "page_views": 3
+   },
+   {
     "requestPath": "/news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/",
+    "page_views": 3
+   },
+   {
+    "requestPath": "/news/european-commission-preliminarily-finds-tiktok-s-for-you-algorithm-bre/",
     "page_views": 3
    }
   ],
