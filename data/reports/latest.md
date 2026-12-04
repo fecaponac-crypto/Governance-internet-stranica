@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-04T15:17:23Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-04T18:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 11
 
-## New items, last 48 hours (90)
+## New items, last 48 hours (93)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | IAPP — International Association of Privacy Professionals | [A view from DC: Everyone is talking about recursive self-improvement](https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement) |
+| 2026-12-04 | IAPP — International Association of Privacy Professionals | [UK secures latest AI safety pledges from major frontier model developers](https://iapp.org/news/a/uk-secures-latest-ai-safety-pledges-from-major-frontier-model-developers) |
 | 2026-12-04 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Did the security standard just change?](https://iapp.org/news/a/notes-from-the-iapp-canada-did-the-security-standard-just-change) |
 | 2026-12-04 | Autoriteit Persoonsgegevens (Netherlands) | [AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker](https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Implementing India's digital governance agenda](https://iapp.org/news/a/notes-from-the-asia-pacific-region-implementing-indias-digital-governance-agenda) |
@@ -19,13 +21,14 @@ Last run: **2026-12-04T15:17:23Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | Autoriteit Persoonsgegevens (Netherlands) | [Blog: ‘Van gluurbril naar hulpbril’](https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [Takeaways for GPAI providers from the AI Office's first requests for information](https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [Notes from the AI Governance Center: Finding the middle road](https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road) |
-| 2026-12-02 | IAPP — International Association of Privacy Professionals | [What privacy leads must ask before allowing generative AI in settlement, mediation contexts](https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-04 | Privacy World (Squire Patton Boggs) | [MAKING SENSE OF THE MAJOR CHANGES FOR MINORS ONLINE](https://www.privacyworld.blog/2026/12/making-sense-of-the-major-changes-for-minors-online/) |
+| 2026-12-04 | Databricks Blog | [How to read Unity Catalog Iceberg tables on GCP](https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp) |
 | 2026-12-04 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Ralph Lauren, Dun & Bradstreet, and Battelle](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-ralph-lauren-dun-bradstreet-and-battelle) |
 | 2026-12-04 | Alation Blog | [December 4, 2026 How a Global Hardware Manufacturer Is Building AI Into Its Supply Chain One agent keeps failed units moving on the line. Another takes weekly data gathering off planners' plates. Both started… Read More](https://www.alation.com/blog/ai-agents-manufacturing-supply-chain/) |
 | 2026-12-04 | AZOP — Croatian Personal Data Protection Agency | [Javni natječaj na neodređeno vrijeme za višeg savjetnika u Samostalnoj službi za opće poslove – rok 19.12.2026.](https://azop.hr/zaposljavamo-rm-9-visi-savjetnik-rok-19-12-2026/) |
@@ -66,9 +69,6 @@ Last run: **2026-12-04T15:17:23Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-02 | Ataccama Blog | [Life after Purview Data Governance: A buyer’s comparison of Ataccama, Atlan, Alation, Collibra, and Informatica](https://www.ataccama.com/blog/life-after-purview-data-governance-a-buyers-comparison-of-ataccama-atlan-alation-collibra-and-informatica) |
 | 2026-12-02 | SiliconANGLE — Big Data | [AWS adapts its Aurora database to the demands of AI agents](https://siliconangle.com/2026/12/02/aws-adds-four-features-that-adapt-the-aurora-database-to-the-demands-of-ai-agents/) |
 | 2026-12-02 | European Data Protection Supervisor (EDPS) | [International Organisations Workshop 2026: Supervisor's blog post](https://www.edps.europa.eu/press-publications/press-news/news/2026/international-organisations-workshop-2026-supervisors-blog-post) |
-| 2026-12-02 | CDO Magazine | [Artificial Intelligence Beta and Honest: Amy Ritualo and Deloitte on the State Department’s 2026 Playbook for Scaling StateChat to 62,000 Users](https://www.cdomagazine.tech/aiml/beta-and-honest-amy-ritualo-and-deloitte-on-the-state-departments-2026-playbook-for-scaling-statechat-to-62000-users) |
-| 2026-12-02 | CDO Magazine | [AI Governance Why Data Governance Alone Is No Longer Enough in the AI Era](https://www.cdomagazine.tech/ai-governance/why-data-governance-alone-is-no-longer-enough-in-the-ai-era) |
-| 2026-12-02 | Forrester Blogs | [You Can See Everything … And Still Understand Nothing: Why Visibility In AI Governance Is Not Control](https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
@@ -77,6 +77,13 @@ Last run: **2026-12-04T15:17:23Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | The Record (Recorded Future News) | [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation) |
+| 2026-12-04 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-584/) |
+| 2026-12-04 | Center for Data Innovation | [5 Q’s with Albert Solana, Chief of Staff at Qilimanjaro](https://datainnovation.org/2026/12/5-qs-with-albert-solana-chief-of-staff-at-qilimanjaro/) |
+| 2026-12-04 | Center for Data Innovation | [Visualizing Migration Patterns](https://datainnovation.org/2026/12/visualizing-migration-patterns/) |
+| 2026-12-04 | Center for Data Innovation | [Mapping Mining and Biodiversity](https://datainnovation.org/2026/12/mapping-mining-and-biodiversity/) |
+| 2026-12-04 | OECD.AI — Policy Observatory blog | [How can policymakers manage AI risks under uncertainty?](https://wp.oecd.ai/how-can-policymakers-manage-ai-risks-under-uncertainty/) |
+| 2026-12-04 | The Record (Recorded Future News) | [Texas investigating cyberattack on state environmental agency](https://therecord.media/texas-cyberattack-environmental-outage) |
 | 2026-12-04 | International Data Spaces Association | [IDSA and BigObject to establish IDSA Competence Center in Taiwan](https://internationaldataspaces.org/idsa-and-bigobject-to-establish-ids-competence-center-in-taiwan/) |
 | 2026-12-04 | Stibo Systems Blog | [Beyond the menu](https://www.stibosystems.com/blog/beyond-the-menu) |
 | 2026-12-04 | Gaia-X | [FluxionSystem joins Gaia-X, transforming manufacturing through physics-validated AI](https://gaia-x.eu/fluxionsystem-joins-gaia-x-transforming-manufacturing-through-physics-validated-ai/) |
@@ -103,10 +110,6 @@ Last run: **2026-12-04T15:17:23Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
 | 2026-12-02 | The Record (Recorded Future News) | [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://therecord.media/accenture-foxconn-ransomware-cyber) |
 | 2026-12-02 | Center for Data Innovation | [The EU’s Regulatory Reflex Means It Will Always Play Catch-Up on AI](https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/) |
-| 2026-12-02 | Autorité de protection des données (Belgium) | [L’APD s’engage pour une IA respectueuse de la vie privée dans l’éducation](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/02/lapd-sengage-pour-une-ia-respectueuse-de-la-vie-privee-dans-leducation) |
-| 2026-12-02 | LfDI Baden-Württemberg (Germany) | [Landesdatenschutzaufsichten kritisieren Eckpunktepapier der Bundesregierung](https://www.baden-wuerttemberg.datenschutz.de/landesdatenschutzaufsichten-kritisieren-eckpunktepapier-der-bundesregierung/) |
-| 2026-12-02 | The Record (Recorded Future News) | [German public transportation apps disrupted for week after suspected cyberattack](https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted) |
-| 2026-12-02 | Computer Weekly — IT security | [Data dive: Mapping UK nuclear’s hyperscaler dependence](https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence) |
 | 2026-12-02 | Eckerson Group | [Metadata Governance for AI Agents, Part 2: Capturing Metadata and Connecting Agents](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-2-capturing-metadata-and-connecting-agents?feed=true) |
 
 ## Source problems

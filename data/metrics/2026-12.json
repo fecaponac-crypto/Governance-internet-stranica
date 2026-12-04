@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-04T15:17:35Z",
+ "updated": "2026-12-04T18:19:00Z",
  "portal": {
   "published_total": 203,
   "published_this_month": 23,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 149,
-  "runs": 37,
+  "items_collected": 160,
+  "runs": 38,
   "runs_with_failed_sources": 11,
   "triage_decisions": {
-   "skipped": 118,
+   "skipped": 128,
    "failed": 4,
-   "drafted": 24,
+   "drafted": 25,
    "duplicate": 4
   },
-  "ai_spend_usd": 4.8122,
+  "ai_spend_usd": 5.1369,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 122,
-  "visits": 116,
+  "page_views": 128,
+  "visits": 122,
   "bots_excluded": true,
   "by_day": [
    {
@@ -54,8 +54,8 @@
    },
    {
     "date": "2026-12-04",
-    "page_views": 42,
-    "visits": 42
+    "page_views": 48,
+    "visits": 48
    }
   ],
   "top_pages": [
@@ -65,11 +65,11 @@
    },
    {
     "requestPath": "/",
-    "page_views": 13
+    "page_views": 14
    },
    {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 12
+    "page_views": 13
    },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
@@ -103,11 +103,11 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 23
+    "page_views": 28
    },
    {
     "countryName": "CN",
-    "page_views": 22
+    "page_views": 23
    },
    {
     "countryName": "SG",
@@ -145,7 +145,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 114
+    "page_views": 120
    },
    {
     "refererHost": "datagovernancesignal.com",

@@ -4522,6 +4522,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "4d2a2551963b2284": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Law-firm recap of US state minors online laws; a summary of existing rules rather than a new development, and not clearly actionable.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4dcd7af26dab1378": {
    "at": "2026-10-27T21:18:11Z",
    "categories": [
@@ -5961,6 +5972,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "68d1049b5ba46dec": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview on quantum computing hardware with no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "69423546c83a438d": {
    "at": "2026-11-24T21:17:40Z",
    "categories": [],
@@ -6214,6 +6234,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor-flavoured piece on database performance for AI agents; funding mention is minor and no governance angle is clear from the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6ec489775a26b6ca": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "UK frontier AI safety pledges could touch AI governance, but the excerpt is missing and the item lacks concrete detail to judge its practitioner impact.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7001,6 +7032,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "EU court judgment on Russian maritime register sanctions; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "7b088942478bfea6": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic weekly data news roundup without governance focus.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8192,6 +8232,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "93792738969ca268": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion column on DC policy discussion with no concrete governance consequence and no excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "93acc374c646c0b8": {
    "at": "2026-11-06T12:18:30Z",
    "categories": [
@@ -8411,6 +8460,17 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/17",
    "primary_found": false,
    "reason": "Italian AI Act implementing decree (Legislative Decree 179/2026) directly affects how organisations must govern AI compliance; practitioners should review it.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "9730dadde866f233": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "OECD policy analysis on managing AI risk under uncertainty; background commentary with some usable framing but no concrete new obligation.",
    "relevant": true,
    "same_story_as": null
   },
@@ -8914,12 +8974,32 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a1315722d2a3abf3": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Environmental dataset release with no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a142125c26a19ae7": {
    "at": "2026-11-27T15:17:37Z",
    "categories": [],
    "decision": "skipped",
    "importance": 1,
    "reason": "Job advertisement; hiring news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "a16a22d0776552f0": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Cyberattack on a state environmental agency; a security incident without a clear data governance angle in the excerpt.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12052,6 +12132,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d5b6592f6215bbb0": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 21,
+   "decision": "drafted",
+   "draft": "us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co",
+   "flagged": 2,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/229",
+   "primary_found": true,
+   "reason": "DOJ guidance on corporate AI use and compliance with existing laws is regulator guidance practitioners should note.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d636cf169e9ff1fb": {
    "at": "2026-11-04T12:18:37Z",
    "categories": [],
@@ -12347,6 +12444,17 @@
    "reason": "Same story as the existing article on the Irish DPC Tinder fine.",
    "relevant": false,
    "same_story_as": "irish-dpc-fines-tinder-owner-match-group-11-million-over-incomplete-do"
+  },
+  "dae6b90cb042b050": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor how-to documentation for a product feature, not news.",
+   "relevant": false,
+   "same_story_as": null
   },
   "db19cd20b90a786e": {
    "at": "2026-11-06T12:18:30Z",
@@ -13845,6 +13953,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "f5275f899f4cea48": {
+   "at": "2026-12-04T18:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Data visualisation of migration patterns with no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f531d5814433b4bc": {
    "at": "2026-11-11T21:17:32Z",
    "categories": [
@@ -14579,8 +14696,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 101,
-   "usd": 4.8122
+   "calls": 108,
+   "usd": 5.1369
   }
  }
 }

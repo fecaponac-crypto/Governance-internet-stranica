@@ -1,27 +1,27 @@
 # Drafts report
 
-Last run: **2026-12-04T15:17:34Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-04T18:17:40Z** · candidates 11 · scored 11 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$4.81** of $45 budget (101 calls)
+AI spend this month: **$5.14** of $45 budget (108 calls)
 
 ## This run
 
-_No drafts this run._
+- ⚠️ 2 claims to check **US Justice Department sets out how prosecutors will judge corporate compliance programmes for AI** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/229
 
 ## Recently skipped by triage
 
+- (1) Opinion column on DC policy discussion with no concrete governance consequence and no excerpt.
+- (2) UK frontier AI safety pledges could touch AI governance, but the excerpt is missing and the item lacks concrete detail to judge its practitioner impact.
+- (2) Law-firm recap of US state minors online laws; a summary of existing rules rather than a new development, and not clearly actionable.
+- (1) Vendor how-to documentation for a product feature, not news.
+- (1) Generic weekly data news roundup without governance focus.
+- (1) Interview on quantum computing hardware with no governance angle.
+- (1) Data visualisation of migration patterns with no governance angle.
+- (1) Environmental dataset release with no governance angle.
+- (2) OECD policy analysis on managing AI risk under uncertainty; background commentary with some usable framing but no concrete new obligation.
+- (2) Cyberattack on a state environmental agency; a security incident without a clear data governance angle in the excerpt.
 - (2) Advocacy commentary on congressional scrutiny of ALPRs; reports legislative interest but no concrete step.
 - (1) Executive leadership moves; hiring news, not relevant.
 - (1) Event report on a CNIL conference; event coverage, not news.
 - (1) Job vacancy announcement; hiring news.
 - (2) Advocacy group releases a model age-appropriate design code; a model law, not an enacted or pending obligation. Duplicate of index 7.
-- (2) Advocacy group releases a model age-appropriate design code; a model law, not an enacted or pending obligation.
-- (2) Policy commentary on opening phones to rival AI; opinion without a concrete development.
-- (1) Conference notes with no excerpt; too vague to assess as a concrete development.
-- (1) Vendor customer-story marketing about AI agents in supply chain; no governance angle.
-- (1) Executive appointment news without a data governance angle.
-- (1) Membership announcement for an AI startup at Gaia-X; not a governance development.
-- (2) Government responsible AI advisory panel meeting summaries; transparency record with modest practical value.
-- (1) Partnership MOU announcement for a competence centre; no concrete governance consequence.
-- (2) CNIL plenary agenda; only an agenda listing with no details of decisions.
-- (1) Vendor blog marketing on MDM use case, not a genuine launch or research finding.
