@@ -585,6 +585,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0ae882874a33509f": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "dutch-privacy-regulator-backs-proactive-benefits-outreach-by-dienst-to",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/227",
+   "primary_found": false,
+   "reason": "Dutch DPA opinion on a bill letting the tax service proactively notify people of unused allowances; concrete data-use rules for government data sharing, from an official regulator.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "0b05f508efb80698": {
    "at": "2026-12-02T15:17:42Z",
    "categories": [
@@ -1594,6 +1611,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "1bb908d1c3b30412": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment news without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1c10603758d4c845": {
    "at": "2026-11-24T13:47:32Z",
    "categories": [
@@ -1744,6 +1770,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "1f357227ce463493": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Membership announcement for an AI startup at Gaia-X; not a governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1f532bbcfed63841": {
    "at": "2026-11-12T06:17:32Z",
    "categories": [
@@ -1770,6 +1807,17 @@
    "importance": 1,
    "reason": "Sponsorship partnership announcement with no governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "1f75b65e339b157f": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Government responsible AI advisory panel meeting summaries; transparency record with modest practical value.",
+   "relevant": true,
    "same_story_as": null
   },
   "1f796442a22b5bd5": {
@@ -4041,6 +4089,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Generic thought-leadership on data quality rules without clear actionable detail in the excerpt; not enough to judge as practical guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "45b47381922a32e2": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Partnership MOU announcement for a competence centre; no concrete governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8595,6 +8654,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9cc27858941b2e27": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "CNIL plenary agenda; only an agenda listing with no details of decisions.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9ccf8665576aaeb3": {
    "at": "2026-11-16T19:38:26Z",
    "categories": [
@@ -10586,6 +10656,17 @@
    "primary_found": false,
    "reason": "Microsoft retiring Purview Data Governance with capabilities moving into Fabric is a material change for governance tooling and migration planning.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "c01a33c53e349872": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing on MDM use case, not a genuine launch or research finding.",
+   "relevant": false,
    "same_story_as": null
   },
   "c09b425f28824cec": {
@@ -13368,6 +13449,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f02a7cdf1c66a789": {
+   "at": "2026-12-04T12:17:41Z",
+   "categories": [
+    "ai-governance",
+    "market"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "collibra-makes-guardian-agents-and-agent-contracts-generally-available",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/228",
+   "primary_found": false,
+   "reason": "Genuine product general availability for real-time oversight of AI agents, relevant to AI governance controls, though vendor-sourced.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "f04adc613d53050f": {
    "at": "2026-11-05T12:18:37Z",
    "categories": [],
@@ -14392,8 +14490,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 95,
-   "usd": 4.6213
+   "calls": 100,
+   "usd": 4.8111
   }
  }
 }

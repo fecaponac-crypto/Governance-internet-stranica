@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new items this run: 4
+Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new items this run: 8
 
-## New items, last 48 hours (80)
+## New items, last 48 hours (85)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | Autoriteit Persoonsgegevens (Netherlands) | [AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker](https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Implementing India's digital governance agenda](https://iapp.org/news/a/notes-from-the-asia-pacific-region-implementing-indias-digital-governance-agenda) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber](https://iapp.org/news/a/notes-from-the-iapp-europe-new-digital-initiatives-ai-litigation-and-developments-in-cyber) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [US House subcommittee weighs AI policy options amid growing cyber incidents](https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents) |
@@ -20,15 +21,17 @@ Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [What privacy leads must ask before allowing generative AI in settlement, mediation contexts](https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts) |
 | 2026-12-02 | Court of Justice of the EU — Press releases | [Solemn undertaking ceremony at the Court of Justice of the European Union](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260174en.pdf) |
 | 2026-12-02 | European Data Protection Board (EDPB) | [Template for Cross-Regulatory Cooperation Agreements](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en) |
-| 2026-12-02 | Court of Justice of the EU — Press releases | [Judgments of the General Court in Cases T-180/25 Ineos Manufacturing Deutschland v Commission and T-182/25 Dow Olefinverbund GmbH v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260175en.pdf) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-04 | CDO Magazine | [Leadership Moves Dun & Bradstreet Promotes Donal Cavanagh to Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/dun-bradstreet-promotes-donal-cavanagh-to-chief-information-officer) |
+| 2026-12-04 | UK Department for Science, Innovation and Technology | [Transparency data: GDS Responsible AI Advisory Panel: meeting summaries](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries) |
 | 2026-12-04 | DATAVERSITY | [The Data Paradox: Quality vs. Quantity in the Era of Modern Architectures and Enterprise LLMs](https://www.dataversity.net/articles/the-data-paradox-quality-vs-quantity-in-the-era-of-modern-architectures-and-enterprise-llms/) |
 | 2026-12-04 | CDO Magazine | [Community AI Can Save Time. Can It Transform the Business? Nashville Executives Examine What It Takes to Scale](https://www.cdomagazine.tech/community/ai-can-save-time-can-it-transform-the-business-nashville-executives-examine-what-it-takes-to-scale) |
+| 2026-12-04 | Collibra Blog | [Collibra Guardian Agents: Real-time oversight for autonomous AI, now generally available](https://www.collibra.com/blog/collibra-guardian-agents-real-time-oversight-for-autonomous-ai-now-generally-available) |
 | 2026-12-03 | CDO Magazine | [US Federal News Bureau CISA Warning: Expert Calls for Greater C-Suite Accountability Against Agentic AI Threats](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warning-expert-calls-for-greater-c-suite-accountability-against-agentic-ai-threats) |
 | 2026-12-03 | Future of Privacy Forum | [The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium](https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Enterprise AI’s Missing Layer: TigerGraph’s Rajeev Shrivastava on Persistent, Governed Relationships](https://www.cdomagazine.tech/aiml/enterprise-ais-missing-layer-tigergraphs-rajeev-shrivastava-on-persistent-governed-relationships) |
@@ -44,6 +47,7 @@ Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-03 | CDO Magazine | [Leadership Moves Ralph Lauren Appoints Julie De Moyer Global Head of AI](https://www.cdomagazine.tech/leadership-moves/ralph-lauren-appoints-julie-de-moyer-global-head-of-ai) |
 | 2026-12-03 | AZOP — Croatian Personal Data Protection Agency | [Radionica o zaštiti podataka za međunarodne organizacije u Strasbourgu: predstavnica AZOP-a o zaštiti pojedinaca u doba umjetne inteligencije](https://azop.hr/radionica-o-zastiti-podataka-za-medunarodne-organizacija-u-strasbourgu-predstavnica-azop-a-o-zastiti-pojedinaca-u-doba-umjetne-inteligencije/) |
 | 2026-12-03 | CNIL (France) | [[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes](https://www.cnil.fr/fr/air2026) |
+| 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
 | 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar kamerabevakning med ljudupptagning inom frisör, tatuering och hotell](https://www.imy.se/nyheter/imy-granskar-kamerabevakning-med-ljudupptagning-inom-frisor-tatuering-och-hotell/) |
 | 2026-12-03 | AEPD — Spanish Data Protection Agency | [La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones) |
 | 2026-12-03 | Euractiv | [FIREPOWER: NATO doing well on AI, data sharing, Rutte says](https://www.rapporteur.com/news/firepower-nato-doing-well-on-ai-data-sharing-rutte-says/) |
@@ -63,8 +67,6 @@ Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-02 | Forrester Blogs | [You Can See Everything … And Still Understand Nothing: Why Visibility In AI Governance Is Not Control](https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/) |
 | 2026-12-02 | CDO Magazine | [Leadership Moves AikBank Names Mirko Mišković Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/aikbank-names-mirko-miskovic-chief-data-officer) |
 | 2026-12-02 | Tech Policy Press | [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai) |
-| 2026-12-02 | DATAVERSITY | [AI Readiness in Life Sciences: Who Should Define Data Quality?](https://www.dataversity.net/articles/ai-readiness-in-life-sciences-who-should-define-data-quality/) |
-| 2026-12-02 | Euractiv | [THE HACK: No more AI ‘nudifiers’?](https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
@@ -73,6 +75,9 @@ Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | International Data Spaces Association | [IDSA and BigObject to establish IDSA Competence Center in Taiwan](https://internationaldataspaces.org/idsa-and-bigobject-to-establish-ids-competence-center-in-taiwan/) |
+| 2026-12-04 | Stibo Systems Blog | [Beyond the menu](https://www.stibosystems.com/blog/beyond-the-menu) |
+| 2026-12-04 | Gaia-X | [FluxionSystem joins Gaia-X, transforming manufacturing through physics-validated AI](https://gaia-x.eu/fluxionsystem-joins-gaia-x-transforming-manufacturing-through-physics-validated-ai/) |
 | 2026-12-04 | Autorité de protection des données (Belgium) | [Portail APD : interruptions possibles ce 04/12/2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/04/portail-apd-interruptions-possibles-ce-04122026) |
 | 2026-12-04 | LfDI Baden-Württemberg (Germany) | [Informationsfreiheit: unverzichtbarer Bestandteil der Demokratie](https://www.baden-wuerttemberg.datenschutz.de/ikf-demokratie-pm/) |
 | 2026-12-03 | DataHub Blog (open source metadata platform) | [Data Catalog for AI: How Teams Use One Before, During, and After an AI Initiative](https://datahub.com/blog/data-catalog-for-ai/) |
@@ -101,9 +106,8 @@ Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **ISO — News** — failed 7× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 8× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
 
 ## Check manually (weekly)
 
