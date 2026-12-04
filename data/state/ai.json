@@ -4176,6 +4176,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "4630d1bbc6ce53c7": {
+   "at": "2026-12-04T22:31:47Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview promotion on China's military AI chips; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "46d74d78a62b60a5": {
    "at": "2026-11-13T15:17:40Z",
    "categories": [
@@ -4885,6 +4896,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "51f7b4e88d092b19": {
+   "at": "2026-12-04T22:31:47Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Media mention of a think-tank analyst; general political coverage of AI safeguards without a concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "523534093530831a": {
    "at": "2026-11-10T09:19:14Z",
    "categories": [
@@ -4973,6 +4995,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Listicle-style thought piece on context failures; generic opinion.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5421e35f45aaecb8": {
+   "at": "2026-12-04T22:31:47Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Recap of a conference session with vendor co-founder; event-style promotional content without a concrete governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -14740,8 +14773,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 109,
-   "usd": 5.1377
+   "calls": 110,
+   "usd": 5.1385
   }
  }
 }

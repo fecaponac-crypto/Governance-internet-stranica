@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-04T21:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 4
+Last run: **2026-12-04T22:31:36Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (88)
+## New items, last 48 hours (91)
 
 ### High priority sources
 
@@ -73,6 +73,7 @@ Last run: **2026-12-04T21:17:26Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | Monte Carlo Blog | [No Room for Error: How GE HealthCare Deploys Trusted AI When the Stakes Are High](https://montecarlo.ai/no-room-for-error) |
 | 2026-12-04 | DataHub Blog (open source metadata platform) | [Data Catalog Examples: Six Questions Real Teams Answered (and What They Measured)](https://datahub.com/blog/data-catalog-examples/) |
 | 2026-12-04 | The Record (Recorded Future News) | [DOJ issues guidance on corporate use of AI, saying it will not be a ‘general regulator’ of deployment](https://therecord.media/artificial-intelligence-doj-regulation) |
 | 2026-12-04 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-584/) |
@@ -86,6 +87,7 @@ Last run: **2026-12-04T21:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | Gaia-X | [FluxionSystem joins Gaia-X, transforming manufacturing through physics-validated AI](https://gaia-x.eu/fluxionsystem-joins-gaia-x-transforming-manufacturing-through-physics-validated-ai/) |
 | 2026-12-04 | Autorité de protection des données (Belgium) | [Portail APD : interruptions possibles ce 04/12/2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/04/portail-apd-interruptions-possibles-ce-04122026) |
 | 2026-12-04 | LfDI Baden-Württemberg (Germany) | [Informationsfreiheit: unverzichtbarer Bestandteil der Demokratie](https://www.baden-wuerttemberg.datenschutz.de/ikf-demokratie-pm/) |
+| 2026-12-03 | Center for Security and Emerging Technology (CSET) | [Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms](https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/) |
 | 2026-12-03 | DataHub Blog (open source metadata platform) | [Data Catalog for AI: How Teams Use One Before, During, and After an AI Initiative](https://datahub.com/blog/data-catalog-for-ai/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code/) |
@@ -106,6 +108,7 @@ Last run: **2026-12-04T21:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-02 | InformationWeek | [Close the AI governance gap by fixing data fundamentals](https://www.informationweek.com/data-management/close-the-ai-governance-gap-by-fixing-data-fundamentals) |
 | 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
 | 2026-12-02 | Eckerson Group | [Metadata Governance for AI Agents, Part 2: Capturing Metadata and Connecting Agents](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-2-capturing-metadata-and-connecting-agents?feed=true) |
+| 2026-11-25 | Center for Security and Emerging Technology (CSET) | [China’s Military Eye AI Weapons](https://cset.georgetown.edu/article/chinas-military-eye-ai-weapons/) |
 
 ## Source problems
 
