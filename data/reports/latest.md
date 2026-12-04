@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new items this run: 8
+Last run: **2026-12-04T14:54:29Z** · sources checked: 81 · failed: 0 · new items this run: 9
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (90)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Did the security standard just change?](https://iapp.org/news/a/notes-from-the-iapp-canada-did-the-security-standard-just-change) |
 | 2026-12-04 | Autoriteit Persoonsgegevens (Netherlands) | [AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker](https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Implementing India's digital governance agenda](https://iapp.org/news/a/notes-from-the-asia-pacific-region-implementing-indias-digital-governance-agenda) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber](https://iapp.org/news/a/notes-from-the-iapp-europe-new-digital-initiatives-ai-litigation-and-developments-in-cyber) |
@@ -19,15 +20,18 @@ Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [Takeaways for GPAI providers from the AI Office's first requests for information](https://iapp.org/news/a/takeaways-for-gpai-providers-from-the-ai-office-s-first-requests-for-information) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [Notes from the AI Governance Center: Finding the middle road](https://iapp.org/news/a/notes-from-the-ai-governance-center-finding-the-middle-road) |
 | 2026-12-02 | IAPP — International Association of Privacy Professionals | [What privacy leads must ask before allowing generative AI in settlement, mediation contexts](https://iapp.org/news/a/what-privacy-leads-must-ask-before-allowing-generative-ai-in-settlement-mediation-contexts) |
-| 2026-12-02 | Court of Justice of the EU — Press releases | [Solemn undertaking ceremony at the Court of Justice of the European Union](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260174en.pdf) |
-| 2026-12-02 | European Data Protection Board (EDPB) | [Template for Cross-Regulatory Cooperation Agreements](https://www.edpb.europa.eu/documents/other-guidance/template-for-cross-regulatory-cooperation-agreements-0_en) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-04 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Ralph Lauren, Dun & Bradstreet, and Battelle](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-ralph-lauren-dun-bradstreet-and-battelle) |
+| 2026-12-04 | Alation Blog | [December 4, 2026 How a Global Hardware Manufacturer Is Building AI Into Its Supply Chain One agent keeps failed units moving on the line. Another takes weekly data gathering off planners' plates. Both started… Read More](https://www.alation.com/blog/ai-agents-manufacturing-supply-chain/) |
+| 2026-12-04 | AZOP — Croatian Personal Data Protection Agency | [Javni natječaj na neodređeno vrijeme za višeg savjetnika u Samostalnoj službi za opće poslove – rok 19.12.2026.](https://azop.hr/zaposljavamo-rm-9-visi-savjetnik-rok-19-12-2026/) |
+| 2026-12-04 | Tech Policy Press | [Europe Can Open Phones to Rival AI Without Closing the Door on Privacy](https://techpolicy.press/europe-can-open-phones-to-rival-ai-without-closing-the-door-on-privacy) |
 | 2026-12-04 | CDO Magazine | [Leadership Moves Dun & Bradstreet Promotes Donal Cavanagh to Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/dun-bradstreet-promotes-donal-cavanagh-to-chief-information-officer) |
+| 2026-12-04 | CNIL (France) | [Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques](https://www.cnil.fr/fr/retour-journee-rgpd-poitiers) |
 | 2026-12-04 | UK Department for Science, Innovation and Technology | [Transparency data: GDS Responsible AI Advisory Panel: meeting summaries](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries) |
 | 2026-12-04 | DATAVERSITY | [The Data Paradox: Quality vs. Quantity in the Era of Modern Architectures and Enterprise LLMs](https://www.dataversity.net/articles/the-data-paradox-quality-vs-quantity-in-the-era-of-modern-architectures-and-enterprise-llms/) |
 | 2026-12-04 | CDO Magazine | [Community AI Can Save Time. Can It Transform the Business? Nashville Executives Examine What It Takes to Scale](https://www.cdomagazine.tech/community/ai-can-save-time-can-it-transform-the-business-nashville-executives-examine-what-it-takes-to-scale) |
@@ -65,8 +69,6 @@ Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-02 | CDO Magazine | [Artificial Intelligence Beta and Honest: Amy Ritualo and Deloitte on the State Department’s 2026 Playbook for Scaling StateChat to 62,000 Users](https://www.cdomagazine.tech/aiml/beta-and-honest-amy-ritualo-and-deloitte-on-the-state-departments-2026-playbook-for-scaling-statechat-to-62000-users) |
 | 2026-12-02 | CDO Magazine | [AI Governance Why Data Governance Alone Is No Longer Enough in the AI Era](https://www.cdomagazine.tech/ai-governance/why-data-governance-alone-is-no-longer-enough-in-the-ai-era) |
 | 2026-12-02 | Forrester Blogs | [You Can See Everything … And Still Understand Nothing: Why Visibility In AI Governance Is Not Control](https://www.forrester.com/blogs/you-can-see-everything-and-still-understand-nothing-why-visibility-in-ai-governance-is-not-control/) |
-| 2026-12-02 | CDO Magazine | [Leadership Moves AikBank Names Mirko Mišković Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/aikbank-names-mirko-miskovic-chief-data-officer) |
-| 2026-12-02 | Tech Policy Press | [EU Privacy Overhaul Could Let Meta Use Smart Glasses Footage to Train AI](https://techpolicy.press/eu-privacy-overhaul-could-let-meta-use-smart-glasses-footage-to-train-ai) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
@@ -80,7 +82,9 @@ Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-04 | Gaia-X | [FluxionSystem joins Gaia-X, transforming manufacturing through physics-validated AI](https://gaia-x.eu/fluxionsystem-joins-gaia-x-transforming-manufacturing-through-physics-validated-ai/) |
 | 2026-12-04 | Autorité de protection des données (Belgium) | [Portail APD : interruptions possibles ce 04/12/2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/04/portail-apd-interruptions-possibles-ce-04122026) |
 | 2026-12-04 | LfDI Baden-Württemberg (Germany) | [Informationsfreiheit: unverzichtbarer Bestandteil der Demokratie](https://www.baden-wuerttemberg.datenschutz.de/ikf-demokratie-pm/) |
+| 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/) |
 | 2026-12-03 | DataHub Blog (open source metadata platform) | [Data Catalog for AI: How Teams Use One Before, During, and After an AI Initiative](https://datahub.com/blog/data-catalog-for-ai/) |
+| 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code/) |
 | 2026-12-03 | Precisely Blog | [Policyholder retention starts with communication quality](https://www.precisely.com/blog/cat-customer-engagement/policyholder-retention-starts-with-communication-quality/) |
 | 2026-12-03 | Google Cloud Blog — Data Analytics | [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/) |
 | 2026-12-03 | Precisely Blog | [Congratulations to the 2026 AI-Ready Data Award winners](https://www.precisely.com/blog/ai-ready-data/congratulations-to-the-2026-ai-ready-data-award-winners/) |
@@ -96,6 +100,7 @@ Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-03 | Computer Weekly — IT security | [Tech companies warn of threat to encryption from AI and quantum computing](https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing) |
 | 2026-12-03 | Eckerson Group | [Metadata Governance for AI Agents, Part 1: Designing the Architecture](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-1-designing-the-architecture?feed=true) |
 | 2026-12-02 | InformationWeek | [Close the AI governance gap by fixing data fundamentals](https://www.informationweek.com/data-management/close-the-ai-governance-gap-by-fixing-data-fundamentals) |
+| 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
 | 2026-12-02 | The Record (Recorded Future News) | [Accenture, Foxconn confirm breaches after ransomware groups claim attacks](https://therecord.media/accenture-foxconn-ransomware-cyber) |
 | 2026-12-02 | Center for Data Innovation | [The EU’s Regulatory Reflex Means It Will Always Play Catch-Up on AI](https://datainnovation.org/2026/12/the-eus-regulatory-reflex-means-it-will-always-play-catch-up-on-ai/) |
 | 2026-12-02 | Autorité de protection des données (Belgium) | [L’APD s’engage pour une IA respectueuse de la vie privée dans l’éducation](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/02/lapd-sengage-pour-une-ia-respectueuse-de-la-vie-privee-dans-leducation) |
@@ -106,8 +111,7 @@ Last run: **2026-12-04T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 
 ## Source problems
 
-- **ISO — News** — failed 8× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
+_None._
 
 ## Check manually (weekly)
 

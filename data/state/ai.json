@@ -615,6 +615,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "0b30859cf98c488b": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy commentary on congressional scrutiny of ALPRs; reports legislative interest but no concrete step.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "0b3e4fe439350b54": {
    "at": "2026-11-23T15:17:40Z",
    "categories": [
@@ -4403,6 +4414,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "4b9fb4c5d414cbad": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive leadership moves; hiring news, not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4bbe7ffed680353d": {
    "at": "2026-12-01T15:17:41Z",
    "categories": [
@@ -7140,6 +7160,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7dfde67ef7ea4b0a": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event report on a CNIL conference; event coverage, not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7e0cfef95a8a90ca": {
    "at": "2026-11-17T18:17:58Z",
    "categories": [
@@ -7423,6 +7452,15 @@
    "primary_found": false,
    "reason": "CNIL guidance on controller versus processor roles in delivery services gives practical GDPR responsibility guidance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "831d07c074b6863a": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Job vacancy announcement; hiring news.",
+   "relevant": false,
    "same_story_as": null
   },
   "83338fccbf673502": {
@@ -9820,6 +9858,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "b447d441517512a8": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy group releases a model age-appropriate design code; a model law, not an enacted or pending obligation. Duplicate of index 7.",
+   "relevant": false,
+   "same_story_as": "item:be0bd4405bc9979d"
+  },
   "b4681dc463861592": {
    "at": "2026-11-11T12:17:55Z",
    "categories": [
@@ -10468,6 +10517,17 @@
    "importance": 2,
    "reason": "Cyber threat warning from NCSC about AI-powered attacks; security news without a concrete data governance consequence for practitioners.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "be0bd4405bc9979d": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy group releases a model age-appropriate design code; a model law, not an enacted or pending obligation.",
+   "relevant": true,
    "same_story_as": null
   },
   "be265f2bb04213fa": {
@@ -11280,6 +11340,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic education piece with no concrete governance guidance or news; excerpt contains no substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "cb37eb16fceaf647": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Policy commentary on opening phones to rival AI; opinion without a concrete development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12235,6 +12306,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "da1e12d9a8c02ed0": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Conference notes with no excerpt; too vague to assess as a concrete development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "da2f7b391bf66c7d": {
    "at": "2026-11-12T09:17:32Z",
    "categories": [
@@ -12605,6 +12685,15 @@
    "importance": 2,
    "reason": "EDPB launches Privacy for Kids children's digital education platform; regulator initiative with modest practitioner relevance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "e17b426943d43de8": {
+   "at": "2026-12-04T14:55:01Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor customer-story marketing about AI agents in supply chain; no governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "e197b15d9798afac": {
@@ -14490,8 +14579,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 100,
-   "usd": 4.8111
+   "calls": 101,
+   "usd": 4.8122
   }
  }
 }

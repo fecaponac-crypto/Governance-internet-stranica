@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-04T12:18:30Z",
+ "updated": "2026-12-04T14:55:06Z",
  "portal": {
-  "published_total": 201,
-  "published_this_month": 21,
+  "published_total": 203,
+  "published_this_month": 23,
   "published_this_month_by_importance": {
-   "2": 3,
+   "2": 5,
    "3": 14,
    "4": 4
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 140,
-  "runs": 35,
+  "items_collected": 149,
+  "runs": 36,
   "runs_with_failed_sources": 11,
   "triage_decisions": {
-   "skipped": 109,
+   "skipped": 118,
    "failed": 4,
    "drafted": 24,
    "duplicate": 4
   },
-  "ai_spend_usd": 4.8111,
+  "ai_spend_usd": 4.8122,
   "sources_active": 81,
-  "sources_failing_now": 2
+  "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 21,
+  "drafts_published": 23,
   "drafts_rejected": 1
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 121,
-  "visits": 115,
+  "page_views": 122,
+  "visits": 116,
   "bots_excluded": true,
   "by_day": [
    {
@@ -54,8 +54,8 @@
    },
    {
     "date": "2026-12-04",
-    "page_views": 41,
-    "visits": 41
+    "page_views": 42,
+    "visits": 42
    }
   ],
   "top_pages": [
@@ -80,7 +80,7 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/",
+    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
     "page_views": 3
    },
    {
@@ -96,7 +96,7 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
+    "requestPath": "/news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/",
     "page_views": 3
    }
   ],
@@ -107,7 +107,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 21
+    "page_views": 22
    },
    {
     "countryName": "SG",
@@ -145,7 +145,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 113
+    "page_views": 114
    },
    {
     "refererHost": "datagovernancesignal.com",
