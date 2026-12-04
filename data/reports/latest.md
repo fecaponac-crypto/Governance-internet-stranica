@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-04T00:17:24Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-04T03:17:25Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (81)
+## New items, last 48 hours (76)
 
 ### High priority sources
 
@@ -65,10 +65,7 @@ Last run: **2026-12-04T00:17:24Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-02 | Euractiv | [THE HACK: No more AI ‘nudifiers’?](https://www.rapporteur.com/news/the-hack-no-more-ai-nudifiers/) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
-| 2026-12-02 | CDO Magazine | [AI Governance HTEC Research Finds Retailers Struggling to Measure AI Value as Investment Grows](https://www.cdomagazine.tech/ai-governance/htec-research-finds-retailers-struggling-to-measure-ai-value-as-investment-grows) |
-| 2026-12-02 | SiliconANGLE — Big Data | [MongoDB beats expectations but its stock tanks on slower growth rate](https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
-| 2026-12-01 | SiliconANGLE — Big Data | [Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/) |
 
 ### Low priority sources
 
@@ -97,13 +94,10 @@ Last run: **2026-12-04T00:17:24Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-02 | The Record (Recorded Future News) | [German public transportation apps disrupted for week after suspected cyberattack](https://therecord.media/germany-transit-cyberattack-ticketing-system-disrupted) |
 | 2026-12-02 | Computer Weekly — IT security | [Data dive: Mapping UK nuclear’s hyperscaler dependence](https://www.computerweekly.com/news/366655482/Data-dive-Mapping-UK-nuclears-hyperscale-dependence) |
 | 2026-12-02 | Eckerson Group | [Metadata Governance for AI Agents, Part 2: Capturing Metadata and Connecting Agents](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-2-capturing-metadata-and-connecting-agents?feed=true) |
-| 2026-12-01 | Monte Carlo Blog | [The architecture behind agent trust: how Monte Carlo is built](https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built) |
-| 2026-12-01 | OECD.AI — Policy Observatory blog | [Governing agentic AI: early findings from the HAIP 2.0 reporting framework](https://wp.oecd.ai/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework/) |
 
 ## Source problems
 
-- **ISO — News** — failed 3× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
+- **ISO — News** — failed 4× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
