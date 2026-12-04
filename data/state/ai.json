@@ -6455,6 +6455,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7351cd9dca6a4867": {
+   "at": "2026-12-04T00:17:37Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event-style community discussion on AI scaling with no concrete governance consequence or news; reads as event/thought-leadership content.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7356dbc1142b9a6b": {
    "at": "2026-11-09T15:19:19Z",
    "categories": [],
@@ -14345,8 +14356,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 93,
-   "usd": 4.6198
+   "calls": 94,
+   "usd": 4.6205
   }
  }
 }

@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-03T21:18:21Z",
+ "updated": "2026-12-04T00:17:41Z",
  "portal": {
-  "published_total": 200,
-  "published_this_month": 20,
+  "published_total": 201,
+  "published_this_month": 21,
   "published_this_month_by_importance": {
    "2": 3,
-   "3": 13,
+   "3": 14,
    "4": 4
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 127,
-  "runs": 29,
-  "runs_with_failed_sources": 5,
+  "items_collected": 128,
+  "runs": 30,
+  "runs_with_failed_sources": 6,
   "triage_decisions": {
-   "skipped": 98,
+   "skipped": 99,
    "failed": 4,
    "duplicate": 4,
    "drafted": 22
   },
-  "ai_spend_usd": 4.6198,
+  "ai_spend_usd": 4.6205,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
-  "drafts_published": 20,
+  "drafts_published": 21,
   "drafts_rejected": 1
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 76,
-  "visits": 70,
+  "page_views": 81,
+  "visits": 75,
   "bots_excluded": true,
   "by_day": [
    {
@@ -49,18 +49,23 @@
    },
    {
     "date": "2026-12-03",
-    "page_views": 24,
-    "visits": 22
+    "page_views": 28,
+    "visits": 26
+   },
+   {
+    "date": "2026-12-04",
+    "page_views": 1,
+    "visits": 1
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 13
+    "page_views": 14
    },
    {
     "requestPath": "/",
-    "page_views": 10
+    "page_views": 12
    },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
@@ -75,14 +80,6 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/hackers-",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
-    "page_views": 2
-   },
-   {
     "requestPath": "/news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/",
     "page_views": 2
    },
@@ -91,22 +88,30 @@
     "page_views": 2
    },
    {
-    "requestPath": "/category/regulation/",
+    "requestPath": "/news/hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/ataccama-and-deloitte-central-europe-launch-aws-accelerators-to-prepar/",
     "page_views": 2
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 17
+    "page_views": 18
    },
    {
     "countryName": "CN",
-    "page_views": 14
+    "page_views": 15
    },
    {
     "countryName": "SG",
-    "page_views": 7
+    "page_views": 9
    },
    {
     "countryName": "NL",
@@ -121,16 +126,16 @@
     "page_views": 4
    },
    {
+    "countryName": "IQ",
+    "page_views": 3
+   },
+   {
     "countryName": "CA",
     "page_views": 3
    },
    {
     "countryName": "FR",
     "page_views": 3
-   },
-   {
-    "countryName": "IQ",
-    "page_views": 2
    },
    {
     "countryName": "JP",
@@ -140,7 +145,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 68
+    "page_views": 73
    },
    {
     "refererHost": "datagovernancesignal.com",

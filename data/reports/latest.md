@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-03T21:17:25Z** · sources checked: 81 · failed: 1 · new items this run: 6
+Last run: **2026-12-04T00:17:24Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (95)
+## New items, last 48 hours (81)
 
 ### High priority sources
 
@@ -27,6 +27,7 @@ Last run: **2026-12-03T21:17:25Z** · sources checked: 81 · failed: 1 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-04 | CDO Magazine | [Community AI Can Save Time. Can It Transform the Business? Nashville Executives Examine What It Takes to Scale](https://www.cdomagazine.tech/community/ai-can-save-time-can-it-transform-the-business-nashville-executives-examine-what-it-takes-to-scale) |
 | 2026-12-03 | CDO Magazine | [US Federal News Bureau CISA Warning: Expert Calls for Greater C-Suite Accountability Against Agentic AI Threats](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warning-expert-calls-for-greater-c-suite-accountability-against-agentic-ai-threats) |
 | 2026-12-03 | Future of Privacy Forum | [The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium](https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Enterprise AI’s Missing Layer: TigerGraph’s Rajeev Shrivastava on Persistent, Governed Relationships](https://www.cdomagazine.tech/aiml/enterprise-ais-missing-layer-tigergraphs-rajeev-shrivastava-on-persistent-governed-relationships) |
@@ -68,10 +69,6 @@ Last run: **2026-12-03T21:17:25Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-02 | SiliconANGLE — Big Data | [MongoDB beats expectations but its stock tanks on slower growth rate](https://siliconangle.com/2026/12/01/mongodb-beats-expectations-but-its-stock-tanks-on-slower-growth-rate/) |
 | 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
 | 2026-12-01 | SiliconANGLE — Big Data | [Eon raises $250M at $7B valuation to protect enterprise data and make it ready for AI](https://siliconangle.com/2026/12/01/eon-raises-250m-at-7b-valuation-to-protect-enterprise-data-and-make-it-ready-for-ai/) |
-| 2026-12-01 | CDO Magazine | [Change & Literacy AI Literacy Must Be Taught and Retaught: Richard Leaton on Preparing Workforces for Enterprise AI](https://www.cdomagazine.tech/change-literacy/ai-literacy-must-be-taught-and-retaught-richard-leaton-on-preparing-workforces-for-enterprise-ai) |
-| 2026-12-01 | CDO Magazine | [US Federal News Bureau CISA Warns of Agentic AI Frameworks Accelerating Cyberattacks Across US Networks](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warns-of-agentic-ai-frameworks-accelerating-cyberattacks-across-us-networks) |
-| 2026-12-01 | OneTrust Blog | [Scale Innovation: How Integrated Risk Management Supports Business Strategy Technology Risk & Compliance](https://www.onetrust.com/blog/scale-innovation-how-integrated-risk-management-supports-business-strategy/) |
-| 2026-11-30 | Collibra Blog | [Connect ChatGPT to governed context with Collibra](https://www.collibra.com/blog/collibra-now-available-as-a-chatgpt-plugin) |
 
 ### Low priority sources
 
@@ -102,21 +99,11 @@ Last run: **2026-12-03T21:17:25Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-02 | Eckerson Group | [Metadata Governance for AI Agents, Part 2: Capturing Metadata and Connecting Agents](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-2-capturing-metadata-and-connecting-agents?feed=true) |
 | 2026-12-01 | Monte Carlo Blog | [The architecture behind agent trust: how Monte Carlo is built](https://montecarlo.ai/blog-the-architecture-behind-agent-trust-how-monte-carlo-is-built) |
 | 2026-12-01 | OECD.AI — Policy Observatory blog | [Governing agentic AI: early findings from the HAIP 2.0 reporting framework](https://wp.oecd.ai/governing-agentic-ai-early-findings-from-the-haip-2-0-reporting-framework/) |
-| 2026-12-01 | Monte Carlo Blog | [AWS re:Invent 2026 Keynote Roundup: Everything AWS Shipped for Agents](https://montecarlo.ai/blog-aws-reinvent-2026-keynote) |
-| 2026-12-01 | The Record (Recorded Future News) | [Italian security firm fined for alleged secret tracking of workers’ geolocations](https://therecord.media/securitalia-italy-security-company-fined-tracking-workers) |
-| 2026-12-01 | The Record (Recorded Future News) | [Government systems in Illinois, Alabama taken down after cybersecurity incidents](https://therecord.media/cyberattacks-at-cook-county-circuit-court-alabama-pension-site) |
-| 2026-12-01 | Computer Weekly — IT security | [Cisa responding to AOF-enabled cyber attacks across the US](https://www.computerweekly.com/news/366655384/Cisa-responding-to-AOF-enabled-cyber-attacks-across-the-US) |
-| 2026-11-28 | EPIC — Electronic Privacy Information Center | [LawFold: Homeland Security Citizenship Data Lawsuit: SAVE Ruling](https://epic.org/lawfold-homeland-security-citizenship-data-lawsuit-save-ruling/) |
-| 2026-11-28 | EPIC — Electronic Privacy Information Center | [PPC Land: US surveillance ruling 72 days overdue for release, privacy group EPIC sues](https://epic.org/ppc-land-us-surveillance-ruling-72-days-overdue-for-release-privacy-group-epic-sues/) |
-| 2026-11-27 | EPIC — Electronic Privacy Information Center | [CNN: I let Siri listen to my conversations for weeks. Here’s what it got right — and very wrong](https://epic.org/cnn-i-let-siri-listen-to-my-conversations-for-weeks-heres-what-it-got-right-and-very-wrong/) |
-| 2026-11-26 | EPIC — Electronic Privacy Information Center | [Wisevoter: Groups Urge FTC to Probe YouTube Ads to Kids](https://epic.org/wisevoter-groups-urge-ftc-to-probe-youtube-ads-to-kids/) |
-| 2026-11-25 | EPIC — Electronic Privacy Information Center | [The Washington Times: Grocery stores roll out digital price tags as fears of surveillance pricing grow](https://epic.org/the-washington-times-grocery-stores-roll-out-digital-price-tags-as-fears-of-surveillance-pricing-grow/) |
-| 2026-11-25 | EPIC — Electronic Privacy Information Center | [AI Weekly: Character.AI Chat Logs for 20M Users Enter Chapter 11 Sale](https://epic.org/ai-weekly-character-ai-chat-logs-for-20m-users-enter-chapter-11-sale/) |
-| 2026-11-24 | EPIC — Electronic Privacy Information Center | [TIME: How AI Is Changing What Companies Know About Their Customers](https://epic.org/time-how-ai-is-changing-what-companies-know-about-their-customers/) |
 
 ## Source problems
 
-- **ISO — News** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 3× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
 
 ## Check manually (weekly)
 
