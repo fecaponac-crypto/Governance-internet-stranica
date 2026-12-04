@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-04T06:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-04T09:17:26Z** · sources checked: 81 · failed: 3 · new items this run: 4
 
-## New items, last 48 hours (76)
+## New items, last 48 hours (80)
 
 ### High priority sources
 
@@ -27,6 +27,7 @@ Last run: **2026-12-04T06:17:23Z** · sources checked: 81 · failed: 1 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-07 | Collibra Blog | [Power bottleneck: energy and utility companies falling behind on data maturity and AI](https://www.collibra.com/blog/power-bottleneck-energy-and-utility-companies-falling-behind-on-data-maturity-and-ai) |
+| 2026-12-04 | DATAVERSITY | [The Data Paradox: Quality vs. Quantity in the Era of Modern Architectures and Enterprise LLMs](https://www.dataversity.net/articles/the-data-paradox-quality-vs-quantity-in-the-era-of-modern-architectures-and-enterprise-llms/) |
 | 2026-12-04 | CDO Magazine | [Community AI Can Save Time. Can It Transform the Business? Nashville Executives Examine What It Takes to Scale](https://www.cdomagazine.tech/community/ai-can-save-time-can-it-transform-the-business-nashville-executives-examine-what-it-takes-to-scale) |
 | 2026-12-03 | CDO Magazine | [US Federal News Bureau CISA Warning: Expert Calls for Greater C-Suite Accountability Against Agentic AI Threats](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warning-expert-calls-for-greater-c-suite-accountability-against-agentic-ai-threats) |
 | 2026-12-03 | Future of Privacy Forum | [The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium](https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/) |
@@ -36,6 +37,7 @@ Last run: **2026-12-04T06:17:23Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-03 | CDO Magazine | [Talent Development The Rise of the AI Product Owner: More Than a New Title](https://www.cdomagazine.tech/talent-development/the-rise-of-the-ai-product-owner-more-than-a-new-title) |
 | 2026-12-03 | Alation Blog | [December 3, 2026 Why Former Gartner Analyst Malcolm Hawker Says Context Needs a Truth Layer A model can know what a customer is and still miscount them. CDO Malcolm Hawker explains the missing half of the AI… Read More](https://www.alation.com/blog/context-vs-truth-ai-trust/) |
 | 2026-12-03 | Data Protection Report (Norton Rose Fulbright) | [The year AI changed discovery: eDiscovery lessons from 2026](https://www.dataprotectionreport.com/2026/12/the-year-ai-changed-discovery-ediscovery-lessons-from-2026/) |
+| 2026-12-03 | European Data Protection Supervisor (EDPS) | [Latest episode of Newsletter Digest is out](https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Data Is Your Unique Advantage in the Age of AI](https://www.cdomagazine.tech/aiml/data-is-your-unique-advantage-in-the-age-of-ai) |
 | 2026-12-03 | Databricks Blog | [A data-driven approach to AI governance](https://www.databricks.com/blog/data-driven-approach-ai-governance) |
 | 2026-12-03 | Datatilsynet (Norway) | [Datatilsynet varsler tilsyn med kundeklubber](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/datatilsynet-varsler-tilsyn-med-kundeklubber/) |
@@ -71,6 +73,8 @@ Last run: **2026-12-04T06:17:23Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-04 | Autorité de protection des données (Belgium) | [Portail APD : interruptions possibles ce 04/12/2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/04/portail-apd-interruptions-possibles-ce-04122026) |
+| 2026-12-04 | LfDI Baden-Württemberg (Germany) | [Informationsfreiheit: unverzichtbarer Bestandteil der Demokratie](https://www.baden-wuerttemberg.datenschutz.de/ikf-demokratie-pm/) |
 | 2026-12-03 | DataHub Blog (open source metadata platform) | [Data Catalog for AI: How Teams Use One Before, During, and After an AI Initiative](https://datahub.com/blog/data-catalog-for-ai/) |
 | 2026-12-03 | Precisely Blog | [Policyholder retention starts with communication quality](https://www.precisely.com/blog/cat-customer-engagement/policyholder-retention-starts-with-communication-quality/) |
 | 2026-12-03 | Google Cloud Blog — Data Analytics | [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/) |
@@ -97,7 +101,9 @@ Last run: **2026-12-04T06:17:23Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **ISO — News** — failed 6× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 7× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 

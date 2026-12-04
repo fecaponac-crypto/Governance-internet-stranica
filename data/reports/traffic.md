@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-04T06:17:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-04T09:17:40Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**109 visits · 115 page views** this month (bots excluded)
+**112 visits · 118 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -11,14 +11,14 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-01 | 29 | 31 |
 | 2026-12-02 | 19 | 21 |
 | 2026-12-03 | 26 | 28 |
-| 2026-12-04 | 35 | 35 |
+| 2026-12-04 | 38 | 38 |
 
 ## Top pages
 
 - /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 16
 - / — 13
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 11
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 7
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 8
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 5
 - /news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/ — 3
 - /category/data-quality/ — 3
@@ -30,8 +30,8 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 - US — 22
 - CN — 21
-- SG — 13
-- NL — 6
+- SG — 14
+- NL — 7
 - AE — 6
 - JP — 5
 - DE — 5
@@ -41,6 +41,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 107
+- (direct) — 110
 - datagovernancesignal.com — 6
 - go.bsky.app — 2

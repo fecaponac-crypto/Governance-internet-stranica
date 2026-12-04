@@ -1556,6 +1556,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "1aefdc0ecafe952a": {
+   "at": "2026-12-04T09:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Podcast/newsletter promotion with no specific news content.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1b1109107b792c15": {
    "at": "2026-12-01T21:17:34Z",
    "categories": [
@@ -4422,6 +4431,15 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Generic educational explainer on business glossaries; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "4d1171a42200c47f": {
+   "at": "2026-12-04T09:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership opinion on data quality vs quantity with no concrete practitioner guidance visible in the excerpt.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7805,6 +7823,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic EBA alert on bank resilience; no concrete data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "8ebed046dcf7abdc": {
+   "at": "2026-12-04T09:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General commentary on freedom of information; no concrete data governance development or new rule.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11938,6 +11965,15 @@
    "relevant": true,
    "same_story_as": "uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene"
   },
+  "d7f0ef4f4846fa83": {
+   "at": "2026-12-04T09:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Operational notice about website/portal downtime; no governance substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d8268953054e9098": {
    "at": "2026-10-24T16:54:01Z",
    "categories": [
@@ -14356,8 +14392,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 94,
-   "usd": 4.6205
+   "calls": 95,
+   "usd": 4.6213
   }
  }
 }
