@@ -2,7 +2,7 @@
 title: "US Justice Department sets out how prosecutors will judge corporate compliance programmes for AI"
 date: 2026-12-04
 dek: "The DOJ memo, issued with its Super Intelligence Task Force, creates no new obligations but says firms should be able to explain their AI risk controls, agent permissions and incident response to prosecutors."
-whyItMatters: "The memo turns AI governance documentation into evidence: according to The Record, prosecutors will ask what AI tools a firm uses, what each system is authorised to do and how incidents reach management. AI governance and compliance teams should be able to produce an inventory of AI systems and agents with their scoped permissions, monitoring arrangements and escalation records. The memo reportedly says technical permissions and instructions to \"follow the law\" are not enough on their own, so generic acceptable-use policies are unlikely to demonstrate effectiveness."
+whyItMatters: "The memo turns AI governance documentation into evidence: according to The Record, firms should be ready to explain to prosecutors what tools they use to track and mitigate risks, what their AI is authorised to do and how management stays aware of and responds to incidents. AI governance and compliance teams should be able to produce an inventory of AI systems and agents with their scoped permissions, monitoring arrangements and escalation records. The memo reportedly says technical permissions and instructions to \"follow the law\" are not enough on their own, so generic acceptable-use policies are unlikely to demonstrate effectiveness."
 categories: [ai-governance, regulation, strategy]
 institutions: []
 whoShouldCare: ["AI governance lead", "Legal & compliance", "Chief risk officer", "CDO"]
