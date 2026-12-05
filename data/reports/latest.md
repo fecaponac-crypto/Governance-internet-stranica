@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-05T09:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-05T12:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (88)
+## New items, last 48 hours (85)
 
 ### High priority sources
 
@@ -59,10 +59,7 @@ Last run: **2026-12-05T09:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | CNIL (France) | [[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes](https://www.cnil.fr/fr/air2026) |
 | 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
 | 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar kamerabevakning med ljudupptagning inom frisör, tatuering och hotell](https://www.imy.se/nyheter/imy-granskar-kamerabevakning-med-ljudupptagning-inom-frisor-tatuering-och-hotell/) |
-| 2026-12-03 | AEPD — Spanish Data Protection Agency | [La AEPD publica una nueva guía sobre el tratamiento de datos biométricos para controlar el acceso a instalaciones](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-publica-nueva-guia-trataimento-datos-biometricos-controlar-acceso-instalaciones) |
 | 2026-12-03 | Euractiv | [FIREPOWER: NATO doing well on AI, data sharing, Rutte says](https://www.rapporteur.com/news/firepower-nato-doing-well-on-ai-data-sharing-rutte-says/) |
-| 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Nytt på IMY Play: Webbinarium om sociala medier och GDPR i LSS-verksamhet](https://www.imy.se/nyheter/nytt-pa-imy-play-webbinarium-om-sociala-medier-och-gdpr-i-lss-verksamhet/) |
-| 2026-12-03 | DATAVERSITY | [Mind the Gap: Accountability – Rethinking the DMBOK Wheel](https://www.dataversity.net/articles/mind-the-gap-accountability-rethinking-the-dmbok-wheel/) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 
