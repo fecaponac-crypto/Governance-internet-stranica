@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-05T00:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 2
+Last run: **2026-12-05T03:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (93)
+## New items, last 48 hours (88)
 
 ### High priority sources
 
@@ -63,13 +63,8 @@ Last run: **2026-12-05T00:17:24Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | Euractiv | [FIREPOWER: NATO doing well on AI, data sharing, Rutte says](https://www.rapporteur.com/news/firepower-nato-doing-well-on-ai-data-sharing-rutte-says/) |
 | 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Nytt på IMY Play: Webbinarium om sociala medier och GDPR i LSS-verksamhet](https://www.imy.se/nyheter/nytt-pa-imy-play-webbinarium-om-sociala-medier-och-gdpr-i-lss-verksamhet/) |
 | 2026-12-03 | DATAVERSITY | [Mind the Gap: Accountability – Rethinking the DMBOK Wheel](https://www.dataversity.net/articles/mind-the-gap-accountability-rethinking-the-dmbok-wheel/) |
-| 2026-12-03 | SiliconANGLE — Big Data | [Snowflake’s shares surge as strong revenue growth and guidance outweigh earnings miss](https://siliconangle.com/2026/12/02/snowflakes-stock-surges-as-strong-revenue-growth-and-guidance-outweigh-earnings-miss/) |
-| 2026-12-03 | Privacy World (Squire Patton Boggs) | [No Opt-Out November: CalPrivacy and California OAG Lodge $7.5 Million in Fines for Opt-Out Failures over Three-Week Span](https://www.privacyworld.blog/2026/12/no-opt-out-november-calprivacy-and-california-oag-lodge-7-5-million-in-fines-for-opt-out-failures-over-three-week-span/) |
-| 2026-12-03 | CDO Magazine | [US Federal News Bureau FDIC Seeks Input on Bank IT Examinations, With Focus on AI and Emerging Technology Risks](https://www.cdomagazine.tech/us-federal-news-bureau/fdic-seeks-input-on-bank-it-examinations-with-focus-on-ai-and-emerging-technology-risks) |
-| 2026-12-03 | CDO Magazine | [Artificial Intelligence AWS Adds Data Context, Automated Reasoning and Agent Identities for Enterprise AI](https://www.cdomagazine.tech/aiml/aws-adds-data-context-automated-reasoning-and-agent-identities-for-enterprise-ai) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
-| 2026-12-02 | Collibra Blog | [Metadata and Governance, Back to Back: Collibra Is a Leader in Two Gartner® Magic Quadrants™ Reports](https://www.collibra.com/blog/collibra-is-a-leader-in-two-gartner-magic-quadrants) |
 
 ### Low priority sources
 

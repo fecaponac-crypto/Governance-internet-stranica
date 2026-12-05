@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-05T00:18:02Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-05T03:17:43Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**125 visits · 131 page views** this month (bots excluded)
+**130 visits · 136 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -12,6 +12,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-02 | 19 | 21 |
 | 2026-12-03 | 26 | 28 |
 | 2026-12-04 | 51 | 51 |
+| 2026-12-05 | 5 | 5 |
 
 ## Top pages
 
@@ -20,20 +21,20 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 13
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 11
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 5
-- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
-- /category/data-quality/ — 3
-- /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/ — 3
 - /news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/ — 3
+- /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/ — 3
+- /news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/ — 3
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
 - /news/cnil-and-france-s-has-publish-joint-guide-on-deploying-and-using-ai-sy/ — 3
 
 ## Countries
 
-- US — 28
+- US — 31
 - CN — 24
 - SG — 17
 - NL — 7
-- DE — 6
 - AE — 6
+- DE — 6
 - JP — 5
 - VN — 5
 - ID — 4
@@ -41,6 +42,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 123
+- (direct) — 128
 - datagovernancesignal.com — 6
 - go.bsky.app — 2

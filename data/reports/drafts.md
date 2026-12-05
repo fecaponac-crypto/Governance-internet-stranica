@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-05T00:17:35Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-05T03:17:42Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$5.26** of $45 budget (113 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Cato AI Labs details three zero-click paths for leaking data from Microsoft 365 Copilot, now patched** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/230
+_No drafts this run._
 
 ## Recently skipped by triage
 
