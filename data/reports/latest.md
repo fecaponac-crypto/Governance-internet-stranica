@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-05T18:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-05T21:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (60)
+## New items, last 48 hours (42)
 
 ### High priority sources
 
@@ -12,10 +12,6 @@ Last run: **2026-12-05T18:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | IAPP — International Association of Privacy Professionals | [UK secures latest AI safety pledges from major frontier model developers](https://iapp.org/news/a/uk-secures-latest-ai-safety-pledges-from-major-frontier-model-developers) |
 | 2026-12-04 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Did the security standard just change?](https://iapp.org/news/a/notes-from-the-iapp-canada-did-the-security-standard-just-change) |
 | 2026-12-04 | Autoriteit Persoonsgegevens (Netherlands) | [AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker](https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker) |
-| 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Implementing India's digital governance agenda](https://iapp.org/news/a/notes-from-the-asia-pacific-region-implementing-indias-digital-governance-agenda) |
-| 2026-12-03 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Europe: New digital initiatives, AI litigation and developments in cyber](https://iapp.org/news/a/notes-from-the-iapp-europe-new-digital-initiatives-ai-litigation-and-developments-in-cyber) |
-| 2026-12-03 | IAPP — International Association of Privacy Professionals | [US House subcommittee weighs AI policy options amid growing cyber incidents](https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents) |
-| 2026-12-03 | IAPP — International Association of Privacy Professionals | [The EU's push to lead in AI robotics gains steam](https://iapp.org/news/a/the-eus-push-to-lead-in-ai-robotics-gains-steam) |
 
 ### Medium priority sources
 
@@ -38,18 +34,8 @@ Last run: **2026-12-05T18:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | DATAVERSITY | [The Data Paradox: Quality vs. Quantity in the Era of Modern Architectures and Enterprise LLMs](https://www.dataversity.net/articles/the-data-paradox-quality-vs-quantity-in-the-era-of-modern-architectures-and-enterprise-llms/) |
 | 2026-12-04 | CDO Magazine | [Community AI Can Save Time. Can It Transform the Business? Nashville Executives Examine What It Takes to Scale](https://www.cdomagazine.tech/community/ai-can-save-time-can-it-transform-the-business-nashville-executives-examine-what-it-takes-to-scale) |
 | 2026-12-04 | Collibra Blog | [Collibra Guardian Agents: Real-time oversight for autonomous AI, now generally available](https://www.collibra.com/blog/collibra-guardian-agents-real-time-oversight-for-autonomous-ai-now-generally-available) |
-| 2026-12-03 | CDO Magazine | [US Federal News Bureau CISA Warning: Expert Calls for Greater C-Suite Accountability Against Agentic AI Threats](https://www.cdomagazine.tech/us-federal-news-bureau/cisa-warning-expert-calls-for-greater-c-suite-accountability-against-agentic-ai-threats) |
-| 2026-12-03 | Future of Privacy Forum | [The Next Decade of Data Protection: Insights from the 10th edition of the Brussels Privacy Symposium](https://fpf.org/blog/the-next-decade-of-data-protection-insights-from-the-10th-edition-of-the-brussels-privacy-symposium/) |
-| 2026-12-03 | CDO Magazine | [Artificial Intelligence Enterprise AI’s Missing Layer: TigerGraph’s Rajeev Shrivastava on Persistent, Governed Relationships](https://www.cdomagazine.tech/aiml/enterprise-ais-missing-layer-tigergraphs-rajeev-shrivastava-on-persistent-governed-relationships) |
-| 2026-12-03 | CDO Magazine | [Artificial Intelligence Microsoft Links AI-Assisted Intrusion to ISP Breach, Exposing Risks to Subscriber Data](https://www.cdomagazine.tech/aiml/microsoft-links-ai-assisted-intrusion-to-isp-breach-exposing-risks-to-subscriber-data) |
-| 2026-12-03 | CDO Magazine | [Artificial Intelligence Salesforce Will Require AI Agents to Register and Identify Themselves](https://www.cdomagazine.tech/aiml/salesforce-will-require-ai-agents-to-register-and-identify-themselves) |
-| 2026-12-03 | CDO Magazine | [Talent Development The Rise of the AI Product Owner: More Than a New Title](https://www.cdomagazine.tech/talent-development/the-rise-of-the-ai-product-owner-more-than-a-new-title) |
-| 2026-12-03 | Alation Blog | [December 3, 2026 Why Former Gartner Analyst Malcolm Hawker Says Context Needs a Truth Layer A model can know what a customer is and still miscount them. CDO Malcolm Hawker explains the missing half of the AI… Read More](https://www.alation.com/blog/context-vs-truth-ai-trust/) |
-| 2026-12-03 | Data Protection Report (Norton Rose Fulbright) | [The year AI changed discovery: eDiscovery lessons from 2026](https://www.dataprotectionreport.com/2026/12/the-year-ai-changed-discovery-ediscovery-lessons-from-2026/) |
 | 2026-12-03 | European Data Protection Supervisor (EDPS) | [Latest episode of Newsletter Digest is out](https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out) |
 | 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
-| 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
-| 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 
 ### Low priority sources
 
@@ -71,11 +57,7 @@ Last run: **2026-12-05T18:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | LfDI Baden-Württemberg (Germany) | [Informationsfreiheit: unverzichtbarer Bestandteil der Demokratie](https://www.baden-wuerttemberg.datenschutz.de/ikf-demokratie-pm/) |
 | 2026-12-03 | Center for Security and Emerging Technology (CSET) | [Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms](https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/) |
-| 2026-12-03 | DataHub Blog (open source metadata platform) | [Data Catalog for AI: How Teams Use One Before, During, and After an AI Initiative](https://datahub.com/blog/data-catalog-for-ai/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code/) |
-| 2026-12-03 | Precisely Blog | [Policyholder retention starts with communication quality](https://www.precisely.com/blog/cat-customer-engagement/policyholder-retention-starts-with-communication-quality/) |
-| 2026-12-03 | Google Cloud Blog — Data Analytics | [Prescribing innovation: Lessons from Myralis’ AI journey with Cortex Framework](https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/) |
-| 2026-12-03 | Computer Weekly — IT security | [UK public sector ransomware payment ban resurfaces](https://www.computerweekly.com/news/366655715/UK-public-sector-ransomware-payment-ban-resurfaces) |
 | 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
 | 2026-11-25 | Center for Security and Emerging Technology (CSET) | [China’s Military Eye AI Weapons](https://cset.georgetown.edu/article/chinas-military-eye-ai-weapons/) |
 
