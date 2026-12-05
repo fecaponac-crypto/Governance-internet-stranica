@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-05T12:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-05T15:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (76)
 
 ### High priority sources
 
@@ -17,7 +17,6 @@ Last run: **2026-12-05T12:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [US House subcommittee weighs AI policy options amid growing cyber incidents](https://iapp.org/news/a/us-house-subcommittee-weighs-ai-policy-options-amid-growing-cyber-incidents) |
 | 2026-12-03 | IAPP — International Association of Privacy Professionals | [The EU's push to lead in AI robotics gains steam](https://iapp.org/news/a/the-eus-push-to-lead-in-ai-robotics-gains-steam) |
 | 2026-12-03 | Inside Privacy (Covington & Burling) | [EDPB Makes Automated Decision-Making in Recruitment a 2027 Enforcement Priority](https://www.insideprivacy.com/data-privacy/edpb-makes-automated-decision-making-in-recruitment-a-2027-enforcement-priority/) |
-| 2026-12-03 | Garante per la protezione dei dati personali (Italy) | [E-mail marketing indesiderato, il Garante Privacy sanziona per 120mila euro le società coinvolte](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10326980) |
 | 2026-12-03 | Autoriteit Persoonsgegevens (Netherlands) | [Blog: ‘Van gluurbril naar hulpbril’](https://autoriteitpersoonsgegevens.nl/actueel/sven-stevenson/blog-van-gluurbril-naar-hulpbril) |
 
 ### Medium priority sources
@@ -53,13 +52,8 @@ Last run: **2026-12-05T12:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | European Data Protection Supervisor (EDPS) | [Latest episode of Newsletter Digest is out](https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out) |
 | 2026-12-03 | CDO Magazine | [Artificial Intelligence Data Is Your Unique Advantage in the Age of AI](https://www.cdomagazine.tech/aiml/data-is-your-unique-advantage-in-the-age-of-ai) |
 | 2026-12-03 | Databricks Blog | [A data-driven approach to AI governance](https://www.databricks.com/blog/data-driven-approach-ai-governance) |
-| 2026-12-03 | Datatilsynet (Norway) | [Datatilsynet varsler tilsyn med kundeklubber](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/datatilsynet-varsler-tilsyn-med-kundeklubber/) |
-| 2026-12-03 | CDO Magazine | [Leadership Moves Ralph Lauren Appoints Julie De Moyer Global Head of AI](https://www.cdomagazine.tech/leadership-moves/ralph-lauren-appoints-julie-de-moyer-global-head-of-ai) |
-| 2026-12-03 | AZOP — Croatian Personal Data Protection Agency | [Radionica o zaštiti podataka za međunarodne organizacije u Strasbourgu: predstavnica AZOP-a o zaštiti pojedinaca u doba umjetne inteligencije](https://azop.hr/radionica-o-zastiti-podataka-za-medunarodne-organizacija-u-strasbourgu-predstavnica-azop-a-o-zastiti-pojedinaca-u-doba-umjetne-inteligencije/) |
 | 2026-12-03 | CNIL (France) | [[Rediffusion] Evènement air 2026 : L'éthique du numérique à l'épreuve des urnes](https://www.cnil.fr/fr/air2026) |
 | 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
-| 2026-12-03 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar kamerabevakning med ljudupptagning inom frisör, tatuering och hotell](https://www.imy.se/nyheter/imy-granskar-kamerabevakning-med-ljudupptagning-inom-frisor-tatuering-och-hotell/) |
-| 2026-12-03 | Euractiv | [FIREPOWER: NATO doing well on AI, data sharing, Rutte says](https://www.rapporteur.com/news/firepower-nato-doing-well-on-ai-data-sharing-rutte-says/) |
 | 2026-12-02 | DATAVERSITY | [Legal Issues for Data Professionals: Your Data Pipeline Is Now Your Cybersecurity Protection](https://www.dataversity.net/articles/legal-issues-for-data-professionals-your-data-pipeline-is-now-your-cybersecurity-protection/) |
 | 2026-12-02 | DATAVERSITY | [The Data-Centric Revolution: ABox Versioning](https://www.dataversity.net/articles/the-data-centric-revolution-abox-versioning/) |
 
@@ -96,10 +90,7 @@ Last run: **2026-12-05T12:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [PowerSchool Breach Puts Subcontractor Security in Focus](https://www.dataprivacyandsecurityinsider.com/2026/12/powerschool-breach-puts-subcontractor-security-in-focus/) |
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Canada Confirms Attacks Using Agentic AI Agents](https://www.dataprivacyandsecurityinsider.com/2026/12/canada-confirms-attacks-using-agentic-ai-agents/) |
 | 2026-12-03 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #519 – When AI Agents Talk Behind Your Back](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-519-when-ai-agents-talk-behind-your-back/) |
-| 2026-12-03 | International Data Spaces Association | [Standards published, adoption under way, network growing. IDSA’s 2026 in review](https://internationaldataspaces.org/standards-published-adoption-under-way-network-growing-idsas-2026-in-review/) |
-| 2026-12-03 | Computer Weekly — IT security | [Tech companies warn of threat to encryption from AI and quantum computing](https://www.computerweekly.com/news/366655714/Tech-companies-warn-of-threat-to-encryption-from-AI-and-quantum-computing) |
 | 2026-12-03 | Eckerson Group | [Metadata Governance for AI Agents, Part 1: Designing the Architecture](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-1-designing-the-architecture?feed=true) |
-| 2026-12-02 | InformationWeek | [Close the AI governance gap by fixing data fundamentals](https://www.informationweek.com/data-management/close-the-ai-governance-gap-by-fixing-data-fundamentals) |
 | 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
 | 2026-12-02 | Eckerson Group | [Metadata Governance for AI Agents, Part 2: Capturing Metadata and Connecting Agents](https://www.eckerson.com/articles/metadata-governance-for-ai-agents-part-2-capturing-metadata-and-connecting-agents?feed=true) |
 | 2026-11-25 | Center for Security and Emerging Technology (CSET) | [China’s Military Eye AI Weapons](https://cset.georgetown.edu/article/chinas-military-eye-ai-weapons/) |
