@@ -7222,6 +7222,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7d5521206eedff2b": {
+   "at": "2026-12-05T00:17:35Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic federal news roundup on AI projects with no concrete governance consequence; title only, no substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7d732e7fccafb64e": {
    "at": "2026-12-03T02:24:48Z",
    "categories": [
@@ -10003,6 +10014,23 @@
    "reason": "Advocacy group releases a model age-appropriate design code; a model law, not an enacted or pending obligation. Duplicate of index 7.",
    "relevant": false,
    "same_story_as": "item:be0bd4405bc9979d"
+  },
+  "b45f0516d93724d8": {
+   "at": "2026-12-05T00:17:35Z",
+   "categories": [
+    "security",
+    "ai-industry"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "cato-ai-labs-details-three-zero-click-paths-for-leaking-data-from-micr",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/230",
+   "primary_found": true,
+   "reason": "Security research on zero-click data exfiltration paths in Microsoft 365 Copilot is a concrete data security finding relevant to access governance for AI assistants, though details are limited to title.",
+   "relevant": true,
+   "same_story_as": null
   },
   "b4681dc463861592": {
    "at": "2026-11-11T12:17:55Z",
@@ -14773,8 +14801,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 110,
-   "usd": 5.1385
+   "calls": 113,
+   "usd": 5.2567
   }
  }
 }
