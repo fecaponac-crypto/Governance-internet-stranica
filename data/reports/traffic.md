@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-06T07:39:02Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-06T09:17:39Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**145 visits · 151 page views** this month (bots excluded)
+**147 visits · 153 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -13,7 +13,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-03 | 26 | 28 |
 | 2026-12-04 | 51 | 51 |
 | 2026-12-05 | 14 | 14 |
-| 2026-12-06 | 6 | 6 |
+| 2026-12-06 | 8 | 8 |
 
 ## Top pages
 
@@ -33,9 +33,9 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - US — 36
 - CN — 29
 - SG — 18
-- NL — 7
+- NL — 8
+- DE — 7
 - AE — 6
-- DE — 6
 - JP — 5
 - ID — 5
 - VN — 5
@@ -43,6 +43,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 143
+- (direct) — 145
 - datagovernancesignal.com — 6
 - go.bsky.app — 2
