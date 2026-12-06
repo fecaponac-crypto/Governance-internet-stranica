@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-06T00:08:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-06T00:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (42)
+## New items, last 48 hours (41)
 
 ### High priority sources
 
@@ -32,7 +32,6 @@ Last run: **2026-12-06T00:08:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | CNIL (France) | [Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques](https://www.cnil.fr/fr/retour-journee-rgpd-poitiers) |
 | 2026-12-04 | UK Department for Science, Innovation and Technology | [Transparency data: GDS Responsible AI Advisory Panel: meeting summaries](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries) |
 | 2026-12-04 | DATAVERSITY | [The Data Paradox: Quality vs. Quantity in the Era of Modern Architectures and Enterprise LLMs](https://www.dataversity.net/articles/the-data-paradox-quality-vs-quantity-in-the-era-of-modern-architectures-and-enterprise-llms/) |
-| 2026-12-04 | CDO Magazine | [Community AI Can Save Time. Can It Transform the Business? Nashville Executives Examine What It Takes to Scale](https://www.cdomagazine.tech/community/ai-can-save-time-can-it-transform-the-business-nashville-executives-examine-what-it-takes-to-scale) |
 | 2026-12-04 | Collibra Blog | [Collibra Guardian Agents: Real-time oversight for autonomous AI, now generally available](https://www.collibra.com/blog/collibra-guardian-agents-real-time-oversight-for-autonomous-ai-now-generally-available) |
 | 2026-12-03 | European Data Protection Supervisor (EDPS) | [Latest episode of Newsletter Digest is out](https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out) |
 | 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
@@ -63,7 +62,7 @@ Last run: **2026-12-06T00:08:26Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
-_None._
+- **European Insurance and Occupational Pensions Authority (EIOPA)** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://www.eiopa.europa.eu/node/4816/rss_en`
 
 ## Check manually (weekly)
 
