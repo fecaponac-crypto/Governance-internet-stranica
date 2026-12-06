@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-06T03:17:39Z",
+ "updated": "2026-12-06T06:18:25Z",
  "portal": {
   "published_total": 205,
   "published_this_month": 25,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 169,
-  "runs": 53,
-  "runs_with_failed_sources": 12,
+  "runs": 54,
+  "runs_with_failed_sources": 13,
   "triage_decisions": {
    "skipped": 136,
    "failed": 4,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 5.2567,
   "sources_active": 81,
-  "sources_failing_now": 0
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 25,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 149,
-  "visits": 143,
+  "page_views": 150,
+  "visits": 144,
   "bots_excluded": true,
   "by_day": [
    {
@@ -64,8 +64,8 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 4,
-    "visits": 4
+    "page_views": 5,
+    "visits": 5
    }
   ],
   "top_pages": [
@@ -98,11 +98,11 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/",
+    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 3
    },
    {
-    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
+    "requestPath": "/news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/",
     "page_views": 3
    },
    {
@@ -113,7 +113,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 34
+    "page_views": 35
    },
    {
     "countryName": "CN",
@@ -155,7 +155,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 141
+    "page_views": 142
    },
    {
     "refererHost": "datagovernancesignal.com",

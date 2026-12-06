@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-06T03:17:39Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-06T06:18:25Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**143 visits · 149 page views** this month (bots excluded)
+**144 visits · 150 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -13,7 +13,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-03 | 26 | 28 |
 | 2026-12-04 | 51 | 51 |
 | 2026-12-05 | 14 | 14 |
-| 2026-12-06 | 4 | 4 |
+| 2026-12-06 | 5 | 5 |
 
 ## Top pages
 
@@ -24,13 +24,13 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 5
 - /news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/ — 4
 - /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
-- /news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/ — 3
 - /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/ — 3
+- /news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/ — 3
 - /news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/ — 3
 
 ## Countries
 
-- US — 34
+- US — 35
 - CN — 29
 - SG — 18
 - NL — 7
@@ -43,6 +43,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 141
+- (direct) — 142
 - datagovernancesignal.com — 6
 - go.bsky.app — 2

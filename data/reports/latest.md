@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-06T03:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-06T06:17:25Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
 ## New items, last 48 hours (41)
 
@@ -62,7 +62,7 @@ Last run: **2026-12-06T03:17:26Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
-_None._
+- **Datenschutzkonferenz — German data protection authorities** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='www.datenschutzkonferenz-online.de', port=443): Max retries exceeded with url: /rss.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.datenschutzkonferenz-online.de', port=443) at 0x767ba07896d0>, 'Connection to www.datenschutzkonferenz-online.de`
 
 ## Check manually (weekly)
 
