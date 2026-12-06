@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-06T12:17:40Z",
+ "updated": "2026-12-06T15:17:33Z",
  "portal": {
   "published_total": 205,
   "published_this_month": 25,
@@ -13,7 +13,7 @@
  },
  "pipeline": {
   "items_collected": 169,
-  "runs": 57,
+  "runs": 58,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
    "skipped": 136,
@@ -33,7 +33,7 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 154,
+  "page_views": 155,
   "visits": 148,
   "bots_excluded": true,
   "by_day": [
@@ -64,7 +64,7 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 9,
+    "page_views": 10,
     "visits": 9
    }
   ],
@@ -90,15 +90,15 @@
     "page_views": 6
    },
    {
+    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "page_views": 4
+   },
+   {
     "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
     "page_views": 4
    },
    {
     "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
-    "page_views": 3
-   },
-   {
-    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 3
    },
    {
@@ -113,7 +113,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 36
+    "page_views": 37
    },
    {
     "countryName": "CN",
@@ -159,7 +159,7 @@
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 6
+    "page_views": 7
    },
    {
     "refererHost": "go.bsky.app",

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-06T12:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-06T15:17:21Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (37)
+## New items, last 48 hours (20)
 
 ### High priority sources
 
@@ -10,8 +10,6 @@ Last run: **2026-12-06T12:17:26Z** · sources checked: 81 · failed: 0 · new it
 |---|---|---|
 | 2026-12-04 | IAPP — International Association of Privacy Professionals | [A view from DC: Everyone is talking about recursive self-improvement](https://iapp.org/news/a/a-view-from-dc-everyone-is-talking-about-recursive-self-improvement) |
 | 2026-12-04 | IAPP — International Association of Privacy Professionals | [UK secures latest AI safety pledges from major frontier model developers](https://iapp.org/news/a/uk-secures-latest-ai-safety-pledges-from-major-frontier-model-developers) |
-| 2026-12-04 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Did the security standard just change?](https://iapp.org/news/a/notes-from-the-iapp-canada-did-the-security-standard-just-change) |
-| 2026-12-04 | Autoriteit Persoonsgegevens (Netherlands) | [AP: Goed om mensen te wijzen op ongebruikte toeslagen, maar wetsvoorstel moet duidelijker](https://autoriteitpersoonsgegevens.nl/actueel/ap-goed-om-mensen-te-wijzen-op-ongebruikte-toeslagen-maar-wetsvoorstel-moet-duidelijker) |
 
 ### Medium priority sources
 
@@ -24,15 +22,6 @@ Last run: **2026-12-06T12:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | CDO Magazine | [Community AI Is Ready to Act. Is Enterprise Data Ready? New York Executives Confront the Trust Challenge](https://www.cdomagazine.tech/community/ai-is-ready-to-act-is-enterprise-data-ready-new-york-executives-confront-the-trust-challenge) |
 | 2026-12-04 | Privacy World (Squire Patton Boggs) | [MAKING SENSE OF THE MAJOR CHANGES FOR MINORS ONLINE](https://www.privacyworld.blog/2026/12/making-sense-of-the-major-changes-for-minors-online/) |
 | 2026-12-04 | Databricks Blog | [How to read Unity Catalog Iceberg tables on GCP](https://www.databricks.com/blog/how-read-unity-catalog-iceberg-tables-gcp) |
-| 2026-12-04 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Ralph Lauren, Dun & Bradstreet, and Battelle](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-ralph-lauren-dun-bradstreet-and-battelle) |
-| 2026-12-04 | Alation Blog | [December 4, 2026 How a Global Hardware Manufacturer Is Building AI Into Its Supply Chain One agent keeps failed units moving on the line. Another takes weekly data gathering off planners' plates. Both started… Read More](https://www.alation.com/blog/ai-agents-manufacturing-supply-chain/) |
-| 2026-12-04 | AZOP — Croatian Personal Data Protection Agency | [Javni natječaj na neodređeno vrijeme za višeg savjetnika u Samostalnoj službi za opće poslove – rok 19.12.2026.](https://azop.hr/zaposljavamo-rm-9-visi-savjetnik-rok-19-12-2026/) |
-| 2026-12-04 | Tech Policy Press | [Europe Can Open Phones to Rival AI Without Closing the Door on Privacy](https://techpolicy.press/europe-can-open-phones-to-rival-ai-without-closing-the-door-on-privacy) |
-| 2026-12-04 | CDO Magazine | [Leadership Moves Dun & Bradstreet Promotes Donal Cavanagh to Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/dun-bradstreet-promotes-donal-cavanagh-to-chief-information-officer) |
-| 2026-12-04 | CNIL (France) | [Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques](https://www.cnil.fr/fr/retour-journee-rgpd-poitiers) |
-| 2026-12-04 | UK Department for Science, Innovation and Technology | [Transparency data: GDS Responsible AI Advisory Panel: meeting summaries](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries) |
-| 2026-12-04 | Collibra Blog | [Collibra Guardian Agents: Real-time oversight for autonomous AI, now generally available](https://www.collibra.com/blog/collibra-guardian-agents-real-time-oversight-for-autonomous-ai-now-generally-available) |
-| 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
 
 ### Low priority sources
 
@@ -47,13 +36,7 @@ Last run: **2026-12-06T12:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | Center for Data Innovation | [Mapping Mining and Biodiversity](https://datainnovation.org/2026/12/mapping-mining-and-biodiversity/) |
 | 2026-12-04 | OECD.AI — Policy Observatory blog | [How can policymakers manage AI risks under uncertainty?](https://wp.oecd.ai/how-can-policymakers-manage-ai-risks-under-uncertainty/) |
 | 2026-12-04 | The Record (Recorded Future News) | [Texas investigating cyberattack on state environmental agency](https://therecord.media/texas-cyberattack-environmental-outage) |
-| 2026-12-04 | International Data Spaces Association | [IDSA and BigObject to establish IDSA Competence Center in Taiwan](https://internationaldataspaces.org/idsa-and-bigobject-to-establish-ids-competence-center-in-taiwan/) |
-| 2026-12-04 | Stibo Systems Blog | [Beyond the menu](https://www.stibosystems.com/blog/beyond-the-menu) |
-| 2026-12-04 | Gaia-X | [FluxionSystem joins Gaia-X, transforming manufacturing through physics-validated AI](https://gaia-x.eu/fluxionsystem-joins-gaia-x-transforming-manufacturing-through-physics-validated-ai/) |
 | 2026-12-03 | Center for Security and Emerging Technology (CSET) | [Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms](https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/) |
-| 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/) |
-| 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code/) |
-| 2026-12-02 | EPIC — Electronic Privacy Information Center | [Watching the Watchers: ALPRs Under Fire from House Judiciary Committee](https://epic.org/watching-the-watchers-alprs-under-fire-from-house-judiciary-committee/) |
 | 2026-11-25 | Center for Security and Emerging Technology (CSET) | [China’s Military Eye AI Weapons](https://cset.georgetown.edu/article/chinas-military-eye-ai-weapons/) |
 
 ## Source problems
