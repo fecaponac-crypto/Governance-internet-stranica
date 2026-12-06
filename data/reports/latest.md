@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-06T09:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-06T12:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (41)
+## New items, last 48 hours (37)
 
 ### High priority sources
 
@@ -31,9 +31,7 @@ Last run: **2026-12-06T09:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | CDO Magazine | [Leadership Moves Dun & Bradstreet Promotes Donal Cavanagh to Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/dun-bradstreet-promotes-donal-cavanagh-to-chief-information-officer) |
 | 2026-12-04 | CNIL (France) | [Journée RGPD à Poitiers : des échanges au cœur des enjeux numériques](https://www.cnil.fr/fr/retour-journee-rgpd-poitiers) |
 | 2026-12-04 | UK Department for Science, Innovation and Technology | [Transparency data: GDS Responsible AI Advisory Panel: meeting summaries](https://www.gov.uk/government/publications/gds-responsible-ai-advisory-panel-meeting-summaries) |
-| 2026-12-04 | DATAVERSITY | [The Data Paradox: Quality vs. Quantity in the Era of Modern Architectures and Enterprise LLMs](https://www.dataversity.net/articles/the-data-paradox-quality-vs-quantity-in-the-era-of-modern-architectures-and-enterprise-llms/) |
 | 2026-12-04 | Collibra Blog | [Collibra Guardian Agents: Real-time oversight for autonomous AI, now generally available](https://www.collibra.com/blog/collibra-guardian-agents-real-time-oversight-for-autonomous-ai-now-generally-available) |
-| 2026-12-03 | European Data Protection Supervisor (EDPS) | [Latest episode of Newsletter Digest is out](https://www.edps.europa.eu/press-publications/press-news/news/2026/latest-episode-newsletter-digest-out) |
 | 2026-12-03 | CNIL (France) | [Ordre du jour de la séance plénière du 3 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-3-decembre-2026) |
 
 ### Low priority sources
@@ -52,8 +50,6 @@ Last run: **2026-12-06T09:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-04 | International Data Spaces Association | [IDSA and BigObject to establish IDSA Competence Center in Taiwan](https://internationaldataspaces.org/idsa-and-bigobject-to-establish-ids-competence-center-in-taiwan/) |
 | 2026-12-04 | Stibo Systems Blog | [Beyond the menu](https://www.stibosystems.com/blog/beyond-the-menu) |
 | 2026-12-04 | Gaia-X | [FluxionSystem joins Gaia-X, transforming manufacturing through physics-validated AI](https://gaia-x.eu/fluxionsystem-joins-gaia-x-transforming-manufacturing-through-physics-validated-ai/) |
-| 2026-12-04 | Autorité de protection des données (Belgium) | [Portail APD : interruptions possibles ce 04/12/2026](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/04/portail-apd-interruptions-possibles-ce-04122026) |
-| 2026-12-04 | LfDI Baden-Württemberg (Germany) | [Informationsfreiheit: unverzichtbarer Bestandteil der Demokratie](https://www.baden-wuerttemberg.datenschutz.de/ikf-demokratie-pm/) |
 | 2026-12-03 | Center for Security and Emerging Technology (CSET) | [Beyond Nvidia, Democrats set their sights on preventing AI’s worst harms](https://cset.georgetown.edu/article/beyond-nvidia-democrats-set-their-sights-on-preventing-ais-worst-harms/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code-2/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Design It For Us Release 2027 Model Age-Appropriate Design Code](https://epic.org/press-release-epic-and-design-it-for-us-release-2027-model-age-appropriate-design-code/) |

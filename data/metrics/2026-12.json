@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-06T09:17:39Z",
+ "updated": "2026-12-06T12:17:40Z",
  "portal": {
   "published_total": 205,
   "published_this_month": 25,
@@ -13,7 +13,7 @@
  },
  "pipeline": {
   "items_collected": 169,
-  "runs": 56,
+  "runs": 57,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
    "skipped": 136,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 153,
-  "visits": 147,
+  "page_views": 154,
+  "visits": 148,
   "bots_excluded": true,
   "by_day": [
    {
@@ -64,8 +64,8 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 8,
-    "visits": 8
+    "page_views": 9,
+    "visits": 9
    }
   ],
   "top_pages": [
@@ -87,7 +87,7 @@
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 5
+    "page_views": 6
    },
    {
     "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
@@ -121,7 +121,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 18
+    "page_views": 19
    },
    {
     "countryName": "NL",
@@ -155,7 +155,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 145
+    "page_views": 146
    },
    {
     "refererHost": "datagovernancesignal.com",
