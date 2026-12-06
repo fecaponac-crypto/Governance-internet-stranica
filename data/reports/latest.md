@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-06T00:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-06T03:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
 ## New items, last 48 hours (41)
 
@@ -62,7 +62,7 @@ Last run: **2026-12-06T00:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **European Insurance and Occupational Pensions Authority (EIOPA)** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://www.eiopa.europa.eu/node/4816/rss_en`
+_None._
 
 ## Check manually (weekly)
 
