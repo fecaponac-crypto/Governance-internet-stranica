@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-06T15:17:33Z",
+ "updated": "2026-12-06T17:55:41Z",
  "portal": {
   "published_total": 205,
   "published_this_month": 25,
@@ -13,7 +13,7 @@
  },
  "pipeline": {
   "items_collected": 169,
-  "runs": 58,
+  "runs": 59,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
    "skipped": 136,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 155,
-  "visits": 148,
+  "page_views": 161,
+  "visits": 154,
   "bots_excluded": true,
   "by_day": [
    {
@@ -64,18 +64,18 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 10,
-    "visits": 9
+    "page_views": 16,
+    "visits": 15
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 18
+    "requestPath": "/",
+    "page_views": 19
    },
    {
-    "requestPath": "/",
-    "page_views": 15
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "page_views": 18
    },
    {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
@@ -90,11 +90,11 @@
     "page_views": 6
    },
    {
-    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
     "page_views": 4
    },
    {
-    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
+    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
     "page_views": 4
    },
    {
@@ -106,18 +106,18 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/",
+    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 3
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 37
+    "page_views": 41
    },
    {
     "countryName": "CN",
-    "page_views": 29
+    "page_views": 31
    },
    {
     "countryName": "SG",
@@ -155,7 +155,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 146
+    "page_views": 151
    },
    {
     "refererHost": "datagovernancesignal.com",
@@ -164,6 +164,10 @@
    {
     "refererHost": "go.bsky.app",
     "page_views": 2
+   },
+   {
+    "refererHost": "bing.com",
+    "page_views": 1
    }
   ]
  },
