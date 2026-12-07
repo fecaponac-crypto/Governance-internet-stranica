@@ -1,6 +1,6 @@
 ---
 title: "Irish DPC secures commitments from several tech firms not to train AI on private messages accessed by agents"
-date: 2026-12-07
+date: 2026-12-04
 dek: "The DPC told companies it leads on under the GDPR that training on private communications is not compliant, and secured commitments on special category data from several of them."
 whyItMatters: "The lead GDPR regulator for a number of global technology companies has stated plainly that AI model training based on private communications is not compliant with the GDPR, which sets a clear line for any organisation building or deploying agents connected to email or messaging. Teams should map which data sources their agents can access and whether any of that data flows into model training, including data about non-users who correspond with the account holder. Special category data reached through connected apps needs its own lawful-basis and Article 9 assessment before any training use, and opt-out mechanisms should be documented and working."
 categories: [privacy, ai-governance, regulation]
