@@ -200,7 +200,7 @@
   status: correct
   resolved: 2026-11-23
   evidence:
-    title: "Ley Chile: Ley 21.855, published in the Diario Oficial on 23 November 2026"
+    title: 'Ley Chile: Ley 21.855, published in the Diario Oficial on 23 November 2026'
     url: https://www.bcn.cl/leychile/navegar?idNorma=1230520
 - id: 2026-11-16-2
   claim: Meta publicly states, or is credibly reported, by 15 January 2027 that it is appealing or otherwise legally challenging the Garante's €805 million decision.
@@ -377,4 +377,92 @@
     url: https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/11/25/donnees-de-12-million-de-flamands-volees-soyez-vigilants
   made: 2026-11-30
   due: 2027-01-31
+  status: open
+- id: 2026-12-07-1
+  claim: The Amsterdam court will deliver its ruling on Dutch groups' bid to halt sales of Meta's AI glasses by 31 December 2026.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Your agent inventory is now evidence'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-07/
+  made: 2026-12-07
+  due: 2026-12-31
+  confidence: 65
+  status: open
+- id: 2026-12-07-2
+  claim: CalPrivacy or the California Attorney General will announce at least one further CCPA enforcement action that includes failure to honour opt-out preference signals by 31 January 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Your agent inventory is now evidence'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-07/
+  made: 2026-12-07
+  due: 2027-01-31
+  confidence: 60
+  status: open
+- id: 2026-12-07-3
+  claim: Salesforce enterprise and partner agents will reach general availability by 28 February 2027, and Salesforce will not have started metering agent usage by that date.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Your agent inventory is now evidence'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-07/
+  made: 2026-12-07
+  due: 2027-02-28
+  confidence: 55
+  status: open
+- id: 2026-12-07-4
+  claim: Salesforce personal agents and agent registration will become generally available on 8 December 2026.
+  by: Salesforce
+  role: Company
+  quote: 'December 8: Personal agents and agent registration go GA, with included capacity and baseline security.'
+  source:
+    title: Agents pricing and packaging update
+    url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
+  made: 2026-12-07
+  due: 2026-12-08
+  status: open
+- id: 2026-12-07-5
+  claim: Salesforce Premium Agentic Security will reach general availability on 21 January 2027.
+  by: Salesforce
+  role: Company
+  quote: 'January 21: Premium Agentic Security is targeted to GA.'
+  source:
+    title: Agents pricing and packaging update
+    url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
+  made: 2026-12-07
+  due: 2027-01-21
+  status: open
+- id: 2026-12-07-6
+  claim: Salesforce enterprise and partner agents will reach general availability in February 2027.
+  by: Salesforce
+  role: Company
+  quote: 'February: Enterprise and partner agents are targeted go GA.'
+  source:
+    title: Agents pricing and packaging update
+    url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
+  made: 2026-12-07
+  due: 2027-02-28
+  status: open
+- id: 2026-12-07-7
+  claim: Salesforce in Claude will reach general availability on 14 December 2026.
+  by: Salesforce
+  role: Company
+  quote: 'December 14: Salesforce in Claude is targeted for GA.'
+  source:
+    title: Agents pricing and packaging update
+    url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
+  made: 2026-12-07
+  due: 2026-12-14
+  status: open
+- id: 2026-12-07-8
+  claim: Amazon's Trainium4 chip will launch in 2027.
+  by: Amazon
+  role: Company
+  quote: Trainium4, announced last year, is already exceeding its performance goals ahead of a 2027 launch.
+  source:
+    title: Welcome to the AWS re:Invent News Briefing
+    url: https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates
+  made: 2026-12-07
+  due: 2027-12-31
   status: open
