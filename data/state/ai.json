@@ -3033,6 +3033,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "34129352aa4ae924": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic newsletter with no specific governance news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "347053b5b61d6f50": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -4463,6 +4472,18 @@
    "importance": 1,
    "reason": "Semiconductor export controls story with no data governance, privacy or AI governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "4bfb0958c400ff26": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Court ruling on discoverability of AI-generated ambient recordings is a legal development with records governance implications, though a state trial court decision.",
+   "relevant": true,
    "same_story_as": null
   },
   "4c1302a07aad978a": {
@@ -6082,6 +6103,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "6a08c466cc69bde7": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Federal AI inventory gaps in safeguard records is a government AI governance transparency item with practical relevance, though details are thin.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "6a3afdd5d40595f3": {
    "at": "2026-11-18T12:17:45Z",
    "categories": [],
@@ -6172,6 +6205,22 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "IAPP regional note on AI governance moving into practice in Latin America; practical but general.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "6b88c0b4b75a48d8": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ey-survey-99-of-organisations-using-ai-agents-report-an-issue-or-near",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/233",
+   "primary_found": true,
+   "reason": "EY survey on AI agent incidents is research with governance implications, though it is a survey from a consultancy.",
    "relevant": true,
    "same_story_as": null
   },
@@ -7728,6 +7777,23 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/124",
    "primary_found": false,
    "reason": "CJEU judgment on EDPS action against Parliament and Council over Europol personal data processing; a landmark ruling on data protection limits for law enforcement with practical implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "862d4cb8b4baa4d4": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "new-york-dfs-seeks-information-on-consumer-facing-ai-agents-in-financi",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/234",
+   "primary_found": true,
+   "reason": "New York regulator seeking information on consumer-facing AI agents is regulator action on AI governance, relevant to the NY AG ASSET unit coverage but a distinct inquiry.",
    "relevant": true,
    "same_story_as": null
   },
@@ -9919,6 +9985,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b23fc9e2d2ca1bbd": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "doj-memo-tells-prosecutors-to-assess-who-oversees-corporate-ai-what-da",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/235",
+   "primary_found": false,
+   "reason": "DOJ guidance on examining corporate AI governance is a regulator position; closely related to existing DOJ compliance programme article but framed as prosecutor guidance on AI systems, so treated as distinct.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b297eebcf6a1aab7": {
    "at": "2026-10-29T18:18:27Z",
    "categories": [
@@ -11616,6 +11699,18 @@
    "error": "source not readable: HTTP 403",
    "importance": 3,
    "reason": "New EU consumer-harm rules with fines up to 6% of turnover affect platform obligations; notable but details limited from excerpt alone.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "ccb97ce9c39f10fd": {
+   "at": "2026-12-07T06:17:43Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Fair open credit scoring framework from AlgorithmWatch offers concrete governance proposals on algorithmic scoring from a specialist civil-society source.",
    "relevant": true,
    "same_story_as": null
   },
@@ -14817,8 +14912,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 118,
-   "usd": 5.7552
+   "calls": 126,
+   "usd": 6.2316
   }
  }
 }
