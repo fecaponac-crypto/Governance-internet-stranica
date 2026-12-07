@@ -1,15 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-07T00:16:55Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-07T03:17:30Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (2)
+## New items, last 48 hours (1)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
-| 2026-12-05 | CDO Magazine | [US Federal News Bureau AHRQ, Treasury and Weather Service Advance Federal AI Projects](https://www.cdomagazine.tech/us-federal-news-bureau/ahrq-treasury-and-weather-service-advance-federal-ai-projects) |
-| 2026-12-05 | CDO Magazine | [Artificial Intelligence Researchers Detail Three Zero-Click Data Theft Paths in Microsoft 365 Copilot](https://www.cdomagazine.tech/aiml/researchers-detail-three-zero-click-data-theft-paths-in-microsoft-365-copilot) |
+| 2026-12-07 | POLITICO Europe — Technology | [Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims](https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 
 ## Source problems
 

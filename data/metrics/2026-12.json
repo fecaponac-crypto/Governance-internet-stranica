@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-07T00:17:07Z",
+ "updated": "2026-12-07T03:18:31Z",
  "portal": {
   "published_total": 205,
   "published_this_month": 25,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 169,
-  "runs": 62,
+  "items_collected": 170,
+  "runs": 63,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
    "skipped": 136,
    "failed": 4,
-   "drafted": 26,
+   "drafted": 27,
    "duplicate": 4
   },
-  "ai_spend_usd": 5.2567,
+  "ai_spend_usd": 5.4849,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 167,
-  "visits": 160,
+  "page_views": 180,
+  "visits": 173,
   "bots_excluded": true,
   "by_day": [
    {
@@ -69,8 +69,8 @@
    },
    {
     "date": "2026-12-07",
-    "page_views": 1,
-    "visits": 1
+    "page_views": 14,
+    "visits": 14
    }
   ],
   "top_pages": [
@@ -87,12 +87,20 @@
     "page_views": 14
    },
    {
+    "requestPath": "/news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/",
+    "page_views": 11
+   },
+   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 11
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 6
+   },
+   {
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "page_views": 4
    },
    {
     "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
@@ -103,22 +111,14 @@
     "page_views": 4
    },
    {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
-    "page_views": 3
-   },
-   {
     "requestPath": "/news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/",
-    "page_views": 3
-   },
-   {
-    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 3
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 41
+    "page_views": 43
    },
    {
     "countryName": "CN",
@@ -126,7 +126,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 20
+    "page_views": 26
    },
    {
     "countryName": "NL",
@@ -134,22 +134,22 @@
    },
    {
     "countryName": "DE",
-    "page_views": 7
+    "page_views": 9
    },
    {
     "countryName": "AE",
     "page_views": 6
    },
    {
-    "countryName": "JP",
-    "page_views": 5
-   },
-   {
     "countryName": "ID",
-    "page_views": 5
+    "page_views": 6
    },
    {
     "countryName": "VN",
+    "page_views": 6
+   },
+   {
+    "countryName": "JP",
     "page_views": 5
    },
    {
@@ -160,7 +160,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 154
+    "page_views": 167
    },
    {
     "refererHost": "datagovernancesignal.com",

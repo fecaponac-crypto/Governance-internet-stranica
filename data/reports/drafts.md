@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-07T00:17:05Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-07T03:17:44Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$5.26** of $45 budget (113 calls)
+AI spend this month: **$5.48** of $45 budget (117 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **Advocacy groups ask Dutch privacy regulator to investigate Microsoft over Palestinians' data processing** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/231
 
 ## Recently skipped by triage
 
