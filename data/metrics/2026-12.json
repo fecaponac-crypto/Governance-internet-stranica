@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-07T18:18:17Z",
+ "updated": "2026-12-07T21:17:42Z",
  "portal": {
-  "published_total": 214,
-  "published_this_month": 34,
+  "published_total": 215,
+  "published_this_month": 35,
   "published_this_month_by_importance": {
-   "3": 21,
+   "3": 22,
    "2": 7,
    "4": 6
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 206,
-  "runs": 69,
+  "items_collected": 209,
+  "runs": 70,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
-   "skipped": 161,
+   "skipped": 164,
    "failed": 4,
    "drafted": 37,
    "duplicate": 5
   },
-  "ai_spend_usd": 7.7835,
+  "ai_spend_usd": 7.7843,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 34,
+  "drafts_published": 35,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 227,
-  "visits": 214,
+  "page_views": 233,
+  "visits": 220,
   "bots_excluded": true,
   "by_day": [
    {
@@ -69,14 +69,14 @@
    },
    {
     "date": "2026-12-07",
-    "page_views": 61,
-    "visits": 55
+    "page_views": 67,
+    "visits": 61
    }
   ],
   "top_pages": [
    {
     "requestPath": "/",
-    "page_views": 24
+    "page_views": 25
    },
    {
     "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
@@ -99,11 +99,11 @@
     "page_views": 11
    },
    {
-    "requestPath": "/news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 6
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/",
     "page_views": 6
    },
    {
@@ -111,18 +111,18 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
     "page_views": 4
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 54
+    "page_views": 55
    },
    {
     "countryName": "CN",
-    "page_views": 40
+    "page_views": 41
    },
    {
     "countryName": "SG",
@@ -145,11 +145,11 @@
     "page_views": 7
    },
    {
-    "countryName": "HR",
+    "countryName": "AE",
     "page_views": 7
    },
    {
-    "countryName": "AE",
+    "countryName": "HR",
     "page_views": 7
    },
    {
@@ -160,7 +160,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 203
+    "page_views": 206
    },
    {
     "refererHost": "datagovernancesignal.com",
@@ -169,6 +169,10 @@
    {
     "refererHost": "www.facebook.com",
     "page_views": 4
+   },
+   {
+    "refererHost": "www.bing.com",
+    "page_views": 3
    },
    {
     "refererHost": "chatgpt.com",
