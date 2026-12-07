@@ -665,6 +665,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0b9dc150e801d122": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event promotion for an open source policy summit.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0bdc6ee9d8c2791a": {
    "at": "2026-11-19T20:41:02Z",
    "categories": [
@@ -5118,6 +5129,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "548e068a71308280": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event promotion for EuroDIG.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "54920c7f35929ec2": {
    "at": "2026-11-12T12:17:47Z",
    "categories": [
@@ -5814,6 +5836,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "64c7699dd585caa4": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Technical RDF modelling article without governance news angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "64daaf919430282b": {
    "at": "2026-11-06T12:18:30Z",
    "categories": [],
@@ -5989,6 +6022,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "6766cb9d30bd0e71": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing for Collibra marketplace listing; not a genuine launch or acquisition.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "67b79f31be0e1e0e": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -6130,6 +6174,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Interview on quantum computing hardware with no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6910caf64f995bca": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event promotion for re:publica.",
    "relevant": false,
    "same_story_as": null
   },
@@ -6657,6 +6712,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "70d763dd112b1947": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "reddit-withdraws-appeal-and-accepts-ico-s-14-47m-fine-over-children-s",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/240",
+   "primary_found": true,
+   "reason": "Reddit agrees to pay nearly $19m UK ICO fine over children's protection failings; a notable enforcement outcome under the children's code.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "70f87f6bfcb3fc1f": {
    "at": "2026-11-10T14:57:08Z",
    "categories": [],
@@ -7010,6 +7081,17 @@
    "importance": 2,
    "reason": "Funding round for a data analytics platform built for AI agents; a market item with limited governance angle, so modest importance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "784b61805197065e": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Cyberattack outage on Greek tax portal; no clear data governance angle beyond unconfirmed data exposure, not enough detail.",
+   "relevant": false,
    "same_story_as": null
   },
   "7870b3e44d1b546f": {
@@ -7761,6 +7843,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Italian DPA fine for unlawful telemarketing and failure to handle a data subject request.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "83d678c4123be00a": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "security",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "new-york-dfs-links-post-quantum-cryptography-readiness-to-part-500-ass",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/241",
+   "primary_found": true,
+   "reason": "NYDFS industry letter ties post-quantum readiness to Part 500 risk assessment, asset inventory and third-party requirements; regulator guidance with concrete compliance implications.",
    "relevant": true,
    "same_story_as": null
   },
@@ -10138,6 +10237,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b361cec730a116ee": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic vendor blog explainer on data governance frameworks; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b37743d658cb049a": {
    "at": "2026-11-19T00:17:58Z",
    "categories": [
@@ -10754,6 +10864,23 @@
    "importance": 1,
    "reason": "Generic thought-leadership on defender readiness; no concrete governance development.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "bc720b46b6d81b77": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/239",
+   "primary_found": false,
+   "reason": "Irish DPC statement on AI agents, personalised intelligence tools and AI model training is a regulator statement with direct governance consequences; excerpt is minimal but title signals substantive guidance. Related to X Grok DPC intervention coverage but distinct regulator statement.",
+   "relevant": true,
    "same_story_as": null
   },
   "bc7e7db1a56fa591": {
@@ -11488,6 +11615,17 @@
    "primary_found": true,
    "reason": "Salesforce requiring AI agents to register and identify themselves; concrete agent governance practice.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "c654daa5b131fc3e": {
+   "at": "2026-12-07T15:17:48Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event promotion for a digital rights forum.",
+   "relevant": false,
    "same_story_as": null
   },
   "c661634858101d4c": {
@@ -15042,8 +15180,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 140,
-   "usd": 7.0801
+   "calls": 150,
+   "usd": 7.5677
   }
  }
 }

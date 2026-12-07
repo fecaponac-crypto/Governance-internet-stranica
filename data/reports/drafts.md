@@ -1,27 +1,29 @@
 # Drafts report
 
-Last run: **2026-12-07T12:17:41Z** · candidates 6 · scored 6 · selected 1 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-07T15:17:48Z** · candidates 11 · scored 11 · selected 3 · drafted 3 · failed 0 · queued for next run 0
 
-AI spend this month: **$7.08** of $45 budget (140 calls)
+AI spend this month: **$7.57** of $45 budget (150 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [Response to the European Commission’s consultation on the EU KIDS Act for child online safety](https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/) repeats `edri-urges-submissions-criticising-age-verification-in-commission-s-pr`
+- ✅ (✏️ 4 corrected automatically) **Irish DPC secures commitments from several tech firms not to train AI on private messages accessed by agents** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/239
+- ℹ️ not fact-checked **Reddit withdraws appeal and accepts ICO's £14.47m fine over children's privacy failures** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/240
+- ℹ️ not fact-checked **New York DFS links post-quantum cryptography readiness to Part 500 asset inventories and risk assessments** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/241
 
 ## Recently skipped by triage
 
-- (1) Leadership appointment news; hiring/people moves are not relevant.
+- (1) Generic vendor blog explainer on data governance frameworks; not news.
+- (1) Cyberattack outage on Greek tax portal; no clear data governance angle beyond unconfirmed data exposure, not enough detail.
+- (1) Technical RDF modelling article without governance news angle.
+- (1) Event promotion for a digital rights forum.
+- (1) Event promotion for EuroDIG.
+- (1) Event promotion for re:publica.
+- (1) Event promotion for an open source policy summit.
+- (1) Vendor marketing for Collibra marketplace listing; not a genuine launch or acquisition.
 - (3) Same AEPD biometric access control guidance already covered in existing article.
+- (1) Leadership appointment news; hiring/people moves are not relevant.
+- (1) AI effects on bug bounties is security industry commentary without a clear data governance angle.
 - (2) IDSA knowledge base update to data space rulebook, reference architecture and glossary; a governance standard update of modest importance.
 - (2) Practical piece linking DSAR handling to data governance readiness; mostly general commentary from a lower-reliability outlet, so kept at worth knowing.
-- (1) AI effects on bug bounties is security industry commentary without a clear data governance angle.
 - (1) Book promotion and generic thought-leadership with no governance news content.
 - (1) Generic newsletter with no specific governance news.
-- (2) Court ruling on discoverability of AI-generated ambient recordings is a legal development with records governance implications, though a state trial court decision.
-- (2) Federal AI inventory gaps in safeguard records is a government AI governance transparency item with practical relevance, though details are thin.
-- (2) Fair open credit scoring framework from AlgorithmWatch offers concrete governance proposals on algorithmic scoring from a specialist civil-society source.
-- (1) Generic federal news roundup on AI projects with no concrete governance consequence; title only, no substance.
-- (1) Interview promotion on China's military AI chips; no data governance angle.
-- (1) Media mention of a think-tank analyst; general political coverage of AI safeguards without a concrete governance consequence.
-- (1) Recap of a conference session with vendor co-founder; event-style promotional content without a concrete governance development.
-- (2) Vendor blog with customer examples; marketing-style content rather than genuine launch or research, though it has some practical catalogue measurement angle.
