@@ -24,7 +24,7 @@ sources:
   - name: "Privacy Matters (DLA Piper)"
     title: "UK National Security (State Threats) Act 2026"
     url: "https://privacymatters.dlapiper.com/2026/12/uk-national-security-state-threats-act-2026/"
-related: []
+related: [uk-plans-ransomware-payment-ban-for-public-sector-and-critical-infrast]
 card:
   figure: "14 years"
   caption: "Maximum prison term for supporting or assisting a designated foreign-threat body"
