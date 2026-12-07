@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-07T08:35:50Z",
+ "updated": "2026-12-07T09:18:35Z",
  "portal": {
-  "published_total": 208,
-  "published_this_month": 28,
+  "published_total": 209,
+  "published_this_month": 29,
   "published_this_month_by_importance": {
    "3": 18,
-   "2": 5,
+   "2": 6,
    "4": 5
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 178,
-  "runs": 65,
+  "items_collected": 181,
+  "runs": 66,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
-   "skipped": 140,
+   "skipped": 141,
    "failed": 4,
-   "drafted": 31,
+   "drafted": 33,
    "duplicate": 4
   },
-  "ai_spend_usd": 6.3404,
+  "ai_spend_usd": 6.6917,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 28,
+  "drafts_published": 29,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 183,
-  "visits": 176,
+  "page_views": 187,
+  "visits": 180,
   "bots_excluded": true,
   "by_day": [
    {
@@ -69,8 +69,8 @@
    },
    {
     "date": "2026-12-07",
-    "page_views": 17,
-    "visits": 17
+    "page_views": 21,
+    "visits": 21
    }
   ],
   "top_pages": [
@@ -99,6 +99,10 @@
     "page_views": 6
    },
    {
+    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "page_views": 4
+   },
+   {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
     "page_views": 4
    },
@@ -107,22 +111,18 @@
     "page_views": 4
    },
    {
-    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 4
-   },
-   {
-    "requestPath": "/news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/",
-    "page_views": 3
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 44
+    "page_views": 45
    },
    {
     "countryName": "CN",
-    "page_views": 32
+    "page_views": 34
    },
    {
     "countryName": "SG",
@@ -160,7 +160,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 170
+    "page_views": 174
    },
    {
     "refererHost": "datagovernancesignal.com",

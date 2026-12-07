@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-07T08:35:50Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-07T09:18:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**176 visits · 183 page views** this month (bots excluded)
+**180 visits · 187 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -14,7 +14,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-04 | 51 | 51 |
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
-| 2026-12-07 | 17 | 17 |
+| 2026-12-07 | 21 | 21 |
 
 ## Top pages
 
@@ -24,15 +24,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 11
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 6
+- /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
 - /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 4
 - /news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/ — 4
-- /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
-- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
+- /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/ — 4
 
 ## Countries
 
-- US — 44
-- CN — 32
+- US — 45
+- CN — 34
 - SG — 26
 - NL — 9
 - DE — 9
@@ -44,7 +44,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 170
+- (direct) — 174
 - datagovernancesignal.com — 7
 - www.facebook.com — 2
 - go.bsky.app — 2

@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-07T08:35:19Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-07T09:17:34Z** · candidates 3 · scored 3 · selected 2 · drafted 2 · failed 0 · queued for next run 0
 
-AI spend this month: **$6.34** of $45 budget (129 calls)
+AI spend this month: **$6.69** of $45 budget (135 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **AlgorithmWatch study proposes public credit data pool to break Schufa's hold on German credit scoring** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/236
+- ℹ️ not fact-checked **Dutch AP's seventh AI risk report says AI is outpacing society and urges a national AI resilience programme** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/237
+- ℹ️ not fact-checked **Gartner's Zachary Smith argues CISOs must own identity and access management as AI agents multiply** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/238
 
 ## Recently skipped by triage
 
+- (1) Book promotion and generic thought-leadership with no governance news content.
 - (1) Generic newsletter with no specific governance news.
 - (2) Court ruling on discoverability of AI-generated ambient recordings is a legal development with records governance implications, though a state trial court decision.
 - (2) Federal AI inventory gaps in safeguard records is a government AI governance transparency item with practical relevance, though details are thin.
@@ -24,4 +26,3 @@ AI spend this month: **$6.34** of $45 budget (129 calls)
 - (1) Community event promotion/discussion piece, not news.
 - (2) Law-firm recap of US state minors online laws; a summary of existing rules rather than a new development, and not clearly actionable.
 - (1) Interview on quantum computing hardware with no governance angle.
-- (2) UK frontier AI safety pledges could touch AI governance, but the excerpt is missing and the item lacks concrete detail to judge its practitioner impact.

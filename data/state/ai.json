@@ -269,6 +269,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "057c4024a09e83a0": {
+   "at": "2026-12-07T09:17:34Z",
+   "categories": [
+    "ai-governance",
+    "strategy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/237",
+   "primary_found": false,
+   "reason": "Dutch AP (data protection authority) report warning AI development outpaces society; policy/regulator perspective with governance angle, but general rather than an actionable obligation.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "058af24460d1da3e": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -1066,6 +1083,17 @@
    "importance": 2,
    "reason": "Reports Democratic plans for new AI legislation on model safety; a pending legislative proposal with limited detail in the excerpt, so worth knowing rather than urgent.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "130b13a382777646": {
+   "at": "2026-12-07T09:17:34Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Book promotion and generic thought-leadership with no governance news content.",
+   "relevant": false,
    "same_story_as": null
   },
   "1331c1487079abe4": {
@@ -3852,6 +3880,23 @@
    "importance": 1,
    "reason": "Generic newsletter issue with no specific news item or governance angle identified from title and excerpt.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "41da7ad0a3870a93": {
+   "at": "2026-12-07T09:17:34Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "gartner-s-zachary-smith-argues-cisos-must-own-identity-and-access-mana",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/238",
+   "primary_found": false,
+   "reason": "Gartner analyst view on IAM and access control for AI agents, giving practitioners a concrete governance direction for agent access.",
+   "relevant": true,
    "same_story_as": null
   },
   "41f98bd13c283814": {
@@ -14929,8 +14974,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 129,
-   "usd": 6.3404
+   "calls": 135,
+   "usd": 6.6917
   }
  }
 }
