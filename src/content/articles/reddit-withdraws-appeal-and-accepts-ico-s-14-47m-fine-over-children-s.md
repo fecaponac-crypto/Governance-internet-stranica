@@ -1,6 +1,6 @@
 ---
 title: "Reddit withdraws appeal and accepts ICO's £14.47m fine over children's privacy failures"
-date: 2026-12-07
+date: 2026-12-04
 dek: "The penalty, issued in February 2026 for missing age checks and no children's DPIA, is now final and must be paid in full, the UK regulator said."
 whyItMatters: "The ICO treated the absence of age checks as removing the lawful basis for processing children's data, not merely as a safety gap. Organisations whose terms exclude under-13s but which do not verify age should review whether they are processing children's data without a lawful basis. Where minors are allowed to use a service, privacy teams should confirm that a DPIA specifically covering children's data exists and that its identified risks have been mitigated."
 categories: [privacy, regulation]
