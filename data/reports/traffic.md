@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-07T21:17:42Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-07T22:55:41Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**220 visits · 233 page views** this month (bots excluded)
+**222 visits · 235 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -14,7 +14,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-04 | 51 | 51 |
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
-| 2026-12-07 | 61 | 67 |
+| 2026-12-07 | 63 | 69 |
 
 ## Top pages
 
@@ -24,15 +24,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 14
 - /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 11
+- /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 7
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 6
-- /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 6
 - /enforcement/ — 5
 - /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
 
 ## Countries
 
 - US — 55
-- CN — 41
+- CN — 42
 - SG — 32
 - NL — 9
 - DE — 9
@@ -44,7 +44,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 206
+- (direct) — 208
 - datagovernancesignal.com — 13
 - www.facebook.com — 4
 - www.bing.com — 3

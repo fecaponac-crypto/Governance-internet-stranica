@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2026-12-07T21:17:38Z** · candidates 3 · scored 3 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-07T22:55:39Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$7.78** of $45 budget (155 calls)
 
@@ -10,9 +10,9 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) Vendor blog on Purview retirement affecting catalog planning; it is product-driven but gives concrete migration timing relevant to catalog governance practitioners, so kept low importance.
-- (1) Newsletter piece about communication around AI and cryptography with no concrete governance consequence.
 - (3) Same story as existing article on the New York Attorney General ASSET unit.
+- (1) Newsletter piece about communication around AI and cryptography with no concrete governance consequence.
+- (2) Vendor blog on Purview retirement affecting catalog planning; it is product-driven but gives concrete migration timing relevant to catalog governance practitioners, so kept low importance.
 - (1) Cyber-response internal memo story without a data governance consequence.
 - (1) Generic patch-cycle news without a data governance angle.
 - (1) Product how-to for Redshift sizing; no governance angle.
