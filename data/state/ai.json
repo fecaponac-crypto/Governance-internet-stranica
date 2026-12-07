@@ -13290,6 +13290,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e67138ad05cfc5c1": {
+   "at": "2026-12-07T08:35:19Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/236",
+   "primary_found": false,
+   "reason": "Research study on fairer, more transparent credit scoring in Germany (FOCiS) with concrete demands; a significant report on algorithmic scoring governance, though the excerpt is in German and sourced from an advocacy group.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e6aa966aa009d0d7": {
    "at": "2026-10-26T18:18:09Z",
    "categories": [],
@@ -14912,8 +14929,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 126,
-   "usd": 6.2316
+   "calls": 129,
+   "usd": 6.3404
   }
  }
 }

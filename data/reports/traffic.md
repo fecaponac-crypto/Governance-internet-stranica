@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-07T06:19:15Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-07T08:35:50Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **176 visits · 183 page views** this month (bots excluded)
 
@@ -27,7 +27,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 4
 - /news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/ — 4
 - /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
-- /news/us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch/ — 3
+- /news/noyb-files-five-gdpr-complaints-against-scale-ai-over-tracking-and-bio/ — 3
 
 ## Countries
 

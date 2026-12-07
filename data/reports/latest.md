@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-07T06:17:33Z** · sources checked: 81 · failed: 0 · new items this run: 7
+Last run: **2026-12-07T08:35:06Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (8)
+## New items, last 48 hours (9)
 
 ### Medium priority sources
 
@@ -19,6 +19,7 @@ Last run: **2026-12-07T06:17:33Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-07 | AlgorithmWatch | [Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird](https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/) |
 | 2026-12-07 | AlgorithmWatch | [FOCiS – Faires und offenes Kredit-Scoring](https://algorithmwatch.org/de/focis/) |
 | 2026-12-07 | Data Engineering Weekly | [Data Engineering Weekly #299](https://www.dataengineeringweekly.com/p/data-engineering-weekly-299) |
 
