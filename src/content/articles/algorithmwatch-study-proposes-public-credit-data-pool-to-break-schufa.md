@@ -17,7 +17,7 @@ sources:
     title: "Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird"
     url: "https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/"
     primary: true
-related: []
+related: [german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a]
 card:
   figure: "4 demands"
   caption: "AlgorithmWatch's FOCiS study sets out four reforms to German credit scoring"
