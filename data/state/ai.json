@@ -3308,6 +3308,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "39e7e327e53767a9": {
+   "at": "2026-12-07T12:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same AEPD biometric access control guidance already covered in existing article.",
+   "relevant": false,
+   "same_story_as": "spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne"
+  },
   "39fb61182a0c7312": {
    "at": "2026-11-17T06:17:35Z",
    "categories": [],
@@ -4157,6 +4168,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "453b54bc5b9b12b0": {
+   "at": "2026-12-07T12:17:41Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Leadership appointment news; hiring/people moves are not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4555140d044eb55f": {
    "at": "2026-11-09T09:18:38Z",
    "categories": [
@@ -4360,6 +4380,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog post on agent observability, marketing-style how-to without a launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "49654d0c181c3806": {
+   "at": "2026-12-07T12:17:41Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "AI effects on bug bounties is security industry commentary without a clear data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -6848,6 +6879,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7680be5e3fd474a6": {
+   "at": "2026-12-07T12:17:41Z",
+   "categories": [
+    "metadata",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "IDSA knowledge base update to data space rulebook, reference architecture and glossary; a governance standard update of modest importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "76af35d96ed52712": {
    "at": "2026-11-03T06:18:35Z",
    "categories": [
@@ -8809,6 +8852,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9b5c479ae17fe163": {
+   "at": "2026-12-07T12:17:41Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "edri-urges-submissions-criticising-age-verification-in-commission-s-pr",
+   "reason": "Formal consultation response on a pending EU child online safety law that could change platform obligations around data and design.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9b660ac5efdeaa63": {
    "at": "2026-11-06T23:12:48Z",
    "categories": [],
@@ -9994,6 +10050,18 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/103",
    "primary_found": true,
    "reason": "EDPB coordinated enforcement action on automated decision-making in recruitment is a regulator enforcement focus with practical implications for HR data governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "b1b1679ff3f6cbe4": {
+   "at": "2026-12-07T12:17:41Z",
+   "categories": [
+    "privacy",
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Practical piece linking DSAR handling to data governance readiness; mostly general commentary from a lower-reliability outlet, so kept at worth knowing.",
    "relevant": true,
    "same_story_as": null
   },
@@ -14974,8 +15042,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 135,
-   "usd": 6.6917
+   "calls": 140,
+   "usd": 7.0801
   }
  }
 }

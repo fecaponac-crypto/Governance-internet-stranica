@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-07T09:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-07T12:17:31Z** · sources checked: 81 · failed: 0 · new items this run: 6
 
-## New items, last 48 hours (12)
+## New items, last 48 hours (18)
 
 ### High priority sources
 
@@ -14,6 +14,8 @@ Last run: **2026-12-07T09:17:24Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-07 | CDO Magazine | [Leadership Moves etisalat Taps Hriday Ravindranath Chief AI and Platform Officer](https://www.cdomagazine.tech/leadership-moves/etisalat-taps-hriday-ravindranath-chief-ai-and-platform-officer) |
+| 2026-12-07 | Privacy Matters (DLA Piper) | [Spain: AEPD revisits its approach to biometric access controls](https://privacymatters.dlapiper.com/2026/12/spain-aepd-revisits-its-approach-to-biometric-access-controls/) |
 | 2026-12-07 | DATAVERSITY | [Book of the Month: I Could’ve Been CEO Yesterday](https://www.dataversity.net/articles/book-of-the-month-i-couldve-been-ceo-yesterday/) |
 | 2026-12-07 | CDO Magazine | [US Federal News Bureau Federal AI Inventory Shows Gaps in Safeguard Records](https://www.cdomagazine.tech/us-federal-news-bureau/federal-ai-inventory-shows-gaps-in-safeguard-records) |
 | 2026-12-07 | CDO Magazine | [Artificial Intelligence EY Survey: 99% of Organizations Report AI Agent Incidents or Near Misses](https://www.cdomagazine.tech/aiml/ey-survey-99-of-organizations-report-ai-agent-incidents-or-near-misses) |
@@ -26,10 +28,14 @@ Last run: **2026-12-07T09:17:24Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-07 | International Data Spaces Association | [IDSA publishes Knowledge Base 2026-4 with updated Rulebook, IDS-RAM and Glossary](https://internationaldataspaces.org/idsa-publishes-knowledge-base-2026-4-with-updated-rulebook-ids-ram-and-glossary/) |
 | 2026-12-07 | AlgorithmWatch | [Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird](https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/) |
+| 2026-12-07 | Computer Weekly — IT security | [Why DSAR readiness is really a test of your data governance](https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance) |
 | 2026-12-07 | AlgorithmWatch | [FOCiS – Faires und offenes Kredit-Scoring](https://algorithmwatch.org/de/focis/) |
 | 2026-12-07 | Data Engineering Weekly | [Data Engineering Weekly #299](https://www.dataengineeringweekly.com/p/data-engineering-weekly-299) |
 | 2026-12-07 | Computer Weekly — IT security | [Gartner: Why CISOs must take ownership of AI access management](https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management) |
+| 2026-12-06 | Computer Weekly — IT security | [AI is killing bug bounties. What does this mean for open source?](https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source) |
+| 2026-12-02 | AlgorithmWatch | [Response to the European Commission’s consultation on the EU KIDS Act for child online safety](https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/) |
 
 ## Source problems
 

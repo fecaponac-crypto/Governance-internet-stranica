@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-07T09:18:35Z",
+ "updated": "2026-12-07T12:18:39Z",
  "portal": {
-  "published_total": 209,
-  "published_this_month": 29,
+  "published_total": 211,
+  "published_this_month": 31,
   "published_this_month_by_importance": {
-   "3": 18,
-   "2": 6,
+   "3": 19,
+   "2": 7,
    "4": 5
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 181,
-  "runs": 66,
+  "items_collected": 187,
+  "runs": 67,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
-   "skipped": 141,
+   "skipped": 146,
    "failed": 4,
    "drafted": 33,
-   "duplicate": 4
+   "duplicate": 5
   },
-  "ai_spend_usd": 6.6917,
+  "ai_spend_usd": 7.0801,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 29,
+  "drafts_published": 31,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 187,
-  "visits": 180,
+  "page_views": 202,
+  "visits": 195,
   "bots_excluded": true,
   "by_day": [
    {
@@ -69,8 +69,8 @@
    },
    {
     "date": "2026-12-07",
-    "page_views": 21,
-    "visits": 21
+    "page_views": 36,
+    "visits": 36
    }
   ],
   "top_pages": [
@@ -91,6 +91,10 @@
     "page_views": 13
    },
    {
+    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
+    "page_views": 12
+   },
+   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 11
    },
@@ -99,34 +103,30 @@
     "page_views": 6
    },
    {
-    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
-    "page_views": 4
-   },
-   {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
     "page_views": 4
    },
    {
-    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
+    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
     "page_views": 4
    },
    {
-    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
+    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
     "page_views": 4
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 45
+    "page_views": 46
    },
    {
     "countryName": "CN",
-    "page_views": 34
+    "page_views": 37
    },
    {
     "countryName": "SG",
-    "page_views": 26
+    "page_views": 28
    },
    {
     "countryName": "NL",
@@ -138,29 +138,29 @@
    },
    {
     "countryName": "AE",
-    "page_views": 6
+    "page_views": 7
    },
    {
     "countryName": "ID",
-    "page_views": 6
+    "page_views": 7
    },
    {
     "countryName": "VN",
-    "page_views": 6
+    "page_views": 7
    },
    {
     "countryName": "JP",
     "page_views": 5
    },
    {
-    "countryName": "GB",
+    "countryName": "CA",
     "page_views": 4
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 174
+    "page_views": 189
    },
    {
     "refererHost": "datagovernancesignal.com",
