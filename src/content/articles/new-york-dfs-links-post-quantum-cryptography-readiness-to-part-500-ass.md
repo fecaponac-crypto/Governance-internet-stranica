@@ -1,6 +1,6 @@
 ---
 title: "New York DFS links post-quantum cryptography readiness to Part 500 asset inventories and risk assessments"
-date: 2026-12-07
+date: 2026-12-03
 dek: "An industry letter dated 3 December urges regulated firms to use existing asset inventories to build cryptographic inventories and to weigh quantum and AI advances in risk assessments and vendor oversight."
 whyItMatters: "DFS is treating the asset inventory as the starting point for cryptographic discovery, so inventory owners should check whether entries capture owner, sensitivity and support expiration date well enough to flag systems that cannot be upgraded to post-quantum algorithms. Risk teams should record whether the quantum and frontier-AI threat was identified, rated and acted on in the next risk assessment. Procurement and vendor-risk teams can expect to use, and receive, the CISA, NSA and Australian Cyber Security Centre vendor questions on cryptographic inventories and hardware-bound cryptography."
 categories: [security, regulation, metadata]
