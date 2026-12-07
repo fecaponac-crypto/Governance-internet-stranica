@@ -1460,6 +1460,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "180684eda88f8d71": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "dla-piper-uk-state-threats-act-designations-should-be-screened-alongsi",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/242",
+   "primary_found": true,
+   "reason": "New UK national security statute with powers affecting organisations; notable for compliance teams.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "184437d9f0b89a12": {
    "at": "2026-11-18T11:46:57Z",
    "categories": [
@@ -1876,6 +1892,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Conference coverage with generic strategy commentary and no concrete data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "1f9996cdb2aa0c91": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Cyber-response internal memo story without a data governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -2812,6 +2837,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "2e434ff5de96cd6c": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic patch-cycle news without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "2e5078e555e2a546": {
    "at": "2026-12-01T15:17:41Z",
    "categories": [
@@ -2932,6 +2966,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "CNIL plenary agenda only, no decision content.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "31f6177ecc93ff00": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Product how-to for Redshift sizing; no governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8227,6 +8272,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8d16b90562357bd2": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [
+    "ai-governance",
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog framing autonomy levels for agentic data engineering; some practical governance value but vendor-authored.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8d6b0c1910fdc9a9": {
    "at": "2026-12-01T12:17:48Z",
    "categories": [
@@ -8619,6 +8676,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Dataset showcase without governance implications.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "946cc09c6b8a0c20": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor how-to on CI/CD for BigQuery agents; not news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9719,6 +9787,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Belgian DPA article on children's privacy at holiday camps; no excerpt and no clear governance consequence beyond general privacy awareness, so not a strong fit for the portal.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "a86c80c3fa8a182b": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Thought-leadership column on AI-fuelled cyberattacks policy; no concrete governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12810,6 +12887,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d964174bc5b53eb6": {
+   "at": "2026-12-07T18:17:38Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Explainer on Global Privacy Control signals; practical but no new development, low importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d98b904a1e20df93": {
    "at": "2026-11-19T11:44:11Z",
    "categories": [
@@ -15180,8 +15268,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 150,
-   "usd": 7.5677
+   "calls": 154,
+   "usd": 7.7835
   }
  }
 }

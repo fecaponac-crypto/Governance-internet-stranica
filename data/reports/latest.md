@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-07T15:17:33Z** · sources checked: 81 · failed: 0 · new items this run: 11
+Last run: **2026-12-07T18:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 8
 
-## New items, last 48 hours (29)
+## New items, last 48 hours (37)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-07 | IAPP — International Association of Privacy Professionals | [Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks](https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks) |
+| 2026-12-07 | IAPP — International Association of Privacy Professionals | [What to expect when you’re expecting the Global Privacy Control](https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control) |
 | 2026-12-07 | Data Protection Commission (Ireland) | [Read more about DPC statement on AI agents, other personalised intelligence tools and AI model training](https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training) |
 | 2026-12-07 | Autoriteit Persoonsgegevens (Netherlands) | [AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt](https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt) |
 
@@ -15,6 +17,7 @@ Last run: **2026-12-07T15:17:33Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-07 | Privacy Matters (DLA Piper) | [UK: National Security (State Threats) Act 2026](https://privacymatters.dlapiper.com/2026/12/uk-national-security-state-threats-act-2026/) |
 | 2026-12-07 | Alation Blog | [December 7, 2026 Data Governance Frameworks Explained: Your Roadmap to Success A data governance framework is the foundation for accurate, trustworthy AI, defining how data is owned, governed, and made available to both humans and agents. Learn how to build one Read More](https://www.alation.com/blog/data-governance-framework/) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [New York Department of Financial Services Issues Cybersecurity Advisory on Transitioning to Post-Quantum Cryptography](https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/) |
 | 2026-12-07 | CDO Magazine | [Leadership Moves etisalat Taps Hriday Ravindranath Chief AI and Platform Officer](https://www.cdomagazine.tech/leadership-moves/etisalat-taps-hriday-ravindranath-chief-ai-and-platform-officer) |
@@ -32,13 +35,18 @@ Last run: **2026-12-07T15:17:33Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-07 | Monte Carlo Blog | [4 Levels of Autonomy in Agentic Data Engineering, and How to Know When to Move Up](https://montecarlo.ai/blog-agentic-data-engineering-levels) |
+| 2026-12-07 | Google Cloud Blog — Data Analytics | [Automating CI/CD and AgentOps for BigQuery data agents](https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/) |
+| 2026-12-07 | AWS Big Data Blog | [Compare data sharing consumer configurations with Amazon Redshift Test Drive](https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/) |
 | 2026-12-07 | The Record (Recorded Future News) | [Greece takes tax portal offline amid investigation into cyberattack](https://therecord.media/greece-tax-portal-myaade-disruption) |
 | 2026-12-07 | The Record (Recorded Future News) | [Reddit agrees to nearly $19 million fine over alleged UK online child safety violations](https://therecord.media/reddit-online-safety-uk-fine) |
 | 2026-12-07 | Modern Data 101 | [Modelling Reasoning in RDF: 7 Questions About Knowledge Acquisition](https://moderndata101.substack.com/p/modelling-reasoning-in-rdf-7-questions) |
+| 2026-12-07 | Computer Weekly — IT security | [Defenders brace for final Patch Tuesday of 2026](https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026) |
 | 2026-12-07 | European Digital Rights (EDRi) | [Digital Rights and Inclusion Forum 2027 (DRIF27)](https://edri.org/take-action/events/digital-rights-and-inclusion-forum-2027-drif27/) |
 | 2026-12-07 | European Digital Rights (EDRi) | [EuroDIG 2027](https://edri.org/take-action/events/eurodig-2027/) |
 | 2026-12-07 | European Digital Rights (EDRi) | [re:publica Berlin 2027](https://edri.org/take-action/events/republica-berlin-2027/) |
 | 2026-12-07 | European Digital Rights (EDRi) | [EU Open Source Policy Summit 2027](https://edri.org/take-action/events/eu-open-source-policy-summit-2027/) |
+| 2026-12-07 | Computer Weekly — IT security | [HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’](https://www.computerweekly.com/news/366655400/HSBC-CIOs-orders-to-tech-staff-normal-at-this-time-of-year-but-message-hints-at-turning-point) |
 | 2026-12-07 | International Data Spaces Association | [IDSA publishes Knowledge Base 2026-4 with updated Rulebook, IDS-RAM and Glossary](https://internationaldataspaces.org/idsa-publishes-knowledge-base-2026-4-with-updated-rulebook-ids-ram-and-glossary/) |
 | 2026-12-07 | AlgorithmWatch | [Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird](https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/) |
 | 2026-12-07 | Computer Weekly — IT security | [Why DSAR readiness is really a test of your data governance](https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance) |

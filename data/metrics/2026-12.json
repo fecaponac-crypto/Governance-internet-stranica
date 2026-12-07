@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-07T15:19:49Z",
+ "updated": "2026-12-07T18:18:17Z",
  "portal": {
-  "published_total": 211,
-  "published_this_month": 31,
+  "published_total": 214,
+  "published_this_month": 34,
   "published_this_month_by_importance": {
-   "3": 19,
+   "3": 21,
    "2": 7,
-   "4": 5
+   "4": 6
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 198,
-  "runs": 68,
+  "items_collected": 206,
+  "runs": 69,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
-   "skipped": 154,
+   "skipped": 161,
    "failed": 4,
-   "drafted": 36,
+   "drafted": 37,
    "duplicate": 5
   },
-  "ai_spend_usd": 7.5677,
+  "ai_spend_usd": 7.7835,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 31,
+  "drafts_published": 34,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 220,
-  "visits": 220,
+  "page_views": 227,
+  "visits": 214,
   "bots_excluded": true,
   "by_day": [
    {
@@ -69,14 +69,14 @@
    },
    {
     "date": "2026-12-07",
-    "page_views": 51,
-    "visits": 50
+    "page_views": 61,
+    "visits": 55
    }
   ],
   "top_pages": [
    {
     "requestPath": "/",
-    "page_views": 21
+    "page_views": 24
    },
    {
     "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
@@ -84,7 +84,7 @@
    },
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 16
+    "page_views": 18
    },
    {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
@@ -122,7 +122,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 37
+    "page_views": 40
    },
    {
     "countryName": "SG",
@@ -137,34 +137,34 @@
     "page_views": 9
    },
    {
-    "countryName": "AE",
-    "page_views": 7
+    "countryName": "VN",
+    "page_views": 8
    },
    {
     "countryName": "ID",
     "page_views": 7
    },
    {
-    "countryName": "VN",
+    "countryName": "HR",
+    "page_views": 7
+   },
+   {
+    "countryName": "AE",
     "page_views": 7
    },
    {
     "countryName": "JP",
     "page_views": 6
-   },
-   {
-    "countryName": "CA",
-    "page_views": 4
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 198
+    "page_views": 203
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 8
+    "page_views": 13
    },
    {
     "refererHost": "www.facebook.com",
