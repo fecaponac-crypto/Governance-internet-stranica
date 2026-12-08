@@ -495,6 +495,17 @@
    "relevant": false,
    "same_story_as": "item:2f951fdbb728f7d2"
   },
+  "08d8fb8b8c00596a": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Board meeting notice and recruitment; event-style announcement without substantive governance change.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "08d9825a8f89f9fb": {
    "at": "2026-11-18T20:35:55Z",
    "categories": [
@@ -5789,6 +5800,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5f04aef99189c093": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "california-senator-introduces-keeping-human-control-of-ai-act-to-cap-f",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/249",
+   "primary_found": true,
+   "reason": "California AI safety bills introduced for 2027 are a legislative step affecting AI obligations; notable for practitioners tracking US state AI rules, though the excerpt is empty so detail is limited.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "5f3749aed060b60d": {
    "at": "2026-10-30T12:18:32Z",
    "categories": [],
@@ -6114,6 +6142,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "66813c8134f618fc": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Global Privacy Assembly resolution on agentic AI is non-binding regulator guidance; worth knowing for privacy and AI governance teams.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "669dbde67759660d": {
    "at": "2026-11-17T15:18:29Z",
    "categories": [
@@ -6205,6 +6245,18 @@
    "reason": "Vendor thought-leadership on semantic layers; generic marketing.",
    "relevant": false,
    "same_story_as": null
+  },
+  "67f70b5419dda626": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same NYDFS consumer-facing AI agent RFI already covered in existing article.",
+   "relevant": false,
+   "same_story_as": "new-york-dfs-seeks-information-on-consumer-facing-ai-agents-in-financi"
   },
   "680a1bdeb1056a7b": {
    "at": "2026-10-26T12:18:19Z",
@@ -8709,6 +8761,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "921a80f8b2c8a63f": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing blog about its own product configuration.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9220707caf4d9a06": {
    "at": "2026-11-10T21:17:48Z",
    "categories": [
@@ -9455,6 +9518,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Roundtable series promotion, a webinar/event-type item with no new regulatory or governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "9d70fee6474f799d": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing announcing dataset listings on a marketplace.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11941,6 +12015,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "c56af8d99af18138": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "security",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 4,
+   "reason": "Same NYDFS $6.75m settlement already covered in existing article.",
+   "relevant": false,
+   "same_story_as": "nydfs-settles-with-rocket-mortgage-and-mr-cooper-for-6-75m-over-mfa-ga"
+  },
   "c5cb5b8b5a387939": {
    "at": "2026-11-10T18:17:39Z",
    "categories": [
@@ -14012,6 +14098,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e6b09425005cd62f": {
+   "at": "2026-12-08T18:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Headline suggests general commentary on clinical trial privacy practice without a concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e6d203c98c3705a9": {
    "at": "2026-10-27T21:18:11Z",
    "categories": [
@@ -15662,8 +15759,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 183,
-   "usd": 9.1696
+   "calls": 186,
+   "usd": 9.2852
   }
  }
 }

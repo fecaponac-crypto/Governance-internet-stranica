@@ -1,27 +1,33 @@
 # Inflow report
 
-Last run: **2026-12-08T15:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 19
+Last run: **2026-12-08T18:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 8
 
-## New items, last 48 hours (70)
+## New items, last 48 hours (78)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | IAPP — International Association of Privacy Professionals | [California state lawmakers introduce 2027 AI safety bills](https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills) |
+| 2026-12-08 | IAPP — International Association of Privacy Professionals | [Clinical trials, CROs and the end of 'privacy as paperwork'](https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork) |
+| 2026-12-08 | Inside Privacy (Covington & Burling) | [Project Zeus: Questions for Counsel New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/project-zeus-questions-for-counsel-new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [Notas de la IAPP América Latina: De Seattle a Bruselas: agentes de IA, una ANPD en transición y el aplazamiento de la ley chilena](https://iapp.org/news/a/notas-de-la-iapp-am-rica-latina-de-seattle-a-bruselas-agentes-de-ia-una-anpd-en-transici-n-y-el-aplazamiento-de-la-ley-chilena) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [Se propone un aumento de multas por infracciones a la normativa de protección de datos en Argentina](https://iapp.org/news/a/se-propone-un-aumento-de-multas-por-infracciones-a-la-normativa-de-protecci-n-de-datos-en-argentina) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [El reglamento de repositorios digitales en Chile: ¿acceso sin exponer datos personales?](https://iapp.org/news/a/el-reglamento-de-repositorios-digitales-en-chile-acceso-sin-exponer-datos-personales-) |
+| 2026-12-08 | Hunton Privacy & Information Security Law Blog | [CalPrivacy to Hold December Board Meeting on Enforcement Rulemaking Petition and Executive Director Recruitment](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-to-hold-december-board-meeting-on-enforcement-rulemaking-petition-and-executive-director-recruitment) |
 | 2026-12-08 | The EU AI Act Newsletter (Future of Life Institute) | [The EU AI Act Newsletter #116: Nudification Ban Takes Effect](https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification) |
 | 2026-12-07 | European Commission — Press Corner | [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704) |
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks](https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks) |
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [What to expect when you’re expecting the Global Privacy Control](https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control) |
 | 2026-12-07 | Data Protection Commission (Ireland) | [Read more about DPC statement on AI agents, other personalised intelligence tools and AI model training](https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training) |
 | 2026-12-07 | Autoriteit Persoonsgegevens (Netherlands) | [AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt](https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt) |
+| 2026-11-30 | Hunton Privacy & Information Security Law Blog | [NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper](https://www.hunton.com/privacy-and-cybersecurity-law-blog/nydfs-announces-6-75-million-in-cybersecurity-settlements-with-rocket-mortgage-and-mr-cooper) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | Data Matters (Sidley Austin) | [Global Privacy Assembly Adopts Resolution on Agentic AI](https://datamatters.sidley.com/2026/12/08/global-privacy-assembly-adopts-resolution-on-agentic-ai/) |
 | 2026-12-08 | CDO Magazine | [AI Governance Where Leaders Should Draw the Line on AI Autonomy](https://www.cdomagazine.tech/ai-governance/where-leaders-should-draw-the-line-on-ai-autonomy) |
 | 2026-12-08 | CDO Magazine | [Community AI ROI Starts With Adoption: Dallas Data Leaders Weigh Context, Cost and Leadership](https://www.cdomagazine.tech/community/ai-roi-starts-with-adoption-dallas-data-leaders-weigh-context-cost-and-leadership) |
 | 2026-12-08 | Alation Blog | [December 8, 2026 How to Choose a Data Governance Platform for an Airline: Seven Questions to Ask Before You Buy A buyer's guide to airline data governance: seven questions to test vendors against your real estate, steward… Read More](https://www.alation.com/blog/how-to-choose-a-data-governance-platform-airline/) |
@@ -57,6 +63,7 @@ Last run: **2026-12-08T15:17:28Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | Precisely Blog | [Find Precisely datasets on the Databricks Marketplace](https://www.precisely.com/blog/cat-data-enrichment/precisely-datasets-databricks-marketplace/) |
 | 2026-12-08 | Autorité de protection des données (Belgium) | [Fermeture de fin d'année du 24/12 dès 12h00 au 03/01 inclus. Joyeuses fêtes de fin d'année !](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/08/fermeture-de-fin-dannee-du-2412-des-12h00-au-0301-inclus.-joyeuses-fetes-de-fin-dannee-) |
 | 2026-12-08 | Computer Weekly — IT security | [Secure by design is not enough: We need trusted autonomy](https://www.computerweekly.com/opinion/Secure-by-design-is-not-enough-We-need-trusted-autonomy) |
 | 2026-12-07 | DataHub Blog (open source metadata platform) | [What the Purview Retirement Means for Your Data Catalog](https://datahub.com/blog/purview-data-governance-retirement/) |
@@ -83,6 +90,7 @@ Last run: **2026-12-08T15:17:28Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests](https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PBS News Horizons: How much privacy is left in an age of surveillance?](https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/) |
+| 2026-12-03 | Profisee Blog | [How AI Is Changing MDM Configuration](https://profisee.com/blog/ai-mdm-configuration/) |
 | 2026-12-02 | AlgorithmWatch | [Response to the European Commission’s consultation on the EU KIDS Act for child online safety](https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/) |
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [The Christian Science Monitor: Inside ICE’s plan to monitor ‘all social media activities’](https://epic.org/the-christian-science-monitor-inside-ices-plan-to-monitor-all-social-media-activities/) |
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [TheStreet: GoodRx could pay $32 million soon to settle health data lawsuit](https://epic.org/thestreet-goodrx-could-pay-32-million-soon-to-settle-health-data-lawsuit/) |
@@ -91,7 +99,7 @@ Last run: **2026-12-08T15:17:28Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **Center for Data Innovation** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

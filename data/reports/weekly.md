@@ -1,7 +1,7 @@
 Data Governance Signal — week 1 Dec – 7 Dec 2026
 
-Visits:      230  (+92% on the week before: 120)
-Page views:  230  (+92% on the week before: 120)
+Visits:      223  (+86% on the week before: 120)
+Page views:  236  (+97% on the week before: 120)
 
 Most read:
     25  /
@@ -11,14 +11,18 @@ Most read:
     13  /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/
 
 Countries:
-    50  SG
-    40  CN
-    40  US
-    20  JP
-    10  FR
+    55  US
+    42  CN
+    33  SG
+     9  NL
+     9  DE
 
 Where visitors came from:
-   230  (direct)
+   209  (direct)
+    13  datagovernancesignal.com
+     4  www.facebook.com
+     3  www.bing.com
+     3  chatgpt.com
 
 Published this week: 35 stories
   - Accenture and Foxconn confirm breaches after ransomware claims as November attacks hit a record

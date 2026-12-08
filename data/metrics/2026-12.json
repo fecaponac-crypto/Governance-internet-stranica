@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-08T15:19:57Z",
+ "updated": "2026-12-08T18:18:14Z",
  "portal": {
-  "published_total": 218,
-  "published_this_month": 38,
+  "published_total": 221,
+  "published_this_month": 41,
   "published_this_month_by_importance": {
-   "3": 24,
+   "3": 27,
    "2": 7,
    "4": 7
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 239,
-  "runs": 78,
-  "runs_with_failed_sources": 14,
+  "items_collected": 247,
+  "runs": 79,
+  "runs_with_failed_sources": 15,
   "triage_decisions": {
-   "skipped": 184,
+   "skipped": 191,
    "failed": 6,
-   "drafted": 43,
+   "drafted": 44,
    "duplicate": 7
   },
-  "ai_spend_usd": 9.1696,
+  "ai_spend_usd": 9.2852,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 38,
+  "drafts_published": 41,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 272,
-  "visits": 258,
+  "page_views": 276,
+  "visits": 262,
   "bots_excluded": true,
   "by_day": [
    {
@@ -74,8 +74,8 @@
    },
    {
     "date": "2026-12-08",
-    "page_views": 36,
-    "visits": 35
+    "page_views": 40,
+    "visits": 39
    }
   ],
   "top_pages": [
@@ -112,18 +112,18 @@
     "page_views": 7
    },
    {
-    "requestPath": "/enforcement/",
-    "page_views": 5
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "page_views": 6
    },
    {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 4
+    "requestPath": "/enforcement/",
+    "page_views": 5
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 67
+    "page_views": 69
    },
    {
     "countryName": "CN",
@@ -146,12 +146,12 @@
     "page_views": 9
    },
    {
-    "countryName": "AE",
+    "countryName": "ID",
     "page_views": 8
    },
    {
-    "countryName": "ID",
-    "page_views": 7
+    "countryName": "AE",
+    "page_views": 8
    },
    {
     "countryName": "HR",
@@ -165,7 +165,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 243
+    "page_views": 247
    },
    {
     "refererHost": "datagovernancesignal.com",

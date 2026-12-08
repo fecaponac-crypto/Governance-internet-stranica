@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-08T15:19:57Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-08T18:18:14Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**258 visits · 272 page views** this month (bots excluded)
+**262 visits · 276 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -15,7 +15,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
-| 2026-12-08 | 35 | 36 |
+| 2026-12-08 | 39 | 40 |
 
 ## Top pages
 
@@ -27,25 +27,25 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 12
 - /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 7
+- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 6
 - /enforcement/ — 5
-- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 4
 
 ## Countries
 
-- US — 67
+- US — 69
 - CN — 47
 - SG — 40
 - NL — 9
 - DE — 9
 - VN — 9
+- ID — 8
 - AE — 8
-- ID — 7
 - HR — 7
 - FR — 7
 
 ## Referrers
 
-- (direct) — 243
+- (direct) — 247
 - datagovernancesignal.com — 14
 - www.bing.com — 4
 - www.facebook.com — 4
