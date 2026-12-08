@@ -1,6 +1,6 @@
 ---
 title: "Commission designates AWS and Microsoft Azure as the first DMA gatekeepers for cloud computing"
-date: 2026-12-07
+date: 2026-12-08
 dek: "The decisions conclude qualitative investigations opened in November 2025. Amazon and Microsoft now have six months to bring their cloud services into line with the Digital Markets Act's obligations."
 whyItMatters: "Organisations running data platforms, analytics or AI workloads on AWS or Azure may gain more choice and easier switching as the two providers adapt their services, and the Commission itself links the designations to switching difficulty caused by proprietary features. Data and platform teams should use this period to map where they depend on provider-specific services, and how far their metadata and lineage are tied to them, so they can take advantage of any new interoperability or portability options. The Commission presents the DMA as complementing the Data Act, which already applies to all cloud providers, so cloud-switching and exit plans should be reviewed against both regimes."
 categories: [regulation, platforms, market]
@@ -32,4 +32,4 @@ The European Commission has designated **Amazon, for Amazon Web Services, and Mi
 
 The Commission used the DMA's qualitative route, weighing factors such as size, user numbers, lock-in and switching costs. It found that proprietary technical features make switching to alternative providers difficult, and that this dependence is reinforced by large investments in AI services. The Dutch competition authority ACM supported the work through a joint investigative team.
 
-Both companies have **six months to ensure full compliance**. A third investigation into whether current DMA obligations adequately address unfair or anti-competitive cloud practices remains open.
+Both companies have **six months to ensure full compliance**. A third investigation, also opened on 18 November 2025, into whether current DMA obligations are fit to address cloud practices that limit contestability or are unfair, is still ongoing.
