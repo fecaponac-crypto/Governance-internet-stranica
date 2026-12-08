@@ -19,7 +19,7 @@ sources:
 via:
   name: "Nenad's NL (Nenad Bakić)"
   url: https://nenadbakic.substack.com/p/nenadov-tjedni-ai-newsletter-s-primjerima-316
-related: [eu-ai-office-first-ai-act-information-requests]
+related: [ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front, eu-ai-office-first-ai-act-information-requests]
 card:
   figure: "Off switch"
   caption: "Supervisors ask banks how AI agents are limited, audited and stopped"
