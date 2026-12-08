@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-08T12:18:12Z",
+ "updated": "2026-12-08T15:19:57Z",
  "portal": {
   "published_total": 218,
   "published_this_month": 38,
@@ -12,18 +12,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 220,
-  "runs": 77,
-  "runs_with_failed_sources": 13,
+  "items_collected": 239,
+  "runs": 78,
+  "runs_with_failed_sources": 14,
   "triage_decisions": {
-   "skipped": 169,
+   "skipped": 184,
    "failed": 6,
-   "drafted": 40,
-   "duplicate": 6
+   "drafted": 43,
+   "duplicate": 7
   },
-  "ai_spend_usd": 8.4957,
+  "ai_spend_usd": 9.1696,
   "sources_active": 81,
-  "sources_failing_now": 0
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 38,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 268,
-  "visits": 254,
+  "page_views": 272,
+  "visits": 258,
   "bots_excluded": true,
   "by_day": [
    {
@@ -74,8 +74,8 @@
    },
    {
     "date": "2026-12-08",
-    "page_views": 32,
-    "visits": 31
+    "page_views": 36,
+    "visits": 35
    }
   ],
   "top_pages": [
@@ -85,7 +85,7 @@
    },
    {
     "requestPath": "/",
-    "page_views": 25
+    "page_views": 26
    },
    {
     "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
@@ -116,14 +116,14 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
     "page_views": 4
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 63
+    "page_views": 67
    },
    {
     "countryName": "CN",
@@ -165,7 +165,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 239
+    "page_views": 243
    },
    {
     "refererHost": "datagovernancesignal.com",

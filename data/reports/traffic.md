@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-08T12:18:12Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-08T15:19:57Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**254 visits · 268 page views** this month (bots excluded)
+**258 visits · 272 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -15,12 +15,12 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
-| 2026-12-08 | 31 | 32 |
+| 2026-12-08 | 35 | 36 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 27
-- / — 25
+- / — 26
 - /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 19
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 15
 - /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
@@ -28,11 +28,11 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 7
 - /enforcement/ — 5
-- /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
+- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 4
 
 ## Countries
 
-- US — 63
+- US — 67
 - CN — 47
 - SG — 40
 - NL — 9
@@ -45,7 +45,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 239
+- (direct) — 243
 - datagovernancesignal.com — 14
 - www.bing.com — 4
 - www.facebook.com — 4

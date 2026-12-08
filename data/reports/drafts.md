@@ -1,27 +1,30 @@
 # Drafts report
 
-Last run: **2026-12-08T12:17:43Z** · candidates 3 · scored 3 · selected 1 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-08T15:17:38Z** · candidates 19 · scored 19 · selected 4 · drafted 3 · failed 0 · queued for next run 0
 
-AI spend this month: **$8.50** of $45 budget (172 calls)
+AI spend this month: **$9.17** of $45 budget (183 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [EU brings Amazon and Microsoft cloud businesses under its Big Tech law](https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) repeats `commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee`
+- ℹ️ not fact-checked **Argentina's 2027 budget bill proposes raising data protection fines to up to ARS 20 billion** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/246
+- ↩️ Not drafted, already covered: [AWS and Azure Face Scrutiny as EU Extends DMA Oversight to Cloud Markets](https://techpolicy.press/aws-and-azure-face-scrutiny-as-eu-extends-dma-oversight-to-cloud-markets) repeats `commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee`
+- ℹ️ not fact-checked **NIST finalises Privacy Framework 1.1, aligning it more closely with Cybersecurity Framework 2.0** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/247
+- ℹ️ not fact-checked **23 attorneys general object to DHS access to the Social Security Administration's new Client Data System** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/248
 
 ## Recently skipped by triage
 
-- (1) Office closure notice; no governance content.
-- (1) Executive hiring/appointment news without a data governance angle.
-- (1) Generic architecture thought piece without a governance news hook.
-- (2) Opinion piece on fairness under the AI Act with no new development or actionable guidance.
-- (1) Geopolitical commentary on US encryption policy and European cybersecurity; vague excerpt gives no concrete governance consequence and no specific development to act on.
-- (3) Same story as existing article on the New York Attorney General ASSET unit.
-- (1) Newsletter piece about communication around AI and cryptography with no concrete governance consequence.
-- (2) Vendor blog on Purview retirement affecting catalog planning; it is product-driven but gives concrete migration timing relevant to catalog governance practitioners, so kept low importance.
-- (1) Cyber-response internal memo story without a data governance consequence.
-- (1) Generic patch-cycle news without a data governance angle.
-- (1) Product how-to for Redshift sizing; no governance angle.
-- (2) Vendor blog framing autonomy levels for agentic data engineering; some practical governance value but vendor-authored.
-- (1) Vendor how-to on CI/CD for BigQuery agents; not news.
-- (1) Thought-leadership column on AI-fuelled cyberattacks policy; no concrete governance consequence.
-- (2) Explainer on Global Privacy Control signals; practical but no new development, low importance.
+- (1) Newsletter roundup of multiple topics; no single concrete governance development.
+- (2) Chilean regulation on digital repositories balancing access and personal data exposure; practical but regional and modest.
+- (2) Generic opinion on AI autonomy with no concrete new development.
+- (1) Event/community ROI discussion without concrete governance news.
+- (1) Vendor buyer's guide and marketing content.
+- (2) Swedish DPA approval of BCRs for Optimizely group; a concrete transfer mechanism but company-specific.
+- (2) Database product launch with limited governance angle.
+- (2) Vendor partnership extending data quality and governance to unstructured data; a product partnership, modest significance.
+- (1) Opinion column on secure-by-design without concrete new development.
+- (2) Voter list litigation already covered by existing US court halt article; adds no new fact.
+- (1) Media programme encore on general surveillance; no concrete development.
+- (2) ICE social media monitoring reporting; relevant surveillance topic but secondary reprint with limited governance practice angle.
+- (2) GoodRx settlement report; secondary coverage of a health data lawsuit with limited new detail.
+- (2) Washington state bill on selling worker data for AI training is pending legislation; secondary coverage with limited detail, so not separately rated here.
+- (1) Congressional records report unrelated to data governance practice.

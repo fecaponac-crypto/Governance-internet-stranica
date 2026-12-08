@@ -2023,6 +2023,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "20d55de26f242daf": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion column on secure-by-design without concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "20f5af01db9f5be9": {
    "at": "2026-11-13T19:45:41Z",
    "categories": [
@@ -2129,6 +2138,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Espionage and export-control story about an individual with no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "227078e1cc185c1d": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "GoodRx settlement report; secondary coverage of a health data lawsuit with limited new detail.",
    "relevant": false,
    "same_story_as": null
   },
@@ -2914,6 +2934,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "2ff510a2036696ba": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee",
+   "reason": "EU DMA oversight extension to cloud markets is a regulatory development affecting cloud data relationships.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "30161171a4e9399c": {
    "at": "2026-11-17T21:17:41Z",
    "categories": [
@@ -3311,6 +3343,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Horizon Europe research funding news without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "3882c9aab34f9563": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Database product launch with limited governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -4132,6 +4175,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "43f64484642110ba": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "argentina-s-2027-budget-bill-proposes-raising-data-protection-fines-to",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/246",
+   "primary_found": false,
+   "reason": "Proposal to increase fines for data protection violations in Argentina is a legislative step affecting organisations' data obligations.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "4448a4360ec1be65": {
    "at": "2026-11-04T15:19:16Z",
    "categories": [
@@ -4876,6 +4936,15 @@
    "importance": 3,
    "reason": "EDPB letter seeking a legal basis for cross-regulatory information exchange, affecting how regulators share organisations' data.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "4f36feca784356f9": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup of multiple topics; no single concrete governance development.",
+   "relevant": false,
    "same_story_as": null
   },
   "4f5655ef337742e5": {
@@ -6207,6 +6276,17 @@
    "primary_found": true,
    "reason": "Commission adoption of the Digital Fairness Act proposal, a major EU file changing obligations for digital services; law-firm analysis of a new development, so the news itself is relevant.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "68587a0bbfe8611b": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Voter list litigation already covered by existing US court halt article; adds no new fact.",
+   "relevant": false,
    "same_story_as": null
   },
   "6896d2b4a123ec14": {
@@ -8716,6 +8796,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "93564e01a5876f1d": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "market",
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor partnership extending data quality and governance to unstructured data; a product partnership, modest significance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9365d99d3d0c7c95": {
    "at": "2026-11-06T12:18:30Z",
    "categories": [
@@ -9506,6 +9598,15 @@
    "relevant": false,
    "same_story_as": "item:38f3c3afca9dfb8b"
   },
+  "a0e4cb03e95d9208": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Media programme encore on general surveillance; no concrete development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a100cc0ef008b8b6": {
    "at": "2026-11-19T18:17:45Z",
    "categories": [],
@@ -10022,6 +10123,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "a9b4c09c918d3af2": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Chilean regulation on digital repositories balancing access and personal data exposure; practical but regional and modest.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a9f34746b6292f0d": {
    "at": "2026-11-17T09:17:38Z",
    "categories": [
@@ -10120,6 +10233,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic weekly roundup with an AI chatbot sports anecdote; no concrete governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "ac1e2bb31d1b1032": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor buyer's guide and marketing content.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11316,6 +11438,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "bebb4a6e0df5ae97": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "23-attorneys-general-object-to-dhs-access-to-the-social-security-admin",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/248",
+   "primary_found": true,
+   "reason": "States pushing back on data sharing from new Social Security database; organised pushback with data governance implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "bed4d75fd4f33a29": {
    "at": "2026-11-02T19:18:35Z",
    "categories": [
@@ -11844,6 +11983,15 @@
    "primary_found": true,
    "reason": "Salesforce requiring AI agents to register and identify themselves; concrete agent governance practice.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "c60c74731e175210": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event/community ROI discussion without concrete governance news.",
+   "relevant": false,
    "same_story_as": null
   },
   "c654daa5b131fc3e": {
@@ -12504,6 +12652,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d01cba1658938c42": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "ICE social media monitoring reporting; relevant surveillance topic but secondary reprint with limited governance practice angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d02721df4c53685a": {
    "at": "2026-11-25T18:17:38Z",
    "categories": [
@@ -12637,6 +12796,18 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Event/hackathon blog post with generic thought-leadership framing and promotional content.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "d23aa81233d568e0": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Washington state bill on selling worker data for AI training is pending legislation; secondary coverage with limited detail, so not separately rated here.",
    "relevant": false,
    "same_story_as": null
   },
@@ -13623,6 +13794,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e3230b8cae3d4198": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Swedish DPA approval of BCRs for Optimizely group; a concrete transfer mechanism but company-specific.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e3381fe87d6b6de3": {
    "at": "2026-10-25T16:25:44Z",
    "categories": [],
@@ -14500,6 +14683,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "f1d184d0a588edc3": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Generic opinion on AI autonomy with no concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f1ea0e30f18d4388": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [],
@@ -14618,6 +14812,23 @@
    "importance": 1,
    "reason": "Vendor blog post on context rot; no genuine launch, acquisition or research finding, and generic thought-leadership.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "f304e949548d67bb": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [
+    "strategy",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "nist-finalises-privacy-framework-1-1-aligning-it-more-closely-with-cyb",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/247",
+   "primary_found": false,
+   "reason": "Finalised NIST Privacy Framework 1.1 is official guidance practitioners will adopt.",
+   "relevant": true,
    "same_story_as": null
   },
   "f308b05469732502": {
@@ -14762,6 +14973,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Opinion column on privacy promises without new concrete development; generic thought-leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "f6b5ed044582dc6e": {
+   "at": "2026-12-08T15:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Congressional records report unrelated to data governance practice.",
    "relevant": false,
    "same_story_as": null
   },
@@ -15442,8 +15662,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 172,
-   "usd": 8.4957
+   "calls": 183,
+   "usd": 9.1696
   }
  }
 }

@@ -1,13 +1,16 @@
 # Inflow report
 
-Last run: **2026-12-08T12:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-08T15:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 19
 
-## New items, last 48 hours (51)
+## New items, last 48 hours (70)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | IAPP — International Association of Privacy Professionals | [Notas de la IAPP América Latina: De Seattle a Bruselas: agentes de IA, una ANPD en transición y el aplazamiento de la ley chilena](https://iapp.org/news/a/notas-de-la-iapp-am-rica-latina-de-seattle-a-bruselas-agentes-de-ia-una-anpd-en-transici-n-y-el-aplazamiento-de-la-ley-chilena) |
+| 2026-12-08 | IAPP — International Association of Privacy Professionals | [Se propone un aumento de multas por infracciones a la normativa de protección de datos en Argentina](https://iapp.org/news/a/se-propone-un-aumento-de-multas-por-infracciones-a-la-normativa-de-protecci-n-de-datos-en-argentina) |
+| 2026-12-08 | IAPP — International Association of Privacy Professionals | [El reglamento de repositorios digitales en Chile: ¿acceso sin exponer datos personales?](https://iapp.org/news/a/el-reglamento-de-repositorios-digitales-en-chile-acceso-sin-exponer-datos-personales-) |
 | 2026-12-08 | The EU AI Act Newsletter (Future of Life Institute) | [The EU AI Act Newsletter #116: Nudification Ban Takes Effect](https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification) |
 | 2026-12-07 | European Commission — Press Corner | [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704) |
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks](https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks) |
@@ -19,8 +22,16 @@ Last run: **2026-12-08T12:17:29Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | CDO Magazine | [AI Governance Where Leaders Should Draw the Line on AI Autonomy](https://www.cdomagazine.tech/ai-governance/where-leaders-should-draw-the-line-on-ai-autonomy) |
+| 2026-12-08 | CDO Magazine | [Community AI ROI Starts With Adoption: Dallas Data Leaders Weigh Context, Cost and Leadership](https://www.cdomagazine.tech/community/ai-roi-starts-with-adoption-dallas-data-leaders-weigh-context-cost-and-leadership) |
+| 2026-12-08 | Alation Blog | [December 8, 2026 How to Choose a Data Governance Platform for an Airline: Seven Questions to Ask Before You Buy A buyer's guide to airline data governance: seven questions to test vendors against your real estate, steward… Read More](https://www.alation.com/blog/how-to-choose-a-data-governance-platform-airline/) |
+| 2026-12-08 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY godkänner bindande företagsbestämmelser (BCR) för Optimizely-koncernen](https://www.imy.se/nyheter/imy-godkanner-bindande-foretagsbestammelser-bcr-for-optimizely-koncernen/) |
+| 2026-12-08 | SiliconANGLE — Big Data | [Database firm pgEdge taps Iceberg to bring writable historical data to PostgreSQL](https://siliconangle.com/2026/12/08/database-firm-pgedge-taps-iceberg-to-bring-writable-historical-data-to-postgresql/) |
+| 2026-12-08 | Tech Policy Press | [AWS and Azure Face Scrutiny as EU Extends DMA Oversight to Cloud Markets](https://techpolicy.press/aws-and-azure-face-scrutiny-as-eu-extends-dma-oversight-to-cloud-markets) |
+| 2026-12-08 | Ataccama Blog | [Ataccama and Unstructured partner to govern all data types for trusted AI](https://www.ataccama.com/news/ataccama-and-unstructured-partner-to-govern-all-data-types-for-trusted-ai) |
 | 2026-12-08 | CDO Magazine | [Leadership Moves Cohere Names Jaya Baloo as First Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/cohere-names-jaya-baloo-as-first-chief-information-security-officer) |
 | 2026-12-08 | CNIL (France) | [La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA](https://www.cnil.fr/fr/paname) |
+| 2026-12-08 | NIST (US National Institute of Standards and Technology) | [NIST Finalizes Update to Privacy Framework, Releases Version 1.1](https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11) |
 | 2026-12-08 | DATAVERSITY | [Building Resilient Data Architectures for Regulated Industries: Beyond High Availability](https://www.dataversity.net/articles/building-resilient-data-architectures-for-regulated-industries-beyond-high-availability/) |
 | 2026-12-08 | Tech Policy Press | [Under the EU AI Act, AI Companies Still Decide What “Fair” Means](https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means) |
 | 2026-12-08 | Euractiv | [Microsoft and Amazon cloud services fall under EU Big Tech rules](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) |
@@ -47,6 +58,7 @@ Last run: **2026-12-08T12:17:29Z** · sources checked: 81 · failed: 0 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-08 | Autorité de protection des données (Belgium) | [Fermeture de fin d'année du 24/12 dès 12h00 au 03/01 inclus. Joyeuses fêtes de fin d'année !](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/08/fermeture-de-fin-dannee-du-2412-des-12h00-au-0301-inclus.-joyeuses-fetes-de-fin-dannee-) |
+| 2026-12-08 | Computer Weekly — IT security | [Secure by design is not enough: We need trusted autonomy](https://www.computerweekly.com/opinion/Secure-by-design-is-not-enough-We-need-trusted-autonomy) |
 | 2026-12-07 | DataHub Blog (open source metadata platform) | [What the Purview Retirement Means for Your Data Catalog](https://datahub.com/blog/purview-data-governance-retirement/) |
 | 2026-12-07 | MIT Technology Review | [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) |
 | 2026-12-07 | Monte Carlo Blog | [4 Levels of Autonomy in Agentic Data Engineering, and How to Know When to Move Up](https://montecarlo.ai/blog-agentic-data-engineering-levels) |
@@ -68,11 +80,19 @@ Last run: **2026-12-08T12:17:29Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | Data Engineering Weekly | [Data Engineering Weekly #299](https://www.dataengineeringweekly.com/p/data-engineering-weekly-299) |
 | 2026-12-07 | Computer Weekly — IT security | [Gartner: Why CISOs must take ownership of AI access management](https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management) |
 | 2026-12-06 | Computer Weekly — IT security | [AI is killing bug bounties. What does this mean for open source?](https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source) |
+| 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |
+| 2026-12-03 | EPIC — Electronic Privacy Information Center | [Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests](https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/) |
+| 2026-12-03 | EPIC — Electronic Privacy Information Center | [PBS News Horizons: How much privacy is left in an age of surveillance?](https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/) |
 | 2026-12-02 | AlgorithmWatch | [Response to the European Commission’s consultation on the EU KIDS Act for child online safety](https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/) |
+| 2026-12-01 | EPIC — Electronic Privacy Information Center | [The Christian Science Monitor: Inside ICE’s plan to monitor ‘all social media activities’](https://epic.org/the-christian-science-monitor-inside-ices-plan-to-monitor-all-social-media-activities/) |
+| 2026-12-01 | EPIC — Electronic Privacy Information Center | [TheStreet: GoodRx could pay $32 million soon to settle health data lawsuit](https://epic.org/thestreet-goodrx-could-pay-32-million-soon-to-settle-health-data-lawsuit/) |
+| 2026-12-01 | EPIC — Electronic Privacy Information Center | [The Seattle Times: Companies are selling worker data to train AI. WA bill would set limits](https://epic.org/the-seattle-times-companies-are-selling-worker-data-to-train-ai-wa-bill-would-set-limits/) |
+| 2026-11-30 | EPIC — Electronic Privacy Information Center | [Tampa Free Press: Florida Rep. Luna Releases House Report Finding Missing Files And CIA Concealment In JFK Records](https://epic.org/tampa-free-press-florida-rep-luna-releases-house-report-finding-missing-files-and-cia-concealment-in-jfk-records/) |
 
 ## Source problems
 
-_None._
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
 
