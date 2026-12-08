@@ -185,11 +185,14 @@
   kind: Regulation
   stage: Applies
   stageDate: 2023-05-02
-  stageNote: "Applies since 2 May 2023."
+  stageNote: "Applies since 2 May 2023. On 8 December 2026 the Commission designated AWS and Microsoft Azure as the first gatekeepers for cloud computing services (IP/26/2704)."
   summary: "Obligations for designated gatekeeper platforms, including limits on combining personal data across services, data portability and access to data for business users."
   official:
     title: "EUR-Lex: Regulation (EU) 2022/1925"
     url: https://eur-lex.europa.eu/eli/reg/2022/1925/oj
+  dates:
+    - date: 2027-06-08
+      what: "Digital Markets Act: AWS and Microsoft Azure must comply with the gatekeeper obligations (six months after their 8 December 2026 designation)"
 - id: eu-dora
   name: Digital Operational Resilience Act (Regulation (EU) 2022/2554)
   short: DORA
