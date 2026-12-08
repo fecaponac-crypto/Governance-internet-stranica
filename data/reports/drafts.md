@@ -1,15 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-08T09:17:37Z** · candidates 6 · scored 6 · selected 4 · drafted 2 · failed 2 · queued for next run 0
+Last run: **2026-12-08T10:58:02Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$8.34** of $45 budget (168 calls)
 
 ## This run
 
-- ❌ [Microsoft and Amazon cloud services fall under EU Big Tech rules](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) — source not readable: HTTP 403
-- ⚠️ 1 claims to check **Commission designates AWS and Microsoft Azure as the first DMA gatekeepers for cloud computing** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/244
-- ℹ️ not fact-checked **CNIL, Inria, PEReN and ANSSI release PANAME, an open-source library to test AI models for personal data leakage** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/245
-- ❌ [The EU AI Act Newsletter #116: Nudification Ban Takes Effect](https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification) — source not readable: HTTP 403
+_No drafts this run._
 
 ## Recently skipped by triage
 
