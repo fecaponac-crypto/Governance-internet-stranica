@@ -1,6 +1,6 @@
 ---
 title: "ECB reviews significant banks' action plans on cyber threats from frontier AI models"
-date: 2026-12-08
+date: 2026-12-07
 dek: "Supervisory Board Chair Claudia Buch said the ECB will share findings and good practices with the industry, following its July letter asking bank CEOs to assess their vulnerabilities."
 whyItMatters: "Supervisors are moving from generic cyber expectations to specific scrutiny of how banks would cope with faster, AI-accelerated exploitation of software vulnerabilities. Ranking critical ICT assets depends on accurate inventories of which systems hold and process critical data, so data and security teams need a shared, current view of assets and dependencies. Banks outside the ECB's direct supervision should watch the forthcoming good-practice findings as a likely benchmark."
 categories: [security, regulation, ai-governance]
