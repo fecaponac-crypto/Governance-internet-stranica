@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-08T03:17:45Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-08T06:17:33Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$7.79** of $45 budget (156 calls)
+AI spend this month: **$7.94** of $45 budget (159 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **NYDFS settles with Rocket Mortgage and Mr. Cooper for $6.75m over MFA gaps, late reporting and data disposal** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/243
 
 ## Recently skipped by triage
 

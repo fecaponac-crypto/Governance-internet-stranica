@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-08T03:17:34Z** · sources checked: 81 · failed: 0 · new items this run: 1
+Last run: **2026-12-08T06:17:23Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (41)
+## New items, last 48 hours (42)
 
 ### High priority sources
 
@@ -17,6 +17,7 @@ Last run: **2026-12-08T03:17:34Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | Data Protection Report (Norton Rose Fulbright) | [Policies are not enough: Recent NYDFS $4.75 M and $2M fines](https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/) |
 | 2026-12-07 | POLITICO Europe — Technology | [US encryption push unnerves Europe’s cybersecurity apparatus](https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [AI Enforcement Intensifies: New York Attorney General Creates ASSET Unit and DOJ Establishes Super Intelligence Task Force](https://datamatters.sidley.com/2026/12/07/ai-enforcement-intensifies-new-york-attorney-general-creates-asset-unit-and-doj-establishes-super-intelligence-task-force/) |
 | 2026-12-07 | Privacy Matters (DLA Piper) | [UK: National Security (State Threats) Act 2026](https://privacymatters.dlapiper.com/2026/12/uk-national-security-state-threats-act-2026/) |

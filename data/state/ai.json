@@ -4472,6 +4472,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "49f04ac04cdcee0c": {
+   "at": "2026-12-08T06:17:33Z",
+   "categories": [
+    "security",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "nydfs-settles-with-rocket-mortgage-and-mr-cooper-for-6-75m-over-mfa-ga",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/243",
+   "primary_found": true,
+   "reason": "NYDFS cybersecurity fines for lack of MFA, reporting and over-retention give concrete enforcement lessons on controls versus policies; not an existing article.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "4a7b5a6955d7aeea": {
    "at": "2026-11-20T15:17:44Z",
    "categories": [
@@ -15312,8 +15329,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 156,
-   "usd": 7.785
+   "calls": 159,
+   "usd": 7.9365
   }
  }
 }

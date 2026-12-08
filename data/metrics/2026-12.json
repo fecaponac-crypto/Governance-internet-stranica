@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-08T03:17:50Z",
+ "updated": "2026-12-08T06:18:04Z",
  "portal": {
   "published_total": 215,
   "published_this_month": 35,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 210,
-  "runs": 73,
+  "items_collected": 211,
+  "runs": 74,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
    "skipped": 165,
    "failed": 4,
-   "drafted": 37,
+   "drafted": 38,
    "duplicate": 5
   },
-  "ai_spend_usd": 7.785,
+  "ai_spend_usd": 7.9365,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 252,
-  "visits": 238,
+  "page_views": 261,
+  "visits": 247,
   "bots_excluded": true,
   "by_day": [
    {
@@ -74,18 +74,18 @@
    },
    {
     "date": "2026-12-08",
-    "page_views": 16,
-    "visits": 15
+    "page_views": 25,
+    "visits": 24
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/",
-    "page_views": 25
+    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
+    "page_views": 27
    },
    {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 23
+    "requestPath": "/",
+    "page_views": 25
    },
    {
     "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
@@ -123,11 +123,11 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 57
+    "page_views": 59
    },
    {
     "countryName": "CN",
-    "page_views": 44
+    "page_views": 46
    },
    {
     "countryName": "SG",
@@ -146,11 +146,11 @@
     "page_views": 9
    },
    {
-    "countryName": "ID",
-    "page_views": 7
+    "countryName": "AE",
+    "page_views": 8
    },
    {
-    "countryName": "AE",
+    "countryName": "ID",
     "page_views": 7
    },
    {
@@ -158,14 +158,14 @@
     "page_views": 7
    },
    {
-    "countryName": "JP",
-    "page_views": 6
+    "countryName": "FR",
+    "page_views": 7
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 224
+    "page_views": 233
    },
    {
     "refererHost": "datagovernancesignal.com",
