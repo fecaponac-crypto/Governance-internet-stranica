@@ -2093,6 +2093,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "214a410a0576e927": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Research feature summarising think-tank views on AI regulation; generic and not a concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "21916f9c74e03ccf": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -2906,6 +2917,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor blog with customer examples; marketing-style content rather than genuine launch or research, though it has some practical catalogue measurement angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "2eac40713de68d08": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Patch Tuesday vulnerability count is general security news without a data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -4442,6 +4464,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor marketing piece on healthcare data for a CMS rule; not a news development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "480220536a0bdbc9": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vague executive warning about AI agents' communication; no concrete governance consequence or new fact.",
    "relevant": false,
    "same_story_as": null
   },
@@ -6079,6 +6112,17 @@
    "importance": 2,
    "reason": "AWS acquisition of DuckDB-related company is a market acquisition in data platforms; relevant but modest governance angle.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "65933791c7dbbac4": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Podcast interview on US-China AI competition with no governance consequence.",
+   "relevant": false,
    "same_story_as": null
   },
   "6594f99d5f9136a0": {
@@ -8473,6 +8517,24 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8c34b70ca6efaa67": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "regulation",
+    "security",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/250",
+   "primary_found": true,
+   "reason": "ECB supervisory review of banks' plans for AI-driven cyber risks has a concrete supervisory consequence for bank governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8c3cc3ae0853c828": {
    "at": "2026-12-01T15:17:41Z",
    "categories": [
@@ -10540,6 +10602,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Commentary quoting an advocate on smart glasses privacy; no new regulatory development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "b087c55cfb9b39b8": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "NSA deliberation on AI-powered cryptography research is peripheral to data governance practice and only a proposal-stage item.",
    "relevant": false,
    "same_story_as": null
   },
@@ -14211,6 +14284,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e81f369e21a99cdc": {
+   "at": "2026-12-08T21:17:35Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 4,
+   "reason": "Same story as existing article on NYDFS RFI on consumer-facing AI agents.",
+   "relevant": false,
+   "same_story_as": "new-york-dfs-seeks-information-on-consumer-facing-ai-agents-in-financi"
+  },
   "e839167a565141bd": {
    "at": "2026-10-28T12:18:28Z",
    "categories": [
@@ -15759,8 +15844,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 186,
-   "usd": 9.2852
+   "calls": 189,
+   "usd": 9.4213
   }
  }
 }

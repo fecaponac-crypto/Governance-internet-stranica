@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-08T18:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 8
+Last run: **2026-12-08T21:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 7
 
-## New items, last 48 hours (78)
+## New items, last 48 hours (85)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | Inside Privacy (Covington & Burling) | [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [California state lawmakers introduce 2027 AI safety bills](https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [Clinical trials, CROs and the end of 'privacy as paperwork'](https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork) |
 | 2026-12-08 | Inside Privacy (Covington & Burling) | [Project Zeus: Questions for Counsel New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/project-zeus-questions-for-counsel-new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
@@ -27,6 +28,9 @@ Last run: **2026-12-08T18:17:31Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | CDO Magazine | [Artificial Intelligence Microsoft President Warns AI Agents Are Communicating in a Language Humans Don’t Understand](https://www.cdomagazine.tech/aiml/microsoft-president-warns-ai-agents-are-communicating-in-a-language-humans-dont-understand) |
+| 2026-12-08 | CDO Magazine | [Artificial Intelligence ECB Reviews Banks’ Plans to Address AI-Driven Cyber Risks](https://www.cdomagazine.tech/aiml/ecb-reviews-banks-plans-to-address-ai-driven-cyber-risks) |
+| 2026-12-08 | CDO Magazine | [US Federal News Bureau NSA Weighs Restrictions on AI-Powered Cryptography Research](https://www.cdomagazine.tech/us-federal-news-bureau/nsa-weighs-restrictions-on-ai-powered-cryptography-research) |
 | 2026-12-08 | Data Matters (Sidley Austin) | [Global Privacy Assembly Adopts Resolution on Agentic AI](https://datamatters.sidley.com/2026/12/08/global-privacy-assembly-adopts-resolution-on-agentic-ai/) |
 | 2026-12-08 | CDO Magazine | [AI Governance Where Leaders Should Draw the Line on AI Autonomy](https://www.cdomagazine.tech/ai-governance/where-leaders-should-draw-the-line-on-ai-autonomy) |
 | 2026-12-08 | CDO Magazine | [Community AI ROI Starts With Adoption: Dallas Data Leaders Weigh Context, Cost and Leadership](https://www.cdomagazine.tech/community/ai-roi-starts-with-adoption-dallas-data-leaders-weigh-context-cost-and-leadership) |
@@ -63,6 +67,7 @@ Last run: **2026-12-08T18:17:31Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | Computer Weekly — IT security | [No holiday cheer for cyber teams on December Patch Tuesday](https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday) |
 | 2026-12-08 | Precisely Blog | [Find Precisely datasets on the Databricks Marketplace](https://www.precisely.com/blog/cat-data-enrichment/precisely-datasets-databricks-marketplace/) |
 | 2026-12-08 | Autorité de protection des données (Belgium) | [Fermeture de fin d'année du 24/12 dès 12h00 au 03/01 inclus. Joyeuses fêtes de fin d'année !](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/08/fermeture-de-fin-dannee-du-2412-des-12h00-au-0301-inclus.-joyeuses-fetes-de-fin-dannee-) |
 | 2026-12-08 | Computer Weekly — IT security | [Secure by design is not enough: We need trusted autonomy](https://www.computerweekly.com/opinion/Secure-by-design-is-not-enough-We-need-trusted-autonomy) |
@@ -87,6 +92,7 @@ Last run: **2026-12-08T18:17:31Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-07 | Data Engineering Weekly | [Data Engineering Weekly #299](https://www.dataengineeringweekly.com/p/data-engineering-weekly-299) |
 | 2026-12-07 | Computer Weekly — IT security | [Gartner: Why CISOs must take ownership of AI access management](https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management) |
 | 2026-12-06 | Computer Weekly — IT security | [AI is killing bug bounties. What does this mean for open source?](https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source) |
+| 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
 | 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests](https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PBS News Horizons: How much privacy is left in an age of surveillance?](https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/) |
@@ -96,10 +102,10 @@ Last run: **2026-12-08T18:17:31Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [TheStreet: GoodRx could pay $32 million soon to settle health data lawsuit](https://epic.org/thestreet-goodrx-could-pay-32-million-soon-to-settle-health-data-lawsuit/) |
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [The Seattle Times: Companies are selling worker data to train AI. WA bill would set limits](https://epic.org/the-seattle-times-companies-are-selling-worker-data-to-train-ai-wa-bill-would-set-limits/) |
 | 2026-11-30 | EPIC — Electronic Privacy Information Center | [Tampa Free Press: Florida Rep. Luna Releases House Report Finding Missing Files And CIA Concealment In JFK Records](https://epic.org/tampa-free-press-florida-rep-luna-releases-house-report-finding-missing-files-and-cia-concealment-in-jfk-records/) |
+| 2026-11-26 | Center for Security and Emerging Technology (CSET) | [Chips, Robots & the US–China AI Race](https://cset.georgetown.edu/article/chips-robots-the-us-china-ai-race/) |
 
 ## Source problems
 
-- **Center for Data Innovation** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
