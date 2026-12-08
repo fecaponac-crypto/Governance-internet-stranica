@@ -1,6 +1,6 @@
 ---
 title: "California senator introduces Keeping Human Control of AI Act to cap frontier AI compute"
-date: 2026-12-08
+date: 2026-12-07
 dek: "The bill, co-sponsored by Attorney General Rob Bonta, would require monthly, independently verified compute-allocation reports from large frontier developers and let CalOES pace AI development."
 whyItMatters: "Frontier developers operating in California would need compute accounting that can be reported monthly and checked by independent evaluators, which depends on reliable internal metadata on how compute is allocated. AI governance teams already preparing for SB 53 transparency duties should watch whether this bill and the companion bills reported by the IAPP extend those obligations. The reported proposal to ban sales of sensitive personal data for AI training is relevant to data acquisition and provenance controls for training datasets."
 categories: [ai-governance, regulation, ai-industry]
