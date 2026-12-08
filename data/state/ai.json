@@ -380,6 +380,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "06f038f1f58ebf56": {
+   "at": "2026-12-08T12:17:43Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive hiring/appointment news without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0724ff4c21f2be04": {
    "at": "2026-11-19T11:44:11Z",
    "categories": [],
@@ -5789,6 +5798,19 @@
    "importance": 1,
    "reason": "Vendor blog explainer on data privacy basics; generic thought-leadership rather than news.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "615349a49ef64018": {
+   "at": "2026-12-08T12:17:43Z",
+   "categories": [
+    "regulation",
+    "platforms"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee",
+   "reason": "EU designation of Amazon and Microsoft cloud businesses under the Digital Markets Act is a major regulatory development affecting cloud data governance and vendor obligations.",
+   "relevant": true,
    "same_story_as": null
   },
   "61f01ba0426c9cc8": {
@@ -12334,6 +12356,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ceba6889239c6481": {
+   "at": "2026-12-08T12:17:43Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Office closure notice; no governance content.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ceea0ceffe697a71": {
    "at": "2026-10-29T18:18:27Z",
    "categories": [
@@ -15411,8 +15442,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 168,
-   "usd": 8.3374
+   "calls": 172,
+   "usd": 8.4957
   }
  }
 }

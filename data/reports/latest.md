@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-08T10:57:50Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-08T12:17:29Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (48)
+## New items, last 48 hours (51)
 
 ### High priority sources
 
@@ -19,10 +19,12 @@ Last run: **2026-12-08T10:57:50Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | CDO Magazine | [Leadership Moves Cohere Names Jaya Baloo as First Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/cohere-names-jaya-baloo-as-first-chief-information-security-officer) |
 | 2026-12-08 | CNIL (France) | [La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA](https://www.cnil.fr/fr/paname) |
 | 2026-12-08 | DATAVERSITY | [Building Resilient Data Architectures for Regulated Industries: Beyond High Availability](https://www.dataversity.net/articles/building-resilient-data-architectures-for-regulated-industries-beyond-high-availability/) |
 | 2026-12-08 | Tech Policy Press | [Under the EU AI Act, AI Companies Still Decide What “Fair” Means](https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means) |
 | 2026-12-08 | Euractiv | [Microsoft and Amazon cloud services fall under EU Big Tech rules](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) |
+| 2026-12-08 | POLITICO Europe — Technology | [EU brings Amazon and Microsoft cloud businesses under its Big Tech law](https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-08 | Data Protection Report (Norton Rose Fulbright) | [Policies are not enough: Recent NYDFS $4.75 M and $2M fines](https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/) |
 | 2026-12-07 | POLITICO Europe — Technology | [US encryption push unnerves Europe’s cybersecurity apparatus](https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [AI Enforcement Intensifies: New York Attorney General Creates ASSET Unit and DOJ Establishes Super Intelligence Task Force](https://datamatters.sidley.com/2026/12/07/ai-enforcement-intensifies-new-york-attorney-general-creates-asset-unit-and-doj-establishes-super-intelligence-task-force/) |
@@ -44,6 +46,7 @@ Last run: **2026-12-08T10:57:50Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | Autorité de protection des données (Belgium) | [Fermeture de fin d'année du 24/12 dès 12h00 au 03/01 inclus. Joyeuses fêtes de fin d'année !](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/08/fermeture-de-fin-dannee-du-2412-des-12h00-au-0301-inclus.-joyeuses-fetes-de-fin-dannee-) |
 | 2026-12-07 | DataHub Blog (open source metadata platform) | [What the Purview Retirement Means for Your Data Catalog](https://datahub.com/blog/purview-data-governance-retirement/) |
 | 2026-12-07 | MIT Technology Review | [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) |
 | 2026-12-07 | Monte Carlo Blog | [4 Levels of Autonomy in Agentic Data Engineering, and How to Know When to Move Up](https://montecarlo.ai/blog-agentic-data-engineering-levels) |
