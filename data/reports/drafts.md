@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-08T00:17:42Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-08T03:17:45Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$7.78** of $45 budget (155 calls)
+AI spend this month: **$7.79** of $45 budget (156 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Geopolitical commentary on US encryption policy and European cybersecurity; vague excerpt gives no concrete governance consequence and no specific development to act on.
 - (3) Same story as existing article on the New York Attorney General ASSET unit.
 - (1) Newsletter piece about communication around AI and cryptography with no concrete governance consequence.
 - (2) Vendor blog on Purview retirement affecting catalog planning; it is product-driven but gives concrete migration timing relevant to catalog governance practitioners, so kept low importance.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (1) Event promotion for EuroDIG.
 - (1) Technical RDF modelling article without governance news angle.
 - (1) Vendor marketing for Collibra marketplace listing; not a genuine launch or acquisition.
-- (1) Event promotion for re:publica.

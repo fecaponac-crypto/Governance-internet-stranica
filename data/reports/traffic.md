@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-08T00:17:45Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-08T03:17:50Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**223 visits · 236 page views** this month (bots excluded)
+**238 visits · 252 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -15,28 +15,29 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
+| 2026-12-08 | 15 | 16 |
 
 ## Top pages
 
 - / — 25
+- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 23
 - /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 19
-- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 18
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 14
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 15
 - /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 11
-- /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 7
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 12
+- /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 6
 - /enforcement/ — 5
 - /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
 
 ## Countries
 
-- US — 55
-- CN — 42
-- SG — 33
+- US — 57
+- CN — 44
+- SG — 40
 - NL — 9
 - DE — 9
-- VN — 8
+- VN — 9
 - ID — 7
 - AE — 7
 - HR — 7
@@ -44,8 +45,8 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 209
-- datagovernancesignal.com — 13
+- (direct) — 224
+- datagovernancesignal.com — 14
 - www.facebook.com — 4
 - www.bing.com — 3
 - chatgpt.com — 3

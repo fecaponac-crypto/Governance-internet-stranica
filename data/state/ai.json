@@ -5714,6 +5714,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5f6abbf801281bab": {
+   "at": "2026-12-08T03:17:45Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Geopolitical commentary on US encryption policy and European cybersecurity; vague excerpt gives no concrete governance consequence and no specific development to act on.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5fe5b665aaa80682": {
    "at": "2026-11-19T15:17:44Z",
    "categories": [
@@ -15301,8 +15312,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 155,
-   "usd": 7.7843
+   "calls": 156,
+   "usd": 7.785
   }
  }
 }
