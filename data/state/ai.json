@@ -6856,6 +6856,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "72475e4a0f6117f7": {
+   "at": "2026-12-08T09:17:37Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "cnil-inria-peren-and-anssi-release-paname-an-open-source-library-to-te",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/245",
+   "primary_found": false,
+   "reason": "CNIL/Inria/PEReN/ANSSI release of open-source PANAME tool to audit personal data memorisation risks in AI models; concrete practitioner tool from regulator.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "7261810b54961219": {
    "at": "2026-12-01T12:17:48Z",
    "categories": [],
@@ -6953,6 +6970,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Generic opinion on centralised versus decentralised AI governance models; some operating-model value but no concrete guidance visible.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "7536bd626e7b48c8": {
+   "at": "2026-12-08T09:17:37Z",
+   "categories": [
+    "regulation",
+    "platforms"
+   ],
+   "claims": 13,
+   "decision": "drafted",
+   "draft": "commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee",
+   "flagged": 1,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/244",
+   "primary_found": false,
+   "reason": "Official Commission press release designating AWS and Azure as first DMA cloud gatekeepers; primary source for the event in index 3.",
    "relevant": true,
    "same_story_as": null
   },
@@ -7514,6 +7548,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7d2147bfd30bcaf0": {
+   "at": "2026-12-08T09:17:37Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic architecture thought piece without a governance news hook.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7d5521206eedff2b": {
    "at": "2026-12-05T00:17:35Z",
    "categories": [
@@ -7612,6 +7657,19 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Evaluation framework for AI analytics agents touches on governing AI output accuracy, though it reads as a vendor customer case study.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "7ec0a1f043c605c3": {
+   "at": "2026-12-08T09:17:37Z",
+   "categories": [
+    "regulation",
+    "platforms"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 4,
+   "reason": "Cloud services designated as DMA gatekeepers by the Commission; major regulatory development affecting cloud data practices. Same event as index 5 from a less primary source.",
    "relevant": true,
    "same_story_as": null
   },
@@ -8154,6 +8212,17 @@
    "importance": 2,
    "reason": "Human-checked AI-assisted dbt staging at scale touches on governed AI-assisted data modelling; modest practitioner interest.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "89d5f0148c229d72": {
+   "at": "2026-12-08T09:17:37Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Opinion piece on fairness under the AI Act with no new development or actionable guidance.",
+   "relevant": false,
    "same_story_as": null
   },
   "8a279dc693833480": {
@@ -12148,6 +12217,19 @@
    "relevant": true,
    "same_story_as": null
   },
+  "cd8707f4a16d536c": {
+   "at": "2026-12-08T09:17:37Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "AI Act nudification ban now applies; concrete compliance change for AI system providers, though newsletter digest form.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "cd9896544ed1e3e6": {
    "at": "2026-11-24T21:17:40Z",
    "categories": [
@@ -15329,8 +15411,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 159,
-   "usd": 7.9365
+   "calls": 168,
+   "usd": 8.3374
   }
  }
 }

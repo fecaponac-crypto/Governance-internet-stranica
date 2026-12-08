@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-08T06:18:04Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-08T09:19:05Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**247 visits · 261 page views** this month (bots excluded)
+**250 visits · 264 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -15,7 +15,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
-| 2026-12-08 | 24 | 25 |
+| 2026-12-08 | 27 | 28 |
 
 ## Top pages
 
@@ -28,12 +28,12 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 6
 - /enforcement/ — 5
-- /news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/ — 4
+- /news/imy-finds-swedish-police-breached-camera-surveillance-signage-rules-at/ — 4
 
 ## Countries
 
-- US — 59
-- CN — 46
+- US — 60
+- CN — 47
 - SG — 40
 - NL — 9
 - DE — 9
@@ -45,10 +45,10 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 233
+- (direct) — 235
 - datagovernancesignal.com — 14
+- www.bing.com — 4
 - www.facebook.com — 4
-- www.bing.com — 3
 - chatgpt.com — 3
 - go.bsky.app — 2
 - m.facebook.com — 1

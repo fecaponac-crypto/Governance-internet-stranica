@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-08T06:18:04Z",
+ "updated": "2026-12-08T09:19:05Z",
  "portal": {
-  "published_total": 215,
-  "published_this_month": 35,
+  "published_total": 216,
+  "published_this_month": 36,
   "published_this_month_by_importance": {
-   "3": 22,
+   "3": 23,
    "2": 7,
    "4": 6
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 211,
-  "runs": 74,
+  "items_collected": 217,
+  "runs": 75,
   "runs_with_failed_sources": 13,
   "triage_decisions": {
-   "skipped": 165,
-   "failed": 4,
-   "drafted": 38,
+   "skipped": 167,
+   "failed": 6,
+   "drafted": 40,
    "duplicate": 5
   },
-  "ai_spend_usd": 7.9365,
+  "ai_spend_usd": 8.3374,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 35,
+  "drafts_published": 36,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 261,
-  "visits": 247,
+  "page_views": 264,
+  "visits": 250,
   "bots_excluded": true,
   "by_day": [
    {
@@ -74,8 +74,8 @@
    },
    {
     "date": "2026-12-08",
-    "page_views": 25,
-    "visits": 24
+    "page_views": 28,
+    "visits": 27
    }
   ],
   "top_pages": [
@@ -116,18 +116,18 @@
     "page_views": 5
    },
    {
-    "requestPath": "/news/cjeu-advocate-general-says-facebook-cannot-be-called-free-when-users-p/",
+    "requestPath": "/news/imy-finds-swedish-police-breached-camera-surveillance-signage-rules-at/",
     "page_views": 4
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 59
+    "page_views": 60
    },
    {
     "countryName": "CN",
-    "page_views": 46
+    "page_views": 47
    },
    {
     "countryName": "SG",
@@ -165,19 +165,19 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 233
+    "page_views": 235
    },
    {
     "refererHost": "datagovernancesignal.com",
     "page_views": 14
    },
    {
-    "refererHost": "www.facebook.com",
+    "refererHost": "www.bing.com",
     "page_views": 4
    },
    {
-    "refererHost": "www.bing.com",
-    "page_views": 3
+    "refererHost": "www.facebook.com",
+    "page_views": 4
    },
    {
     "refererHost": "chatgpt.com",

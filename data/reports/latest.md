@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-08T06:17:23Z** · sources checked: 81 · failed: 0 · new items this run: 1
+Last run: **2026-12-08T09:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 6
 
-## New items, last 48 hours (42)
+## New items, last 48 hours (48)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | The EU AI Act Newsletter (Future of Life Institute) | [The EU AI Act Newsletter #116: Nudification Ban Takes Effect](https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification) |
+| 2026-12-07 | European Commission — Press Corner | [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704) |
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks](https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks) |
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [What to expect when you’re expecting the Global Privacy Control](https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control) |
 | 2026-12-07 | Data Protection Commission (Ireland) | [Read more about DPC statement on AI agents, other personalised intelligence tools and AI model training](https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training) |
@@ -17,6 +19,10 @@ Last run: **2026-12-08T06:17:23Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-08 | CNIL (France) | [La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA](https://www.cnil.fr/fr/paname) |
+| 2026-12-08 | DATAVERSITY | [Building Resilient Data Architectures for Regulated Industries: Beyond High Availability](https://www.dataversity.net/articles/building-resilient-data-architectures-for-regulated-industries-beyond-high-availability/) |
+| 2026-12-08 | Tech Policy Press | [Under the EU AI Act, AI Companies Still Decide What “Fair” Means](https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means) |
+| 2026-12-08 | Euractiv | [Microsoft and Amazon cloud services fall under EU Big Tech rules](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) |
 | 2026-12-08 | Data Protection Report (Norton Rose Fulbright) | [Policies are not enough: Recent NYDFS $4.75 M and $2M fines](https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/) |
 | 2026-12-07 | POLITICO Europe — Technology | [US encryption push unnerves Europe’s cybersecurity apparatus](https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [AI Enforcement Intensifies: New York Attorney General Creates ASSET Unit and DOJ Establishes Super Intelligence Task Force](https://datamatters.sidley.com/2026/12/07/ai-enforcement-intensifies-new-york-attorney-general-creates-asset-unit-and-doj-establishes-super-intelligence-task-force/) |
