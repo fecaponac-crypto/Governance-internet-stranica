@@ -1,31 +1,33 @@
-Data Governance Signal — week 30 Nov – 6 Dec 2026
+Data Governance Signal — week 1 Dec – 7 Dec 2026
 
-Visits:      196  (+78% on the week before: 110)
-Page views:  205  (+86% on the week before: 110)
+Visits:      223  (+86% on the week before: 120)
+Page views:  236  (+97% on the week before: 120)
 
 Most read:
-    27  /
-    24  /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/
-    18  /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/
+    25  /
+    19  /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/
+    18  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
     14  /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/
-     6  /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/
+    13  /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/
 
 Countries:
-    65  US
-    34  CN
-    20  SG
+    55  US
+    42  CN
+    33  SG
      9  NL
-     8  GB
+     9  DE
 
 Where visitors came from:
-   183  (direct)
-     9  datagovernancesignal.com
-     5  teams.public.onecdn.static.microsoft
-     3  go.bsky.app
-     2  www.facebook.com
+   209  (direct)
+    13  datagovernancesignal.com
+     4  www.facebook.com
+     3  www.bing.com
+     3  chatgpt.com
 
-Published this week: 28 stories
+Published this week: 35 stories
   - Accenture and Foxconn confirm breaches after ransomware claims as November attacks hit a record
+  - Advocacy groups ask Dutch privacy regulator to investigate Microsoft over Palestinians' data processing
+  - AlgorithmWatch study proposes public credit data pool to break Schufa's hold on German credit scoring
   - Ataccama and Deloitte Central Europe launch AWS accelerators to prepare life sciences and manufacturing data for AI
   - AWS makes Context business-data map generally available and previews Greenlight rules engine for AI agents
   - Bank of Ghana confirms cyberattacks on financial sector as banks face week-long service outages
@@ -36,11 +38,9 @@ Published this week: 28 stories
   - Collibra makes Guardian Agents and Agent Contracts generally available to supervise AI agent actions at runtime
   - Council's data omnibus text could ease AI training on smart-glasses footage, critics warn
   - Datalere sets out how to build a governed metadata architecture that AI agents can query
-  - Dutch AP and ACM consult on draft chatbot guidance requiring disclosure, accuracy and human handover
-  - Dutch privacy regulator backs proactive benefits outreach by Dienst Toeslagen, but wants bill clarified
-  - Ellen Kim argues AI governance must extend to mediation and settlement talks to protect confidential data
-  - FDIC seeks comment on overhauling bank IT examinations for agentic SI, quantum and third-party risks
-  … and 13 more
+  - DLA Piper: UK State Threats Act designations should be screened alongside sanctions lists and before ransom payments
+  - Dutch AP's seventh AI risk report says AI is outpacing society and urges a national AI resilience programme
+  … and 20 more
 
 Figures are Cloudflare Web Analytics estimates (sampled, bots excluded).
 Month so far: https://github.com/fecaponac-crypto/Governance-internet-stranica/blob/claude/data-intelligence-portal-plan-v46ux0/data/reports/traffic.md
