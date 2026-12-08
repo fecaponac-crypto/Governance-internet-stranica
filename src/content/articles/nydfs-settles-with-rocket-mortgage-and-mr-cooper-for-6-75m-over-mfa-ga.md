@@ -1,6 +1,6 @@
 ---
 title: "NYDFS settles with Rocket Mortgage and Mr. Cooper for $6.75m over MFA gaps, late reporting and data disposal"
-date: 2026-12-08
+date: 2026-11-19
 dek: "A Rocket Mortgage consent order shows that six cyber events reached the regulator only after examiners asked about them, and that written rules for disposing of nonpublic information were missing until December 2020."
 whyItMatters: "NYDFS treated a vague retention line in an IT policy as a breach. It said there was no process for classifying and purging NPI that was no longer needed. Records and data owners should check whether their retention schedules come with documented identification and deletion procedures, and whether disposal actually takes place. Security and compliance teams should also confirm that incident-escalation paths trigger regulator notifications."
 categories: [security, regulation, privacy]
@@ -48,4 +48,4 @@ Rocket Mortgage's consent order covers seven business email compromises between 
 
 Examiners learned of six incidents only during an October 2021 examination.
 
-Both firms must audit their current MFA controls within 90 days and report the results to NYDFS. According to the law firm, Mr. Cooper's case also involved a four-year gap between completed risk assessments.
+Mr. Cooper's case began in October 2023, when an attacker posing as an employee had the IT help desk reset a privileged account's password, reached a trusted remote-access tool without an MFA check, and took personal data of substantially all current and former customers. According to the law firm, NYDFS also found a four-year gap between completed risk assessments. Both firms must audit their current MFA controls within 90 days and report the results to NYDFS.
