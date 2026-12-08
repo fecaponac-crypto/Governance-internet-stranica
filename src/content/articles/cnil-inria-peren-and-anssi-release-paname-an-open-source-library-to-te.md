@@ -27,4 +27,4 @@ France's data protection authority CNIL, research institute Inria, digital regul
 
 The tool runs extraction techniques such as membership inference, data reconstruction and attribute inference, in black-box or white-box settings. Its modular design covers five audit steps: model connection, dataset set-up, attack execution, risk metrics and report generation. Wrappers are provided for OpenAI-style APIs, GGUF and TorchClassifier models. Before release it was tested with **around thirty volunteer companies**.
 
-The partners caution that a negative audit result cannot definitively exclude leakage. They plan a scientific challenge and a hands-on workshop in early 2027.
+The partners caution that a negative audit result cannot definitively exclude leakage. They will soon launch a scientific challenge and plan a hands-on workshop in early 2027.
