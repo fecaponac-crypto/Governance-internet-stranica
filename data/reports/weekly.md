@@ -1,28 +1,24 @@
 Data Governance Signal — week 2 Dec – 8 Dec 2026
 
-Visits:      234  (+80% on the week before: 130)
-Page views:  246  (+89% on the week before: 130)
+Visits:      240  (+85% on the week before: 130)
+Page views:  240  (+85% on the week before: 130)
 
 Most read:
-    27  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
-    22  /
-    16  /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/
-    15  /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/
-    13  /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/
+    50  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
+    20  /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/
+    20  /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/
+    20  /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/
+    10  /legislation/
 
 Countries:
     60  US
-    45  CN
-    38  SG
-     9  DE
-     7  ID
+    40  SG
+    40  CN
+    20  FR
+    20  JP
 
 Where visitors came from:
-   219  (direct)
-    12  datagovernancesignal.com
-     4  www.bing.com
-     4  www.facebook.com
-     3  chatgpt.com
+   240  (direct)
 
 Published this week: 38 stories
   - 23 attorneys general object to DHS access to the Social Security Administration's new Client Data System

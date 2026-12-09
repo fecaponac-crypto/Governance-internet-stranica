@@ -1,14 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-09T12:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 2
+Last run: **2026-12-09T15:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 5
 
-## New items, last 48 hours (83)
+## New items, last 48 hours (82)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
+| 2026-12-09 | Autoriteit Persoonsgegevens (Netherlands) | [Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling](https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
 | 2026-12-08 | Inside Privacy (Covington & Burling) | [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [California state lawmakers introduce 2027 AI safety bills](https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [Clinical trials, CROs and the end of 'privacy as paperwork'](https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork) |
@@ -28,6 +29,9 @@ Last run: **2026-12-09T12:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | CDO Magazine | [Nominations and Lists CDO Magazine Announces Top 40 Under 40 Data & AI Leaders 2026](https://www.cdomagazine.tech/nominations-and-lists/cdo-magazine-announces-top-40-under-40-data-ai-leaders-2026) |
+| 2026-12-09 | CDO Magazine | [Data Analytics Beyond Model Accuracy: How CDOs Can Turn Risk Analytics Into Business Value](https://www.cdomagazine.tech/data-analytics/beyond-model-accuracy-how-cdos-can-turn-risk-analytics-into-business-value) |
+| 2026-12-09 | Privacy Matters (DLA Piper) | [UK: Annual Data Protection Claims Update 2026](https://privacymatters.dlapiper.com/2026/12/uk-annual-data-protection-claims-update-2026/) |
 | 2026-12-09 | CDO Magazine | [Leadership Moves Davis Polk Appoints Nicola Shaver as Chief AI and Knowledge Officer](https://www.cdomagazine.tech/leadership-moves/davis-polk-appoints-nicola-shaver-as-chief-ai-and-knowledge-officer) |
 | 2026-12-09 | Euractiv | [EU court upholds decision against Meta’s targeted ad policies](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) |
 | 2026-12-09 | Ataccama Blog | [Chillipaer](https://www.ataccama.com/uncategorized/chillipaer) |
@@ -59,14 +63,13 @@ Last run: **2026-12-09T12:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | Alation Blog | [December 7, 2026 Data Governance Frameworks Explained: Your Roadmap to Success A data governance framework is the foundation for accurate, trustworthy AI, defining how data is owned, governed, and made available to both humans and agents. Learn how to build one Read More](https://www.alation.com/blog/data-governance-framework/) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [New York Department of Financial Services Issues Cybersecurity Advisory on Transitioning to Post-Quantum Cryptography](https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
-| 2026-12-07 | CDO Magazine | [Leadership Moves etisalat Taps Hriday Ravindranath Chief AI and Platform Officer](https://www.cdomagazine.tech/leadership-moves/etisalat-taps-hriday-ravindranath-chief-ai-and-platform-officer) |
-| 2026-12-07 | Privacy Matters (DLA Piper) | [Spain: AEPD revisits its approach to biometric access controls](https://privacymatters.dlapiper.com/2026/12/spain-aepd-revisits-its-approach-to-biometric-access-controls/) |
 | 2026-12-07 | Collibra Blog | [Give Claude the context it’s missing: Collibra is now in the Claude marketplace](https://www.collibra.com/blog/collibra-now-in-the-claude-marketplace) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
 | 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
 | 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
 | 2026-12-08 | Computer Weekly — IT security | [No holiday cheer for cyber teams on December Patch Tuesday](https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday) |
@@ -87,15 +90,11 @@ Last run: **2026-12-09T12:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | European Digital Rights (EDRi) | [re:publica Berlin 2027](https://edri.org/take-action/events/republica-berlin-2027/) |
 | 2026-12-07 | European Digital Rights (EDRi) | [EU Open Source Policy Summit 2027](https://edri.org/take-action/events/eu-open-source-policy-summit-2027/) |
 | 2026-12-07 | Computer Weekly — IT security | [HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’](https://www.computerweekly.com/news/366655400/HSBC-CIOs-orders-to-tech-staff-normal-at-this-time-of-year-but-message-hints-at-turning-point) |
-| 2026-12-07 | International Data Spaces Association | [IDSA publishes Knowledge Base 2026-4 with updated Rulebook, IDS-RAM and Glossary](https://internationaldataspaces.org/idsa-publishes-knowledge-base-2026-4-with-updated-rulebook-ids-ram-and-glossary/) |
-| 2026-12-07 | Computer Weekly — IT security | [Why DSAR readiness is really a test of your data governance](https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance) |
-| 2026-12-06 | Computer Weekly — IT security | [AI is killing bug bounties. What does this mean for open source?](https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source) |
 | 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
 | 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests](https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [PBS News Horizons: How much privacy is left in an age of surveillance?](https://epic.org/pbs-news-horizons-how-much-privacy-is-left-in-an-age-of-surveillance/) |
 | 2026-12-03 | Profisee Blog | [How AI Is Changing MDM Configuration](https://profisee.com/blog/ai-mdm-configuration/) |
-| 2026-12-02 | AlgorithmWatch | [Response to the European Commission’s consultation on the EU KIDS Act for child online safety](https://algorithmwatch.org/en/response-eucom-consultation-eu-kids-act/) |
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [The Christian Science Monitor: Inside ICE’s plan to monitor ‘all social media activities’](https://epic.org/the-christian-science-monitor-inside-ices-plan-to-monitor-all-social-media-activities/) |
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [TheStreet: GoodRx could pay $32 million soon to settle health data lawsuit](https://epic.org/thestreet-goodrx-could-pay-32-million-soon-to-settle-health-data-lawsuit/) |
 | 2026-12-01 | EPIC — Electronic Privacy Information Center | [The Seattle Times: Companies are selling worker data to train AI. WA bill would set limits](https://epic.org/the-seattle-times-companies-are-selling-worker-data-to-train-ai-wa-bill-would-set-limits/) |

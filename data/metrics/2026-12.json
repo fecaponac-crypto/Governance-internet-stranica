@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T12:17:47Z",
+ "updated": "2026-12-09T15:18:33Z",
  "portal": {
   "published_total": 225,
   "published_this_month": 45,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 264,
-  "runs": 87,
+  "items_collected": 269,
+  "runs": 88,
   "runs_with_failed_sources": 16,
   "triage_decisions": {
-   "skipped": 203,
+   "skipped": 206,
    "failed": 8,
-   "drafted": 47,
+   "drafted": 49,
    "duplicate": 7
   },
-  "ai_spend_usd": 9.9686,
+  "ai_spend_usd": 10.1954,
   "sources_active": 81,
   "sources_failing_now": 0
  },
@@ -33,144 +33,70 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 283,
-  "visits": 269,
+  "page_views": 286,
+  "visits": 272,
   "bots_excluded": true,
-  "by_day": [
-   {
-    "date": "2026-12-01",
-    "page_views": 31,
-    "visits": 29
-   },
-   {
-    "date": "2026-12-02",
-    "page_views": 21,
-    "visits": 19
-   },
-   {
-    "date": "2026-12-03",
-    "page_views": 28,
-    "visits": 26
-   },
-   {
-    "date": "2026-12-04",
-    "page_views": 51,
-    "visits": 51
-   },
-   {
-    "date": "2026-12-05",
-    "page_views": 14,
-    "visits": 14
-   },
-   {
-    "date": "2026-12-06",
-    "page_views": 21,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 64
-   },
-   {
-    "date": "2026-12-08",
-    "page_views": 41,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-09",
-    "page_views": 6,
-    "visits": 6
-   }
-  ],
+  "by_day": [],
   "top_pages": [
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 27
+    "page_views": 200
    },
    {
-    "requestPath": "/",
-    "page_views": 26
-   },
-   {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 19
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 16
-   },
-   {
-    "requestPath": "/news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/",
-    "page_views": 13
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 12
-   },
-   {
-    "requestPath": "/news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/",
-    "page_views": 8
+    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
+    "page_views": 100
    },
    {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 7
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 7
-   },
-   {
-    "requestPath": "/enforcement/",
-    "page_views": 6
+    "page_views": 100
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 71
+    "page_views": 90
+   },
+   {
+    "countryName": "SG",
+    "page_views": 50
    },
    {
     "countryName": "CN",
     "page_views": 50
    },
    {
-    "countryName": "SG",
-    "page_views": 42
+    "countryName": "FR",
+    "page_views": 20
    },
    {
-    "countryName": "NL",
-    "page_views": 9
+    "countryName": "JP",
+    "page_views": 20
    },
    {
-    "countryName": "DE",
-    "page_views": 9
+    "countryName": "CA",
+    "page_views": 10
    },
    {
     "countryName": "VN",
-    "page_views": 9
+    "page_views": 10
    },
    {
-    "countryName": "ID",
-    "page_views": 8
+    "countryName": "HK",
+    "page_views": 10
    },
    {
     "countryName": "AE",
-    "page_views": 8
+    "page_views": 10
    },
    {
-    "countryName": "HR",
-    "page_views": 7
-   },
-   {
-    "countryName": "FR",
-    "page_views": 7
+    "countryName": "BR",
+    "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 254
+    "page_views": 257
    },
    {
     "refererHost": "datagovernancesignal.com",
