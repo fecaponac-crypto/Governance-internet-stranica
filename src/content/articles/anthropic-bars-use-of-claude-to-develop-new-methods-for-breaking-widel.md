@@ -2,7 +2,7 @@
 title: "Anthropic bars use of Claude to develop new methods for breaking widely used cryptography"
 date: 2026-12-09
 dek: "The updated Usage Policy and safeguards cover attacks on current and post-quantum algorithms, apply to all customers and, Anthropic says, will affect under 0.006% of Opus sessions."
-whyItMatters: "Security and research teams that use Claude for cryptography-related work should expect some requests to be refused and, according to Anthropic, logged under a forthcoming \"cryptanalysis\" category; routine tasks such as remediating weak cipher suites are stated to remain allowed. AI governance leads should reflect the new prohibited use in internal acceptable-use rules and supplier records. The coverage also frames this as a further prompt to keep post-quantum migration plans, cryptographic inventories and supplier engagement on schedule."
+whyItMatters: "Security and research teams that use Claude for cryptography-related work should expect some requests to be refused and, according to Anthropic, shown under a forthcoming \"cryptanalysis\" category; routine tasks such as remediating weak cipher suites are stated to remain allowed. AI governance leads should reflect the new prohibited use in internal acceptable-use rules and supplier records. The coverage also frames this as a further prompt to keep post-quantum migration plans, cryptographic inventories and supplier engagement on schedule."
 categories: [ai-governance, security, ai-industry]
 institutions: []
 whoShouldCare: ["AI governance lead", "CISO", "Legal & compliance"]
