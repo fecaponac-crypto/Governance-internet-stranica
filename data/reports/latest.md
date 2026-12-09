@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-09T15:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 5
+Last run: **2026-12-09T18:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 10
 
-## New items, last 48 hours (82)
+## New items, last 48 hours (73)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | IAPP — International Association of Privacy Professionals | [Israel's AI rulebook is filling up fast](https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast) |
+| 2026-12-09 | IAPP — International Association of Privacy Professionals | [The EU AI Act deadline moved, the record-keeping obligation did not](https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not) |
 | 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
 | 2026-12-09 | Autoriteit Persoonsgegevens (Netherlands) | [Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling](https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
 | 2026-12-08 | Inside Privacy (Covington & Burling) | [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
@@ -20,15 +22,16 @@ Last run: **2026-12-09T15:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | Hunton Privacy & Information Security Law Blog | [CalPrivacy to Hold December Board Meeting on Enforcement Rulemaking Petition and Executive Director Recruitment](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-to-hold-december-board-meeting-on-enforcement-rulemaking-petition-and-executive-director-recruitment) |
 | 2026-12-08 | The EU AI Act Newsletter (Future of Life Institute) | [The EU AI Act Newsletter #116: Nudification Ban Takes Effect](https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification) |
 | 2026-12-07 | European Commission — Press Corner | [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704) |
-| 2026-12-07 | IAPP — International Association of Privacy Professionals | [Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks](https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks) |
-| 2026-12-07 | IAPP — International Association of Privacy Professionals | [What to expect when you’re expecting the Global Privacy Control](https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control) |
-| 2026-12-07 | Data Protection Commission (Ireland) | [Read more about DPC statement on AI agents, other personalised intelligence tools and AI model training](https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training) |
 | 2026-11-30 | Hunton Privacy & Information Security Law Blog | [NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper](https://www.hunton.com/privacy-and-cybersecurity-law-blog/nydfs-announces-6-75-million-in-cybersecurity-settlements-with-rocket-mortgage-and-mr-cooper) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Datatilsynet (Norway) | [EU-domstol opprettholder forbud mot atferdsbasert markedsføring uten samtykke på Facebook og Instagram](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/) |
+| 2026-12-09 | CDO Magazine | [AI Governance When AI Acts, Trust Isn’t Enough: TigerGraph’s Rajeev Shrivastava on Provable Decisions](https://www.cdomagazine.tech/ai-governance/when-ai-acts-trust-isnt-enough-tigergraphs-rajeev-shrivastava-on-provable-decisions) |
+| 2026-12-09 | Privacy World (Squire Patton Boggs) | [BREAKING: Unanimous Supreme Court Expands Who Can Sue Under the VPPA](https://www.privacyworld.blog/2026/12/breaking-unanimous-supreme-court-expands-who-can-sue-under-the-vppa/) |
+| 2026-12-09 | Euractiv | [ECB’s Lagarde urges ‘threat-proof’ central bank against encryption threats](https://www.rapporteur.com/news/ecbs-lagarde-urges-threat-proof-central-bank-against-encryption-threats/) |
 | 2026-12-09 | CDO Magazine | [Nominations and Lists CDO Magazine Announces Top 40 Under 40 Data & AI Leaders 2026](https://www.cdomagazine.tech/nominations-and-lists/cdo-magazine-announces-top-40-under-40-data-ai-leaders-2026) |
 | 2026-12-09 | CDO Magazine | [Data Analytics Beyond Model Accuracy: How CDOs Can Turn Risk Analytics Into Business Value](https://www.cdomagazine.tech/data-analytics/beyond-model-accuracy-how-cdos-can-turn-risk-analytics-into-business-value) |
 | 2026-12-09 | Privacy Matters (DLA Piper) | [UK: Annual Data Protection Claims Update 2026](https://privacymatters.dlapiper.com/2026/12/uk-annual-data-protection-claims-update-2026/) |
@@ -59,16 +62,16 @@ Last run: **2026-12-09T15:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | Data Protection Report (Norton Rose Fulbright) | [Policies are not enough: Recent NYDFS $4.75 M and $2M fines](https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/) |
 | 2026-12-07 | POLITICO Europe — Technology | [US encryption push unnerves Europe’s cybersecurity apparatus](https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [AI Enforcement Intensifies: New York Attorney General Creates ASSET Unit and DOJ Establishes Super Intelligence Task Force](https://datamatters.sidley.com/2026/12/07/ai-enforcement-intensifies-new-york-attorney-general-creates-asset-unit-and-doj-establishes-super-intelligence-task-force/) |
-| 2026-12-07 | Privacy Matters (DLA Piper) | [UK: National Security (State Threats) Act 2026](https://privacymatters.dlapiper.com/2026/12/uk-national-security-state-threats-act-2026/) |
-| 2026-12-07 | Alation Blog | [December 7, 2026 Data Governance Frameworks Explained: Your Roadmap to Success A data governance framework is the foundation for accurate, trustworthy AI, defining how data is owned, governed, and made available to both humans and agents. Learn how to build one Read More](https://www.alation.com/blog/data-governance-framework/) |
-| 2026-12-07 | Data Matters (Sidley Austin) | [New York Department of Financial Services Issues Cybersecurity Advisory on Transitioning to Post-Quantum Cryptography](https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
-| 2026-12-07 | Collibra Blog | [Give Claude the context it’s missing: Collibra is now in the Claude marketplace](https://www.collibra.com/blog/collibra-now-in-the-claude-marketplace) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | The Record (Recorded Future News) | [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware) |
+| 2026-12-09 | Google Cloud Blog — Data Analytics | [Accurate, trustworthy agents via OKF concepts and Apache Ossie models](https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/) |
+| 2026-12-09 | Google Cloud Blog — Data Analytics | [Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow](https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/) |
+| 2026-12-09 | DataHub Blog (open source metadata platform) | [What Is an AI Context Platform? How It Works and How to Tell If You Already Have One](https://datahub.com/blog/what-is-ai-context-platform/) |
 | 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
 | 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
 | 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
@@ -78,18 +81,6 @@ Last run: **2026-12-09T15:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | Computer Weekly — IT security | [Secure by design is not enough: We need trusted autonomy](https://www.computerweekly.com/opinion/Secure-by-design-is-not-enough-We-need-trusted-autonomy) |
 | 2026-12-07 | DataHub Blog (open source metadata platform) | [What the Purview Retirement Means for Your Data Catalog](https://datahub.com/blog/purview-data-governance-retirement/) |
 | 2026-12-07 | MIT Technology Review | [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) |
-| 2026-12-07 | Monte Carlo Blog | [4 Levels of Autonomy in Agentic Data Engineering, and How to Know When to Move Up](https://montecarlo.ai/blog-agentic-data-engineering-levels) |
-| 2026-12-07 | Google Cloud Blog — Data Analytics | [Automating CI/CD and AgentOps for BigQuery data agents](https://cloud.google.com/blog/products/data-analytics/how-to-build-cicd-pipelines-for-bigquery-data-agents/) |
-| 2026-12-07 | AWS Big Data Blog | [Compare data sharing consumer configurations with Amazon Redshift Test Drive](https://aws.amazon.com/blogs/big-data/compare-data-sharing-consumer-configurations-with-amazon-redshift-test-drive/) |
-| 2026-12-07 | The Record (Recorded Future News) | [Greece takes tax portal offline amid investigation into cyberattack](https://therecord.media/greece-tax-portal-myaade-disruption) |
-| 2026-12-07 | The Record (Recorded Future News) | [Reddit agrees to nearly $19 million fine over alleged UK online child safety violations](https://therecord.media/reddit-online-safety-uk-fine) |
-| 2026-12-07 | Modern Data 101 | [Modelling Reasoning in RDF: 7 Questions About Knowledge Acquisition](https://moderndata101.substack.com/p/modelling-reasoning-in-rdf-7-questions) |
-| 2026-12-07 | Computer Weekly — IT security | [Defenders brace for final Patch Tuesday of 2026](https://www.computerweekly.com/news/366655704/Defenders-brace-for-final-Patch-Tuesday-of-2026) |
-| 2026-12-07 | European Digital Rights (EDRi) | [Digital Rights and Inclusion Forum 2027 (DRIF27)](https://edri.org/take-action/events/digital-rights-and-inclusion-forum-2027-drif27/) |
-| 2026-12-07 | European Digital Rights (EDRi) | [EuroDIG 2027](https://edri.org/take-action/events/eurodig-2027/) |
-| 2026-12-07 | European Digital Rights (EDRi) | [re:publica Berlin 2027](https://edri.org/take-action/events/republica-berlin-2027/) |
-| 2026-12-07 | European Digital Rights (EDRi) | [EU Open Source Policy Summit 2027](https://edri.org/take-action/events/eu-open-source-policy-summit-2027/) |
-| 2026-12-07 | Computer Weekly — IT security | [HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’](https://www.computerweekly.com/news/366655400/HSBC-CIOs-orders-to-tech-staff-normal-at-this-time-of-year-but-message-hints-at-turning-point) |
 | 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
 | 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests](https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/) |
@@ -103,6 +94,7 @@ Last run: **2026-12-09T15:17:26Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
+- **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

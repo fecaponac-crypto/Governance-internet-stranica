@@ -958,6 +958,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "10590dbe61ffe507": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Technical how-to on data synchronisation; vendor tutorial.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "108c5144ee303b00": {
    "at": "2026-11-03T03:18:36Z",
    "categories": [
@@ -1543,6 +1554,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "EDPB opinion on Belgian BCRs, a routine approval procedure with limited broad impact.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "1971290bac46a3e5": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "agledger-founder-argues-ai-act-omnibus-delayed-article-12-logging-duty",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/255",
+   "primary_found": false,
+   "reason": "EU AI Act deadline change with record-keeping obligation retained; directly affects compliance obligations.",
    "relevant": true,
    "same_story_as": null
   },
@@ -5712,6 +5740,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5b260a68a66d7849": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing definition piece.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5b2b846f720adbce": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -8563,6 +8602,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8acbfefb7af3c94d": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 19,
+   "decision": "drafted",
+   "draft": "us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/256",
+   "primary_found": true,
+   "reason": "Supreme Court VPPA decision broadening who can sue; notable US privacy litigation risk.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8ae8dcb289818922": {
    "at": "2026-11-23T12:17:36Z",
    "categories": [],
@@ -10702,6 +10757,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "b06413694b519637": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Central bank speech on encryption threats; not a data governance development for practitioners.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b0769e790abbf970": {
    "at": "2026-11-19T11:44:11Z",
    "categories": [
@@ -11408,6 +11474,17 @@
    "importance": 2,
    "reason": "IAPP piece on AI non-use and negligence liability; a practitioner-relevant legal angle on AI governance, though commentary-style.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "bac50289558f0072": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Google Cloud product how-to on agent metrics; vendor-oriented guidance without clear news.",
+   "relevant": false,
    "same_story_as": null
   },
   "badf8d182f1d736d": {
@@ -12616,6 +12693,22 @@
    "importance": 1,
    "reason": "Computer vision research on colour interpretation has no governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "ccc788a835788dd5": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "international-bancshares-discloses-theft-of-texas-bank-customers-socia",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/257",
+   "primary_found": true,
+   "reason": "Bank breach exposing SSNs and account details; practical security incident for data governance.",
+   "relevant": true,
    "same_story_as": null
   },
   "cd2d1c78bc2aa99e": {
@@ -14203,6 +14296,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e4a3eca3a3163037": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Overview of Israel's AI rules; limited concrete practitioner impact from title alone.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e4d9869d423dfd36": {
    "at": "2026-11-13T18:17:41Z",
    "categories": [],
@@ -15312,6 +15416,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f663239feb1ce1ac": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "eu-general-court-upholds-edpb-s-eea-wide-ban-on-meta-s-behavioural-adv",
+   "reason": "CJEU ruling upholding ban on behavioural advertising without consent on Facebook and Instagram; significant GDPR enforcement consequence.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "f68b4dee705a01f8": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [],
@@ -15974,6 +16090,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ffd2c054cef674d2": {
+   "at": "2026-12-09T18:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor executive interview, generic thought leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "inbox-9fe23cca0fddef4a": {
    "at": "2026-11-27T12:29:28Z",
    "categories": [],
@@ -16027,8 +16154,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 206,
-   "usd": 10.1954
+   "calls": 220,
+   "usd": 11.2264
   }
  }
 }
