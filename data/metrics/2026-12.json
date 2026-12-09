@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T00:17:51Z",
+ "updated": "2026-12-09T03:17:46Z",
  "portal": {
   "published_total": 223,
   "published_this_month": 43,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 254,
-  "runs": 82,
-  "runs_with_failed_sources": 15,
+  "runs": 83,
+  "runs_with_failed_sources": 16,
   "triage_decisions": {
    "skipped": 197,
    "failed": 6,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 9.4213,
   "sources_active": 81,
-  "sources_failing_now": 0
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 43,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 277,
-  "visits": 263,
+  "page_views": 279,
+  "visits": 265,
   "bots_excluded": true,
   "by_day": [
    {
@@ -76,6 +76,11 @@
     "date": "2026-12-08",
     "page_views": 41,
     "visits": 40
+   },
+   {
+    "date": "2026-12-09",
+    "page_views": 2,
+    "visits": 2
    }
   ],
   "top_pages": [
@@ -93,7 +98,7 @@
    },
    {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 15
+    "page_views": 16
    },
    {
     "requestPath": "/news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/",
@@ -113,7 +118,7 @@
    },
    {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 6
+    "page_views": 7
    },
    {
     "requestPath": "/enforcement/",
@@ -123,7 +128,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 69
+    "page_views": 70
    },
    {
     "countryName": "CN",
@@ -131,7 +136,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 41
+    "page_views": 42
    },
    {
     "countryName": "NL",
@@ -165,7 +170,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 248
+    "page_views": 250
    },
    {
     "refererHost": "datagovernancesignal.com",

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-09T00:17:36Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-09T03:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (84)
 
 ### High priority sources
 
@@ -60,7 +60,6 @@ Last run: **2026-12-09T00:17:36Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | CDO Magazine | [Artificial Intelligence New York Regulator Seeks Information on Consumer-Facing AI Agents](https://www.cdomagazine.tech/aiml/new-york-regulator-seeks-information-on-consumer-facing-ai-agents) |
 | 2026-12-07 | CDO Magazine | [US Federal News Bureau DOJ Tells Prosecutors to Examine Corporate Governance of AI Systems](https://www.cdomagazine.tech/us-federal-news-bureau/doj-tells-prosecutors-to-examine-corporate-governance-of-ai-systems) |
 | 2026-12-07 | Data Protection Report (Norton Rose Fulbright) | [AI and health care – clinic’s ambient audio recordings not discoverable](https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/) |
-| 2026-12-07 | POLITICO Europe — Technology | [Microsoft enabling ‘large-scale’ surveillance of Palestinians via Dutch data center, complaint claims](https://www.politico.eu/article/microsoft-israel-palestinian-surveillance-data-netherlands/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | Collibra Blog | [Give Claude the context it’s missing: Collibra is now in the Claude marketplace](https://www.collibra.com/blog/collibra-now-in-the-claude-marketplace) |
 
 ### Low priority sources
@@ -106,6 +105,7 @@ Last run: **2026-12-09T00:17:36Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
+- **European Commission — Press Corner** — failed 1× in a row: `HTTPError: 504 Server Error: Gateway Timeout for url: https://ec.europa.eu/commission/presscorner/api/rss?language=en`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
