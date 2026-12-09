@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-09T03:17:44Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-09T06:17:37Z** · candidates 1 · scored 1 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$9.42** of $45 budget (189 calls)
+AI spend this month: **$9.42** of $45 budget (190 calls)
 
 ## This run
 
-_No drafts this run._
+- ❌ [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) — source not readable: HTTP 403
 
 ## Recently skipped by triage
 

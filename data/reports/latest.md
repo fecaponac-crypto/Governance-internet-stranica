@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-09T03:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-09T06:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (84)
+## New items, last 48 hours (85)
 
 ### High priority sources
 
@@ -28,6 +28,7 @@ Last run: **2026-12-09T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Euractiv | [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) |
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence Microsoft President Warns AI Agents Are Communicating in a Language Humans Don’t Understand](https://www.cdomagazine.tech/aiml/microsoft-president-warns-ai-agents-are-communicating-in-a-language-humans-dont-understand) |
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence ECB Reviews Banks’ Plans to Address AI-Driven Cyber Risks](https://www.cdomagazine.tech/aiml/ecb-reviews-banks-plans-to-address-ai-driven-cyber-risks) |
 | 2026-12-08 | CDO Magazine | [US Federal News Bureau NSA Weighs Restrictions on AI-Powered Cryptography Research](https://www.cdomagazine.tech/us-federal-news-bureau/nsa-weighs-restrictions-on-ai-powered-cryptography-research) |
@@ -105,7 +106,6 @@ Last run: **2026-12-09T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **European Commission — Press Corner** — failed 1× in a row: `HTTPError: 504 Server Error: Gateway Timeout for url: https://ec.europa.eu/commission/presscorner/api/rss?language=en`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

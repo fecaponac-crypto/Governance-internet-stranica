@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T03:17:46Z",
+ "updated": "2026-12-09T06:17:41Z",
  "portal": {
   "published_total": 223,
   "published_this_month": 43,
@@ -12,18 +12,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 254,
-  "runs": 83,
+  "items_collected": 255,
+  "runs": 84,
   "runs_with_failed_sources": 16,
   "triage_decisions": {
    "skipped": 197,
-   "failed": 6,
+   "failed": 7,
    "drafted": 45,
    "duplicate": 7
   },
-  "ai_spend_usd": 9.4213,
+  "ai_spend_usd": 9.422,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 0
  },
  "editor": {
   "drafts_published": 43,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 279,
-  "visits": 265,
+  "page_views": 281,
+  "visits": 267,
   "bots_excluded": true,
   "by_day": [
    {
@@ -79,8 +79,8 @@
    },
    {
     "date": "2026-12-09",
-    "page_views": 2,
-    "visits": 2
+    "page_views": 4,
+    "visits": 4
    }
   ],
   "top_pages": [
@@ -113,26 +113,26 @@
     "page_views": 8
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 7
-   },
-   {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
     "page_views": 7
    },
    {
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 7
+   },
+   {
     "requestPath": "/enforcement/",
-    "page_views": 5
+    "page_views": 6
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 70
+    "page_views": 71
    },
    {
     "countryName": "CN",
-    "page_views": 47
+    "page_views": 48
    },
    {
     "countryName": "SG",
@@ -170,7 +170,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 250
+    "page_views": 252
    },
    {
     "refererHost": "datagovernancesignal.com",

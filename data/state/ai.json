@@ -3314,6 +3314,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "37726c65d6981bdb": {
+   "at": "2026-12-09T06:17:37Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Parliament shadow rapporteur position on pending EU sovereign cloud law; legislative process step affecting cloud data obligations, interview with political pushback.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3790207784711e45": {
    "at": "2026-11-06T16:47:30Z",
    "categories": [
@@ -15844,8 +15856,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 189,
-   "usd": 9.4213
+   "calls": 190,
+   "usd": 9.422
   }
  }
 }

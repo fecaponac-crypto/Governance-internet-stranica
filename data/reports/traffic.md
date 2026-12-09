@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-09T03:17:46Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-09T06:17:41Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**265 visits · 279 page views** this month (bots excluded)
+**267 visits · 281 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -16,7 +16,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
 | 2026-12-08 | 40 | 41 |
-| 2026-12-09 | 2 | 2 |
+| 2026-12-09 | 4 | 4 |
 
 ## Top pages
 
@@ -27,14 +27,14 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 12
 - /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 7
 - /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 7
-- /enforcement/ — 5
+- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 7
+- /enforcement/ — 6
 
 ## Countries
 
-- US — 70
-- CN — 47
+- US — 71
+- CN — 48
 - SG — 42
 - NL — 9
 - DE — 9
@@ -46,7 +46,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 250
+- (direct) — 252
 - datagovernancesignal.com — 14
 - www.bing.com — 4
 - www.facebook.com — 4
