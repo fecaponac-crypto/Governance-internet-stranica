@@ -1,7 +1,7 @@
 ---
 title: "US Supreme Court rules any newsletter or other subscriber can be a 'consumer' under the Video Privacy Act"
 date: 2026-12-09
-dek: "In Salazar v. Paramount Global, a unanimous Court held that the VPPA covers people who obtain any good or service from a video provider, reviving a Meta pixel claim against 247Sports."
+dek: "In Salazar v. Paramount Global, a unanimous Court held that the VPPA covers people who obtain any good or service from a video provider, letting a Meta pixel claim against 247Sports go back to the lower courts."
 whyItMatters: "Any organisation with US users that hosts or embeds video can no longer assume the VPPA only reaches paying video subscribers: a newsletter sign-up, account registration or loyalty programme may be enough. Privacy and data teams should map which tracking tools on video pages send video titles, URLs or page titles alongside identifiers such as Facebook IDs, hashed emails or device IDs, including server-side conversion APIs. Where those flows continue, the law requires informed, written consent that is distinct and separate from other terms, which a general privacy policy or cookie banner may not satisfy."
 categories: [privacy, regulation]
 institutions: []
