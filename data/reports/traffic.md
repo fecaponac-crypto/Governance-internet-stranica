@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-09T18:20:22Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-09T21:18:55Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**310 visits · 310 page views** this month (bots excluded)
+**279 visits · 295 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -16,25 +16,25 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
 | 2026-12-08 | 40 | 41 |
-| 2026-12-09 | 13 | 15 |
+| 2026-12-09 | 16 | 18 |
 
 ## Top pages
 
-- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 50
-- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
-- / — 10
-- /news/council-s-data-omnibus-text-could-ease-ai-training-on-smart-glasses-fo/ — 10
-- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 10
-- /news/ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front/ — 10
-- /news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/ — 10
+- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 27
+- / — 27
+- /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 19
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 16
+- /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 12
+- /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
+- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 7
+- /enforcement/ — 7
+- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 7
 
 ## Countries
 
-- US — 73
-- CN — 52
+- US — 75
+- CN — 53
 - SG — 43
 - NL — 9
 - DE — 9
@@ -46,4 +46,12 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 310
+- (direct) — 262
+- datagovernancesignal.com — 16
+- www.bing.com — 4
+- www.facebook.com — 4
+- go.bsky.app — 3
+- chatgpt.com — 3
+- m.facebook.com — 1
+- bing.com — 1
+- shattered.io — 1

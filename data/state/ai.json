@@ -9276,6 +9276,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9658806654b6a8cb": {
+   "at": "2026-12-09T21:17:37Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog (Precisely) with generic thought-leadership on data products; not a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "965a6e80a93732af": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [],
@@ -10754,6 +10765,23 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/167",
    "primary_found": true,
    "reason": "Microsoft joining 40+ organisations on AI transparency standards is a standards development with governance relevance, though title-only evidence is thin.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "b05b7c323fb435fd": {
+   "at": "2026-12-09T21:17:37Z",
+   "categories": [
+    "ai-industry",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "anthropic-bars-use-of-claude-to-develop-new-methods-for-breaking-widel",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/258",
+   "primary_found": true,
+   "reason": "Anthropic usage policy change banning Claude use to develop cryptography-breaking methods is a notable AI-industry policy with security governance implications, from a lower-reliability outlet but original policy source referenced.",
    "relevant": true,
    "same_story_as": null
   },
@@ -15732,6 +15760,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "faad4d7b6578c922": {
+   "at": "2026-12-09T21:17:37Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "gov-uk-one-login-admin-access-flaw-still-unfixed-18-months-after-red-t",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/259",
+   "primary_found": false,
+   "reason": "Unfixed serious vulnerability in government digital identity system 18 months after discovery is a concrete identity and access security issue for practitioners.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fab842f132648c32": {
    "at": "2026-11-19T09:17:49Z",
    "categories": [],
@@ -16154,8 +16198,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 220,
-   "usd": 11.2264
+   "calls": 227,
+   "usd": 11.6818
   }
  }
 }

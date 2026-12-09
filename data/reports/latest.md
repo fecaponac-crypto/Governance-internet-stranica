@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-09T18:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 10
+Last run: **2026-12-09T21:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (73)
+## New items, last 48 hours (76)
 
 ### High priority sources
 
@@ -68,10 +68,13 @@ Last run: **2026-12-09T18:17:27Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
 | 2026-12-09 | The Record (Recorded Future News) | [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware) |
 | 2026-12-09 | Google Cloud Blog — Data Analytics | [Accurate, trustworthy agents via OKF concepts and Apache Ossie models](https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/) |
 | 2026-12-09 | Google Cloud Blog — Data Analytics | [Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow](https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/) |
 | 2026-12-09 | DataHub Blog (open source metadata platform) | [What Is an AI Context Platform? How It Works and How to Tell If You Already Have One](https://datahub.com/blog/what-is-ai-context-platform/) |
+| 2026-12-09 | Computer Weekly — IT security | [Anthropic bans use of Claude to break cryptography](https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography) |
+| 2026-12-09 | Computer Weekly — IT security | [Security vulnerability in One Login still not fixed 18 months after discovery](https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery) |
 | 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
 | 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
 | 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
@@ -94,6 +97,7 @@ Last run: **2026-12-09T18:17:27Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
+- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 

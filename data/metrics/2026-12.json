@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T18:20:22Z",
+ "updated": "2026-12-09T21:18:55Z",
  "portal": {
-  "published_total": 226,
-  "published_this_month": 46,
+  "published_total": 229,
+  "published_this_month": 49,
   "published_this_month_by_importance": {
-   "3": 31,
    "2": 7,
-   "4": 8
+   "4": 9,
+   "3": 33
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 279,
-  "runs": 89,
+  "items_collected": 282,
+  "runs": 90,
   "runs_with_failed_sources": 16,
   "triage_decisions": {
-   "skipped": 212,
+   "skipped": 213,
    "failed": 8,
-   "drafted": 52,
+   "drafted": 54,
    "duplicate": 8
   },
-  "ai_spend_usd": 11.2264,
+  "ai_spend_usd": 11.6818,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 46,
+  "drafts_published": 49,
   "drafts_rejected": 3
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 310,
-  "visits": 310,
+  "page_views": 295,
+  "visits": 279,
   "bots_excluded": true,
   "by_day": [
    {
@@ -79,60 +79,60 @@
    },
    {
     "date": "2026-12-09",
-    "page_views": 15,
-    "visits": 13
+    "page_views": 18,
+    "visits": 16
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 50
-   },
-   {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
+    "page_views": 27
    },
    {
     "requestPath": "/",
-    "page_views": 10
+    "page_views": 27
    },
    {
-    "requestPath": "/news/council-s-data-omnibus-text-could-ease-ai-training-on-smart-glasses-fo/",
-    "page_views": 10
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "page_views": 19
+   },
+   {
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 16
+   },
+   {
+    "requestPath": "/news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/",
+    "page_views": 13
+   },
+   {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 12
+   },
+   {
+    "requestPath": "/news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/",
+    "page_views": 8
    },
    {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 10
+    "page_views": 7
    },
    {
-    "requestPath": "/news/ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front/",
-    "page_views": 10
+    "requestPath": "/enforcement/",
+    "page_views": 7
    },
    {
-    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
-    "page_views": 10
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 7
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 73
+    "page_views": 75
    },
    {
     "countryName": "CN",
-    "page_views": 52
+    "page_views": 53
    },
    {
     "countryName": "SG",
@@ -170,7 +170,39 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 310
+    "page_views": 262
+   },
+   {
+    "refererHost": "datagovernancesignal.com",
+    "page_views": 16
+   },
+   {
+    "refererHost": "www.bing.com",
+    "page_views": 4
+   },
+   {
+    "refererHost": "www.facebook.com",
+    "page_views": 4
+   },
+   {
+    "refererHost": "go.bsky.app",
+    "page_views": 3
+   },
+   {
+    "refererHost": "chatgpt.com",
+    "page_views": 3
+   },
+   {
+    "refererHost": "m.facebook.com",
+    "page_views": 1
+   },
+   {
+    "refererHost": "bing.com",
+    "page_views": 1
+   },
+   {
+    "refererHost": "shattered.io",
+    "page_views": 1
    }
   ]
  },

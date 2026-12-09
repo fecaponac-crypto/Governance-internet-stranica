@@ -4,8 +4,8 @@
   "last_fetched": 25,
   "last_item_count": 0,
   "last_new_item": "2026-12-03T09:17:36Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 19
  },
  "alation": {
@@ -13,8 +13,8 @@
   "last_fetched": 9,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T15:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 35
  },
  "algorithmwatch": {
@@ -22,8 +22,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T12:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 18
  },
  "apd-be": {
@@ -31,8 +31,8 @@
   "last_fetched": 5,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T12:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 10
  },
  "ataccama": {
@@ -40,8 +40,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T11:29:44Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 28
  },
  "aws-big-data": {
@@ -49,8 +49,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T18:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 13
  },
  "azop": {
@@ -58,17 +58,17 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T14:54:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 20
  },
  "cdo-magazine": {
   "consecutive_failures": 0,
   "last_fetched": 19,
-  "last_item_count": 1,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 215
  },
  "center-data-innovation": {
@@ -76,8 +76,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T18:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 49
  },
  "cjeu": {
@@ -85,8 +85,8 @@
   "last_fetched": 40,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T09:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 62
  },
  "cnil": {
@@ -94,8 +94,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T09:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 36
  },
  "collibra": {
@@ -103,26 +103,26 @@
   "last_fetched": 484,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T15:17:33Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 31
  },
  "computerweekly-security": {
   "consecutive_failures": 0,
   "last_fetched": 20,
-  "last_item_count": 0,
-  "last_new_item": "2026-12-08T21:17:24Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
-  "total_items": 86
+  "last_item_count": 2,
+  "last_new_item": "2026-12-09T21:17:24Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
+  "total_items": 88
  },
  "council-eu-press": {
   "consecutive_failures": 0,
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-01T12:17:32Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 6
  },
  "cppa": {
@@ -130,8 +130,8 @@
   "last_fetched": 40,
   "last_item_count": 0,
   "last_new_item": "2026-10-25T18:18:02Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 40
  },
  "cset": {
@@ -139,8 +139,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T21:17:24Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 31
  },
  "dama": {
@@ -148,8 +148,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-11-18T15:17:24Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 5
  },
  "data-engineering-weekly": {
@@ -157,8 +157,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T06:17:33Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 16
  },
  "data-privacy-security-insider": {
@@ -166,8 +166,8 @@
   "last_fetched": 15,
   "last_item_count": 0,
   "last_new_item": "2026-12-03T15:17:35Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 52
  },
  "data-protection-report": {
@@ -175,8 +175,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T06:17:23Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 7
  },
  "databricks": {
@@ -184,8 +184,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T18:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 10
  },
  "datagalaxy": {
@@ -193,26 +193,26 @@
   "last_fetched": 6,
   "last_item_count": 0,
   "last_new_item": "2026-11-26T18:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 10
  },
  "datahub": {
   "consecutive_failures": 0,
   "last_fetched": 12,
-  "last_item_count": 1,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 31
  },
  "datatilsynet-no": {
   "consecutive_failures": 0,
   "last_fetched": 40,
-  "last_item_count": 1,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 48
  },
  "dataversity": {
@@ -220,8 +220,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T09:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 37
  },
  "dbt-labs": {
@@ -229,8 +229,8 @@
   "last_fetched": 25,
   "last_item_count": 0,
   "last_new_item": "2026-11-17T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 70
  },
  "dla-piper-privacy": {
@@ -238,8 +238,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T15:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 8
  },
  "dsk": {
@@ -247,8 +247,8 @@
   "last_fetched": 8,
   "last_item_count": 0,
   "last_new_item": "2026-11-26T15:17:25Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 5
  },
  "dutch-ap": {
@@ -256,8 +256,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T15:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 17
  },
  "eba": {
@@ -265,8 +265,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-11-20T18:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 1
  },
  "ec-presscorner": {
@@ -274,16 +274,16 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T09:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 7
  },
  "ecb-supervision": {
   "consecutive_failures": 0,
   "last_fetched": 15,
   "last_item_count": 0,
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 0
  },
  "eckerson": {
@@ -291,8 +291,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-03T15:17:35Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 5
  },
  "edpb": {
@@ -300,8 +300,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-02T12:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 30
  },
  "edps": {
@@ -309,8 +309,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T09:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 23
  },
  "edri": {
@@ -318,8 +318,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T15:17:33Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 28
  },
  "eiopa": {
@@ -327,8 +327,8 @@
   "last_fetched": 30,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T11:29:44Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 1
  },
  "enisa": {
@@ -336,8 +336,8 @@
   "last_fetched": 4,
   "last_item_count": 0,
   "last_new_item": "2026-11-10T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 5
  },
  "epic": {
@@ -345,8 +345,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T15:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 85
  },
  "eu-ai-act-newsletter": {
@@ -354,17 +354,17 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T09:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 8
  },
  "euractiv": {
   "consecutive_failures": 0,
   "last_fetched": 100,
-  "last_item_count": 1,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 45
  },
  "europarl-press": {
@@ -372,8 +372,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-01T12:17:32Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 3
  },
  "forrester": {
@@ -381,8 +381,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-02T15:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 16
  },
  "fpf": {
@@ -390,8 +390,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T11:29:44Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 13
  },
  "ftc": {
@@ -399,8 +399,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-11-11T00:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 2
  },
  "gaia-x": {
@@ -408,8 +408,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-09T11:29:44Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 9
  },
  "garante": {
@@ -417,17 +417,17 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-03T12:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 18
  },
  "google-cloud-data": {
   "consecutive_failures": 0,
   "last_fetched": 20,
-  "last_item_count": 2,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 41
  },
  "hunton-privacy": {
@@ -435,17 +435,17 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T18:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 26
  },
  "iapp": {
   "consecutive_failures": 0,
   "last_fetched": 20,
-  "last_item_count": 2,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 98
  },
  "idsa": {
@@ -453,8 +453,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T12:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 10
  },
  "imy": {
@@ -462,8 +462,8 @@
   "last_fetched": 241,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T15:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 23
  },
  "informatica": {
@@ -471,8 +471,8 @@
   "last_fetched": 3,
   "last_item_count": 0,
   "last_new_item": "2026-11-17T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 7
  },
  "informationweek": {
@@ -480,8 +480,8 @@
   "last_fetched": 50,
   "last_item_count": 0,
   "last_new_item": "2026-12-03T12:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 11
  },
  "inside-privacy": {
@@ -489,8 +489,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T21:17:24Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 17
  },
  "irish-dpc": {
@@ -498,16 +498,16 @@
   "last_fetched": 5,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T15:17:33Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 7
  },
  "iso": {
   "consecutive_failures": 0,
   "last_fetched": 1581,
   "last_item_count": 0,
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 0
  },
  "lfdi-bw": {
@@ -515,8 +515,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T09:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 21
  },
  "mckinsey-insights": {
@@ -524,8 +524,8 @@
   "last_fetched": 50,
   "last_item_count": 0,
   "last_new_item": "2026-11-27T15:17:25Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 7
  },
  "microsoft-security": {
@@ -533,8 +533,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-10-25T16:25:32Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 1
  },
  "mit-tech-review": {
@@ -542,8 +542,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T21:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 17
  },
  "modern-data-101": {
@@ -551,8 +551,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T15:17:33Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 20
  },
  "monte-carlo": {
@@ -560,8 +560,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-07T18:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 49
  },
  "nist": {
@@ -569,8 +569,8 @@
   "last_fetched": 40,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T15:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 2
  },
  "noyb": {
@@ -578,8 +578,8 @@
   "last_fetched": 295,
   "last_item_count": 0,
   "last_new_item": "2026-12-01T12:17:32Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 16
  },
  "oecd-ai": {
@@ -587,8 +587,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T18:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 6
  },
  "onetrust": {
@@ -596,8 +596,8 @@
   "last_fetched": 15,
   "last_item_count": 0,
   "last_new_item": "2026-12-01T21:17:25Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 23
  },
  "palantir": {
@@ -605,8 +605,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-11-24T21:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 2
  },
  "partnership-on-ai": {
@@ -614,8 +614,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-10-24T14:07:14Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 3
  },
  "politico-eu-tech": {
@@ -623,26 +623,26 @@
   "last_fetched": 31,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T12:17:29Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 14
  },
  "precisely": {
   "consecutive_failures": 0,
   "last_fetched": 12,
-  "last_item_count": 0,
-  "last_new_item": "2026-12-08T18:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
-  "total_items": 32
+  "last_item_count": 1,
+  "last_new_item": "2026-12-09T21:17:24Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
+  "total_items": 33
  },
  "privacy-world": {
   "consecutive_failures": 0,
   "last_fetched": 10,
-  "last_item_count": 1,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 25
  },
  "profisee": {
@@ -650,8 +650,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T18:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 6
  },
  "semarchy": {
@@ -659,8 +659,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-11-19T09:17:36Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 3
  },
  "sidley-data-matters": {
@@ -668,8 +668,8 @@
   "last_fetched": 10,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T18:17:31Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 5
  },
  "siliconangle-data": {
@@ -677,8 +677,8 @@
   "last_fetched": 30,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T15:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 31
  },
  "snowflake": {
@@ -686,8 +686,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-11-30T18:17:51Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 11
  },
  "stibo-systems": {
@@ -695,8 +695,8 @@
   "last_fetched": 5,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T12:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 12
  },
  "tech-policy-press": {
@@ -704,17 +704,17 @@
   "last_fetched": 4234,
   "last_item_count": 0,
   "last_new_item": "2026-12-08T15:17:28Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 14
  },
  "the-record": {
   "consecutive_failures": 0,
   "last_fetched": 5,
-  "last_item_count": 1,
+  "last_item_count": 0,
   "last_new_item": "2026-12-09T18:17:27Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 50
  },
  "uk-dsit": {
@@ -722,8 +722,8 @@
   "last_fetched": 20,
   "last_item_count": 0,
   "last_new_item": "2026-12-04T12:17:26Z",
-  "last_run": "2026-12-09T18:17:27Z",
-  "last_success": "2026-12-09T18:17:27Z",
+  "last_run": "2026-12-09T21:17:24Z",
+  "last_success": "2026-12-09T21:17:24Z",
   "total_items": 6
  }
 }
