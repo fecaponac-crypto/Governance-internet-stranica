@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-09T11:29:44Z** · sources checked: 81 · failed: 0 · new items this run: 4
+Last run: **2026-12-09T12:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 2
 
-## New items, last 48 hours (81)
+## New items, last 48 hours (83)
 
 ### High priority sources
 
@@ -28,6 +28,8 @@ Last run: **2026-12-09T11:29:44Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | CDO Magazine | [Leadership Moves Davis Polk Appoints Nicola Shaver as Chief AI and Knowledge Officer](https://www.cdomagazine.tech/leadership-moves/davis-polk-appoints-nicola-shaver-as-chief-ai-and-knowledge-officer) |
+| 2026-12-09 | Euractiv | [EU court upholds decision against Meta’s targeted ad policies](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) |
 | 2026-12-09 | Ataccama Blog | [Chillipaer](https://www.ataccama.com/uncategorized/chillipaer) |
 | 2026-12-09 | Future of Privacy Forum | [FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape](https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/) |
 | 2026-12-09 | Euractiv | [THE HACK: EU hits impasse on ‘chat control’](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/) |

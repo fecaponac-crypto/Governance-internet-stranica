@@ -1,15 +1,16 @@
 # Drafts report
 
-Last run: **2026-12-09T11:29:58Z** · candidates 4 · scored 4 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-09T12:17:42Z** · candidates 2 · scored 2 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$9.97** of $45 budget (199 calls)
+AI spend this month: **$9.97** of $45 budget (200 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **FPF report counts 23 US states with comprehensive privacy laws after four new laws and nine amendments in 2026** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/252
+- ❌ [EU court upholds decision against Meta’s targeted ad policies](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) — source not readable: HTTP 403
 
 ## Recently skipped by triage
 
+- (1) Leadership appointment at a law firm; personnel news with no governance consequence for data practice.
 - (1) Title only, no excerpt or substantive governance content; cannot judge as news.
 - (2) Conference synthesis on vertical AI; generic, no concrete governance consequence in the excerpt.
 - (2) Financial stability report on insurers; AI mentioned only as one macro pressure, not a data governance development.
@@ -24,4 +25,3 @@ AI spend this month: **$9.97** of $45 budget (199 calls)
 - (2) Board meeting notice and recruitment; event-style announcement without substantive governance change.
 - (2) Global Privacy Assembly resolution on agentic AI is non-binding regulator guidance; worth knowing for privacy and AI governance teams.
 - (3) Same NYDFS consumer-facing AI agent RFI already covered in existing article.
-- (1) Vendor marketing blog about its own product configuration.

@@ -12929,6 +12929,27 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d0b102f759fa3c17": {
+   "at": "2026-12-09T12:17:42Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Leadership appointment at a law firm; personnel news with no governance consequence for data practice.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "d0b77171a5cc3757": {
+   "at": "2026-12-09T12:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 4,
+   "reason": "Court ruling upholding a privacy regulator's decision that Meta must let EU users refuse consent for targeted ads; a concrete consequence for consent design and enforcement, and not covered in existing articles.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d137e779e5fef130": {
    "at": "2026-11-25T15:17:34Z",
    "categories": [
@@ -15939,8 +15960,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 199,
-   "usd": 9.9677
+   "calls": 200,
+   "usd": 9.9686
   }
  }
 }

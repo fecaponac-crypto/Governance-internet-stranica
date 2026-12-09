@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T11:30:35Z",
+ "updated": "2026-12-09T12:17:47Z",
  "portal": {
-  "published_total": 224,
-  "published_this_month": 44,
+  "published_total": 225,
+  "published_this_month": 45,
   "published_this_month_by_importance": {
-   "3": 29,
+   "3": 30,
    "2": 7,
    "4": 8
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 262,
-  "runs": 86,
+  "items_collected": 264,
+  "runs": 87,
   "runs_with_failed_sources": 16,
   "triage_decisions": {
-   "skipped": 202,
-   "failed": 7,
+   "skipped": 203,
+   "failed": 8,
    "drafted": 47,
    "duplicate": 7
   },
-  "ai_spend_usd": 9.9677,
+  "ai_spend_usd": 9.9686,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 44,
+  "drafts_published": 45,
   "drafts_rejected": 2
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 282,
-  "visits": 268,
+  "page_views": 283,
+  "visits": 269,
   "bots_excluded": true,
   "by_day": [
    {
@@ -79,50 +79,50 @@
    },
    {
     "date": "2026-12-09",
-    "page_views": 5,
-    "visits": 5
+    "page_views": 6,
+    "visits": 6
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 50
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
-    "page_views": 10
+    "page_views": 27
    },
    {
     "requestPath": "/",
-    "page_views": 10
+    "page_views": 26
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
-    "page_views": 10
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "page_views": 19
    },
    {
-    "requestPath": "/opinion/",
-    "page_views": 10
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 16
    },
    {
-    "requestPath": "/legislation/",
-    "page_views": 10
+    "requestPath": "/news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/",
+    "page_views": 13
+   },
+   {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 12
+   },
+   {
+    "requestPath": "/news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/",
+    "page_views": 8
+   },
+   {
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "page_views": 7
+   },
+   {
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 7
+   },
+   {
+    "requestPath": "/enforcement/",
+    "page_views": 6
    }
   ],
   "countries": [
@@ -132,7 +132,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 49
+    "page_views": 50
    },
    {
     "countryName": "SG",
@@ -170,7 +170,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 253
+    "page_views": 254
    },
    {
     "refererHost": "datagovernancesignal.com",
