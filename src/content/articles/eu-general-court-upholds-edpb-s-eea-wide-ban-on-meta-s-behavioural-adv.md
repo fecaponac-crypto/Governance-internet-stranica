@@ -2,7 +2,7 @@
 title: "EU General Court upholds EDPB's EEA-wide ban on Meta's behavioural advertising processing"
 date: 2026-12-09
 dek: "The court dismissed Meta's challenge to the EDPB's 2023 urgent binding decision, rejecting both contract necessity and legitimate interests as legal bases for behavioural advertising on Facebook and Instagram."
-whyItMatters: "The ruling confirms that neither contract necessity nor legitimate interests will readily support large-scale behavioural profiling, leaving consent as the realistic basis. Privacy teams should revisit legitimate interest assessments for tracking-based advertising, particularly the necessity test and evidence that less intrusive means were considered. Data stewards should check whether location and ad-interaction data are classified as behavioural advertising inputs in data inventories and records of processing. The confirmation that the EDPB can impose final EEA-wide urgent measures also shortens the path from a national complaint to pan-European restrictions."
+whyItMatters: "The ruling confirms that neither contract necessity nor legitimate interests will readily support large-scale behavioural profiling, leaving consent as the realistic basis. Privacy teams should revisit legitimate interest assessments for tracking-based advertising, particularly the necessity test and evidence that less intrusive means were considered. Data stewards should check whether location and ad-interaction data are classified as behavioural advertising inputs in data inventories and records of processing. The court also confirmed that, once a national authority has taken provisional measures, the EDPB can impose final measures across the whole EEA under the urgency procedure."
 categories: [privacy, regulation]
 institutions: [cjeu]
 legislation: [eu-gdpr]
@@ -39,6 +39,6 @@ card:
 
 The EU General Court has **dismissed Meta Platforms Ireland's action in Case T-8/24** and upheld as lawful the European Data Protection Board's urgent binding decision of 27 October 2023. That decision ordered the Irish authority to ban Meta, across the European Economic Area, from processing Facebook and Instagram data for behavioural advertising on the basis of contract necessity or legitimate interests.
 
-The court held that the EDPB could impose final, EEA-wide measures under the urgency procedure. It found that ad personalisation was not objectively indispensable to the services, and that location data and ad-interaction data fall within behavioural advertising. Meta had **failed to show its interests could not be met by less intrusive means**, and users could not reasonably expect such use without consent.
+The case began when Norway's data protection authority, treating the infringements as ongoing, adopted a provisional measure and referred the matter to the EDPB. The court held that the EDPB could impose final, EEA-wide measures under the urgency procedure. It found that ad personalisation was not objectively indispensable to the services, and that location data and ad-interaction data fall within behavioural advertising. Meta had **failed to show its interests could not be met by less intrusive means**, and users could not reasonably expect such use without consent.
 
 Meta may appeal on points of law to the Court of Justice within two months and ten days of notification.
