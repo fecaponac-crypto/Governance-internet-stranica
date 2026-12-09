@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-08T23:35:51Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-09T00:17:51Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**262 visits · 276 page views** this month (bots excluded)
+**263 visits · 277 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -15,7 +15,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-05 | 14 | 14 |
 | 2026-12-06 | 20 | 21 |
 | 2026-12-07 | 64 | 70 |
-| 2026-12-08 | 39 | 40 |
+| 2026-12-08 | 40 | 41 |
 
 ## Top pages
 
@@ -34,7 +34,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 - US — 69
 - CN — 47
-- SG — 40
+- SG — 41
 - NL — 9
 - DE — 9
 - VN — 9
@@ -45,7 +45,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 247
+- (direct) — 248
 - datagovernancesignal.com — 14
 - www.bing.com — 4
 - www.facebook.com — 4

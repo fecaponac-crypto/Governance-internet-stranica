@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-08T23:35:51Z",
+ "updated": "2026-12-09T00:17:51Z",
  "portal": {
   "published_total": 223,
   "published_this_month": 43,
@@ -13,7 +13,7 @@
  },
  "pipeline": {
   "items_collected": 254,
-  "runs": 81,
+  "runs": 82,
   "runs_with_failed_sources": 15,
   "triage_decisions": {
    "skipped": 197,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 276,
-  "visits": 262,
+  "page_views": 277,
+  "visits": 263,
   "bots_excluded": true,
   "by_day": [
    {
@@ -74,8 +74,8 @@
    },
    {
     "date": "2026-12-08",
-    "page_views": 40,
-    "visits": 39
+    "page_views": 41,
+    "visits": 40
    }
   ],
   "top_pages": [
@@ -131,7 +131,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 40
+    "page_views": 41
    },
    {
     "countryName": "NL",
@@ -165,7 +165,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 247
+    "page_views": 248
    },
    {
     "refererHost": "datagovernancesignal.com",
