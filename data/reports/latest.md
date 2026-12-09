@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-09T06:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 1
+Last run: **2026-12-09T09:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (77)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
 | 2026-12-08 | Inside Privacy (Covington & Burling) | [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [California state lawmakers introduce 2027 AI safety bills](https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [Clinical trials, CROs and the end of 'privacy as paperwork'](https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork) |
@@ -21,13 +22,13 @@ Last run: **2026-12-09T06:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [Thought for the week: Thinking 'outside the box' on public policy to address AI-fueled cyberattacks](https://iapp.org/news/a/thought-for-the-week-thinking-outside-the-box-on-public-policy-to-address-ai-fueled-cyberattacks) |
 | 2026-12-07 | IAPP — International Association of Privacy Professionals | [What to expect when you’re expecting the Global Privacy Control](https://iapp.org/news/a/what-to-expect-when-youre-expecting-the-global-privacy-control) |
 | 2026-12-07 | Data Protection Commission (Ireland) | [Read more about DPC statement on AI agents, other personalised intelligence tools and AI model training](https://www.dataprotection.ie/en/news-media/latest-news/dpc-statement-ai-agents-other-personalised-intelligence-tools-and-ai-model-training) |
-| 2026-12-07 | Autoriteit Persoonsgegevens (Netherlands) | [AP: AI versnelt bijna onbeheersbaar, tweedeling samenleving dreigt](https://autoriteitpersoonsgegevens.nl/actueel/ap-ai-versnelt-bijna-onbeheersbaar-tweedeling-samenleving-dreigt) |
 | 2026-11-30 | Hunton Privacy & Information Security Law Blog | [NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper](https://www.hunton.com/privacy-and-cybersecurity-law-blog/nydfs-announces-6-75-million-in-cybersecurity-settlements-with-rocket-mortgage-and-mr-cooper) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Euractiv | [THE HACK: EU hits impasse on ‘chat control’](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/) |
 | 2026-12-09 | Euractiv | [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) |
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence Microsoft President Warns AI Agents Are Communicating in a Language Humans Don’t Understand](https://www.cdomagazine.tech/aiml/microsoft-president-warns-ai-agents-are-communicating-in-a-language-humans-dont-understand) |
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence ECB Reviews Banks’ Plans to Address AI-Driven Cyber Risks](https://www.cdomagazine.tech/aiml/ecb-reviews-banks-plans-to-address-ai-driven-cyber-risks) |
@@ -53,14 +54,9 @@ Last run: **2026-12-09T06:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | Privacy Matters (DLA Piper) | [UK: National Security (State Threats) Act 2026](https://privacymatters.dlapiper.com/2026/12/uk-national-security-state-threats-act-2026/) |
 | 2026-12-07 | Alation Blog | [December 7, 2026 Data Governance Frameworks Explained: Your Roadmap to Success A data governance framework is the foundation for accurate, trustworthy AI, defining how data is owned, governed, and made available to both humans and agents. Learn how to build one Read More](https://www.alation.com/blog/data-governance-framework/) |
 | 2026-12-07 | Data Matters (Sidley Austin) | [New York Department of Financial Services Issues Cybersecurity Advisory on Transitioning to Post-Quantum Cryptography](https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/) |
+| 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 | 2026-12-07 | CDO Magazine | [Leadership Moves etisalat Taps Hriday Ravindranath Chief AI and Platform Officer](https://www.cdomagazine.tech/leadership-moves/etisalat-taps-hriday-ravindranath-chief-ai-and-platform-officer) |
 | 2026-12-07 | Privacy Matters (DLA Piper) | [Spain: AEPD revisits its approach to biometric access controls](https://privacymatters.dlapiper.com/2026/12/spain-aepd-revisits-its-approach-to-biometric-access-controls/) |
-| 2026-12-07 | DATAVERSITY | [Book of the Month: I Could’ve Been CEO Yesterday](https://www.dataversity.net/articles/book-of-the-month-i-couldve-been-ceo-yesterday/) |
-| 2026-12-07 | CDO Magazine | [US Federal News Bureau Federal AI Inventory Shows Gaps in Safeguard Records](https://www.cdomagazine.tech/us-federal-news-bureau/federal-ai-inventory-shows-gaps-in-safeguard-records) |
-| 2026-12-07 | CDO Magazine | [Artificial Intelligence EY Survey: 99% of Organizations Report AI Agent Incidents or Near Misses](https://www.cdomagazine.tech/aiml/ey-survey-99-of-organizations-report-ai-agent-incidents-or-near-misses) |
-| 2026-12-07 | CDO Magazine | [Artificial Intelligence New York Regulator Seeks Information on Consumer-Facing AI Agents](https://www.cdomagazine.tech/aiml/new-york-regulator-seeks-information-on-consumer-facing-ai-agents) |
-| 2026-12-07 | CDO Magazine | [US Federal News Bureau DOJ Tells Prosecutors to Examine Corporate Governance of AI Systems](https://www.cdomagazine.tech/us-federal-news-bureau/doj-tells-prosecutors-to-examine-corporate-governance-of-ai-systems) |
-| 2026-12-07 | Data Protection Report (Norton Rose Fulbright) | [AI and health care – clinic’s ambient audio recordings not discoverable](https://www.dataprotectionreport.com/2026/12/ai-and-health-care-clinics-ambient-audio-recordings-not-discoverable/) |
 | 2026-12-07 | Collibra Blog | [Give Claude the context it’s missing: Collibra is now in the Claude marketplace](https://www.collibra.com/blog/collibra-now-in-the-claude-marketplace) |
 
 ### Low priority sources
@@ -86,11 +82,7 @@ Last run: **2026-12-09T06:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-07 | European Digital Rights (EDRi) | [EU Open Source Policy Summit 2027](https://edri.org/take-action/events/eu-open-source-policy-summit-2027/) |
 | 2026-12-07 | Computer Weekly — IT security | [HSBC CIO’s orders to tech staff normal at this time of year, but message hints at ‘turning point’](https://www.computerweekly.com/news/366655400/HSBC-CIOs-orders-to-tech-staff-normal-at-this-time-of-year-but-message-hints-at-turning-point) |
 | 2026-12-07 | International Data Spaces Association | [IDSA publishes Knowledge Base 2026-4 with updated Rulebook, IDS-RAM and Glossary](https://internationaldataspaces.org/idsa-publishes-knowledge-base-2026-4-with-updated-rulebook-ids-ram-and-glossary/) |
-| 2026-12-07 | AlgorithmWatch | [Eine Alternative zur Schufa: Neue Studie zeigt, wie Kredit-Scoring in Deutschland endlich fairer wird](https://algorithmwatch.org/de/eine-alternative-zur-schufa-neue-studie-zeigt-wie-kredit-scoring-in-deutschland-endlich-fairer-wird/) |
 | 2026-12-07 | Computer Weekly — IT security | [Why DSAR readiness is really a test of your data governance](https://www.computerweekly.com/opinion/Why-DSAR-readiness-is-really-a-test-of-your-data-governance) |
-| 2026-12-07 | AlgorithmWatch | [FOCiS – Faires und offenes Kredit-Scoring](https://algorithmwatch.org/de/focis/) |
-| 2026-12-07 | Data Engineering Weekly | [Data Engineering Weekly #299](https://www.dataengineeringweekly.com/p/data-engineering-weekly-299) |
-| 2026-12-07 | Computer Weekly — IT security | [Gartner: Why CISOs must take ownership of AI access management](https://www.computerweekly.com/feature/Gartner-Why-CISOs-must-take-ownership-of-AI-access-management) |
 | 2026-12-06 | Computer Weekly — IT security | [AI is killing bug bounties. What does this mean for open source?](https://www.computerweekly.com/opinion/AI-is-killing-bug-bounties-What-does-this-mean-for-open-source) |
 | 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
 | 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |

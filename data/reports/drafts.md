@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-09T06:17:37Z** · candidates 1 · scored 1 · selected 1 · drafted 0 · failed 1 · queued for next run 0
+Last run: **2026-12-09T09:17:40Z** · candidates 3 · scored 3 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$9.42** of $45 budget (190 calls)
+AI spend this month: **$9.80** of $45 budget (196 calls)
 
 ## This run
 
-- ❌ [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) — source not readable: HTTP 403
+- ⚠️ 1 claims to check **EU General Court upholds EDPB's EEA-wide ban on Meta's behavioural advertising processing** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/251
 
 ## Recently skipped by triage
 
+- (1) Newsletter digest with only a one-line teaser; no concrete development to assess.
+- (1) Event promotion for Data Protection Day conference; not news with a governance consequence.
 - (2) Research feature summarising think-tank views on AI regulation; generic and not a concrete new development.
 - (1) Patch Tuesday vulnerability count is general security news without a data governance angle.
 - (1) Vague executive warning about AI agents' communication; no concrete governance consequence or new fact.
@@ -23,5 +25,3 @@ AI spend this month: **$9.42** of $45 budget (190 calls)
 - (1) Vendor marketing announcing dataset listings on a marketplace.
 - (4) Same NYDFS $6.75m settlement already covered in existing article.
 - (1) Headline suggests general commentary on clinical trial privacy practice without a concrete new development.
-- (1) Opinion column on secure-by-design without concrete new development.
-- (2) GoodRx settlement report; secondary coverage of a health data lawsuit with limited new detail.

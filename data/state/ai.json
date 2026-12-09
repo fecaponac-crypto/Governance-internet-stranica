@@ -3907,6 +3907,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "40c60187814de0d8": {
+   "at": "2026-12-09T09:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event promotion for Data Protection Day conference; not news with a governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "40cfc1c2a2e4f4de": {
    "at": "2026-11-24T21:17:40Z",
    "categories": [],
@@ -14866,6 +14875,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f15cc6084907d394": {
+   "at": "2026-12-09T09:17:40Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 12,
+   "decision": "drafted",
+   "draft": "eu-general-court-upholds-edpb-s-eea-wide-ban-on-meta-s-behavioural-adv",
+   "flagged": 1,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/251",
+   "primary_found": false,
+   "reason": "General Court judgement upholding EDPB binding decision on Meta targeted advertising under GDPR; landmark EU court decision with broad impact on consent and legal basis practice.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "f198ffae199d5089": {
    "at": "2026-10-30T12:18:32Z",
    "categories": [
@@ -15628,6 +15654,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "fdc9d86bce9ed8f5": {
+   "at": "2026-12-09T09:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter digest with only a one-line teaser; no concrete development to assess.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fe08f85d3e46e80f": {
    "at": "2026-11-10T18:17:39Z",
    "categories": [
@@ -15856,8 +15891,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 190,
-   "usd": 9.422
+   "calls": 196,
+   "usd": 9.8019
   }
  }
 }
