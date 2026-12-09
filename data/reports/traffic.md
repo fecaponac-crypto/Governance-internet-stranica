@@ -1,39 +1,40 @@
 # Traffic — 2026-12
 
-Updated 2026-12-09T09:18:49Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-09T11:30:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**267 visits · 281 page views** this month (bots excluded)
+**268 visits · 282 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 | Day | Visits | Page views |
 |---|---:|---:|
-| 2026-12-01 | 40 | 40 |
-| 2026-12-03 | 20 | 20 |
-| 2026-12-04 | 60 | 60 |
-| 2026-12-05 | 20 | 20 |
-| 2026-12-06 | 20 | 20 |
-| 2026-12-07 | 70 | 70 |
-| 2026-12-08 | 50 | 50 |
-| 2026-12-09 | 10 | 10 |
+| 2026-12-01 | 29 | 31 |
+| 2026-12-02 | 19 | 21 |
+| 2026-12-03 | 26 | 28 |
+| 2026-12-04 | 51 | 51 |
+| 2026-12-05 | 14 | 14 |
+| 2026-12-06 | 20 | 21 |
+| 2026-12-07 | 64 | 70 |
+| 2026-12-08 | 40 | 41 |
+| 2026-12-09 | 5 | 5 |
 
 ## Top pages
 
-- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 27
-- / — 26
-- /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 19
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 16
-- /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/ — 13
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 12
-- /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/ — 8
-- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 7
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 7
-- /enforcement/ — 6
+- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 50
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
+- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
+- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
+- / — 10
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 10
+- /opinion/ — 10
+- /legislation/ — 10
 
 ## Countries
 
 - US — 71
-- CN — 48
+- CN — 49
 - SG — 42
 - NL — 9
 - DE — 9
@@ -45,7 +46,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 252
+- (direct) — 253
 - datagovernancesignal.com — 14
 - www.bing.com — 4
 - www.facebook.com — 4

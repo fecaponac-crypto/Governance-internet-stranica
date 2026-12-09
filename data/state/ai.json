@@ -7029,6 +7029,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7111bc7dd7a21b11": {
+   "at": "2026-12-09T11:29:58Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Title only, no excerpt or substantive governance content; cannot judge as news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "715c683cbc238dd4": {
    "at": "2026-11-24T15:17:40Z",
    "categories": [
@@ -9053,6 +9062,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic EPIC essay on voting rights and privacy; no concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "950f75a4a795fef6": {
+   "at": "2026-12-09T11:29:58Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Conference synthesis on vertical AI; generic, no concrete governance consequence in the excerpt.",
    "relevant": false,
    "same_story_as": null
   },
@@ -13912,6 +13932,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e1d7ee99f6c41711": {
+   "at": "2026-12-09T11:29:58Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Financial stability report on insurers; AI mentioned only as one macro pressure, not a data governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e1f2399f3696918a": {
    "at": "2026-11-05T12:18:37Z",
    "categories": [
@@ -14482,6 +14513,23 @@
    "importance": 1,
    "reason": "Explainer on data lifecycle stages; generic educational content without a news hook.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "ea79e2381736a87b": {
+   "at": "2026-12-09T11:29:58Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/252",
+   "primary_found": true,
+   "reason": "Authoritative annual FPF report on the state comprehensive privacy law landscape with concrete implications for compliance across 23 states.",
+   "relevant": true,
    "same_story_as": null
   },
   "eab3933db4fb8d1a": {
@@ -15891,8 +15939,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 196,
-   "usd": 9.8019
+   "calls": 199,
+   "usd": 9.9677
   }
  }
 }

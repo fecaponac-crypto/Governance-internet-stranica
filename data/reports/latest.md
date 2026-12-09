@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-09T09:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-09T11:29:44Z** · sources checked: 81 · failed: 0 · new items this run: 4
 
-## New items, last 48 hours (77)
+## New items, last 48 hours (81)
 
 ### High priority sources
 
@@ -28,6 +28,8 @@ Last run: **2026-12-09T09:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Ataccama Blog | [Chillipaer](https://www.ataccama.com/uncategorized/chillipaer) |
+| 2026-12-09 | Future of Privacy Forum | [FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape](https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/) |
 | 2026-12-09 | Euractiv | [THE HACK: EU hits impasse on ‘chat control’](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/) |
 | 2026-12-09 | Euractiv | [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) |
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence Microsoft President Warns AI Agents Are Communicating in a Language Humans Don’t Understand](https://www.cdomagazine.tech/aiml/microsoft-president-warns-ai-agents-are-communicating-in-a-language-humans-dont-understand) |
@@ -63,6 +65,8 @@ Last run: **2026-12-09T09:17:28Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
+| 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
 | 2026-12-08 | Computer Weekly — IT security | [No holiday cheer for cyber teams on December Patch Tuesday](https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday) |
 | 2026-12-08 | Precisely Blog | [Find Precisely datasets on the Databricks Marketplace](https://www.precisely.com/blog/cat-data-enrichment/precisely-datasets-databricks-marketplace/) |
 | 2026-12-08 | Autorité de protection des données (Belgium) | [Fermeture de fin d'année du 24/12 dès 12h00 au 03/01 inclus. Joyeuses fêtes de fin d'année !](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/08/fermeture-de-fin-dannee-du-2412-des-12h00-au-0301-inclus.-joyeuses-fetes-de-fin-dannee-) |
