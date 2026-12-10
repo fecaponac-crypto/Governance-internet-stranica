@@ -5731,6 +5731,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "57ec4702e108a792": {
+   "at": "2026-12-10T21:17:57Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "AI chip export controls are trade and semiconductor policy, not data governance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "57f4de218359eeb0": {
    "at": "2026-11-12T12:17:47Z",
    "categories": [
@@ -6254,6 +6263,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Advocacy testimony on edtech procurement; policy lobbying rather than a regulation, enforcement or decision, and the angle is mainly student privacy advocacy.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "60e00f93ac0df240": {
+   "at": "2026-12-10T21:17:57Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Driverless car federal safety standards are outside data governance scope.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8195,6 +8213,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic architecture thought piece without a governance news hook.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "7d54128a4192084e": {
+   "at": "2026-12-10T21:17:57Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Eurogroup remarks on fiscal and budget matters with no data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10534,6 +10561,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "a579a1dc5ada888e": {
+   "at": "2026-12-10T21:17:57Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic CPO thought-leadership on AI business value without concrete governance guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a62ff74ec57f7af6": {
    "at": "2026-11-05T21:18:38Z",
    "categories": [
@@ -11734,6 +11770,19 @@
    "importance": 1,
    "reason": "Generic explainer on cloud computing; test page with no governance news.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "b778a3f686a07cb6": {
+   "at": "2026-12-10T21:17:57Z",
+   "categories": [
+    "regulation",
+    "platforms"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee",
+   "reason": "Covers EU Data Act cloud switching rules affecting CIO negotiating leverage and vendor lock-in, a concrete governance consequence for data platforms.",
+   "relevant": true,
    "same_story_as": null
   },
   "b826d3e05f08f73a": {
@@ -16443,6 +16492,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "fbd3dd4186cde8df": {
+   "at": "2026-12-10T21:17:57Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Microsoft call for AI safety rules and agent governance gaps is general industry commentary with limited concrete consequence; worth knowing at most.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fc65a85b88cac19f": {
    "at": "2026-11-14T10:30:12Z",
    "categories": [],
@@ -16810,8 +16870,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 256,
-   "usd": 12.983
+   "calls": 259,
+   "usd": 13.0975
   }
  }
 }

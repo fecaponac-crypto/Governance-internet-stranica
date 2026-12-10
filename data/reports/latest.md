@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-10T18:19:03Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-10T21:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 6
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (84)
 
 ### High priority sources
 
@@ -20,12 +20,13 @@ Last run: **2026-12-10T18:19:03Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | IAPP — International Association of Privacy Professionals | [The EU AI Act deadline moved, the record-keeping obligation did not](https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not) |
 | 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
 | 2026-12-09 | Autoriteit Persoonsgegevens (Netherlands) | [Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling](https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
-| 2026-12-08 | Inside Privacy (Covington & Burling) | [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
+| 2026-12-10 | Council of the EU — Press releases | [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) |
 | 2026-12-10 | SiliconANGLE — Big Data | [Oracle wants the database, not the model, to be the trust layer for agentic AI](https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/) |
 | 2026-12-10 | CDO Magazine | [AI Governance The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data](https://www.cdomagazine.tech/ai-governance/the-blind-spot-in-ai-governance-when-trusted-models-run-on-unverified-business-data) |
 | 2026-12-10 | Alation Blog | [December 10, 2026 Stop Documenting Data by Hand: Capture AI Context from Everyday Work A revenue number is off by $600,000, and the SQL was fine. The missing context was already sitting in your team's… Read More](https://www.alation.com/blog/ai-context-layer-from-data-work/) |
@@ -56,15 +57,15 @@ Last run: **2026-12-10T18:19:03Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | Future of Privacy Forum | [FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape](https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/) |
 | 2026-12-09 | Euractiv | [THE HACK: EU hits impasse on ‘chat control’](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/) |
 | 2026-12-09 | Euractiv | [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) |
-| 2026-12-08 | CDO Magazine | [Artificial Intelligence Microsoft President Warns AI Agents Are Communicating in a Language Humans Don’t Understand](https://www.cdomagazine.tech/aiml/microsoft-president-warns-ai-agents-are-communicating-in-a-language-humans-dont-understand) |
-| 2026-12-08 | CDO Magazine | [Artificial Intelligence ECB Reviews Banks’ Plans to Address AI-Driven Cyber Risks](https://www.cdomagazine.tech/aiml/ecb-reviews-banks-plans-to-address-ai-driven-cyber-risks) |
-| 2026-12-08 | CDO Magazine | [US Federal News Bureau NSA Weighs Restrictions on AI-Powered Cryptography Research](https://www.cdomagazine.tech/us-federal-news-bureau/nsa-weighs-restrictions-on-ai-powered-cryptography-research) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | InformationWeek | [The EU is taking aim at cloud lock-in. Will CIOs get more leverage?](https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-) |
+| 2026-12-10 | Center for Data Innovation | [Congress Holds the Keys to Unlocking Driverless Cars Across America](https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/) |
+| 2026-12-10 | DataGalaxy | [The business value of AI has a ranking problem](https://www.datagalaxy.com/en/blog/business-value-of-ai-ranking-problem/) |
 | 2026-12-10 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-585/) |
 | 2026-12-10 | Center for Data Innovation | [5 Q’s With Thomas Laporte, Founder of HyLight](https://datainnovation.org/2026/12/5-qs-with-thomas-laporte-founder-of-hylight/) |
 | 2026-12-10 | Center for Data Innovation | [Tracking Heat From Human Activity](https://datainnovation.org/2026/12/tracking-heat-from-human-activity/) |
@@ -89,6 +90,7 @@ Last run: **2026-12-10T18:19:03Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | European Digital Rights (EDRi) | [Privacy-enhancing technologies were meant to protect people. Why are they becoming an excuse to weaken the rules?](https://edri.org/our-work/privacy-enhancing-technologies-were-meant-to-protect-people-why-are-they-becoming-an-excuse-to-weaken-the-rules/) |
 | 2026-12-10 | Data Engineering Weekly | [The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026](https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually) |
 | 2026-12-09 | Monte Carlo Blog | [5 questions every CDO should ask about unstructured data before scaling agents](https://montecarlo.ai/blog-5-questions-every-cdo-should-ask-about-unstructured-data-before-scaling-agents) |
+| 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
 | 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
 | 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
 | 2026-12-09 | The Record (Recorded Future News) | [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware) |
@@ -100,9 +102,6 @@ Last run: **2026-12-10T18:19:03Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
 | 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
 | 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
-| 2026-12-08 | Computer Weekly — IT security | [No holiday cheer for cyber teams on December Patch Tuesday](https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday) |
-| 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
-| 2026-11-26 | Center for Security and Emerging Technology (CSET) | [Chips, Robots & the US–China AI Race](https://cset.georgetown.edu/article/chips-robots-the-us-china-ai-race/) |
 
 ## Source problems
 
