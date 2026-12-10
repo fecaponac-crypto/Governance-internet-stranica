@@ -5909,6 +5909,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5dfef93d14235870": {
+   "at": "2026-12-10T03:08:03Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 0 characters readable",
+   "importance": 3,
+   "reason": "Parliament and Council agreed the digital euro legal framework, which includes privacy and data-handling obligations; a significant legislative step with governance implications, though not a core data-governance file.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "5e09c4604479547f": {
    "at": "2026-11-11T12:17:55Z",
    "categories": [
@@ -8972,6 +8985,17 @@
    "importance": 2,
    "reason": "Conference highlights on context management with practical lessons from named enterprises; touches metadata and context for AI, though it reads partly as event recap.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "91f90aad4eaa7165": {
+   "at": "2026-12-10T03:08:03Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Year-in-review retrospective commentary on data engineering trends without concrete new facts or governance-specific news.",
+   "relevant": false,
    "same_story_as": null
   },
   "920d99ce39d81fad": {
@@ -14197,6 +14221,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e1e9a2a79206de12": {
+   "at": "2026-12-10T03:08:03Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "EU sovereign cloud procurement preference file with Parliament political opposition; a legislative process step affecting how organisations source and govern cloud data, rated 3 as a pending law.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e1f2399f3696918a": {
    "at": "2026-11-05T12:18:37Z",
    "categories": [
@@ -16254,8 +16290,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 230,
-   "usd": 11.8505
+   "calls": 231,
+   "usd": 11.8513
   }
  }
 }

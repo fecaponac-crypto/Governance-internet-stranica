@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-10T00:17:41Z** · sources checked: 81 · failed: 0 · new items this run: 5
+Last run: **2026-12-10T03:07:50Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (78)
+## New items, last 48 hours (81)
 
 ### High priority sources
 
@@ -28,6 +28,8 @@ Last run: **2026-12-10T00:17:41Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | Euractiv | [EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote](https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/) |
+| 2026-12-10 | European Parliament — Press releases | [Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability](https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/) |
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Lawmakers Urge Financial Regulators to Address Risks From Autonomous AI Agents](https://www.cdomagazine.tech/aiml/lawmakers-urge-financial-regulators-to-address-risks-from-autonomous-ai-agents) |
 | 2026-12-10 | CDO Magazine | [US Federal News Bureau CPSC Still Developing Privacy Safeguards for Electronic Health Data Project](https://www.cdomagazine.tech/us-federal-news-bureau/cpsc-still-developing-privacy-safeguards-for-electronic-health-data-project) |
 | 2026-12-10 | CDO Magazine | [US Federal News Bureau NIST Seeks Public Comment on Updated Super Intelligence Risk Management Framework](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework) |
@@ -70,6 +72,7 @@ Last run: **2026-12-10T00:17:41Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | Data Engineering Weekly | [The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026](https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually) |
 | 2026-12-09 | Monte Carlo Blog | [5 questions every CDO should ask about unstructured data before scaling agents](https://montecarlo.ai/blog-5-questions-every-cdo-should-ask-about-unstructured-data-before-scaling-agents) |
 | 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
 | 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
