@@ -21,7 +21,7 @@ sources:
   - name: "European Digital Rights (EDRi)"
     title: "The EU promises digital fairness, but still wants users to do the work"
     url: "https://edri.org/our-work/the-eu-promises-digital-fairness-but-still-wants-users-to-do-the-work/"
-related: []
+related: [european-commission-proposes-digital-fairness-act-banning-dark-pattern]
 card:
   figure: "10 dark patterns"
   caption: "Deceptive design practices on the proposed Digital Fairness Act's blacklist"
