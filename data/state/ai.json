@@ -613,6 +613,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "09d182c8d0ce8e45": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Astronomy dataset release without governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0ab7d7b15551c6c5": {
    "at": "2026-11-16T09:17:49Z",
    "categories": [],
@@ -3809,6 +3820,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "3d94726f454d87bc": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "uk-ai-security-institute-publishes-draft-best-practices-on-monitoring",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/267",
+   "primary_found": true,
+   "reason": "UK AISI publishes voluntary best-practice recommendations for frontier AI developers, a relevant governance guidance item.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3daf77dcacc52c32": {
    "at": "2026-11-13T11:03:03Z",
    "categories": [
@@ -4175,6 +4202,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor-style thought piece on lineage for agents; generic without a concrete launch or finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "41bbbae15050e807": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "CNIL plenary agenda only, no decisions described.",
    "relevant": false,
    "same_story_as": null
   },
@@ -5168,6 +5206,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "4f18362c69d42f5d": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "ai-governance",
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Covers Oracle's AI governance push already covered by existing article; adds no new fact and is vendor positioning.",
+   "relevant": false,
+   "same_story_as": "oracle-announces-ai-registry-and-ai-generated-business-ontologies-to-g"
+  },
   "4f3389bbbdc1be9f": {
    "at": "2026-11-23T12:17:36Z",
    "categories": [
@@ -5783,6 +5833,18 @@
    "importance": 1,
    "reason": "Event coverage of a community discussion about human judgment; generic thought leadership without a concrete data governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "58d953c91644c0c4": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Opinion column on EU AI governance year-end; no concrete new fact in excerpt.",
+   "relevant": true,
    "same_story_as": null
   },
   "5909e25cdc1beeb4": {
@@ -6831,6 +6893,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog educational explainer on agentic observability; generic thought leadership and vendor marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6a8a5d527b6154de": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor technical how-to on Iceberg features.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8746,6 +8819,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8832a801f14b6762": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Commentary on India's data protection law enforcement; practitioner-relevant but no specific new development or fact given.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "888962e1609e3657": {
    "at": "2026-11-27T12:17:45Z",
    "categories": [
@@ -9033,6 +9118,18 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic EBA alert on bank resilience; no concrete data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "8e462be949fe6a01": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "metadata",
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor how-to on connecting agents to Looker semantic layer; not news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9645,12 +9742,34 @@
    "relevant": false,
    "same_story_as": null
   },
+  "974d0c2e3802877f": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview unrelated to data governance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9799943faece3e58": {
    "at": "2026-11-20T20:25:04Z",
    "categories": [],
    "decision": "skipped",
    "importance": 1,
    "reason": "Offshore wind dataset release has no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "97d2e895b9b0bc60": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Weekly roundup of general data news, not a specific governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11493,6 +11612,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b624e0d812aae0af": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Dataset release without governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b647fb48f274e530": {
    "at": "2026-11-30T06:17:36Z",
    "categories": [],
@@ -11863,6 +11993,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Monthly vendor product roundup from Monte Carlo; vendor marketing rather than a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "bb46f397060bcc87": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Customer case study on Redshift operations, not governance news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12287,6 +12428,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c099fe1c45510eb1": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor how-to on cost optimisation.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c09b425f28824cec": {
    "at": "2026-10-29T09:18:31Z",
    "categories": [],
@@ -12398,6 +12550,17 @@
    "importance": 3,
    "reason": "Ombudswoman request to improve transparency of AI Act standards-writing after complaints about industry-led process; concrete governance implication for AI Act standards.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "c23bb47c665e62e6": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing for Dataflow.",
+   "relevant": false,
    "same_story_as": null
   },
   "c292043bc86ef8fd": {
@@ -15785,6 +15948,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "f4d01b70974625e9": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Regional notes column with no clear governance angle from title alone.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f5275f899f4cea48": {
    "at": "2026-12-04T18:17:40Z",
    "categories": [],
@@ -15952,6 +16126,18 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor blog promoting its event and perspective; vendor marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "f7b6cbc8917176bc": {
+   "at": "2026-12-10T18:17:41Z",
+   "categories": [
+    "platforms",
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor product update, marketing-style announcement without governance substance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -16624,8 +16810,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 253,
-   "usd": 12.8723
+   "calls": 256,
+   "usd": 12.983
   }
  }
 }
