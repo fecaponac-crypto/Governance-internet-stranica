@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-10T18:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 16
+Last run: **2026-12-10T18:19:03Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (93)
+## New items, last 48 hours (85)
 
 ### High priority sources
 
@@ -21,11 +21,6 @@ Last run: **2026-12-10T18:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
 | 2026-12-09 | Autoriteit Persoonsgegevens (Netherlands) | [Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling](https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
 | 2026-12-08 | Inside Privacy (Covington & Burling) | [New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
-| 2026-12-08 | IAPP — International Association of Privacy Professionals | [California state lawmakers introduce 2027 AI safety bills](https://iapp.org/news/a/california-state-lawmakers-introduce-2027-ai-safety-bills) |
-| 2026-12-08 | IAPP — International Association of Privacy Professionals | [Clinical trials, CROs and the end of 'privacy as paperwork'](https://iapp.org/news/a/clinical-trials-cros-and-the-end-of-privacy-as-paperwork) |
-| 2026-12-08 | Inside Privacy (Covington & Burling) | [Project Zeus: Questions for Counsel New York Department of Financial Services Issues Request for Information on Consumer-Facing Agentic AI](https://www.insideprivacy.com/artificial-intelligence/project-zeus-questions-for-counsel-new-york-department-of-financial-services-issues-request-for-information-on-consumer-facing-agentic-ai/) |
-| 2026-12-08 | Hunton Privacy & Information Security Law Blog | [CalPrivacy to Hold December Board Meeting on Enforcement Rulemaking Petition and Executive Director Recruitment](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-to-hold-december-board-meeting-on-enforcement-rulemaking-petition-and-executive-director-recruitment) |
-| 2026-11-30 | Hunton Privacy & Information Security Law Blog | [NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper](https://www.hunton.com/privacy-and-cybersecurity-law-blog/nydfs-announces-6-75-million-in-cybersecurity-settlements-with-rocket-mortgage-and-mr-cooper) |
 
 ### Medium priority sources
 
@@ -64,7 +59,6 @@ Last run: **2026-12-10T18:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence Microsoft President Warns AI Agents Are Communicating in a Language Humans Don’t Understand](https://www.cdomagazine.tech/aiml/microsoft-president-warns-ai-agents-are-communicating-in-a-language-humans-dont-understand) |
 | 2026-12-08 | CDO Magazine | [Artificial Intelligence ECB Reviews Banks’ Plans to Address AI-Driven Cyber Risks](https://www.cdomagazine.tech/aiml/ecb-reviews-banks-plans-to-address-ai-driven-cyber-risks) |
 | 2026-12-08 | CDO Magazine | [US Federal News Bureau NSA Weighs Restrictions on AI-Powered Cryptography Research](https://www.cdomagazine.tech/us-federal-news-bureau/nsa-weighs-restrictions-on-ai-powered-cryptography-research) |
-| 2026-12-08 | Data Matters (Sidley Austin) | [Global Privacy Assembly Adopts Resolution on Agentic AI](https://datamatters.sidley.com/2026/12/08/global-privacy-assembly-adopts-resolution-on-agentic-ai/) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
 ### Low priority sources
@@ -107,9 +101,7 @@ Last run: **2026-12-10T18:17:27Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
 | 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
 | 2026-12-08 | Computer Weekly — IT security | [No holiday cheer for cyber teams on December Patch Tuesday](https://www.computerweekly.com/news/366655691/No-holiday-cheer-for-cyber-teams-on-December-Patch-Tuesday) |
-| 2026-12-08 | Precisely Blog | [Find Precisely datasets on the Databricks Marketplace](https://www.precisely.com/blog/cat-data-enrichment/precisely-datasets-databricks-marketplace/) |
 | 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
-| 2026-12-03 | Profisee Blog | [How AI Is Changing MDM Configuration](https://profisee.com/blog/ai-mdm-configuration/) |
 | 2026-11-26 | Center for Security and Emerging Technology (CSET) | [Chips, Robots & the US–China AI Race](https://cset.georgetown.edu/article/chips-robots-the-us-china-ai-race/) |
 
 ## Source problems
