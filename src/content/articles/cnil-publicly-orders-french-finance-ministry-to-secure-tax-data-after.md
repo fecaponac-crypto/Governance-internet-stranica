@@ -40,4 +40,4 @@ France's data protection authority, the CNIL, has issued a public formal notice 
 
 The CNIL found that no retention periods were applied to e-contacts data. It also cited remote access to two portals without multi-factor authentication, staff using personal computers on which spyware captured credentials, excessive access rights, no segregation between local offices' data, incomplete logging and no alerts for unusual activity.
 
-The ministry has six months to comply. If it does, the case will be closed by a public decision; if not, the CNIL president may escalate the matter.
+The formal notice (decision MED-2026-199 of 26 November) gives the ministry six months to comply. If it does, the case will be closed by a decision that is also made public; if not, the CNIL president may refer it to the CNIL's restricted committee, which can impose a sanction.
