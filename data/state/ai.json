@@ -4365,6 +4365,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "450af0b102063c12": {
+   "at": "2026-12-10T00:17:52Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Title is garbled and refers to a CPSC health data project with no clear data governance consequence; insufficient detail to judge.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "452283bda43f7a07": {
    "at": "2026-11-05T15:18:33Z",
    "categories": [
@@ -5832,6 +5843,17 @@
    "reason": "Vendor thought-leadership blog on AI agent governance without a launch or research finding.",
    "relevant": false,
    "same_story_as": null
+  },
+  "5bf2d63c89863263": {
+   "at": "2026-12-10T00:17:52Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Lawmakers urging financial regulators on AI agent risks overlaps with existing coverage of supervisors and AI agents; no new substantive fact beyond the existing article on the DRCF/ bank supervisor pressure.",
+   "relevant": false,
+   "same_story_as": "supervisors-press-banks-on-ai-agent-controls"
   },
   "5c0a26fbc26ca41a": {
    "at": "2026-11-25T15:17:34Z",
@@ -10606,6 +10628,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "adc3903af75a5c91": {
+   "at": "2026-12-10T00:17:52Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con",
+   "reason": "Supreme Court ruling broadening who counts as a consumer under the Video Privacy Protection Act has significant implications for online data sharing and ad tech governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "ae09641b88c8e8fc": {
    "at": "2026-11-18T09:18:25Z",
    "categories": [
@@ -10958,6 +10992,17 @@
    "importance": 2,
    "reason": "Practical guide pairing Redshift system table history with Datadog data observability and S3 Tables for lineage and data quality; vendor-adjacent but gives usable architecture guidance from a major platform blog.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "b3f2f0fc6a52b89a": {
+   "at": "2026-12-10T00:17:52Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog with generic questions for CDOs; practical but largely vendor marketing and not a genuine launch or research finding.",
+   "relevant": false,
    "same_story_as": null
   },
   "b423521157e931b4": {
@@ -14649,6 +14694,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e9400d8dae84c05e": {
+   "at": "2026-12-10T00:17:52Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Title is garbled ('Super Intelligence Risk Management Framework'); appears to be a NIST comment request possibly confused with existing NIST coverage, and cannot be verified from title alone.",
+   "relevant": false,
+   "same_story_as": "nist-opens-comment-on-draft-adversarial-machine-learning-taxonomy-focu"
+  },
   "e940b6cf8921e56b": {
    "at": "2026-11-27T09:17:41Z",
    "categories": [
@@ -16198,8 +16254,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 227,
-   "usd": 11.6818
+   "calls": 230,
+   "usd": 11.8505
   }
  }
 }

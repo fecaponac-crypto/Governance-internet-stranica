@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-09T21:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-10T00:17:41Z** · sources checked: 81 · failed: 0 · new items this run: 5
 
-## New items, last 48 hours (76)
+## New items, last 48 hours (78)
 
 ### High priority sources
 
@@ -28,6 +28,9 @@ Last run: **2026-12-09T21:17:24Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | CDO Magazine | [Artificial Intelligence Lawmakers Urge Financial Regulators to Address Risks From Autonomous AI Agents](https://www.cdomagazine.tech/aiml/lawmakers-urge-financial-regulators-to-address-risks-from-autonomous-ai-agents) |
+| 2026-12-10 | CDO Magazine | [US Federal News Bureau CPSC Still Developing Privacy Safeguards for Electronic Health Data Project](https://www.cdomagazine.tech/us-federal-news-bureau/cpsc-still-developing-privacy-safeguards-for-electronic-health-data-project) |
+| 2026-12-10 | CDO Magazine | [US Federal News Bureau NIST Seeks Public Comment on Updated Super Intelligence Risk Management Framework](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework) |
 | 2026-12-09 | Datatilsynet (Norway) | [EU-domstol opprettholder forbud mot atferdsbasert markedsføring uten samtykke på Facebook og Instagram](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/) |
 | 2026-12-09 | CDO Magazine | [AI Governance When AI Acts, Trust Isn’t Enough: TigerGraph’s Rajeev Shrivastava on Provable Decisions](https://www.cdomagazine.tech/ai-governance/when-ai-acts-trust-isnt-enough-tigergraphs-rajeev-shrivastava-on-provable-decisions) |
 | 2026-12-09 | Privacy World (Squire Patton Boggs) | [BREAKING: Unanimous Supreme Court Expands Who Can Sue Under the VPPA](https://www.privacyworld.blog/2026/12/breaking-unanimous-supreme-court-expands-who-can-sue-under-the-vppa/) |
@@ -61,13 +64,14 @@ Last run: **2026-12-09T21:17:24Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | POLITICO Europe — Technology | [EU brings Amazon and Microsoft cloud businesses under its Big Tech law](https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-08 | Data Protection Report (Norton Rose Fulbright) | [Policies are not enough: Recent NYDFS $4.75 M and $2M fines](https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/) |
 | 2026-12-07 | POLITICO Europe — Technology | [US encryption push unnerves Europe’s cybersecurity apparatus](https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
-| 2026-12-07 | Data Matters (Sidley Austin) | [AI Enforcement Intensifies: New York Attorney General Creates ASSET Unit and DOJ Establishes Super Intelligence Task Force](https://datamatters.sidley.com/2026/12/07/ai-enforcement-intensifies-new-york-attorney-general-creates-asset-unit-and-doj-establishes-super-intelligence-task-force/) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-09 | Monte Carlo Blog | [5 questions every CDO should ask about unstructured data before scaling agents](https://montecarlo.ai/blog-5-questions-every-cdo-should-ask-about-unstructured-data-before-scaling-agents) |
+| 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
 | 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
 | 2026-12-09 | The Record (Recorded Future News) | [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware) |
 | 2026-12-09 | Google Cloud Blog — Data Analytics | [Accurate, trustworthy agents via OKF concepts and Apache Ossie models](https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/) |
@@ -82,8 +86,6 @@ Last run: **2026-12-09T21:17:24Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | Precisely Blog | [Find Precisely datasets on the Databricks Marketplace](https://www.precisely.com/blog/cat-data-enrichment/precisely-datasets-databricks-marketplace/) |
 | 2026-12-08 | Autorité de protection des données (Belgium) | [Fermeture de fin d'année du 24/12 dès 12h00 au 03/01 inclus. Joyeuses fêtes de fin d'année !](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/08/fermeture-de-fin-dannee-du-2412-des-12h00-au-0301-inclus.-joyeuses-fetes-de-fin-dannee-) |
 | 2026-12-08 | Computer Weekly — IT security | [Secure by design is not enough: We need trusted autonomy](https://www.computerweekly.com/opinion/Secure-by-design-is-not-enough-We-need-trusted-autonomy) |
-| 2026-12-07 | DataHub Blog (open source metadata platform) | [What the Purview Retirement Means for Your Data Catalog](https://datahub.com/blog/purview-data-governance-retirement/) |
-| 2026-12-07 | MIT Technology Review | [AI’s cryptography scare exposed a communication problem that isn’t going away](https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/) |
 | 2026-12-04 | Center for Security and Emerging Technology (CSET) | [From global regulation to ‘kill switch’: five ways the world could rein in AI](https://cset.georgetown.edu/article/from-global-regulation-to-kill-switch-five-ways-the-world-could-rein-in-ai/) |
 | 2026-12-04 | EPIC — Electronic Privacy Information Center | [Fortune: ‘Without the person’s consent’: States push back on sharing from new Social Security database](https://epic.org/fortune-without-the-persons-consent-states-push-back-on-sharing-from-new-social-security-database/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Democracy Docket: Trump administration still pursuing federal voter lists for 2028 election, legal filing suggests](https://epic.org/democracy-docket-trump-administration-still-pursuing-federal-voter-lists-for-2028-election-legal-filing-suggests/) |

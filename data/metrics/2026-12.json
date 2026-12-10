@@ -1,208 +1,171 @@
 {
  "month": "2026-12",
- "updated": "2026-12-09T21:18:55Z",
+ "updated": "2026-12-10T00:18:25Z",
  "portal": {
-  "published_total": 229,
-  "published_this_month": 49,
+  "published_total": 231,
+  "published_this_month": 51,
   "published_this_month_by_importance": {
-   "2": 7,
+   "3": 35,
    "4": 9,
-   "3": 33
+   "2": 7
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 282,
-  "runs": 90,
+  "items_collected": 287,
+  "runs": 91,
   "runs_with_failed_sources": 16,
   "triage_decisions": {
-   "skipped": 213,
+   "skipped": 217,
    "failed": 8,
    "drafted": 54,
-   "duplicate": 8
+   "duplicate": 9
   },
-  "ai_spend_usd": 11.6818,
+  "ai_spend_usd": 11.8505,
   "sources_active": 81,
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 49,
+  "drafts_published": 51,
   "drafts_rejected": 3
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 295,
-  "visits": 279,
+  "page_views": 310,
+  "visits": 310,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 31,
-    "visits": 29
-   },
-   {
-    "date": "2026-12-02",
-    "page_views": 21,
-    "visits": 19
+    "page_views": 40,
+    "visits": 40
    },
    {
     "date": "2026-12-03",
-    "page_views": 28,
-    "visits": 26
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-04",
-    "page_views": 51,
-    "visits": 51
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-05",
-    "page_views": 14,
-    "visits": 14
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-06",
-    "page_views": 21,
+    "page_views": 20,
     "visits": 20
    },
    {
     "date": "2026-12-07",
     "page_views": 70,
-    "visits": 64
+    "visits": 70
    },
    {
     "date": "2026-12-08",
-    "page_views": 41,
-    "visits": 40
+    "page_views": 50,
+    "visits": 50
    },
    {
     "date": "2026-12-09",
-    "page_views": 18,
-    "visits": 16
+    "page_views": 30,
+    "visits": 30
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 27
+    "page_views": 50
    },
    {
-    "requestPath": "/",
-    "page_views": 27
-   },
-   {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
-    "page_views": 19
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 16
-   },
-   {
-    "requestPath": "/news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/",
-    "page_views": 13
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "page_views": 20
    },
    {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 12
+    "page_views": 20
    },
    {
-    "requestPath": "/news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/",
-    "page_views": 8
-   },
-   {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 7
-   },
-   {
-    "requestPath": "/enforcement/",
-    "page_views": 7
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 20
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 7
+    "page_views": 20
+   },
+   {
+    "requestPath": "/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/council-s-data-omnibus-text-could-ease-ai-training-on-smart-glasses-fo/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
+    "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 75
-   },
-   {
-    "countryName": "CN",
-    "page_views": 53
+    "page_views": 90
    },
    {
     "countryName": "SG",
-    "page_views": 43
+    "page_views": 50
    },
    {
-    "countryName": "NL",
-    "page_views": 9
+    "countryName": "CN",
+    "page_views": 50
    },
    {
-    "countryName": "DE",
-    "page_views": 9
+    "countryName": "FR",
+    "page_views": 20
+   },
+   {
+    "countryName": "JP",
+    "page_views": 20
+   },
+   {
+    "countryName": "CA",
+    "page_views": 10
    },
    {
     "countryName": "VN",
-    "page_views": 9
+    "page_views": 10
    },
    {
-    "countryName": "ID",
-    "page_views": 8
+    "countryName": "HK",
+    "page_views": 10
    },
    {
     "countryName": "AE",
-    "page_views": 8
+    "page_views": 10
    },
    {
-    "countryName": "GB",
-    "page_views": 8
-   },
-   {
-    "countryName": "HR",
-    "page_views": 7
+    "countryName": "BR",
+    "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 262
-   },
-   {
-    "refererHost": "datagovernancesignal.com",
-    "page_views": 16
-   },
-   {
-    "refererHost": "www.bing.com",
-    "page_views": 4
-   },
-   {
-    "refererHost": "www.facebook.com",
-    "page_views": 4
-   },
-   {
-    "refererHost": "go.bsky.app",
-    "page_views": 3
-   },
-   {
-    "refererHost": "chatgpt.com",
-    "page_views": 3
-   },
-   {
-    "refererHost": "m.facebook.com",
-    "page_views": 1
-   },
-   {
-    "refererHost": "bing.com",
-    "page_views": 1
-   },
-   {
-    "refererHost": "shattered.io",
-    "page_views": 1
+    "page_views": 310
    }
   ]
  },
