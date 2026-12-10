@@ -2148,6 +2148,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "21739bd93548e0e3": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "security",
+    "privacy"
+   ],
+   "claims": 16,
+   "decision": "drafted",
+   "draft": "cnil-publicly-orders-french-finance-ministry-to-secure-tax-data-after",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/261",
+   "primary_found": false,
+   "reason": "CNIL formal notice to the French tax authority DGFiP to secure personal data files after breaches is a regulator enforcement action on data security.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "21916f9c74e03ccf": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -2733,6 +2750,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "29e062e2b6db036c": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Agricultural policy case on the concept of active farmer has no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "29e95692607d8ce4": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -3096,6 +3124,23 @@
    "importance": 1,
    "reason": "CNIL plenary agenda only, no decision content.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "317bb47225f8d1f2": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "regulation",
+    "platforms"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "eu-court-of-justice-upholds-commission-s-broad-keyword-based-document",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/262",
+   "primary_found": false,
+   "reason": "CJEU judgment on Commission information requests to Meta under competition and data-related rules is a court decision affecting platform obligations.",
+   "relevant": true,
    "same_story_as": null
   },
   "31f6177ecc93ff00": {
@@ -4517,6 +4562,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "470dbb793d5a0d4b": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Annual advocacy review from an NGO, not news with a concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4712a5dbf9b3993f": {
    "at": "2026-12-03T15:18:07Z",
    "categories": [
@@ -5909,6 +5965,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5dbdf0563934d665": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "advocate-general-szpunar-proposes-allowing-general-data-retention-if-d",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/263",
+   "primary_found": true,
+   "reason": "Advocate General opinion on data retention proposes loosening CJEU case law, a pending legal development affecting traffic and location data obligations.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "5dfef93d14235870": {
    "at": "2026-12-10T03:08:03Z",
    "categories": [
@@ -6909,6 +6982,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "6f1f4ce21579d3d1": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sweden-s-imy-publishes-guidance-on-data-protection-risks-of-model-agno",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/265",
+   "primary_found": false,
+   "reason": "Swedish regulator guidance on safe use of multi-model AI services with a pilot, usable for AI governance and data protection.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "6f2603c79f91a76c": {
    "at": "2026-11-26T09:17:36Z",
    "categories": [
@@ -7863,6 +7953,17 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/70",
    "primary_found": false,
    "reason": "Swedish DPA opens supervision of Arbetsförmedlingen AI system assessing job seekers; official regulator action with data-protection angle.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "7c80a6915887f6a3": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Dutch regulator reports organisations ignoring subject access requests; enforcement-related and practical but modest in scope.",
    "relevant": true,
    "same_story_as": null
   },
@@ -10480,6 +10581,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "a9ed2828c220dea4": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Commentary on privacy-enhancing technologies in the Digital Omnibus debate; opinion adding limited new facts.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a9f34746b6292f0d": {
    "at": "2026-11-17T09:17:38Z",
    "categories": [
@@ -11163,6 +11276,23 @@
    "importance": 1,
    "reason": "Immune gene dataset; scientific research without governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "b4f90f36c89667ee": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "edri-says-digital-fairness-act-proposal-still-leaves-users-to-protect",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/264",
+   "primary_found": false,
+   "reason": "Commission Digital Fairness Act proposal is a legislative step on deceptive design and consumer data-related practices.",
+   "relevant": true,
    "same_story_as": null
   },
   "b5124a39db4d2374": {
@@ -12381,6 +12511,17 @@
    "reason": "Same NYDFS $6.75m settlement already covered in existing article.",
    "relevant": false,
    "same_story_as": "nydfs-settles-with-rocket-mortgage-and-mr-cooper-for-6-75m-over-mfa-ga"
+  },
+  "c5b91a99124602f5": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Parliamentary final report on Pegasus spyware use in Poland, relevant to surveillance and privacy but with limited practitioner action.",
+   "relevant": true,
+   "same_story_as": null
   },
   "c5cb5b8b5a387939": {
    "at": "2026-11-10T18:17:39Z",
@@ -15993,6 +16134,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "fc98b9df6593b80a": {
+   "at": "2026-12-10T09:17:44Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup with no specific data governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fcb37b844331eed7": {
    "at": "2026-11-23T12:17:36Z",
    "categories": [
@@ -16307,8 +16459,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 235,
-   "usd": 12.0003
+   "calls": 249,
+   "usd": 12.7663
   }
  }
 }

@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-10T06:17:44Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-10T09:20:28Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**320 visits · 320 page views** this month (bots excluded)
+**330 visits · 330 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -16,34 +16,28 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-07 | 70 | 70 |
 | 2026-12-08 | 50 | 50 |
 | 2026-12-09 | 30 | 30 |
-| 2026-12-10 | 10 | 10 |
+| 2026-12-10 | 20 | 20 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
-- / — 10
-- /news/council-s-data-omnibus-text-could-ease-ai-training-on-smart-glasses-fo/ — 10
-- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 10
-- /news/ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front/ — 10
-- /news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/ — 10
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
+- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
+- /institutions/nist/ — 10
+- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
+- /opinion/ — 10
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 10
+- /legislation/ — 10
 
 ## Countries
 
-- US — 90
-- SG — 60
-- CN — 50
-- FR — 20
-- JP — 20
-- CA — 10
-- VN — 10
-- HK — 10
-- AE — 10
-- BR — 10
+- FR — 100
+- PE — 100
+- HK — 100
+- JP — 100
 
 ## Referrers
 
-- (direct) — 320
+- (direct) — 330

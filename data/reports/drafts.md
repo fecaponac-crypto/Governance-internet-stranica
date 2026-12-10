@@ -1,15 +1,25 @@
 # Drafts report
 
-Last run: **2026-12-10T06:17:42Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-10T09:17:44Z** · candidates 11 · scored 11 · selected 5 · drafted 5 · failed 0 · queued for next run 0
 
-AI spend this month: **$12.00** of $45 budget (235 calls)
+AI spend this month: **$12.77** of $45 budget (249 calls)
 
 ## This run
 
-_No drafts this run._
+- ✅ **CNIL publicly orders French finance ministry to secure tax data after DGFIP breaches hit over 1m people** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/261
+- ℹ️ not fact-checked **EU Court of Justice upholds Commission's broad keyword-based document requests to Meta in Facebook probes** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/262
+- ℹ️ not fact-checked **Advocate General Szpunar proposes allowing general data retention if data categories are kept strictly separate** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/263
+- ℹ️ not fact-checked **EDRi says Digital Fairness Act proposal still leaves users to protect themselves from manipulative design** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/264
+- ℹ️ not fact-checked **Sweden's IMY publishes guidance on data protection risks of model-agnostic AI services** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/265
 
 ## Recently skipped by triage
 
+- (1) Agricultural policy case on the concept of active farmer has no data governance angle.
+- (1) Newsletter roundup with no specific data governance development.
+- (1) Annual advocacy review from an NGO, not news with a concrete governance consequence.
+- (2) Parliamentary final report on Pegasus spyware use in Poland, relevant to surveillance and privacy but with limited practitioner action.
+- (2) Commentary on privacy-enhancing technologies in the Digital Omnibus debate; opinion adding limited new facts.
+- (2) Dutch regulator reports organisations ignoring subject access requests; enforcement-related and practical but modest in scope.
 - (1) Year-in-review retrospective commentary on data engineering trends without concrete new facts or governance-specific news.
 - (1) Title is garbled and refers to a CPSC health data project with no clear data governance consequence; insufficient detail to judge.
 - (1) Lawmakers urging financial regulators on AI agent risks overlaps with existing coverage of supervisors and AI agents; no new substantive fact beyond the existing article on the DRCF/ bank supervisor pressure.
@@ -19,9 +29,3 @@ _No drafts this run._
 - (1) Technical how-to on data synchronisation; vendor tutorial.
 - (1) Vendor marketing definition piece.
 - (1) Central bank speech on encryption threats; not a data governance development for practitioners.
-- (2) Google Cloud product how-to on agent metrics; vendor-oriented guidance without clear news.
-- (2) Overview of Israel's AI rules; limited concrete practitioner impact from title alone.
-- (1) Vendor executive interview, generic thought leadership.
-- (1) Generic thought-leadership without concrete governance news.
-- (2) Dutch regulator launches AI regulatory sandbox for guidance on innovative AI development; regulator initiative with some practitioner relevance.
-- (1) Award and list announcement; not relevant per rules.

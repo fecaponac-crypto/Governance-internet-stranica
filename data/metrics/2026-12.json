@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-10T06:17:44Z",
+ "updated": "2026-12-10T09:20:28Z",
  "portal": {
   "published_total": 232,
   "published_this_month": 52,
   "published_this_month_by_importance": {
-   "2": 8,
+   "3": 35,
    "4": 9,
-   "3": 35
+   "2": 8
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 291,
-  "runs": 94,
+  "items_collected": 302,
+  "runs": 95,
   "runs_with_failed_sources": 17,
   "triage_decisions": {
-   "skipped": 218,
+   "skipped": 224,
    "failed": 10,
-   "drafted": 55,
+   "drafted": 60,
    "duplicate": 9
   },
-  "ai_spend_usd": 12.0003,
+  "ai_spend_usd": 12.7663,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 52,
+  "drafts_published": 53,
   "drafts_rejected": 3
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 320,
-  "visits": 320,
+  "page_views": 330,
+  "visits": 330,
   "bots_excluded": true,
   "by_day": [
    {
@@ -79,8 +79,8 @@
    },
    {
     "date": "2026-12-10",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -89,15 +89,7 @@
     "page_views": 60
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
@@ -105,72 +97,56 @@
     "page_views": 20
    },
    {
-    "requestPath": "/",
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/institutions/nist/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/council-s-data-omnibus-text-could-ease-ai-training-on-smart-glasses-fo/",
+    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "requestPath": "/opinion/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/ecb-reviews-significant-banks-action-plans-on-cyber-threats-from-front/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/us-justice-department-sets-out-how-prosecutors-will-judge-corporate-co/",
+    "requestPath": "/legislation/",
     "page_views": 10
    }
   ],
   "countries": [
    {
-    "countryName": "US",
-    "page_views": 90
-   },
-   {
-    "countryName": "SG",
-    "page_views": 60
-   },
-   {
-    "countryName": "CN",
-    "page_views": 50
-   },
-   {
     "countryName": "FR",
-    "page_views": 20
+    "page_views": 100
    },
    {
-    "countryName": "JP",
-    "page_views": 20
-   },
-   {
-    "countryName": "CA",
-    "page_views": 10
-   },
-   {
-    "countryName": "VN",
-    "page_views": 10
+    "countryName": "PE",
+    "page_views": 100
    },
    {
     "countryName": "HK",
-    "page_views": 10
+    "page_views": 100
    },
    {
-    "countryName": "AE",
-    "page_views": 10
-   },
-   {
-    "countryName": "BR",
-    "page_views": 10
+    "countryName": "JP",
+    "page_views": 100
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 320
+    "page_views": 330
    }
   ]
  },

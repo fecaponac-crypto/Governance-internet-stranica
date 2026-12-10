@@ -1,13 +1,16 @@
 # Inflow report
 
-Last run: **2026-12-10T06:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-10T09:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 11
 
-## New items, last 48 hours (80)
+## New items, last 48 hours (91)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | Court of Justice of the EU — Press releases | [Judgments of the Court in Cases C-496/23 P Meta Platforms Ireland v Commission (Facebook Marketplace) and C-497/23 P Meta Platforms Ireland v Commission (Facebook Data)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260178en.pdf) |
+| 2026-12-10 | Court of Justice of the EU — Press releases | [Judgments of the Court of Justice in Cases C-237/24 P United Kingdom v Commission and C-896/24 P Hungary v Commission (Concept of ‘active farmer’)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260177en.pdf) |
+| 2026-12-10 | Autoriteit Persoonsgegevens (Netherlands) | [AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen](https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen) |
 | 2026-12-09 | IAPP — International Association of Privacy Professionals | [Israel's AI rulebook is filling up fast](https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast) |
 | 2026-12-09 | IAPP — International Association of Privacy Professionals | [The EU AI Act deadline moved, the record-keeping obligation did not](https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not) |
 | 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
@@ -28,6 +31,9 @@ Last run: **2026-12-10T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | CNIL (France) | [Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://www.cnil.fr/fr/mise-en-demeure-dgfip) |
+| 2026-12-10 | Euractiv | [THE HACK: Centrist MEPs want digital tax](https://www.rapporteur.com/news/the-hack-centrist-meps-want-digital-tax/) |
+| 2026-12-10 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Ny rapport: IMY vägleder för säker användning av modellagnostisk AI](https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/) |
 | 2026-12-10 | Euractiv | [EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote](https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/) |
 | 2026-12-10 | European Parliament — Press releases | [Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability](https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/) |
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Lawmakers Urge Financial Regulators to Address Risks From Autonomous AI Agents](https://www.cdomagazine.tech/aiml/lawmakers-urge-financial-regulators-to-address-risks-from-autonomous-ai-agents) |
@@ -71,6 +77,11 @@ Last run: **2026-12-10T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | European Digital Rights (EDRi) | [Advocate General rolls out the red carpet for Commission’s mass data retention plans](https://edri.org/our-work/advocate-general-rolls-out-the-red-carpet-for-commissions-mass-data-retention-plans/) |
+| 2026-12-10 | European Digital Rights (EDRi) | [The EU promises digital fairness, but still wants users to do the work](https://edri.org/our-work/the-eu-promises-digital-fairness-but-still-wants-users-to-do-the-work/) |
+| 2026-12-10 | European Digital Rights (EDRi) | [EDRi 2026 in review: Defending rights, building alternatives, and claiming digital self-determination](https://edri.org/our-work/edri-2026-in-review-defending-rights-building-alternatives-and-claiming-digital-self-determination/) |
+| 2026-12-10 | European Digital Rights (EDRi) | [Poland’s investigation into the Pegasus spyware scandal: detailed diagnosis but no lessons learned](https://edri.org/our-work/polands-investigation-into-the-pegasus-spyware-scandal-detailed-diagnosis-but-no-lessons-learned/) |
+| 2026-12-10 | European Digital Rights (EDRi) | [Privacy-enhancing technologies were meant to protect people. Why are they becoming an excuse to weaken the rules?](https://edri.org/our-work/privacy-enhancing-technologies-were-meant-to-protect-people-why-are-they-becoming-an-excuse-to-weaken-the-rules/) |
 | 2026-12-10 | Data Engineering Weekly | [The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026](https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually) |
 | 2026-12-09 | Monte Carlo Blog | [5 questions every CDO should ask about unstructured data before scaling agents](https://montecarlo.ai/blog-5-questions-every-cdo-should-ask-about-unstructured-data-before-scaling-agents) |
 | 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
@@ -102,7 +113,6 @@ Last run: **2026-12-10T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 1× in a row: `ValueError: unreadable feed https://www.iso.org/contents/news.rss: <unknown>:30:42: not well-formed (invalid token)`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
