@@ -495,6 +495,17 @@
    "relevant": false,
    "same_story_as": "item:2f951fdbb728f7d2"
   },
+  "08a54c7ccae17aeb": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion roundup on data modelling without concrete guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "08d8fb8b8c00596a": {
    "at": "2026-12-08T18:17:42Z",
    "categories": [
@@ -1392,6 +1403,17 @@
    "reason": "Same HIPAA Privacy Rule final rule as the Hunton item; duplicate coverage, best item retained.",
    "relevant": false,
    "same_story_as": "item:682149fd67e08443"
+  },
+  "158cc54bb54b1ca8": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing for Alation product, not a genuine launch or research.",
+   "relevant": false,
+   "same_story_as": null
   },
   "15c10a2030dc1760": {
    "at": "2026-11-23T12:50:52Z",
@@ -3799,6 +3821,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "3ddc27440ff2d3c7": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "metadata",
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog recap of AWS re:Invent; AWS Context GA is a launch but reported from a competitor's marketing perspective.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3dfd33e7b86f7b41": {
    "at": "2026-10-29T21:19:01Z",
    "categories": [
@@ -3847,6 +3881,17 @@
    "importance": 1,
    "reason": "Generic thought-leadership piece on employee AI use with no concrete practitioner guidance or new development; low value.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "3e74525e8f267f41": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Product release of DataHub Core 1.10 with built-in MCP server; a genuine launch in the metadata market, modest importance.",
+   "relevant": true,
    "same_story_as": null
   },
   "3e8dc5b86d2d343c": {
@@ -5376,6 +5421,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "5239851a9deed8e6": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "ai-governance",
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership piece with no concrete news or guidance visible in title.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5249f3eeda35fad2": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -5441,6 +5498,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic architecture article with no concrete governance news; excerpt is only a stub.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "53fb2894b8874b6a": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic predictions piece and vendor content, no concrete governance news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7375,6 +7443,23 @@
    "importance": 1,
    "reason": "Vendor blog conference roundup; no genuine launch by the publisher itself.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "7324c5ffd8843f51": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "dutch-ap-expands-ai-fundamental-rights-impact-assessment-pilot-to-23-o",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/266",
+   "primary_found": false,
+   "reason": "Dutch DPA pilot of fundamental rights impact assessments for AI (FRIA) under the AI Act with 23+ organisations; practical regulator guidance in practice.",
+   "relevant": true,
    "same_story_as": null
   },
   "7351cd9dca6a4867": {
@@ -11646,6 +11731,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b9aa04c1561d89fb": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor community showcase of a product's MCP server, not news of substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b9c71316f94af8b2": {
    "at": "2026-12-01T18:17:45Z",
    "categories": [
@@ -12508,6 +12604,19 @@
    "importance": 2,
    "reason": "Industrial AI blueprint press release; competitiveness policy without concrete consequences for data governance.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "c511ca90f8bebaaf": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "French CNIL finding GDPR and security failings at tax authority after breach affecting 700,000 people; enforcement with practical lessons.",
+   "relevant": true,
    "same_story_as": null
   },
   "c51792aef0645564": {
@@ -13619,6 +13728,18 @@
    "importance": 1,
    "reason": "Foreign technology transfer and espionage op-ed; no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "d44e376c1bb53580": {
+   "at": "2026-12-10T15:17:34Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Practitioner piece from IAPP on incident response for autonomous agents; concrete angle but largely opinion-style, rated worth knowing.",
+   "relevant": true,
    "same_story_as": null
   },
   "d4ada841d2b8716e": {
@@ -16503,8 +16624,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 250,
-   "usd": 12.7672
+   "calls": 253,
+   "usd": 12.8723
   }
  }
 }
