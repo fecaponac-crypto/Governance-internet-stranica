@@ -1,32 +1,32 @@
 {
  "month": "2026-12",
- "updated": "2026-12-10T09:20:28Z",
+ "updated": "2026-12-10T12:17:38Z",
  "portal": {
-  "published_total": 232,
-  "published_this_month": 52,
+  "published_total": 237,
+  "published_this_month": 57,
   "published_this_month_by_importance": {
-   "3": 35,
-   "4": 9,
+   "3": 39,
+   "4": 10,
    "2": 8
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 302,
-  "runs": 95,
-  "runs_with_failed_sources": 17,
+  "items_collected": 306,
+  "runs": 96,
+  "runs_with_failed_sources": 18,
   "triage_decisions": {
-   "skipped": 224,
+   "skipped": 228,
    "failed": 10,
    "drafted": 60,
    "duplicate": 9
   },
-  "ai_spend_usd": 12.7663,
+  "ai_spend_usd": 12.7672,
   "sources_active": 81,
-  "sources_failing_now": 0
+  "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 53,
+  "drafts_published": 57,
   "drafts_rejected": 3
  },
  "newsletter": {
@@ -127,20 +127,44 @@
   ],
   "countries": [
    {
+    "countryName": "US",
+    "page_views": 90
+   },
+   {
+    "countryName": "SG",
+    "page_views": 60
+   },
+   {
+    "countryName": "CN",
+    "page_views": 50
+   },
+   {
     "countryName": "FR",
-    "page_views": 100
-   },
-   {
-    "countryName": "PE",
-    "page_views": 100
-   },
-   {
-    "countryName": "HK",
-    "page_views": 100
+    "page_views": 20
    },
    {
     "countryName": "JP",
-    "page_views": 100
+    "page_views": 20
+   },
+   {
+    "countryName": "IN",
+    "page_views": 10
+   },
+   {
+    "countryName": "CA",
+    "page_views": 10
+   },
+   {
+    "countryName": "VN",
+    "page_views": 10
+   },
+   {
+    "countryName": "AE",
+    "page_views": 10
+   },
+   {
+    "countryName": "BR",
+    "page_views": 10
    }
   ],
   "referrers": [

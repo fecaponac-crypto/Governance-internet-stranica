@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-10T09:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 11
+Last run: **2026-12-10T12:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 4
 
-## New items, last 48 hours (91)
+## New items, last 48 hours (89)
 
 ### High priority sources
 
@@ -23,15 +23,15 @@ Last run: **2026-12-10T09:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [Se propone un aumento de multas por infracciones a la normativa de protección de datos en Argentina](https://iapp.org/news/a/se-propone-un-aumento-de-multas-por-infracciones-a-la-normativa-de-protecci-n-de-datos-en-argentina) |
 | 2026-12-08 | IAPP — International Association of Privacy Professionals | [El reglamento de repositorios digitales en Chile: ¿acceso sin exponer datos personales?](https://iapp.org/news/a/el-reglamento-de-repositorios-digitales-en-chile-acceso-sin-exponer-datos-personales-) |
 | 2026-12-08 | Hunton Privacy & Information Security Law Blog | [CalPrivacy to Hold December Board Meeting on Enforcement Rulemaking Petition and Executive Director Recruitment](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-to-hold-december-board-meeting-on-enforcement-rulemaking-petition-and-executive-director-recruitment) |
-| 2026-12-08 | The EU AI Act Newsletter (Future of Life Institute) | [The EU AI Act Newsletter #116: Nudification Ban Takes Effect](https://artificialintelligenceact.substack.com/p/the-eu-ai-act-newsletter-116-nudification) |
-| 2026-12-07 | European Commission — Press Corner | [Commission designates Amazon's and Microsoft's cloud services under the Digital Markets Act](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2704) |
 | 2026-11-30 | Hunton Privacy & Information Security Law Blog | [NYDFS Announces $6.75 Million in Cybersecurity Settlements with Rocket Mortgage and Mr. Cooper](https://www.hunton.com/privacy-and-cybersecurity-law-blog/nydfs-announces-6-75-million-in-cybersecurity-settlements-with-rocket-mortgage-and-mr-cooper) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | CDO Magazine | [Leadership Moves True Potential Welcomes Ben Pashley First Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/true-potential-welcomes-ben-pashley-first-chief-ai-officer) |
 | 2026-12-10 | CNIL (France) | [Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://www.cnil.fr/fr/mise-en-demeure-dgfip) |
+| 2026-12-10 | Ataccama Blog | [On demand: From Source to Agent: 3 Steps to AI-Ready Data Products](https://www.ataccama.com/webinar/on-demand-from-source-to-agent-3-steps-to-ai-ready-data-products) |
 | 2026-12-10 | Euractiv | [THE HACK: Centrist MEPs want digital tax](https://www.rapporteur.com/news/the-hack-centrist-meps-want-digital-tax/) |
 | 2026-12-10 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Ny rapport: IMY vägleder för säker användning av modellagnostisk AI](https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/) |
 | 2026-12-10 | Euractiv | [EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote](https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/) |
@@ -65,11 +65,7 @@ Last run: **2026-12-10T09:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | Tech Policy Press | [AWS and Azure Face Scrutiny as EU Extends DMA Oversight to Cloud Markets](https://techpolicy.press/aws-and-azure-face-scrutiny-as-eu-extends-dma-oversight-to-cloud-markets) |
 | 2026-12-08 | Ataccama Blog | [Ataccama and Unstructured partner to govern all data types for trusted AI](https://www.ataccama.com/news/ataccama-and-unstructured-partner-to-govern-all-data-types-for-trusted-ai) |
 | 2026-12-08 | CDO Magazine | [Leadership Moves Cohere Names Jaya Baloo as First Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/cohere-names-jaya-baloo-as-first-chief-information-security-officer) |
-| 2026-12-08 | CNIL (France) | [La CNIL, Inria, le PEReN et l’ANSSI publient PANAME, la librairie en source ouverte pour évaluer la confidentialité des modèles d’IA](https://www.cnil.fr/fr/paname) |
 | 2026-12-08 | NIST (US National Institute of Standards and Technology) | [NIST Finalizes Update to Privacy Framework, Releases Version 1.1](https://www.nist.gov/news-events/news/2026/12/nist-finalizes-update-privacy-framework-releases-version-11) |
-| 2026-12-08 | DATAVERSITY | [Building Resilient Data Architectures for Regulated Industries: Beyond High Availability](https://www.dataversity.net/articles/building-resilient-data-architectures-for-regulated-industries-beyond-high-availability/) |
-| 2026-12-08 | Tech Policy Press | [Under the EU AI Act, AI Companies Still Decide What “Fair” Means](https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means) |
-| 2026-12-08 | Euractiv | [Microsoft and Amazon cloud services fall under EU Big Tech rules](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) |
 | 2026-12-08 | POLITICO Europe — Technology | [EU brings Amazon and Microsoft cloud businesses under its Big Tech law](https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
@@ -77,6 +73,8 @@ Last run: **2026-12-10T09:17:26Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | International Data Spaces Association | [Power of the many: the economic logic of data sharing at scale](https://internationaldataspaces.org/power-of-the-many-the-economic-logic-of-data-sharing-at-scale/) |
+| 2026-12-10 | European Digital Rights (EDRi) | [EDRi-gram 10 December 2026](https://edri.org/our-work/edri-gram-10-december-2026/) |
 | 2026-12-10 | European Digital Rights (EDRi) | [Advocate General rolls out the red carpet for Commission’s mass data retention plans](https://edri.org/our-work/advocate-general-rolls-out-the-red-carpet-for-commissions-mass-data-retention-plans/) |
 | 2026-12-10 | European Digital Rights (EDRi) | [The EU promises digital fairness, but still wants users to do the work](https://edri.org/our-work/the-eu-promises-digital-fairness-but-still-wants-users-to-do-the-work/) |
 | 2026-12-10 | European Digital Rights (EDRi) | [EDRi 2026 in review: Defending rights, building alternatives, and claiming digital self-determination](https://edri.org/our-work/edri-2026-in-review-defending-rights-building-alternatives-and-claiming-digital-self-determination/) |
@@ -113,6 +111,7 @@ Last run: **2026-12-10T09:17:26Z** · sources checked: 81 · failed: 0 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
+- **Datatilsynet (Norway)** — failed 1× in a row: `HTTPError: 503 Server Error: Service Unavailable for url: https://www.datatilsynet.no/aktuelt/`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 

@@ -1523,6 +1523,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "18070911423e4c1d": {
+   "at": "2026-12-10T12:17:35Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup; it covers several topics but no single specific development is reported.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "184437d9f0b89a12": {
    "at": "2026-11-18T11:46:57Z",
    "categories": [
@@ -5320,6 +5331,17 @@
    "importance": 2,
    "reason": "Advocacy letter on Section 702 surveillance opinion; limited direct governance relevance for organisations.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "51d3d87f4ad5de4d": {
+   "at": "2026-12-10T12:17:35Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Thought piece on data sharing at scale from a data spaces association; generic commentary with limited actionable guidance, so low importance.",
+   "relevant": true,
    "same_story_as": null
   },
   "51f4293be5d8df9e": {
@@ -10360,6 +10382,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a6f9daf0088a615b": {
+   "at": "2026-12-10T12:17:35Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment announcement; hiring news is not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a70bae1beb49f58a": {
    "at": "2026-12-01T15:17:41Z",
    "categories": [
@@ -14535,6 +14568,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e46a125d2ff9499d": {
+   "at": "2026-12-10T12:17:35Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Webinar promotion from a vendor; event promotion and vendor marketing are not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e4707adc5def635c": {
    "at": "2026-11-20T15:17:44Z",
    "categories": [
@@ -16459,8 +16503,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 249,
-   "usd": 12.7663
+   "calls": 250,
+   "usd": 12.7672
   }
  }
 }
