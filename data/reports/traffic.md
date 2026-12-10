@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-10T03:18:05Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-10T06:17:44Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**310 visits · 310 page views** this month (bots excluded)
+**320 visits · 320 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -16,10 +16,11 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-07 | 70 | 70 |
 | 2026-12-08 | 50 | 50 |
 | 2026-12-09 | 30 | 30 |
+| 2026-12-10 | 10 | 10 |
 
 ## Top pages
 
-- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 50
+- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
@@ -33,7 +34,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 ## Countries
 
 - US — 90
-- SG — 50
+- SG — 60
 - CN — 50
 - FR — 20
 - JP — 20
@@ -45,4 +46,4 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 310
+- (direct) — 320

@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-10T03:18:05Z",
+ "updated": "2026-12-10T06:17:44Z",
  "portal": {
-  "published_total": 231,
-  "published_this_month": 51,
+  "published_total": 232,
+  "published_this_month": 52,
   "published_this_month_by_importance": {
-   "3": 35,
+   "2": 8,
    "4": 9,
-   "2": 7
+   "3": 35
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 291,
-  "runs": 93,
-  "runs_with_failed_sources": 16,
+  "runs": 94,
+  "runs_with_failed_sources": 17,
   "triage_decisions": {
    "skipped": 218,
    "failed": 10,
@@ -23,18 +23,18 @@
   },
   "ai_spend_usd": 12.0003,
   "sources_active": 81,
-  "sources_failing_now": 0
+  "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 51,
+  "drafts_published": 52,
   "drafts_rejected": 3
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 310,
-  "visits": 310,
+  "page_views": 320,
+  "visits": 320,
   "bots_excluded": true,
   "by_day": [
    {
@@ -76,12 +76,17 @@
     "date": "2026-12-09",
     "page_views": 30,
     "visits": 30
+   },
+   {
+    "date": "2026-12-10",
+    "page_views": 10,
+    "visits": 10
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 50
+    "page_views": 60
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
@@ -127,7 +132,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 50
+    "page_views": 60
    },
    {
     "countryName": "CN",
@@ -165,7 +170,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 310
+    "page_views": 320
    }
   ]
  },

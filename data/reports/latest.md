@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-10T03:17:23Z** · sources checked: 81 · failed: 0 · new items this run: 1
+Last run: **2026-12-10T06:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (82)
+## New items, last 48 hours (80)
 
 ### High priority sources
 
@@ -65,8 +65,6 @@ Last run: **2026-12-10T03:17:23Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-08 | Tech Policy Press | [Under the EU AI Act, AI Companies Still Decide What “Fair” Means](https://techpolicy.press/under-the-eu-ai-act-ai-companies-still-decide-what-fair-means) |
 | 2026-12-08 | Euractiv | [Microsoft and Amazon cloud services fall under EU Big Tech rules](https://www.rapporteur.com/news/microsoft-and-amazon-cloud-services-fall-under-eu-big-tech-rules/) |
 | 2026-12-08 | POLITICO Europe — Technology | [EU brings Amazon and Microsoft cloud businesses under its Big Tech law](https://www.politico.eu/article/eu-amazon-microsoft-cloud-big-tech-law/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
-| 2026-12-08 | Data Protection Report (Norton Rose Fulbright) | [Policies are not enough: Recent NYDFS $4.75 M and $2M fines](https://www.dataprotectionreport.com/2026/12/policies-are-not-enough-recent-nydfs-4-75-m-and-2m-fines/) |
-| 2026-12-07 | POLITICO Europe — Technology | [US encryption push unnerves Europe’s cybersecurity apparatus](https://www.politico.eu/article/us-encryption-push-unnerves-europe-cybersecurity-apparatus/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
 ### Low priority sources
@@ -104,6 +102,7 @@ Last run: **2026-12-10T03:17:23Z** · sources checked: 81 · failed: 0 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
+- **ISO — News** — failed 1× in a row: `ValueError: unreadable feed https://www.iso.org/contents/news.rss: <unknown>:30:42: not well-formed (invalid token)`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 

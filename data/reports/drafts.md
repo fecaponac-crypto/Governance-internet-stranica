@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-10T03:17:33Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-10T06:17:42Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$12.00** of $45 budget (235 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **UN rapporteur warns of possible 'undue influence' by Big Tech over Ireland's digital regulators** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/260
+_No drafts this run._
 
 ## Recently skipped by triage
 
