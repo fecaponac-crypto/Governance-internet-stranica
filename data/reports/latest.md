@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-10T03:07:50Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-10T03:17:23Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (81)
+## New items, last 48 hours (82)
 
 ### High priority sources
 
@@ -33,6 +33,7 @@ Last run: **2026-12-10T03:07:50Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Lawmakers Urge Financial Regulators to Address Risks From Autonomous AI Agents](https://www.cdomagazine.tech/aiml/lawmakers-urge-financial-regulators-to-address-risks-from-autonomous-ai-agents) |
 | 2026-12-10 | CDO Magazine | [US Federal News Bureau CPSC Still Developing Privacy Safeguards for Electronic Health Data Project](https://www.cdomagazine.tech/us-federal-news-bureau/cpsc-still-developing-privacy-safeguards-for-electronic-health-data-project) |
 | 2026-12-10 | CDO Magazine | [US Federal News Bureau NIST Seeks Public Comment on Updated Super Intelligence Risk Management Framework](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework) |
+| 2026-12-09 | POLITICO Europe — Technology | [UN expert warns about risks of Big Tech’s ‘undue influence’ on Irish regulators](https://www.politico.eu/article/un-warns-big-tech-influence-over-ireland-regulators/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-09 | Datatilsynet (Norway) | [EU-domstol opprettholder forbud mot atferdsbasert markedsføring uten samtykke på Facebook og Instagram](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/) |
 | 2026-12-09 | CDO Magazine | [AI Governance When AI Acts, Trust Isn’t Enough: TigerGraph’s Rajeev Shrivastava on Provable Decisions](https://www.cdomagazine.tech/ai-governance/when-ai-acts-trust-isnt-enough-tigergraphs-rajeev-shrivastava-on-provable-decisions) |
 | 2026-12-09 | Privacy World (Squire Patton Boggs) | [BREAKING: Unanimous Supreme Court Expands Who Can Sue Under the VPPA](https://www.privacyworld.blog/2026/12/breaking-unanimous-supreme-court-expands-who-can-sue-under-the-vppa/) |

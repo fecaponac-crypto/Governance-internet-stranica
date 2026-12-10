@@ -16068,6 +16068,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "fe201ff33169ed0d": {
+   "at": "2026-12-10T03:17:33Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "un-rapporteur-warns-of-possible-undue-influence-by-big-tech-over-irela",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/260",
+   "primary_found": false,
+   "reason": "UN expert criticism of regulator independence at Ireland's DPC over a former Meta lobbyist appointment; relevant to privacy enforcement governance, notable but not a landmark decision.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fe6f44e4421af102": {
    "at": "2026-11-24T18:17:58Z",
    "categories": [
@@ -16290,8 +16307,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 231,
-   "usd": 11.8513
+   "calls": 235,
+   "usd": 12.0003
   }
  }
 }

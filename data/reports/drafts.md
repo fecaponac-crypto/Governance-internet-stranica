@@ -1,13 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-10T03:08:03Z** · candidates 3 · scored 3 · selected 2 · drafted 0 · failed 2 · queued for next run 0
+Last run: **2026-12-10T03:17:33Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$11.85** of $45 budget (231 calls)
+AI spend this month: **$12.00** of $45 budget (235 calls)
 
 ## This run
 
-- ❌ [EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote](https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/) — source not readable: HTTP 403
-- ❌ [Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability](https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/) — source not readable: only 0 characters readable
+- ℹ️ not fact-checked **UN rapporteur warns of possible 'undue influence' by Big Tech over Ireland's digital regulators** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/260
 
 ## Recently skipped by triage
 
