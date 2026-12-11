@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-11T12:17:19Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-11T15:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 7
 
-## New items, last 48 hours (98)
+## New items, last 48 hours (103)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk](https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk) |
 | 2026-12-10 | Inside Privacy (Covington & Burling) | [Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global](https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Beyond enforcement: What it will take to make India's data protection laws work](https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [A view from Brussels: A steadfast end of year for AI governance in Europe](https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe) |
@@ -25,6 +26,9 @@ Last run: **2026-12-11T12:17:19Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | CDO Magazine | [Data Management How to Build a Data Governance Framework People Will Actually Use](https://www.cdomagazine.tech/data-management/how-to-build-a-data-governance-framework-people-will-actually-use) |
+| 2026-12-11 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Cohere, AutoNation, and Davis Polk](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-cohere-autonation-and-davis-polk) |
+| 2026-12-11 | Euractiv | [EXCLUSIVE: EPP split on need for US-proof sovereign EU clouds](https://www.rapporteur.com/news/exclusive-epp-split-on-need-for-us-proof-sovereign-eu-clouds/) |
 | 2026-12-11 | CDO Magazine | [Leadership Moves AutoNation Names Lindsay Liszewski SVP and Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/autonation-names-lindsay-liszewski-svp-and-chief-data-officer) |
 | 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY släpper vägledningsserie om DSO:s roll och involvering i verksamheten](https://www.imy.se/nyheter/imy-slapper-vagledningsserie-om-dsos-roll-och-involvering-i-verksamheten/) |
 | 2026-12-11 | CNIL (France) | [Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?](https://www.cnil.fr/fr/decisions-automatisees-quelles-regles) |
@@ -35,6 +39,7 @@ Last run: **2026-12-11T12:17:19Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | DATAVERSITY | [Why Financial Data Quality Requires More Than Accurate Numbers](https://www.dataversity.net/articles/why-financial-data-quality-requires-more-than-accurate-numbers/) |
 | 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
 | 2026-12-11 | CDO Magazine | [US Federal News Bureau Senate Democrats Back Joint AI Committee With Legislative Authority](https://www.cdomagazine.tech/us-federal-news-bureau/senate-democrats-back-joint-ai-committee-with-legislative-authority) |
+| 2026-12-11 | Collibra Blog | [Bring Your Own Model: Collibra now connects to the GPT models you already run](https://www.collibra.com/blog/bring-your-own-model-collibra-now-connects-to-openai-models) |
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
 | 2026-12-10 | Council of the EU — Press releases | [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) |
 | 2026-12-10 | SiliconANGLE — Big Data | [Oracle wants the database, not the model, to be the trust layer for agentic AI](https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/) |
@@ -62,13 +67,13 @@ Last run: **2026-12-11T12:17:19Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | CDO Magazine | [Nominations and Lists CDO Magazine Announces Top 40 Under 40 Data & AI Leaders 2026](https://www.cdomagazine.tech/nominations-and-lists/cdo-magazine-announces-top-40-under-40-data-ai-leaders-2026) |
 | 2026-12-09 | CDO Magazine | [Data Analytics Beyond Model Accuracy: How CDOs Can Turn Risk Analytics Into Business Value](https://www.cdomagazine.tech/data-analytics/beyond-model-accuracy-how-cdos-can-turn-risk-analytics-into-business-value) |
 | 2026-12-09 | Privacy Matters (DLA Piper) | [UK: Annual Data Protection Claims Update 2026](https://privacymatters.dlapiper.com/2026/12/uk-annual-data-protection-claims-update-2026/) |
-| 2026-12-09 | CDO Magazine | [Leadership Moves Davis Polk Appoints Nicola Shaver as Chief AI and Knowledge Officer](https://www.cdomagazine.tech/leadership-moves/davis-polk-appoints-nicola-shaver-as-chief-ai-and-knowledge-officer) |
-| 2026-12-09 | Euractiv | [EU court upholds decision against Meta’s targeted ad policies](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Who Do Americans Trust to Verify We’re Human Online?](https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/) |
+| 2026-12-11 | MIT Technology Review | [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) |
 | 2026-12-11 | MIT Technology Review | [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
 | 2026-12-11 | AlgorithmWatch | [Statement zum Energieeffizienzgesetz: AlgorithmWatch kritisiert Abschwächungen der Regeln für Rechenzentren](https://algorithmwatch.org/de/enefg-kritik-abschwachungen-regeln-rechenzentren/) |
 | 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |

@@ -1018,6 +1018,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "10309120eebf27dd": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Internal EPP split on sovereign EU clouds relating to pending EU cloud/data rules, a legislative process step.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "10590dbe61ffe507": {
    "at": "2026-12-09T18:17:41Z",
    "categories": [
@@ -2760,6 +2772,17 @@
    "importance": 1,
    "reason": "Generic CISO thought-leadership with no concrete new development or data governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "282bd10591fb9f93": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Survey research on public trust in online human verification amid AI bots; significant research with limited practitioner action.",
+   "relevant": true,
    "same_story_as": null
   },
   "28418ea3b8c087a5": {
@@ -8721,6 +8744,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "836bc69efa9a69c6": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Alberta 23andMe decision on genetic data and privacy is a regulator decision with practical implications, though commentary-style from IAPP.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "83a5a51080fab770": {
    "at": "2026-11-03T18:19:30Z",
    "categories": [
@@ -8894,6 +8928,17 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/234",
    "primary_found": true,
    "reason": "New York regulator seeking information on consumer-facing AI agents is regulator action on AI governance, relevant to the NY AG ASSET unit coverage but a distinct inquiry.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "86442379dbc43468": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor product launch of bring-your-own-model support in a governance catalogue; genuine launch but modest significance.",
    "relevant": true,
    "same_story_as": null
   },
@@ -10803,6 +10848,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a7298edcfe71e13f": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic how-to listicle on governance framework without concrete news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a758c5227e6b5256": {
    "at": "2026-11-23T12:17:36Z",
    "categories": [
@@ -11183,6 +11239,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Advocacy open letter on AI toys; child safety focus with limited data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "ad2d44a303e6a69e": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Hiring and leadership moves news, not relevant.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12750,6 +12817,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Consumer protection case on chemical packaging resembling food; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c1d9bcc7f2bf9a63": {
+   "at": "2026-12-11T15:17:36Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup covering multiple unrelated topics without a clear governance focus.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17122,8 +17200,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 276,
-   "usd": 13.7933
+   "calls": 277,
+   "usd": 13.7943
   }
  }
 }

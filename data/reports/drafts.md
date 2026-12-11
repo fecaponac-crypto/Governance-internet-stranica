@@ -1,17 +1,23 @@
 # Drafts report
 
-Last run: **2026-12-11T12:17:28Z** · candidates 3 · scored 3 · selected 1 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-11T15:17:36Z** · candidates 7 · scored 7 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$13.79** of $45 budget (276 calls)
+AI spend this month: **$13.79** of $45 budget (277 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [IMY släpper vägledningsserie om DSO:s roll och involvering i verksamheten](https://www.imy.se/nyheter/imy-slapper-vagledningsserie-om-dsos-roll-och-involvering-i-verksamheten/) repeats `sweden-s-imy-publishes-guidance-on-data-protection-risks-of-model-agno`
+- ❌ [EXCLUSIVE: EPP split on need for US-proof sovereign EU clouds](https://www.rapporteur.com/news/exclusive-epp-split-on-need-for-us-proof-sovereign-eu-clouds/) — source not readable: HTTP 403
 
 ## Recently skipped by triage
 
-- (1) Executive appointment news; hiring/leadership moves are not relevant to the portal.
+- (2) Alberta 23andMe decision on genetic data and privacy is a regulator decision with practical implications, though commentary-style from IAPP.
+- (1) Generic how-to listicle on governance framework without concrete news.
+- (1) Hiring and leadership moves news, not relevant.
+- (2) Survey research on public trust in online human verification amid AI bots; significant research with limited practitioner action.
+- (1) Newsletter roundup covering multiple unrelated topics without a clear governance focus.
+- (2) Vendor product launch of bring-your-own-model support in a governance catalogue; genuine launch but modest significance.
 - (2) Announcement of an EU AI cyber-patching challenge; limited data governance angle and no concrete obligation for data governance practitioners.
+- (1) Executive appointment news; hiring/leadership moves are not relevant to the portal.
 - (2) CNIL FAQ on whether GDPR Article 22 automated decision rules apply; practical guidance for organisations using algorithms to sort applications or allocate aid.
 - (1) Gift guide, not news.
 - (3) Same Supreme Court Video Privacy Protection Act decision already covered in existing articles.
@@ -19,9 +25,3 @@ AI spend this month: **$13.79** of $45 budget (276 calls)
 - (2) Advocacy model bill for state lawmakers; not an enacted or pending binding law.
 - (1) Vendor blog explainer on data catalogs; generic vendor marketing.
 - (2) Advocacy letter on FISA 702 in NDAA; policy lobbying without a concrete new obligation yet.
-- (2) Joint Spanish regional DPA criteria on publishing university grades; concrete common criteria for publication of personal data.
-- (2) Commentary on a court ruling about AI shopping agents under the CFAA; limited data governance consequence and secondhand reporting.
-- (2) Advocacy recommendations to the FTC on impersonation scams; no pending binding rule yet.
-- (1) Health AI feature story without a data governance angle.
-- (1) Energy efficiency law statement on data centre rules; not primarily a data governance or privacy development.
-- (1) Generic opinion piece on financial data quality without concrete, actionable guidance.
