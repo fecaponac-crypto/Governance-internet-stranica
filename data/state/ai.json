@@ -936,6 +936,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0e910cdd03cae57e": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "CNIL FAQ on whether GDPR Article 22 automated decision rules apply; practical guidance for organisations using algorithms to sort applications or allocate aid.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "0e9b5250c7701f5a": {
    "at": "2026-12-01T18:17:45Z",
    "categories": [
@@ -957,6 +969,15 @@
    "importance": 2,
    "reason": "Vendor product launch of autonomous agents operating inside governed data; borderline vendor marketing with some governance angle.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "0ea8319588415914": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Gift guide, not news.",
+   "relevant": false,
    "same_story_as": null
   },
   "0f35ed828f58bca3": {
@@ -4742,6 +4763,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "47e0b6d514567a66": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same Supreme Court Video Privacy Protection Act decision already covered in existing articles.",
+   "relevant": false,
+   "same_story_as": "us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con"
+  },
   "480220536a0bdbc9": {
    "at": "2026-12-08T21:17:35Z",
    "categories": [
@@ -6272,6 +6304,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Geopolitical commentary on US encryption policy and European cybersecurity; vague excerpt gives no concrete governance consequence and no specific development to act on.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5fb65f9bfcc839c3": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy statement on a Massachusetts social media bill; legislative passage is state-level manipulative design rather than data governance, and EPIC commentary is not a primary source.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8439,6 +8482,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "7fe6fa1acfae3250": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy model bill for state lawmakers; not an enacted or pending binding law.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7ff857081a7cd6bb": {
    "at": "2026-11-16T15:17:47Z",
    "categories": [
@@ -9527,6 +9581,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Opinion column on DC policy discussion with no concrete governance consequence and no excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "938daaaa36ce730d": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog explainer on data catalogs; generic vendor marketing.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11935,6 +12000,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Patch advisory for PHP flaws is general security news without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "b907783120118929": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy letter on FISA 702 in NDAA; policy lobbying without a concrete new obligation yet.",
    "relevant": false,
    "same_story_as": null
   },
@@ -14748,6 +14824,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e132e069900fcd8e": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Joint Spanish regional DPA criteria on publishing university grades; concrete common criteria for publication of personal data.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e1384af5e276298d": {
    "at": "2026-10-29T09:18:31Z",
    "categories": [],
@@ -15217,6 +15304,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e7a846bd42d73cd1": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Commentary on a court ruling about AI shopping agents under the CFAA; limited data governance consequence and secondhand reporting.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e7aca04467871a7d": {
    "at": "2026-11-17T12:17:37Z",
    "categories": [
@@ -15377,6 +15475,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Corporate SME cyber training launch; no data governance angle and vendor-style marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "e9929c7f8e9ecf82": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy recommendations to the FTC on impersonation scams; no pending binding rule yet.",
    "relevant": false,
    "same_story_as": null
   },
@@ -15688,6 +15797,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Weekly news roundup with no single governance-focused story.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "efa4abc11af86fbc": {
+   "at": "2026-12-11T10:55:53Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Health AI feature story without a data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -16969,8 +17087,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 272,
-   "usd": 13.6958
+   "calls": 273,
+   "usd": 13.6971
   }
  }
 }

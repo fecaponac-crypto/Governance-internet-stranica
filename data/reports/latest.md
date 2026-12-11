@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-11T09:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 3
+Last run: **2026-12-11T10:55:39Z** · sources checked: 81 · failed: 0 · new items this run: 11
 
-## New items, last 48 hours (91)
+## New items, last 48 hours (99)
 
 ### High priority sources
 
@@ -19,13 +19,15 @@ Last run: **2026-12-11T09:17:23Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-10 | Autoriteit Persoonsgegevens (Netherlands) | [AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen](https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen) |
 | 2026-12-09 | IAPP — International Association of Privacy Professionals | [Israel's AI rulebook is filling up fast](https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast) |
 | 2026-12-09 | IAPP — International Association of Privacy Professionals | [The EU AI Act deadline moved, the record-keeping obligation did not](https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not) |
-| 2026-12-09 | Court of Justice of the EU — Press releases | [Judgement of the General Court in Case T-8/24 Meta Platforms Ireland v European Data Protection Board](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260176en.pdf) |
 | 2026-12-09 | Autoriteit Persoonsgegevens (Netherlands) | [Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling](https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | CNIL (France) | [Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?](https://www.cnil.fr/fr/decisions-automatisees-quelles-regles) |
+| 2026-12-11 | Alation Blog | [December 11, 2026 What Is a Data Catalog? Importance, Benefits & Features Learn what a data catalog is and why enterprises still need one to give people and AI agents trusted data. Read More](https://www.alation.com/blog/what-is-a-data-catalog/) |
+| 2026-12-11 | AEPD — Spanish Data Protection Agency | [Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios) |
 | 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) |
 | 2026-12-11 | DATAVERSITY | [Why Financial Data Quality Requires More Than Accurate Numbers](https://www.dataversity.net/articles/why-financial-data-quality-requires-more-than-accurate-numbers/) |
 | 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
@@ -61,15 +63,16 @@ Last run: **2026-12-11T09:17:23Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-09 | Euractiv | [EU court upholds decision against Meta’s targeted ad policies](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) |
 | 2026-12-09 | Ataccama Blog | [Chillipaer](https://www.ataccama.com/uncategorized/chillipaer) |
 | 2026-12-09 | Future of Privacy Forum | [FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape](https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/) |
-| 2026-12-09 | Euractiv | [THE HACK: EU hits impasse on ‘chat control’](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/) |
-| 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | MIT Technology Review | [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
 | 2026-12-11 | AlgorithmWatch | [Statement zum Energieeffizienzgesetz: AlgorithmWatch kritisiert Abschwächungen der Regeln für Rechenzentren](https://algorithmwatch.org/de/enefg-kritik-abschwachungen-regeln-rechenzentren/) |
 | 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |
+| 2026-12-11 | EPIC — Electronic Privacy Information Center | [Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.](https://epic.org/massachusetts-legislature-passes-social-media-legislation-that-combats-manipulative-design-now-it-should-pass-a-strong-data-privacy-law/) |
+| 2026-12-10 | EPIC — Electronic Privacy Information Center | [EPIC, Coalition Call on Congress to Oppose Including FISA Section 702 Reauthorization In NDAA](https://epic.org/epic-coalition-call-on-congress-to-oppose-including-fisa-section-702-reauthorization-in-ndaa/) |
 | 2026-12-10 | InformationWeek | [The EU is taking aim at cloud lock-in. Will CIOs get more leverage?](https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-) |
 | 2026-12-10 | Center for Data Innovation | [Congress Holds the Keys to Unlocking Driverless Cars Across America](https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/) |
 | 2026-12-10 | DataGalaxy | [The business value of AI has a ranking problem](https://www.datagalaxy.com/en/blog/business-value-of-ai-ranking-problem/) |
@@ -99,7 +102,9 @@ Last run: **2026-12-11T09:17:23Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-09 | Monte Carlo Blog | [5 questions every CDO should ask about unstructured data before scaling agents](https://montecarlo.ai/blog-5-questions-every-cdo-should-ask-about-unstructured-data-before-scaling-agents) |
 | 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
 | 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
+| 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
 | 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
+| 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |
 | 2026-12-09 | The Record (Recorded Future News) | [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware) |
 | 2026-12-09 | Google Cloud Blog — Data Analytics | [Accurate, trustworthy agents via OKF concepts and Apache Ossie models](https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/) |
 | 2026-12-09 | Google Cloud Blog — Data Analytics | [Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow](https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/) |
@@ -109,12 +114,14 @@ Last run: **2026-12-11T09:17:23Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
 | 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
 | 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
+| 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
+| 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Law: Amazon Ruling Gives Online Retailers a Boost Against AI Shoppers](https://epic.org/bloomberg-law-amazon-ruling-gives-online-retailers-a-boost-against-ai-shoppers/) |
+| 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Government: Privacy, Child Safety Groups Pitch Model Bill to State Lawmakers](https://epic.org/bloomberg-government-privacy-child-safety-groups-pitch-model-bill-to-state-lawmakers/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
-- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
