@@ -2,7 +2,7 @@
 title: "CalPrivacy and eight state attorneys general launch joint sweep on Global Privacy Control opt-outs"
 date: 2026-12-11
 dek: "Regulators in nine offices across eight states are contacting businesses that appear not to honour browser opt-out preference signals, ahead of a California law requiring browsers to offer them."
-whyItMatters: "Opt-out signals are now a coordinated multistate enforcement priority, and California browsers will send them by default as an option from 2027, so signal volumes will rise. Privacy and data teams should confirm that GPC is detected on every site and propagated to consent records, adtech and data-sharing pipelines, not just a cookie banner. Because each ignored visit may count as a separate violation, gaps in signal handling and lineage of opt-out status can multiply exposure quickly."
+whyItMatters: "Opt-out signals are now a coordinated multistate enforcement priority, and from 1 January 2027 California law requires browsers to offer them, so signal volumes will rise. Privacy and data teams should confirm that GPC is detected on every site and propagated to consent records, adtech and data-sharing pipelines, not just a cookie banner. Because each ignored visit may count as a separate violation, gaps in signal handling and lineage of opt-out status can multiply exposure quickly."
 categories: [privacy, regulation]
 institutions: [cppa]
 whoShouldCare: ["DPO", "Legal & compliance", "Marketing technology owners", "Data stewards"]
