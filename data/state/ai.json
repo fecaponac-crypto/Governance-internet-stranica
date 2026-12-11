@@ -1649,6 +1649,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "18399993e4eab172": {
+   "at": "2026-12-11T21:17:45Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Institutional deadlock over privacy watchdog appointment is a governance process item with limited direct practitioner impact; worth knowing.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "184437d9f0b89a12": {
    "at": "2026-11-18T11:46:57Z",
    "categories": [
@@ -1937,6 +1949,23 @@
    "importance": 1,
    "reason": "Vendor blog explainer; vendor marketing.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "1de770be6617c1e0": {
+   "at": "2026-12-11T21:17:45Z",
+   "categories": [
+    "security",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "house-bills-would-extend-us-cyber-threat-sharing-law-cisa-2015-short-t",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/272",
+   "primary_found": true,
+   "reason": "Legislative text extending CISA 2015 information-sharing protections and proposed 10-year reauthorization affects organisations' cyber data sharing obligations; primary-source legal analysis.",
+   "relevant": true,
    "same_story_as": null
   },
   "1e1b3dea5c7d74b5": {
@@ -4107,6 +4136,18 @@
    "importance": 1,
    "reason": "AI in mathematics story with no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "3f3306eb5ffbdc55": {
+   "at": "2026-12-11T21:17:45Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Dispute over Home Office backdoor order and expert evidence is a legal development on encryption and surveillance; limited direct governance consequence.",
+   "relevant": true,
    "same_story_as": null
   },
   "3f83e03141c2c056": {
@@ -9615,6 +9656,17 @@
    "primary_found": false,
    "reason": "California SB 690 ending private CIPA pen-register suits over website tracking is a significant legal change affecting how organisations handle tracking data and litigation risk.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "9240186e898945ef": {
+   "at": "2026-12-11T21:17:45Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Apparent cyber attack on DIY chains is a breach report with thin detail in excerpt; no clear governance angle beyond general security news.",
+   "relevant": false,
    "same_story_as": null
   },
   "9274072b08baa96d": {
@@ -17299,8 +17351,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 284,
-   "usd": 14.1749
+   "calls": 287,
+   "usd": 14.3627
   }
  }
 }

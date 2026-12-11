@@ -1,14 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-11T18:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 8
+Last run: **2026-12-11T21:17:30Z** · sources checked: 81 · failed: 0 · new items this run: 4
 
-## New items, last 48 hours (96)
+## New items, last 48 hours (97)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-11 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk](https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk) |
+| 2026-12-11 | Hunton Privacy & Information Security Law Blog | [House Continuing Resolution Would Extend CISA 2015 Through March 2027 as NDAA Proposes 10-Year Reauthorization](https://www.hunton.com/privacy-and-cybersecurity-law-blog/house-continuing-resolution-would-extend-cisa-2015-through-march-2027-as-ndaa-proposes-10-year-reauthorization) |
 | 2026-12-10 | Inside Privacy (Covington & Burling) | [Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global](https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Beyond enforcement: What it will take to make India's data protection laws work](https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [A view from Brussels: A steadfast end of year for AI governance in Europe](https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe) |
@@ -25,6 +26,7 @@ Last run: **2026-12-11T18:17:30Z** · sources checked: 81 · failed: 1 · new it
 |---|---|---|
 | 2026-12-11 | Alation Blog | [December 11, 2026 Expertise in the Age of AI: Three Questions Every Leader Should Ask AI digitizes expertise, and businesses built on restricted knowledge are exposed. Journalist Maria Korolov shares how… Read More](https://www.alation.com/blog/expertise-ai-three-questions-to-ask/) |
 | 2026-12-11 | OneTrust Blog | [You Collected the Consent. Who Controls the Data Now? Consent & Preferences](https://www.onetrust.com/blog/you-collected-the-consent-who-controls-the-data-now/) |
+| 2026-12-11 | Euractiv | [Council, Parliament hold fresh votes on privacy watchdog](https://www.rapporteur.com/news/council-parliament-hold-fresh-votes-on-privacy-watchdog/) |
 | 2026-12-11 | Ataccama Blog | [From source to agent: 3 steps to AI-ready data products](https://www.ataccama.com/blog/from-source-to-agent-3-steps-to-ai-ready-data-products) |
 | 2026-12-11 | Privacy World (Squire Patton Boggs) | [Nine Privacy Regulators Collaborate on Global Privacy Control Signal Enforcement: CalPrivacy, California Office of the Attorney General, and Seven Other State Attorneys General Launch Bipartisan Sweep Targeting Ignored Opt-Out Signals](https://www.privacyworld.blog/2026/12/nine-privacy-regulators-collaborate-on-global-privacy-control-signal-enforcement-calprivacy-california-office-of-the-attorney-general-and-seven-other-state-attorneys-general-launch-bipartisan-sweep/) |
 | 2026-12-11 | CDO Magazine | [Data Management How to Build a Data Governance Framework People Will Actually Use](https://www.cdomagazine.tech/data-management/how-to-build-a-data-governance-framework-people-will-actually-use) |
@@ -70,6 +72,8 @@ Last run: **2026-12-11T18:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-11 | Monte Carlo Blog | [Not All Data Drift Matters. Here’s How to Detect the Drift That Does.](https://montecarlo.ai/blog-data-drift-detection) |
 | 2026-12-11 | The Record (Recorded Future News) | [Key cyber nominees clear Senate panel but face hurdles to confirmation](https://therecord.media/key-cyber-nominees-clear-senate-panel) |
 | 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Who Do Americans Trust to Verify We’re Human Online?](https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/) |
+| 2026-12-11 | Computer Weekly — IT security | [UK DIY chains pull websites offline after apparent cyber attack](https://www.computerweekly.com/news/366655838/UK-DIY-chains-pull-websites-offline-after-apparent-cyber-attack) |
+| 2026-12-11 | Computer Weekly — IT security | [Home Office ‘blocking’ prominent expert from giving evidence on ‘backdoor’ order, says Apple](https://www.computerweekly.com/news/366655912/Home-Office-blocking-prominent-expert-from-giving-evidence-on-backdoor-order-says-Apple) |
 | 2026-12-11 | MIT Technology Review | [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) |
 | 2026-12-11 | Computer Weekly — IT security | [US investigates more hacks of defence infrastructure](https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure) |
 | 2026-12-11 | MIT Technology Review | [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
@@ -107,17 +111,13 @@ Last run: **2026-12-11T18:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
 | 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
-| 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |
-| 2026-12-09 | Computer Weekly — IT security | [Anthropic bans use of Claude to break cryptography](https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography) |
-| 2026-12-09 | Computer Weekly — IT security | [Security vulnerability in One Login still not fixed 18 months after discovery](https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery) |
 | 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Law: Amazon Ruling Gives Online Retailers a Boost Against AI Shoppers](https://epic.org/bloomberg-law-amazon-ruling-gives-online-retailers-a-boost-against-ai-shoppers/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Government: Privacy, Child Safety Groups Pitch Model Bill to State Lawmakers](https://epic.org/bloomberg-government-privacy-child-safety-groups-pitch-model-bill-to-state-lawmakers/) |
 
 ## Source problems
 
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
