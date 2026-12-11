@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-10T21:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 6
+Last run: **2026-12-11T00:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (84)
+## New items, last 48 hours (87)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-10 | Inside Privacy (Covington & Burling) | [Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global](https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Beyond enforcement: What it will take to make India's data protection laws work](https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [A view from Brussels: A steadfast end of year for AI governance in Europe](https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Humans at the 'helm of the haka'](https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka) |
@@ -25,6 +26,7 @@ Last run: **2026-12-10T21:17:26Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | CDO Magazine | [US Federal News Bureau Senate Democrats Back Joint AI Committee With Legislative Authority](https://www.cdomagazine.tech/us-federal-news-bureau/senate-democrats-back-joint-ai-committee-with-legislative-authority) |
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
 | 2026-12-10 | Council of the EU — Press releases | [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) |
 | 2026-12-10 | SiliconANGLE — Big Data | [Oracle wants the database, not the model, to be the trust layer for agentic AI](https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/) |
@@ -35,6 +37,7 @@ Last run: **2026-12-10T21:17:26Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | Euractiv | [French watchdog finds GDPR and security failings at tax authority](https://www.rapporteur.com/news/french-watchdog-finds-gdpr-and-security-failings-at-tax-authority/) |
 | 2026-12-10 | CNIL (France) | [Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://www.cnil.fr/fr/mise-en-demeure-dgfip) |
 | 2026-12-10 | CNIL (France) | [Ordre du jour de la séance plénière du 10 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026) |
+| 2026-12-10 | Databricks Blog | [Surface and govern cloud secrets with Unity Catalog](https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog) |
 | 2026-12-10 | Ataccama Blog | [On demand: From Source to Agent: 3 Steps to AI-Ready Data Products](https://www.ataccama.com/webinar/on-demand-from-source-to-agent-3-steps-to-ai-ready-data-products) |
 | 2026-12-10 | Euractiv | [THE HACK: Centrist MEPs want digital tax](https://www.rapporteur.com/news/the-hack-centrist-meps-want-digital-tax/) |
 | 2026-12-10 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Ny rapport: IMY vägleder för säker användning av modellagnostisk AI](https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/) |

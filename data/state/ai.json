@@ -556,6 +556,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "091cd6e92dad1198": {
+   "at": "2026-12-11T00:17:37Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "senate-democrats-back-slotkin-s-proposed-joint-congressional-committee",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/268",
+   "primary_found": true,
+   "reason": "Senate Democrats backing a joint AI committee with legislative authority is a pending US legislative/policy development on AI oversight, relevant at notable level though the excerpt is empty and details are thin.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "092107622f30f634": {
    "at": "2026-11-02T18:18:48Z",
    "categories": [
@@ -9833,6 +9850,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "98bed6e749ce21d5": {
+   "at": "2026-12-11T00:17:37Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con",
+   "reason": "Unanimous Supreme Court decision broadening VPPA 'consumer' definition has broad consequences for organisations handling subscriber and video data.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "98c5cf9844b22705": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [
@@ -12851,6 +12880,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Dutch DPA urges municipalities to alert threatened people to the option of a shielded address, given the risk of address exposure in data breaches; practical privacy guidance with a concrete consequence.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "c5609b6796698dca": {
+   "at": "2026-12-11T00:17:37Z",
+   "categories": [
+    "metadata",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "databricks-makes-unity-catalog-support-for-aws-azure-and-google-cloud",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/269",
+   "primary_found": false,
+   "reason": "Databricks feature for governing cloud secrets through Unity Catalog is a governance-relevant platform capability, though it is vendor product material with some how-to flavour.",
    "relevant": true,
    "same_story_as": null
   },
@@ -16870,8 +16916,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 259,
-   "usd": 13.0975
+   "calls": 267,
+   "usd": 13.5171
   }
  }
 }
