@@ -27,6 +27,6 @@ Databricks has made Unity Catalog support for **AWS Secrets Manager, Azure Key V
 
 Teams connect a cloud secret manager to a Unity Catalog schema, optionally filtering by Azure scopes, AWS tags or GCP labels. Access is granted through a **READ SECRET privilege** per schema or per secret to users, groups or service principals. Unity Catalog stores only names and metadata; values stay in the cloud vault and are read at runtime, so rotations need no redeployment, Databricks says. Unity Catalog audit logs record who read which secret.
 
-The feature carries no extra Databricks charge and requires serverless compute or Databricks Runtime 17.3 LTS or above.
+It works in serverless notebooks and jobs and on Databricks Runtime 17.3 LTS or above.
 
 *Editor's note: This article relies solely on the vendor's own announcement.*
