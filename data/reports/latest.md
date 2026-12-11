@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-11T06:17:20Z** · sources checked: 81 · failed: 0 · new items this run: 2
+Last run: **2026-12-11T09:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 3
 
-## New items, last 48 hours (89)
+## New items, last 48 hours (91)
 
 ### High priority sources
 
@@ -26,6 +26,8 @@ Last run: **2026-12-11T06:17:20Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) |
+| 2026-12-11 | DATAVERSITY | [Why Financial Data Quality Requires More Than Accurate Numbers](https://www.dataversity.net/articles/why-financial-data-quality-requires-more-than-accurate-numbers/) |
 | 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
 | 2026-12-11 | CDO Magazine | [US Federal News Bureau Senate Democrats Back Joint AI Committee With Legislative Authority](https://www.cdomagazine.tech/us-federal-news-bureau/senate-democrats-back-joint-ai-committee-with-legislative-authority) |
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
@@ -60,13 +62,13 @@ Last run: **2026-12-11T06:17:20Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | Ataccama Blog | [Chillipaer](https://www.ataccama.com/uncategorized/chillipaer) |
 | 2026-12-09 | Future of Privacy Forum | [FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape](https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/) |
 | 2026-12-09 | Euractiv | [THE HACK: EU hits impasse on ‘chat control’](https://www.rapporteur.com/news/the-hack-eu-hits-impasse-on-chat-control/) |
-| 2026-12-09 | Euractiv | [INTERVIEW: Shadow rapporteur wants to soften EU sovereign cloud law](https://www.rapporteur.com/news/interview-shadow-rapporteur-wants-to-soften-eu-sovereign-cloud-law/) |
 | 2026-12-07 | European Data Protection Supervisor (EDPS) | [Data Protection Day 2027 - Protecting the vulnerable](https://www.edps.europa.eu/press-publications/press-news/news/2026/data-protection-day-2027-protecting-vulnerable-0) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | AlgorithmWatch | [Statement zum Energieeffizienzgesetz: AlgorithmWatch kritisiert Abschwächungen der Regeln für Rechenzentren](https://algorithmwatch.org/de/enefg-kritik-abschwachungen-regeln-rechenzentren/) |
 | 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |
 | 2026-12-10 | InformationWeek | [The EU is taking aim at cloud lock-in. Will CIOs get more leverage?](https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-) |
 | 2026-12-10 | Center for Data Innovation | [Congress Holds the Keys to Unlocking Driverless Cars Across America](https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/) |
@@ -112,6 +114,7 @@ Last run: **2026-12-11T06:17:20Z** · sources checked: 81 · failed: 0 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
+- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

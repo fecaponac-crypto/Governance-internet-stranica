@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-11T06:17:29Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-11T09:17:36Z** · candidates 3 · scored 3 · selected 1 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$13.52** of $45 budget (268 calls)
+AI spend this month: **$13.70** of $45 budget (272 calls)
 
 ## This run
 
-_No drafts this run._
+- ↩️ Not drafted, already covered: [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) repeats `eu-general-court-upholds-edpb-s-eea-wide-ban-on-meta-s-behavioural-adv`
 
 ## Recently skipped by triage
 
+- (1) Energy efficiency law statement on data centre rules; not primarily a data governance or privacy development.
+- (1) Generic opinion piece on financial data quality without concrete, actionable guidance.
 - (1) Vendor blog with generic thought-leadership and marketing language; no concrete news development.
 - (1) Opinion column on temporary CSAM detection rules; generic opinion with no new fact or actionable governance guidance for practitioners.
 - (1) AI chip export controls are trade and semiconductor policy, not data governance.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (2) Opinion column on EU AI governance year-end; no concrete new fact in excerpt.
 - (1) Vendor technical how-to on Iceberg features.
 - (2) Commentary on India's data protection law enforcement; practitioner-relevant but no specific new development or fact given.
-- (2) Vendor how-to on connecting agents to Looker semantic layer; not news.
-- (1) Interview unrelated to data governance.

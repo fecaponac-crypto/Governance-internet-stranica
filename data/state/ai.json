@@ -1408,6 +1408,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1529d81fdbffd5ef": {
+   "at": "2026-12-11T09:17:36Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "eu-general-court-upholds-edpb-s-eea-wide-ban-on-meta-s-behavioural-adv",
+   "reason": "General Court ruling upholding EDPB binding decision banning Meta behavioural advertising on Facebook and Instagram; a court decision with practical GDPR implications, reported by the Swedish regulator.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "1562737a0b0b0107": {
    "at": "2026-12-02T00:18:22Z",
    "categories": [
@@ -1521,6 +1533,15 @@
    "importance": 2,
    "reason": "GSA tightening data ownership rules for federal AI contractors has a governance angle, though the excerpt is thin.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "172487d0e9542075": {
+   "at": "2026-12-11T09:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Energy efficiency law statement on data centre rules; not primarily a data governance or privacy development.",
+   "relevant": false,
    "same_story_as": null
   },
   "17b2194abb06c3a8": {
@@ -9020,6 +9041,15 @@
    "reason": "Same story as existing GM $220 million AG settlement draft.",
    "relevant": false,
    "same_story_as": "gm-agrees-to-pay-220-million-to-36-attorneys-general-over-sale-of-driv"
+  },
+  "8bd5822fadd8e197": {
+   "at": "2026-12-11T09:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion piece on financial data quality without concrete, actionable guidance.",
+   "relevant": false,
+   "same_story_as": null
   },
   "8be3dbb8b270d5ad": {
    "at": "2026-10-26T15:18:52Z",
@@ -16939,8 +16969,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 268,
-   "usd": 13.5178
+   "calls": 272,
+   "usd": 13.6958
   }
  }
 }
