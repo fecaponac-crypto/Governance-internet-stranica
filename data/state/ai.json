@@ -1556,6 +1556,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "16ea185981aea3e8": {
+   "at": "2026-12-11T12:17:28Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Announcement of an EU AI cyber-patching challenge; limited data governance angle and no concrete obligation for data governance practitioners.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "172487d0e9542075": {
    "at": "2026-12-11T09:17:36Z",
    "categories": [],
@@ -6737,6 +6748,19 @@
    "importance": 1,
    "reason": "Vendor marketing for Collibra marketplace listing; not a genuine launch or acquisition.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "67af8d419f3241be": {
+   "at": "2026-12-11T12:17:28Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "sweden-s-imy-publishes-guidance-on-data-protection-risks-of-model-agno",
+   "reason": "IMY regulator guidance on the role and position of the data protection officer, giving practitioners concrete guidance on DPO independence and involvement.",
+   "relevant": true,
    "same_story_as": null
   },
   "67b79f31be0e1e0e": {
@@ -12976,6 +13000,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c5004a64b3172495": {
+   "at": "2026-12-11T12:17:28Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment news; hiring/leadership moves are not relevant to the portal.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c511ca90f8bebaaf": {
    "at": "2026-12-10T15:17:34Z",
    "categories": [
@@ -17087,8 +17122,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 273,
-   "usd": 13.6971
+   "calls": 276,
+   "usd": 13.7933
   }
  }
 }

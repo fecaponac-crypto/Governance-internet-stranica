@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-11T10:55:39Z** · sources checked: 81 · failed: 0 · new items this run: 11
+Last run: **2026-12-11T12:17:19Z** · sources checked: 81 · failed: 0 · new items this run: 3
 
-## New items, last 48 hours (99)
+## New items, last 48 hours (98)
 
 ### High priority sources
 
@@ -25,7 +25,10 @@ Last run: **2026-12-11T10:55:39Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | CDO Magazine | [Leadership Moves AutoNation Names Lindsay Liszewski SVP and Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/autonation-names-lindsay-liszewski-svp-and-chief-data-officer) |
+| 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY släpper vägledningsserie om DSO:s roll och involvering i verksamheten](https://www.imy.se/nyheter/imy-slapper-vagledningsserie-om-dsos-roll-och-involvering-i-verksamheten/) |
 | 2026-12-11 | CNIL (France) | [Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?](https://www.cnil.fr/fr/decisions-automatisees-quelles-regles) |
+| 2026-12-11 | Euractiv | [Virkkunen confirms project to develop AI tools to patch cyber flaws](https://www.rapporteur.com/news/virkkunen-confirms-challenge-to-develop-ai-tools-to-patch-cyber-flaws/) |
 | 2026-12-11 | Alation Blog | [December 11, 2026 What Is a Data Catalog? Importance, Benefits & Features Learn what a data catalog is and why enterprises still need one to give people and AI agents trusted data. Read More](https://www.alation.com/blog/what-is-a-data-catalog/) |
 | 2026-12-11 | AEPD — Spanish Data Protection Agency | [Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios) |
 | 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) |
@@ -61,8 +64,6 @@ Last run: **2026-12-11T10:55:39Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | Privacy Matters (DLA Piper) | [UK: Annual Data Protection Claims Update 2026](https://privacymatters.dlapiper.com/2026/12/uk-annual-data-protection-claims-update-2026/) |
 | 2026-12-09 | CDO Magazine | [Leadership Moves Davis Polk Appoints Nicola Shaver as Chief AI and Knowledge Officer](https://www.cdomagazine.tech/leadership-moves/davis-polk-appoints-nicola-shaver-as-chief-ai-and-knowledge-officer) |
 | 2026-12-09 | Euractiv | [EU court upholds decision against Meta’s targeted ad policies](https://www.rapporteur.com/news/eu-court-upholds-decision-against-metas-targeted-ad-policies/) |
-| 2026-12-09 | Ataccama Blog | [Chillipaer](https://www.ataccama.com/uncategorized/chillipaer) |
-| 2026-12-09 | Future of Privacy Forum | [FPF Releases Third Annual Report on the State Comprehensive Privacy Law Landscape](https://fpf.org/blog/fpf-releases-third-annual-report-on-the-state-comprehensive-privacy-law-landscape/) |
 
 ### Low priority sources
 
@@ -112,8 +113,6 @@ Last run: **2026-12-11T10:55:39Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | Computer Weekly — IT security | [Anthropic bans use of Claude to break cryptography](https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography) |
 | 2026-12-09 | Computer Weekly — IT security | [Security vulnerability in One Login still not fixed 18 months after discovery](https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery) |
 | 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
-| 2026-12-09 | Gaia-X | [Vertical Artificial Intelligences: Specificities & Challenges](https://gaia-x.eu/synthesis-and-replay-of-the-conference-vertical-artificial-intelligences-specificities-challenges/) |
-| 2026-12-08 | European Insurance and Occupational Pensions Authority (EIOPA) | [European insurers are well-positioned to face future challenges but market and liquidity risks, cross-border investments and frontier AI warrant closer attention](https://www.eiopa.europa.eu/european-insurers-are-well-positioned-face-future-challenges-market-and-liquidity-risks-cross-border-2026-12-09_en) |
 | 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Law: Amazon Ruling Gives Online Retailers a Boost Against AI Shoppers](https://epic.org/bloomberg-law-amazon-ruling-gives-online-retailers-a-boost-against-ai-shoppers/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Government: Privacy, Child Safety Groups Pitch Model Bill to State Lawmakers](https://epic.org/bloomberg-government-privacy-child-safety-groups-pitch-model-bill-to-state-lawmakers/) |
