@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-11T15:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 7
+Last run: **2026-12-11T18:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 8
 
-## New items, last 48 hours (103)
+## New items, last 48 hours (96)
 
 ### High priority sources
 
@@ -18,14 +18,15 @@ Last run: **2026-12-11T15:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | Court of Justice of the EU — Press releases | [Judgments of the Court in Cases C-496/23 P Meta Platforms Ireland v Commission (Facebook Marketplace) and C-497/23 P Meta Platforms Ireland v Commission (Facebook Data)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260178en.pdf) |
 | 2026-12-10 | Court of Justice of the EU — Press releases | [Judgments of the Court of Justice in Cases C-237/24 P United Kingdom v Commission and C-896/24 P Hungary v Commission (Concept of ‘active farmer’)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260177en.pdf) |
 | 2026-12-10 | Autoriteit Persoonsgegevens (Netherlands) | [AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen](https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen) |
-| 2026-12-09 | IAPP — International Association of Privacy Professionals | [Israel's AI rulebook is filling up fast](https://iapp.org/news/a/israels-ai-rulebook-is-filling-up-fast) |
-| 2026-12-09 | IAPP — International Association of Privacy Professionals | [The EU AI Act deadline moved, the record-keeping obligation did not](https://iapp.org/news/a/the-eu-ai-act-deadline-moved-the-record-keeping-obligation-did-not) |
-| 2026-12-09 | Autoriteit Persoonsgegevens (Netherlands) | [Toezichthouders bieden begeleiding bij innovatieve AI-ontwikkeling](https://autoriteitpersoonsgegevens.nl/actueel/toezichthouders-bieden-begeleiding-bij-innovatieve-ai-ontwikkeling) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | Alation Blog | [December 11, 2026 Expertise in the Age of AI: Three Questions Every Leader Should Ask AI digitizes expertise, and businesses built on restricted knowledge are exposed. Journalist Maria Korolov shares how… Read More](https://www.alation.com/blog/expertise-ai-three-questions-to-ask/) |
+| 2026-12-11 | OneTrust Blog | [You Collected the Consent. Who Controls the Data Now? Consent & Preferences](https://www.onetrust.com/blog/you-collected-the-consent-who-controls-the-data-now/) |
+| 2026-12-11 | Ataccama Blog | [From source to agent: 3 steps to AI-ready data products](https://www.ataccama.com/blog/from-source-to-agent-3-steps-to-ai-ready-data-products) |
+| 2026-12-11 | Privacy World (Squire Patton Boggs) | [Nine Privacy Regulators Collaborate on Global Privacy Control Signal Enforcement: CalPrivacy, California Office of the Attorney General, and Seven Other State Attorneys General Launch Bipartisan Sweep Targeting Ignored Opt-Out Signals](https://www.privacyworld.blog/2026/12/nine-privacy-regulators-collaborate-on-global-privacy-control-signal-enforcement-calprivacy-california-office-of-the-attorney-general-and-seven-other-state-attorneys-general-launch-bipartisan-sweep/) |
 | 2026-12-11 | CDO Magazine | [Data Management How to Build a Data Governance Framework People Will Actually Use](https://www.cdomagazine.tech/data-management/how-to-build-a-data-governance-framework-people-will-actually-use) |
 | 2026-12-11 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Cohere, AutoNation, and Davis Polk](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-cohere-autonation-and-davis-polk) |
 | 2026-12-11 | Euractiv | [EXCLUSIVE: EPP split on need for US-proof sovereign EU clouds](https://www.rapporteur.com/news/exclusive-epp-split-on-need-for-us-proof-sovereign-eu-clouds/) |
@@ -60,20 +61,17 @@ Last run: **2026-12-11T15:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | CDO Magazine | [US Federal News Bureau CPSC Still Developing Privacy Safeguards for Electronic Health Data Project](https://www.cdomagazine.tech/us-federal-news-bureau/cpsc-still-developing-privacy-safeguards-for-electronic-health-data-project) |
 | 2026-12-10 | CDO Magazine | [US Federal News Bureau NIST Seeks Public Comment on Updated Super Intelligence Risk Management Framework](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework) |
 | 2026-12-09 | POLITICO Europe — Technology | [UN expert warns about risks of Big Tech’s ‘undue influence’ on Irish regulators](https://www.politico.eu/article/un-warns-big-tech-influence-over-ireland-regulators/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
-| 2026-12-09 | Datatilsynet (Norway) | [EU-domstol opprettholder forbud mot atferdsbasert markedsføring uten samtykke på Facebook og Instagram](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/eu-domstol-opprettholder-forbud-mot-atferdsbasert-markedsforing-uten-samtykke-pa-facebook-og-instagram/) |
-| 2026-12-09 | CDO Magazine | [AI Governance When AI Acts, Trust Isn’t Enough: TigerGraph’s Rajeev Shrivastava on Provable Decisions](https://www.cdomagazine.tech/ai-governance/when-ai-acts-trust-isnt-enough-tigergraphs-rajeev-shrivastava-on-provable-decisions) |
-| 2026-12-09 | Privacy World (Squire Patton Boggs) | [BREAKING: Unanimous Supreme Court Expands Who Can Sue Under the VPPA](https://www.privacyworld.blog/2026/12/breaking-unanimous-supreme-court-expands-who-can-sue-under-the-vppa/) |
-| 2026-12-09 | Euractiv | [ECB’s Lagarde urges ‘threat-proof’ central bank against encryption threats](https://www.rapporteur.com/news/ecbs-lagarde-urges-threat-proof-central-bank-against-encryption-threats/) |
-| 2026-12-09 | CDO Magazine | [Nominations and Lists CDO Magazine Announces Top 40 Under 40 Data & AI Leaders 2026](https://www.cdomagazine.tech/nominations-and-lists/cdo-magazine-announces-top-40-under-40-data-ai-leaders-2026) |
-| 2026-12-09 | CDO Magazine | [Data Analytics Beyond Model Accuracy: How CDOs Can Turn Risk Analytics Into Business Value](https://www.cdomagazine.tech/data-analytics/beyond-model-accuracy-how-cdos-can-turn-risk-analytics-into-business-value) |
-| 2026-12-09 | Privacy Matters (DLA Piper) | [UK: Annual Data Protection Claims Update 2026](https://privacymatters.dlapiper.com/2026/12/uk-annual-data-protection-claims-update-2026/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | Monte Carlo Blog | [How to Monitor Your ML Pipeline From Source to Prediction](https://montecarlo.ai/blog-ml-pipeline-monitoring-checklist) |
+| 2026-12-11 | Monte Carlo Blog | [Not All Data Drift Matters. Here’s How to Detect the Drift That Does.](https://montecarlo.ai/blog-data-drift-detection) |
+| 2026-12-11 | The Record (Recorded Future News) | [Key cyber nominees clear Senate panel but face hurdles to confirmation](https://therecord.media/key-cyber-nominees-clear-senate-panel) |
 | 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Who Do Americans Trust to Verify We’re Human Online?](https://cset.georgetown.edu/article/who-do-americans-trust-to-verify-were-human-online/) |
 | 2026-12-11 | MIT Technology Review | [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) |
+| 2026-12-11 | Computer Weekly — IT security | [US investigates more hacks of defence infrastructure](https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure) |
 | 2026-12-11 | MIT Technology Review | [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
 | 2026-12-11 | AlgorithmWatch | [Statement zum Energieeffizienzgesetz: AlgorithmWatch kritisiert Abschwächungen der Regeln für Rechenzentren](https://algorithmwatch.org/de/enefg-kritik-abschwachungen-regeln-rechenzentren/) |
 | 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |
@@ -111,19 +109,15 @@ Last run: **2026-12-11T15:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
 | 2026-12-09 | Precisely Blog | [The Build Barrier Is Falling. The Data Barrier Isn’t.](https://www.precisely.com/blog/ai-ready-data/the-build-barrier-is-falling-the-data-barrier-isnt/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |
-| 2026-12-09 | The Record (Recorded Future News) | [International Bank of Commerce says hackers stole customer data before extortion threat](https://therecord.media/texas-bank-cyberattack-ransomware) |
-| 2026-12-09 | Google Cloud Blog — Data Analytics | [Accurate, trustworthy agents via OKF concepts and Apache Ossie models](https://cloud.google.com/blog/products/data-analytics/using-okf-with-apache-ossie-to-model-business-metrics/) |
-| 2026-12-09 | Google Cloud Blog — Data Analytics | [Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow](https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/) |
-| 2026-12-09 | DataHub Blog (open source metadata platform) | [What Is an AI Context Platform? How It Works and How to Tell If You Already Have One](https://datahub.com/blog/what-is-ai-context-platform/) |
 | 2026-12-09 | Computer Weekly — IT security | [Anthropic bans use of Claude to break cryptography](https://www.computerweekly.com/news/366655748/Anthropic-bans-use-of-Claude-to-break-cryptography) |
 | 2026-12-09 | Computer Weekly — IT security | [Security vulnerability in One Login still not fixed 18 months after discovery](https://www.computerweekly.com/news/366655651/Security-vulnerability-in-One-Login-still-not-fixed-18-months-after-discovery) |
-| 2026-12-09 | The Record (Recorded Future News) | [Chinese open-weight AI model matches Anthropic’s Mythos at hacking, UK tests find](https://therecord.media/china-anthropic-mythos-kimi) |
 | 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Law: Amazon Ruling Gives Online Retailers a Boost Against AI Shoppers](https://epic.org/bloomberg-law-amazon-ruling-gives-online-retailers-a-boost-against-ai-shoppers/) |
 | 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Government: Privacy, Child Safety Groups Pitch Model Bill to State Lawmakers](https://epic.org/bloomberg-government-privacy-child-safety-groups-pitch-model-bill-to-state-lawmakers/) |
 
 ## Source problems
 
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days

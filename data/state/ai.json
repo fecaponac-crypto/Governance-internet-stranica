@@ -2308,6 +2308,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "21a7c969c75499b9": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 13,
+   "decision": "drafted",
+   "draft": "calprivacy-and-eight-state-attorneys-general-launch-joint-sweep-on-glo",
+   "flagged": 1,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/270",
+   "primary_found": true,
+   "reason": "Multi-state bipartisan enforcement sweep on Global Privacy Control opt-out signals; concrete consequence for consent and preference handling.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "21ca0ec5e4bcd909": {
    "at": "2026-11-17T15:18:29Z",
    "categories": [
@@ -3243,6 +3259,23 @@
    "relevant": false,
    "same_story_as": "italy-s-garante-fines-meta-805-million-over-facebook-app-s-access-to-a"
   },
+  "30dcefb37e043c39": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/271",
+   "primary_found": true,
+   "reason": "Reports investigations into AI-orchestrated attacks on US defence infrastructure; security relevance but sourced from a secondary report with limited detail.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "310173fdff214cac": {
    "at": "2026-11-10T14:57:08Z",
    "categories": [],
@@ -3445,6 +3478,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor product feature blog without a genuine launch or governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "3479b46348c2ceb9": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing blog on consent management with no news development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -5104,6 +5148,17 @@
    "primary_found": false,
    "reason": "CJEU Advocate General opinion on real-time reuse of press publications by AI chatbots; significant legal development for AI data use, though non-binding opinion.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "4c565b747879e68f": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog on ML monitoring; generic thought-leadership without governance news.",
+   "relevant": false,
    "same_story_as": null
   },
   "4c568e587fabefa1": {
@@ -7179,6 +7234,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Newsletter roundup promotion; the AI Act transparency mention is too thin to warrant a standalone item.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6d2c21f3e02f6049": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog event/thought-leadership promotion about expertise and AI; not news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10749,6 +10815,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a53a46780afd1a71": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog on data drift monitoring; generic how-to, not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a53e25c34fef68f7": {
    "at": "2026-11-24T11:10:42Z",
    "categories": [
@@ -11250,6 +11327,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Hiring and leadership moves news, not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "ad2d8fb9d9847a96": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor how-to blog on data products; marketing rather than genuine launch or research.",
    "relevant": false,
    "same_story_as": null
   },
@@ -16377,6 +16465,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f603c02950817d10": {
+   "at": "2026-12-11T18:17:41Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Political nominations for cyber agencies; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f60c93d192ad00cf": {
    "at": "2026-11-19T18:17:45Z",
    "categories": [],
@@ -17200,8 +17299,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 277,
-   "usd": 13.7943
+   "calls": 284,
+   "usd": 14.1749
   }
  }
 }
