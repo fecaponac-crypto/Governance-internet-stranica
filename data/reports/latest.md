@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-11T00:17:26Z** · sources checked: 81 · failed: 0 · new items this run: 3
+Last run: **2026-12-11T03:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
 ## New items, last 48 hours (87)
 
@@ -108,9 +108,11 @@ Last run: **2026-12-11T00:17:26Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
+- **Stibo Systems Blog** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.stibosystems.com/blog/rss.xml`
 
 ## Check manually (weekly)
 

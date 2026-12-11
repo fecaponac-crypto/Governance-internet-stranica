@@ -1,14 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-11T00:17:37Z** · candidates 3 · scored 3 · selected 3 · drafted 2 · failed 0 · queued for next run 0
+Last run: **2026-12-11T03:17:45Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$13.52** of $45 budget (267 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global](https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/) repeats `us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con`
-- ℹ️ not fact-checked **Senate Democrats back Slotkin's proposed joint congressional committee on AI with power to legislate** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/268
-- ℹ️ not fact-checked **Databricks makes Unity Catalog support for AWS, Azure and Google Cloud secret managers generally available** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/269
+_No drafts this run._
 
 ## Recently skipped by triage
 
