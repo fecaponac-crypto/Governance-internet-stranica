@@ -1,6 +1,6 @@
 ---
 title: "AI firm says 22 US Air Force Iron Bank container images depend on code from listed Chinese companies"
-date: 2026-12-11
+date: 2026-11-27
 dek: "American Intelligence says the dependencies sit below the records Iron Bank keeps, and that dozens of images also carry actively exploited flaws or end-of-life software. The firm says its findings are separate from reported intrusions."
 whyItMatters: "The claimed gap is a metadata problem: build records pinned file hashes and project versions but did not capture the transitive dependencies compiled into each image. Teams relying on curated or 'hardened' images should check whether their software inventories and SBOMs record dependencies down to the module level, including publisher, and whether end-of-life and archived components are tracked as lifecycle attributes. Without that lineage, supplier-risk and sanctions screening cannot see code that a vulnerability scan will not flag."
 categories: [security, metadata]
@@ -20,7 +20,7 @@ sources:
   - name: "Computer Weekly"
     title: "US investigates more hacks of defence infrastructure"
     url: "https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure"
-related: [uk-ncsc-reports-marked-rise-in-ai-assisted-attacks-using-repurposed-re]
+related: [hackers-breached-us-air-force-s-cloud-one-multi-cloud-platform-via-con, uk-ncsc-reports-marked-rise-in-ai-assisted-attacks-using-repurposed-re]
 card:
   figure: "22 images"
   caption: "Iron Bank images said to depend on code from four Section 1260H-listed Chinese firms"
