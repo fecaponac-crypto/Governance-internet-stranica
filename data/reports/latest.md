@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-11T03:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-11T06:17:20Z** · sources checked: 81 · failed: 0 · new items this run: 2
 
-## New items, last 48 hours (87)
+## New items, last 48 hours (89)
 
 ### High priority sources
 
@@ -26,6 +26,7 @@ Last run: **2026-12-11T03:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
 | 2026-12-11 | CDO Magazine | [US Federal News Bureau Senate Democrats Back Joint AI Committee With Legislative Authority](https://www.cdomagazine.tech/us-federal-news-bureau/senate-democrats-back-joint-ai-committee-with-legislative-authority) |
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
 | 2026-12-10 | Council of the EU — Press releases | [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) |
@@ -66,6 +67,7 @@ Last run: **2026-12-11T03:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |
 | 2026-12-10 | InformationWeek | [The EU is taking aim at cloud lock-in. Will CIOs get more leverage?](https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-) |
 | 2026-12-10 | Center for Data Innovation | [Congress Holds the Keys to Unlocking Driverless Cars Across America](https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/) |
 | 2026-12-10 | DataGalaxy | [The business value of AI has a ranking problem](https://www.datagalaxy.com/en/blog/business-value-of-ai-ranking-problem/) |
@@ -108,11 +110,9 @@ Last run: **2026-12-11T03:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 ## Source problems
 
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
-- **Stibo Systems Blog** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.stibosystems.com/blog/rss.xml`
 
 ## Check manually (weekly)
 

@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-11T03:17:45Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-11T06:17:29Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$13.52** of $45 budget (267 calls)
+AI spend this month: **$13.52** of $45 budget (268 calls)
 
 ## This run
 
@@ -10,6 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Vendor blog with generic thought-leadership and marketing language; no concrete news development.
+- (1) Opinion column on temporary CSAM detection rules; generic opinion with no new fact or actionable governance guidance for practitioners.
 - (1) AI chip export controls are trade and semiconductor policy, not data governance.
 - (1) Driverless car federal safety standards are outside data governance scope.
 - (1) Eurogroup remarks on fiscal and budget matters with no data governance angle.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (2) Commentary on India's data protection law enforcement; practitioner-relevant but no specific new development or fact given.
 - (2) Vendor how-to on connecting agents to Looker semantic layer; not news.
 - (1) Interview unrelated to data governance.
-- (1) Weekly roundup of general data news, not a specific governance development.
-- (1) Dataset release without governance angle.
