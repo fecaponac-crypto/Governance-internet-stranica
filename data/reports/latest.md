@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-12T03:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 2
+Last run: **2026-12-12T05:54:40Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (91)
+## New items, last 48 hours (92)
 
 ### High priority sources
 
@@ -65,6 +65,7 @@ Last run: **2026-12-12T03:17:25Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-12 | Profisee Blog | [MDM adoption starts with business-owned stewardship](https://profisee.com/blog/mdm-adoption-business-owned-stewardship/) |
 | 2026-12-11 | Monte Carlo Blog | [How to Monitor Your ML Pipeline From Source to Prediction](https://montecarlo.ai/blog-ml-pipeline-monitoring-checklist) |
 | 2026-12-11 | Monte Carlo Blog | [Not All Data Drift Matters. Here’s How to Detect the Drift That Does.](https://montecarlo.ai/blog-data-drift-detection) |
 | 2026-12-11 | The Record (Recorded Future News) | [Key cyber nominees clear Senate panel but face hurdles to confirmation](https://therecord.media/key-cyber-nominees-clear-senate-panel) |
@@ -112,8 +113,10 @@ Last run: **2026-12-12T03:17:25Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

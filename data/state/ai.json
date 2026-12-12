@@ -9887,6 +9887,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "956b443d16cf4fcd": {
+   "at": "2026-12-12T05:54:51Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing promoting its own product and an analyst rating; no genuine launch, acquisition or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9580ce75b153ee1c": {
    "at": "2026-11-06T09:18:31Z",
    "categories": [
@@ -17390,8 +17401,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 291,
-   "usd": 14.4862
+   "calls": 292,
+   "usd": 14.4869
   }
  }
 }
