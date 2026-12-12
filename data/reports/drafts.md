@@ -1,18 +1,19 @@
 # Drafts report
 
-Last run: **2026-12-11T21:17:45Z** · candidates 4 · scored 4 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-12T00:17:37Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$14.36** of $45 budget (287 calls)
+AI spend this month: **$14.36** of $45 budget (288 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **House bills would extend US cyber threat-sharing law CISA 2015, short term to March 2027 or for ten years** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/272
+_No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Event-style community/executive forum piece with generic thought-leadership framing and no concrete governance development or excerpt to judge from.
 - (2) Institutional deadlock over privacy watchdog appointment is a governance process item with limited direct practitioner impact; worth knowing.
-- (1) Apparent cyber attack on DIY chains is a breach report with thin detail in excerpt; no clear governance angle beyond general security news.
 - (2) Dispute over Home Office backdoor order and expert evidence is a legal development on encryption and surveillance; limited direct governance consequence.
+- (1) Apparent cyber attack on DIY chains is a breach report with thin detail in excerpt; no clear governance angle beyond general security news.
 - (1) Vendor marketing blog on consent management with no news development.
 - (2) Vendor blog on ML monitoring; generic thought-leadership without governance news.
 - (1) Vendor blog event/thought-leadership promotion about expertise and AI; not news.
@@ -24,4 +25,3 @@ AI spend this month: **$14.36** of $45 budget (287 calls)
 - (2) Vendor product launch of bring-your-own-model support in a governance catalogue; genuine launch but modest significance.
 - (1) Generic how-to listicle on governance framework without concrete news.
 - (1) Hiring and leadership moves news, not relevant.
-- (1) Newsletter roundup covering multiple unrelated topics without a clear governance focus.

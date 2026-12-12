@@ -11303,6 +11303,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ab54fbacf09b4095": {
+   "at": "2026-12-12T00:17:37Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event-style community/executive forum piece with generic thought-leadership framing and no concrete governance development or excerpt to judge from.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ab96aea88e038380": {
    "at": "2026-11-03T09:18:33Z",
    "categories": [
@@ -17351,8 +17362,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 287,
-   "usd": 14.3627
+   "calls": 288,
+   "usd": 14.3634
   }
  }
 }

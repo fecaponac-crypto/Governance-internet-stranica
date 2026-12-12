@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-11T21:17:30Z** · sources checked: 81 · failed: 0 · new items this run: 4
+Last run: **2026-12-12T00:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 1
 
-## New items, last 48 hours (97)
+## New items, last 48 hours (98)
 
 ### High priority sources
 
@@ -24,6 +24,7 @@ Last run: **2026-12-11T21:17:30Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-12 | CDO Magazine | [Community When AI Makes the Decisions, Who Defines the Business? New York Executives Look Ahead to 2027](https://www.cdomagazine.tech/community/when-ai-makes-the-decisions-who-defines-the-business-new-york-executives-look-ahead-to-2027) |
 | 2026-12-11 | Alation Blog | [December 11, 2026 Expertise in the Age of AI: Three Questions Every Leader Should Ask AI digitizes expertise, and businesses built on restricted knowledge are exposed. Journalist Maria Korolov shares how… Read More](https://www.alation.com/blog/expertise-ai-three-questions-to-ask/) |
 | 2026-12-11 | OneTrust Blog | [You Collected the Consent. Who Controls the Data Now? Consent & Preferences](https://www.onetrust.com/blog/you-collected-the-consent-who-controls-the-data-now/) |
 | 2026-12-11 | Euractiv | [Council, Parliament hold fresh votes on privacy watchdog](https://www.rapporteur.com/news/council-parliament-hold-fresh-votes-on-privacy-watchdog/) |
