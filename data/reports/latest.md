@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-12T00:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 1
+Last run: **2026-12-12T03:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 2
 
-## New items, last 48 hours (98)
+## New items, last 48 hours (91)
 
 ### High priority sources
 
@@ -24,6 +24,8 @@ Last run: **2026-12-12T00:17:24Z** · sources checked: 81 · failed: 0 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-12 | CDO Magazine | [Artificial Intelligence 84% of Technology Leaders Expect AI to Deliver, but Just 3% Have the Foundation to Scale It](https://www.cdomagazine.tech/aiml/84-of-technology-leaders-expect-ai-to-deliver-but-just-3-have-the-foundation-to-scale-it) |
+| 2026-12-12 | CDO Magazine | [US Federal News Bureau White House Directs Agencies to Inventory and Assess Internet-Facing Systems](https://www.cdomagazine.tech/us-federal-news-bureau/white-house-directs-agencies-to-inventory-and-assess-internet-facing-systems) |
 | 2026-12-12 | CDO Magazine | [Community When AI Makes the Decisions, Who Defines the Business? New York Executives Look Ahead to 2027](https://www.cdomagazine.tech/community/when-ai-makes-the-decisions-who-defines-the-business-new-york-executives-look-ahead-to-2027) |
 | 2026-12-11 | Alation Blog | [December 11, 2026 Expertise in the Age of AI: Three Questions Every Leader Should Ask AI digitizes expertise, and businesses built on restricted knowledge are exposed. Journalist Maria Korolov shares how… Read More](https://www.alation.com/blog/expertise-ai-three-questions-to-ask/) |
 | 2026-12-11 | OneTrust Blog | [You Collected the Consent. Who Controls the Data Now? Consent & Preferences](https://www.onetrust.com/blog/you-collected-the-consent-who-controls-the-data-now/) |
@@ -58,12 +60,6 @@ Last run: **2026-12-12T00:17:24Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | Ataccama Blog | [On demand: From Source to Agent: 3 Steps to AI-Ready Data Products](https://www.ataccama.com/webinar/on-demand-from-source-to-agent-3-steps-to-ai-ready-data-products) |
 | 2026-12-10 | Euractiv | [THE HACK: Centrist MEPs want digital tax](https://www.rapporteur.com/news/the-hack-centrist-meps-want-digital-tax/) |
 | 2026-12-10 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Ny rapport: IMY vägleder för säker användning av modellagnostisk AI](https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/) |
-| 2026-12-10 | Euractiv | [EXCLUSIVE: EPP opposition to EU preference delays sovereign cloud vote](https://www.rapporteur.com/news/exclusive-epp-opposition-to-eu-preference-delays-sovereign-cloud-vote/) |
-| 2026-12-10 | European Parliament — Press releases | [Press release - Digital euro deal: innovation to secure sovereignty, privacy and stability](https://www.europarl.europa.eu/news/en/press-room/20261116IPR48916/) |
-| 2026-12-10 | CDO Magazine | [Artificial Intelligence Lawmakers Urge Financial Regulators to Address Risks From Autonomous AI Agents](https://www.cdomagazine.tech/aiml/lawmakers-urge-financial-regulators-to-address-risks-from-autonomous-ai-agents) |
-| 2026-12-10 | CDO Magazine | [US Federal News Bureau CPSC Still Developing Privacy Safeguards for Electronic Health Data Project](https://www.cdomagazine.tech/us-federal-news-bureau/cpsc-still-developing-privacy-safeguards-for-electronic-health-data-project) |
-| 2026-12-10 | CDO Magazine | [US Federal News Bureau NIST Seeks Public Comment on Updated Super Intelligence Risk Management Framework](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-public-comment-on-updated-super-intelligence-risk-management-framework) |
-| 2026-12-09 | POLITICO Europe — Technology | [UN expert warns about risks of Big Tech’s ‘undue influence’ on Irish regulators](https://www.politico.eu/article/un-warns-big-tech-influence-over-ireland-regulators/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 
 ### Low priority sources
 
@@ -107,10 +103,7 @@ Last run: **2026-12-12T00:17:24Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | European Digital Rights (EDRi) | [EDRi 2026 in review: Defending rights, building alternatives, and claiming digital self-determination](https://edri.org/our-work/edri-2026-in-review-defending-rights-building-alternatives-and-claiming-digital-self-determination/) |
 | 2026-12-10 | European Digital Rights (EDRi) | [Poland’s investigation into the Pegasus spyware scandal: detailed diagnosis but no lessons learned](https://edri.org/our-work/polands-investigation-into-the-pegasus-spyware-scandal-detailed-diagnosis-but-no-lessons-learned/) |
 | 2026-12-10 | European Digital Rights (EDRi) | [Privacy-enhancing technologies were meant to protect people. Why are they becoming an excuse to weaken the rules?](https://edri.org/our-work/privacy-enhancing-technologies-were-meant-to-protect-people-why-are-they-becoming-an-excuse-to-weaken-the-rules/) |
-| 2026-12-10 | Data Engineering Weekly | [The Unforgiving Consumer: What Actually Happened in Data Engineering in 2026](https://www.dataengineeringweekly.com/p/the-unforgiving-consumer-what-actually) |
-| 2026-12-09 | Monte Carlo Blog | [5 questions every CDO should ask about unstructured data before scaling agents](https://montecarlo.ai/blog-5-questions-every-cdo-should-ask-about-unstructured-data-before-scaling-agents) |
 | 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
-| 2026-12-09 | The Record (Recorded Future News) | [1988 VHS rental privacy law can apply to online video consumers, high court rules](https://therecord.media/supreme-court-1988-vppa-online-video-ruling) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |
 | 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
