@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-12T12:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-12T15:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (77)
+## New items, last 48 hours (67)
 
 ### High priority sources
 
@@ -14,8 +14,6 @@ Last run: **2026-12-12T12:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Beyond enforcement: What it will take to make India's data protection laws work](https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [A view from Brussels: A steadfast end of year for AI governance in Europe](https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Humans at the 'helm of the haka'](https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka) |
-| 2026-12-10 | IAPP — International Association of Privacy Professionals | [When the agent is the incident: Rethinking incident response for autonomous systems](https://iapp.org/news/a/when-the-agent-is-the-incident-rethinking-incident-response-for-autonomous-systems) |
-| 2026-12-10 | Autoriteit Persoonsgegevens (Netherlands) | [Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)](https://autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria) |
 
 ### Medium priority sources
 
@@ -46,10 +44,6 @@ Last run: **2026-12-12T12:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
 | 2026-12-10 | Council of the EU — Press releases | [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) |
 | 2026-12-10 | SiliconANGLE — Big Data | [Oracle wants the database, not the model, to be the trust layer for agentic AI](https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/) |
-| 2026-12-10 | CDO Magazine | [AI Governance The Blind Spot in AI Governance: When Trusted Models Run on Unverified Business Data](https://www.cdomagazine.tech/ai-governance/the-blind-spot-in-ai-governance-when-trusted-models-run-on-unverified-business-data) |
-| 2026-12-10 | Alation Blog | [December 10, 2026 Stop Documenting Data by Hand: Capture AI Context from Everyday Work A revenue number is off by $600,000, and the SQL was fine. The missing context was already sitting in your team's… Read More](https://www.alation.com/blog/ai-context-layer-from-data-work/) |
-| 2026-12-10 | Ataccama Blog | [Data & AI trends for 2027: 5 predictions for data teams](https://www.ataccama.com/whitepaper/beyond-predictions-designing-the-human-agent-data-team-for-2027) |
-| 2026-12-10 | Euractiv | [French watchdog finds GDPR and security failings at tax authority](https://www.rapporteur.com/news/french-watchdog-finds-gdpr-and-security-failings-at-tax-authority/) |
 | 2026-12-10 | CNIL (France) | [Ordre du jour de la séance plénière du 10 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026) |
 | 2026-12-10 | Databricks Blog | [Surface and govern cloud secrets with Unity Catalog](https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog) |
 
@@ -84,10 +78,6 @@ Last run: **2026-12-12T12:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | Google Cloud Blog — Data Analytics | [Build and query Looker from Antigravity](https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/) |
 | 2026-12-10 | AWS Big Data Blog | [Transform data lakes in place with Amazon Redshift and Apache Iceberg v3](https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/) |
 | 2026-12-10 | AWS Big Data Blog | [A decade of Amazon Redshift at Flutter UKI](https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/) |
-| 2026-12-10 | DataHub Blog (open source metadata platform) | [What Developers Built With the DataHub MCP Server](https://datahub.com/blog/datahub-mcp-server-community-projects/) |
-| 2026-12-10 | DataHub Blog (open source metadata platform) | [DataHub Core 1.10: The MCP Server Is Now Built In](https://datahub.com/blog/datahub-core-1-10-mcp-server/) |
-| 2026-12-10 | Precisely Blog | [AWS re:Invent 2026: agents need trusted context](https://www.precisely.com/blog/ai-ready-data/aws-reinvent-2026-agents-need-trusted-context/) |
-| 2026-12-10 | Modern Data 101 | [The Data Modelling Blind Spot: With Insights from 30+ Practitioners](https://moderndata101.substack.com/p/the-data-modelling-blind-spot) |
 | 2026-12-10 | Computer Weekly — IT security | [AI Safety Institute proposes voluntary guardrails for frontier AI](https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI) |
 | 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |

@@ -1,11 +1,11 @@
 {
  "month": "2026-12",
- "updated": "2026-12-12T12:17:41Z",
+ "updated": "2026-12-12T15:17:48Z",
  "portal": {
-  "published_total": 244,
-  "published_this_month": 64,
+  "published_total": 245,
+  "published_this_month": 65,
   "published_this_month_by_importance": {
-   "3": 43,
+   "3": 44,
    "4": 11,
    "2": 10
   },
@@ -13,7 +13,7 @@
  },
  "pipeline": {
   "items_collected": 383,
-  "runs": 115,
+  "runs": 116,
   "runs_with_failed_sources": 22,
   "triage_decisions": {
    "skipped": 291,
@@ -26,31 +26,36 @@
   "sources_failing_now": 0
  },
  "editor": {
-  "drafts_published": 64,
+  "drafts_published": 65,
   "drafts_rejected": 3
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 340,
-  "visits": 340,
+  "page_views": 310,
+  "visits": 310,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-02",
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-03",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    },
    {
     "date": "2026-12-04",
-    "page_views": 60,
-    "visits": 60
+    "page_views": 80,
+    "visits": 80
    },
    {
     "date": "2026-12-05",
@@ -59,23 +64,23 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 70
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-08",
-    "page_views": 50,
-    "visits": 50
+    "page_views": 40,
+    "visits": 40
    },
    {
     "date": "2026-12-09",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-10",
@@ -83,72 +88,76 @@
     "visits": 20
    },
    {
-    "date": "2026-12-12",
-    "page_views": 10,
-    "visits": 10
+    "date": "2026-12-11",
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
+    "requestPath": "/",
     "page_views": 60
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 40
+   },
+   {
+    "requestPath": "/news/aws-makes-context-business-data-map-generally-available-and-previews-g/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
     "page_views": 20
    },
    {
-    "requestPath": "/institutions/nist/",
+    "requestPath": "/category/privacy/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/edri-says-digital-fairness-act-proposal-still-leaves-users-to-protect/",
     "page_views": 10
    },
    {
-    "requestPath": "/opinion/",
+    "requestPath": "/news/eu-court-of-justice-upholds-commission-s-broad-keyword-based-document/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/epic-sues-odni-to-obtain-fisc-opinion-that-recertified-section-702-sur/",
     "page_views": 10
    },
    {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 10
-   },
-   {
-    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
     "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 90
-   },
-   {
-    "countryName": "SG",
-    "page_views": 60
+    "page_views": 70
    },
    {
     "countryName": "CN",
-    "page_views": 50
+    "page_views": 60
    },
    {
-    "countryName": "FR",
+    "countryName": "SG",
+    "page_views": 40
+   },
+   {
+    "countryName": "VN",
+    "page_views": 30
+   },
+   {
+    "countryName": "DE",
     "page_views": 20
    },
    {
-    "countryName": "JP",
+    "countryName": "ID",
     "page_views": 20
    },
    {
@@ -156,26 +165,22 @@
     "page_views": 10
    },
    {
-    "countryName": "IN",
-    "page_views": 10
-   },
-   {
     "countryName": "CA",
     "page_views": 10
    },
    {
-    "countryName": "VN",
+    "countryName": "NG",
     "page_views": 10
    },
    {
-    "countryName": "AE",
+    "countryName": "BH",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 340
+    "page_views": 310
    }
   ]
  },
