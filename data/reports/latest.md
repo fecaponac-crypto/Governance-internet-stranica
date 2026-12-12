@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-12T06:17:32Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-12T09:17:27Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (92)
+## New items, last 48 hours (81)
 
 ### High priority sources
 
@@ -16,9 +16,6 @@ Last run: **2026-12-12T06:17:32Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Humans at the 'helm of the haka'](https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka) |
 | 2026-12-10 | IAPP — International Association of Privacy Professionals | [When the agent is the incident: Rethinking incident response for autonomous systems](https://iapp.org/news/a/when-the-agent-is-the-incident-rethinking-incident-response-for-autonomous-systems) |
 | 2026-12-10 | Autoriteit Persoonsgegevens (Netherlands) | [Grote belangstelling voor eerste pilot grondrechtenbeoordeling AI (FRIA)](https://autoriteitpersoonsgegevens.nl/actueel/grote-belangstelling-voor-eerste-pilot-grondrechtenbeoordeling-ai-fria) |
-| 2026-12-10 | Court of Justice of the EU — Press releases | [Judgments of the Court in Cases C-496/23 P Meta Platforms Ireland v Commission (Facebook Marketplace) and C-497/23 P Meta Platforms Ireland v Commission (Facebook Data)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260178en.pdf) |
-| 2026-12-10 | Court of Justice of the EU — Press releases | [Judgments of the Court of Justice in Cases C-237/24 P United Kingdom v Commission and C-896/24 P Hungary v Commission (Concept of ‘active farmer’)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260177en.pdf) |
-| 2026-12-10 | Autoriteit Persoonsgegevens (Netherlands) | [AP: overheid en bedrijven negeren mensen die inzage in hun gegevens willen](https://autoriteitpersoonsgegevens.nl/actueel/ap-overheid-en-bedrijven-negeren-mensen-die-inzage-in-hun-gegevens-willen) |
 
 ### Medium priority sources
 
@@ -54,12 +51,9 @@ Last run: **2026-12-12T06:17:32Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | Ataccama Blog | [Data & AI trends for 2027: 5 predictions for data teams](https://www.ataccama.com/whitepaper/beyond-predictions-designing-the-human-agent-data-team-for-2027) |
 | 2026-12-10 | CDO Magazine | [Leadership Moves True Potential Welcomes Ben Pashley First Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/true-potential-welcomes-ben-pashley-first-chief-ai-officer) |
 | 2026-12-10 | Euractiv | [French watchdog finds GDPR and security failings at tax authority](https://www.rapporteur.com/news/french-watchdog-finds-gdpr-and-security-failings-at-tax-authority/) |
-| 2026-12-10 | CNIL (France) | [Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)](https://www.cnil.fr/fr/mise-en-demeure-dgfip) |
 | 2026-12-10 | CNIL (France) | [Ordre du jour de la séance plénière du 10 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026) |
 | 2026-12-10 | Databricks Blog | [Surface and govern cloud secrets with Unity Catalog](https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog) |
 | 2026-12-10 | Ataccama Blog | [On demand: From Source to Agent: 3 Steps to AI-Ready Data Products](https://www.ataccama.com/webinar/on-demand-from-source-to-agent-3-steps-to-ai-ready-data-products) |
-| 2026-12-10 | Euractiv | [THE HACK: Centrist MEPs want digital tax](https://www.rapporteur.com/news/the-hack-centrist-meps-want-digital-tax/) |
-| 2026-12-10 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Ny rapport: IMY vägleder för säker användning av modellagnostisk AI](https://www.imy.se/nyheter/ny-rapport-imy-vagleder-for-saker-anvandning-av-modellagnostisk-ai/) |
 
 ### Low priority sources
 
@@ -99,11 +93,6 @@ Last run: **2026-12-12T06:17:32Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-10 | Computer Weekly — IT security | [AI Safety Institute proposes voluntary guardrails for frontier AI](https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI) |
 | 2026-12-10 | International Data Spaces Association | [Power of the many: the economic logic of data sharing at scale](https://internationaldataspaces.org/power-of-the-many-the-economic-logic-of-data-sharing-at-scale/) |
 | 2026-12-10 | European Digital Rights (EDRi) | [EDRi-gram 10 December 2026](https://edri.org/our-work/edri-gram-10-december-2026/) |
-| 2026-12-10 | European Digital Rights (EDRi) | [Advocate General rolls out the red carpet for Commission’s mass data retention plans](https://edri.org/our-work/advocate-general-rolls-out-the-red-carpet-for-commissions-mass-data-retention-plans/) |
-| 2026-12-10 | European Digital Rights (EDRi) | [The EU promises digital fairness, but still wants users to do the work](https://edri.org/our-work/the-eu-promises-digital-fairness-but-still-wants-users-to-do-the-work/) |
-| 2026-12-10 | European Digital Rights (EDRi) | [EDRi 2026 in review: Defending rights, building alternatives, and claiming digital self-determination](https://edri.org/our-work/edri-2026-in-review-defending-rights-building-alternatives-and-claiming-digital-self-determination/) |
-| 2026-12-10 | European Digital Rights (EDRi) | [Poland’s investigation into the Pegasus spyware scandal: detailed diagnosis but no lessons learned](https://edri.org/our-work/polands-investigation-into-the-pegasus-spyware-scandal-detailed-diagnosis-but-no-lessons-learned/) |
-| 2026-12-10 | European Digital Rights (EDRi) | [Privacy-enhancing technologies were meant to protect people. Why are they becoming an excuse to weaken the rules?](https://edri.org/our-work/privacy-enhancing-technologies-were-meant-to-protect-people-why-are-they-becoming-an-excuse-to-weaken-the-rules/) |
 | 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |

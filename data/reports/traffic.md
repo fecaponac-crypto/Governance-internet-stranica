@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-12T06:17:46Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-12T09:17:44Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**330 visits · 330 page views** this month (bots excluded)
+**340 visits · 340 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -17,19 +17,20 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-08 | 50 | 50 |
 | 2026-12-09 | 30 | 30 |
 | 2026-12-10 | 20 | 20 |
+| 2026-12-12 | 10 | 10 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- / — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - /institutions/nist/ — 10
-- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
 - /opinion/ — 10
-- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 10
-- /legislation/ — 10
+- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 10
+- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
 
 ## Countries
 
@@ -38,12 +39,12 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - CN — 50
 - FR — 20
 - JP — 20
+- NL — 10
 - IN — 10
 - CA — 10
 - VN — 10
 - AE — 10
-- BR — 10
 
 ## Referrers
 
-- (direct) — 330
+- (direct) — 340
