@@ -1,21 +1,21 @@
 Data Governance Signal — week 5 Dec – 11 Dec 2026
 
-Visits:      210  (-12% on the week before: 240)
-Page views:  210  (-12% on the week before: 240)
+Visits:      197  (+9% on the week before: 180)
+Page views:  207  (+15% on the week before: 180)
 
 Most read:
-    60  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
-    10  /legislation/
-    10  /opinion/
-    10  /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/
-    10  /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/
+    28  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
+    14  /
+    13  /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/
+     9  /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/
+     8  /enforcement/
 
 Countries:
-    80  US
-    30  CN
-    20  FR
-    20  SG
-    10  BR
+    61  US
+    35  CN
+    31  SG
+     8  ES
+     6  GB
 
 Where visitors came from:
    182  (direct)

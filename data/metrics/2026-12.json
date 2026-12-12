@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-12T15:17:48Z",
+ "updated": "2026-12-12T18:17:40Z",
  "portal": {
   "published_total": 245,
   "published_this_month": 65,
@@ -13,7 +13,7 @@
  },
  "pipeline": {
   "items_collected": 383,
-  "runs": 116,
+  "runs": 117,
   "runs_with_failed_sources": 22,
   "triage_decisions": {
    "skipped": 291,
@@ -33,29 +33,24 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 310,
-  "visits": 310,
+  "page_views": 350,
+  "visits": 350,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-02",
-    "page_views": 60,
-    "visits": 60
+    "page_views": 40,
+    "visits": 40
    },
    {
     "date": "2026-12-03",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-04",
-    "page_views": 80,
-    "visits": 80
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-05",
@@ -64,23 +59,23 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-07",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 70,
+    "visits": 70
    },
    {
     "date": "2026-12-08",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 50,
+    "visits": 50
    },
    {
     "date": "2026-12-09",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 30,
+    "visits": 30
    },
    {
     "date": "2026-12-10",
@@ -88,76 +83,72 @@
     "visits": 20
    },
    {
-    "date": "2026-12-11",
+    "date": "2026-12-12",
     "page_views": 20,
     "visits": 20
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/",
+    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
     "page_views": 60
    },
    {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 40
-   },
-   {
-    "requestPath": "/news/aws-makes-context-business-data-map-generally-available-and-previews-g/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
     "page_views": 20
    },
    {
-    "requestPath": "/category/privacy/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/edri-says-digital-fairness-act-proposal-still-leaves-users-to-protect/",
+    "requestPath": "/institutions/nist/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/eu-court-of-justice-upholds-commission-s-broad-keyword-based-document/",
+    "requestPath": "/opinion/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/",
+    "requestPath": "/news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/epic-sues-odni-to-obtain-fisc-opinion-that-recertified-section-702-sur/",
-    "page_views": 10
-   },
-   {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
     "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
+    "page_views": 90
+   },
+   {
+    "countryName": "SG",
     "page_views": 70
    },
    {
     "countryName": "CN",
-    "page_views": 60
+    "page_views": 50
    },
    {
-    "countryName": "SG",
-    "page_views": 40
-   },
-   {
-    "countryName": "VN",
-    "page_views": 30
-   },
-   {
-    "countryName": "DE",
+    "countryName": "FR",
     "page_views": 20
    },
    {
-    "countryName": "ID",
+    "countryName": "JP",
     "page_views": 20
    },
    {
@@ -165,22 +156,26 @@
     "page_views": 10
    },
    {
+    "countryName": "IN",
+    "page_views": 10
+   },
+   {
     "countryName": "CA",
     "page_views": 10
    },
    {
-    "countryName": "NG",
+    "countryName": "VN",
     "page_views": 10
    },
    {
-    "countryName": "BH",
+    "countryName": "AE",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 310
+    "page_views": 350
    }
   ]
  },
