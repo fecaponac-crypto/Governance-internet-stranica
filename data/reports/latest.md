@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-12T18:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-12T21:17:27Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (67)
+## New items, last 48 hours (45)
 
 ### High priority sources
 
@@ -11,9 +11,6 @@ Last run: **2026-12-12T18:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk](https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk) |
 | 2026-12-11 | Hunton Privacy & Information Security Law Blog | [House Continuing Resolution Would Extend CISA 2015 Through March 2027 as NDAA Proposes 10-Year Reauthorization](https://www.hunton.com/privacy-and-cybersecurity-law-blog/house-continuing-resolution-would-extend-cisa-2015-through-march-2027-as-ndaa-proposes-10-year-reauthorization) |
 | 2026-12-10 | Inside Privacy (Covington & Burling) | [Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global](https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/) |
-| 2026-12-10 | IAPP — International Association of Privacy Professionals | [Beyond enforcement: What it will take to make India's data protection laws work](https://iapp.org/news/a/beyond-enforcement-what-it-will-take-to-make-india-s-data-protection-laws-work) |
-| 2026-12-10 | IAPP — International Association of Privacy Professionals | [A view from Brussels: A steadfast end of year for AI governance in Europe](https://iapp.org/news/a/a-view-from-brussels-a-steadfast-end-of-year-for-ai-governance-in-europe) |
-| 2026-12-10 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Humans at the 'helm of the haka'](https://iapp.org/news/a/notes-from-the-asia-pacific-region-humans-at-the-helm-of-the-haka) |
 
 ### Medium priority sources
 
@@ -41,10 +38,6 @@ Last run: **2026-12-12T18:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
 | 2026-12-11 | CDO Magazine | [US Federal News Bureau Senate Democrats Back Joint AI Committee With Legislative Authority](https://www.cdomagazine.tech/us-federal-news-bureau/senate-democrats-back-joint-ai-committee-with-legislative-authority) |
 | 2026-12-11 | Collibra Blog | [Bring Your Own Model: Collibra now connects to the GPT models you already run](https://www.collibra.com/blog/bring-your-own-model-collibra-now-connects-to-openai-models) |
-| 2026-12-10 | CDO Magazine | [Artificial Intelligence Microsoft Calls for Stronger AI Safety Rules as Industry Leaders Highlight Agent Governance Gaps](https://www.cdomagazine.tech/aiml/microsoft-calls-for-stronger-ai-safety-rules-as-industry-leaders-highlight-agent-governance-gaps) |
-| 2026-12-10 | Council of the EU — Press releases | [Remarks by Kyriakos Pierrakakis following the Eurogroup meeting of 10 December 2026](https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/remarks-by-kyriakos-pierrakakis-following-the-eurogroup-meeting-of-10-december-2026/) |
-| 2026-12-10 | SiliconANGLE — Big Data | [Oracle wants the database, not the model, to be the trust layer for agentic AI](https://siliconangle.com/2026/12/10/ai-agents-trust-oracle-puts-governance-database-oracleaiworld/) |
-| 2026-12-10 | CNIL (France) | [Ordre du jour de la séance plénière du 10 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-10-decembre-2026) |
 | 2026-12-10 | Databricks Blog | [Surface and govern cloud secrets with Unity Catalog](https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog) |
 
 ### Low priority sources
@@ -65,21 +58,6 @@ Last run: **2026-12-12T18:17:25Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |
 | 2026-12-11 | EPIC — Electronic Privacy Information Center | [Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.](https://epic.org/massachusetts-legislature-passes-social-media-legislation-that-combats-manipulative-design-now-it-should-pass-a-strong-data-privacy-law/) |
 | 2026-12-10 | EPIC — Electronic Privacy Information Center | [EPIC, Coalition Call on Congress to Oppose Including FISA Section 702 Reauthorization In NDAA](https://epic.org/epic-coalition-call-on-congress-to-oppose-including-fisa-section-702-reauthorization-in-ndaa/) |
-| 2026-12-10 | InformationWeek | [The EU is taking aim at cloud lock-in. Will CIOs get more leverage?](https://www.informationweek.com/cloud-computing/the-eu-is-taking-aim-at-cloud-lock-in-will-cios-get-more-leverage-) |
-| 2026-12-10 | Center for Data Innovation | [Congress Holds the Keys to Unlocking Driverless Cars Across America](https://datainnovation.org/2026/12/congress-holds-the-keys-to-unlocking-driverless-cars-across-america/) |
-| 2026-12-10 | DataGalaxy | [The business value of AI has a ranking problem](https://www.datagalaxy.com/en/blog/business-value-of-ai-ranking-problem/) |
-| 2026-12-10 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-585/) |
-| 2026-12-10 | Center for Data Innovation | [5 Q’s With Thomas Laporte, Founder of HyLight](https://datainnovation.org/2026/12/5-qs-with-thomas-laporte-founder-of-hylight/) |
-| 2026-12-10 | Center for Data Innovation | [Tracking Heat From Human Activity](https://datainnovation.org/2026/12/tracking-heat-from-human-activity/) |
-| 2026-12-10 | Center for Data Innovation | [Exploring the Milky Way](https://datainnovation.org/2026/12/exploring-the-milky-way/) |
-| 2026-12-10 | Google Cloud Blog — Data Analytics | [What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data](https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/) |
-| 2026-12-10 | Google Cloud Blog — Data Analytics | [How to make your agentic workloads in BigQuery cost-effective with fluid scaling](https://cloud.google.com/blog/products/data-analytics/bigquery-fluid-scaling/) |
-| 2026-12-10 | Google Cloud Blog — Data Analytics | [Dataflow in 2026: Scaling AI inference, resilient streaming, and open lakehouse workloads](https://cloud.google.com/blog/products/data-analytics/dataflow-in-2026-new-ai-streaming-compute-and-lakehouse-tools/) |
-| 2026-12-10 | Google Cloud Blog — Data Analytics | [Build and query Looker from Antigravity](https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/) |
-| 2026-12-10 | AWS Big Data Blog | [Transform data lakes in place with Amazon Redshift and Apache Iceberg v3](https://aws.amazon.com/blogs/big-data/transform-data-lakes-in-place-with-amazon-redshift-and-apache-iceberg-v3/) |
-| 2026-12-10 | AWS Big Data Blog | [A decade of Amazon Redshift at Flutter UKI](https://aws.amazon.com/blogs/big-data/a-decade-of-amazon-redshift-at-flutter-uki/) |
-| 2026-12-10 | Computer Weekly — IT security | [AI Safety Institute proposes voluntary guardrails for frontier AI](https://www.computerweekly.com/news/366655628/AI-Safety-Institute-proposes-voluntary-guardrails-for-frontier-AI) |
-| 2026-12-09 | Center for Security and Emerging Technology (CSET) | [AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals](https://cset.georgetown.edu/article/ai-chip-export-controls-added-to-defense-bill-with-days-before-possible-shutdown-lawmakers-whack-trump-equity-deals/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |
 | 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
@@ -88,8 +66,10 @@ Last run: **2026-12-12T18:17:25Z** · sources checked: 81 · failed: 0 · new it
 
 ## Source problems
 
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
