@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-13T12:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 2
+Last run: **2026-12-13T13:30:42Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
 ## New items, last 48 hours (25)
 
