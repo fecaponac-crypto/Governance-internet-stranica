@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-13T00:17:24Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-13T03:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (45)
+## New items, last 48 hours (42)
 
 ### High priority sources
 
@@ -10,7 +10,6 @@ Last run: **2026-12-13T00:17:24Z** · sources checked: 81 · failed: 0 · new it
 |---|---|---|
 | 2026-12-11 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: Alberta's 23andMe decision and relational privacy risk](https://iapp.org/news/a/notes-from-the-iapp-canada-albertas-23andme-decision-and-relational-privacy-risk) |
 | 2026-12-11 | Hunton Privacy & Information Security Law Blog | [House Continuing Resolution Would Extend CISA 2015 Through March 2027 as NDAA Proposes 10-Year Reauthorization](https://www.hunton.com/privacy-and-cybersecurity-law-blog/house-continuing-resolution-would-extend-cisa-2015-through-march-2027-as-ndaa-proposes-10-year-reauthorization) |
-| 2026-12-10 | Inside Privacy (Covington & Burling) | [Unanimous Supreme Court Adopts Broad Reading of VPPA “Consumer” in Salazar v. Paramount Global](https://www.insideprivacy.com/data-privacy/unanimous-supreme-court-adopts-broad-reading-of-vppa-consumer-in-salazar-v-paramount-global/) |
 
 ### Medium priority sources
 
@@ -36,9 +35,7 @@ Last run: **2026-12-13T00:17:24Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) |
 | 2026-12-11 | DATAVERSITY | [Why Financial Data Quality Requires More Than Accurate Numbers](https://www.dataversity.net/articles/why-financial-data-quality-requires-more-than-accurate-numbers/) |
 | 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
-| 2026-12-11 | CDO Magazine | [US Federal News Bureau Senate Democrats Back Joint AI Committee With Legislative Authority](https://www.cdomagazine.tech/us-federal-news-bureau/senate-democrats-back-joint-ai-committee-with-legislative-authority) |
 | 2026-12-11 | Collibra Blog | [Bring Your Own Model: Collibra now connects to the GPT models you already run](https://www.collibra.com/blog/bring-your-own-model-collibra-now-connects-to-openai-models) |
-| 2026-12-10 | Databricks Blog | [Surface and govern cloud secrets with Unity Catalog](https://www.databricks.com/blog/surface-and-govern-cloud-secrets-unity-catalog) |
 
 ### Low priority sources
 

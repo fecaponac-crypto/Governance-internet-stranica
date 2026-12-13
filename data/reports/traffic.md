@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-13T00:17:38Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-13T03:18:01Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**350 visits · 350 page views** this month (bots excluded)
+**360 visits · 360 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -18,23 +18,24 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-09 | 30 | 30 |
 | 2026-12-10 | 20 | 20 |
 | 2026-12-12 | 20 | 20 |
+| 2026-12-13 | 10 | 10 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - / — 20
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
+- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
-- /institutions/nist/ — 10
-- /opinion/ — 10
-- /news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/ — 10
 - /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
+- /news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/ — 10
+- /news/white-house-orders-us-federal-agencies-to-inventory-and-risk-assess-in/ — 10
+- /opinion/ — 10
 
 ## Countries
 
-- US — 90
+- US — 100
 - SG — 70
 - CN — 50
 - FR — 20
@@ -47,4 +48,4 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 350
+- (direct) — 360
