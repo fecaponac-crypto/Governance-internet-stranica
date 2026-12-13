@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-13T03:17:28Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-13T06:17:23Z** · sources checked: 81 · failed: 0 · new items this run: 0
 
-## New items, last 48 hours (42)
+## New items, last 48 hours (40)
 
 ### High priority sources
 
@@ -34,7 +34,6 @@ Last run: **2026-12-13T03:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | AEPD — Spanish Data Protection Agency | [Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios) |
 | 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) |
 | 2026-12-11 | DATAVERSITY | [Why Financial Data Quality Requires More Than Accurate Numbers](https://www.dataversity.net/articles/why-financial-data-quality-requires-more-than-accurate-numbers/) |
-| 2026-12-11 | Euractiv | [It’s time to stop overlooking Europe’s children](https://www.rapporteur.com/opinion/its-time-to-stop-overlooking-europes-children/) |
 | 2026-12-11 | Collibra Blog | [Bring Your Own Model: Collibra now connects to the GPT models you already run](https://www.collibra.com/blog/bring-your-own-model-collibra-now-connects-to-openai-models) |
 
 ### Low priority sources
@@ -52,7 +51,6 @@ Last run: **2026-12-13T03:17:28Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | Computer Weekly — IT security | [US investigates more hacks of defence infrastructure](https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure) |
 | 2026-12-11 | MIT Technology Review | [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
 | 2026-12-11 | AlgorithmWatch | [Statement zum Energieeffizienzgesetz: AlgorithmWatch kritisiert Abschwächungen der Regeln für Rechenzentren](https://algorithmwatch.org/de/enefg-kritik-abschwachungen-regeln-rechenzentren/) |
-| 2026-12-11 | Profisee Blog | [Why data ownership belongs to the business](https://profisee.com/blog/data-ownership-belongs-to-the-business/) |
 | 2026-12-11 | EPIC — Electronic Privacy Information Center | [Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.](https://epic.org/massachusetts-legislature-passes-social-media-legislation-that-combats-manipulative-design-now-it-should-pass-a-strong-data-privacy-law/) |
 | 2026-12-10 | EPIC — Electronic Privacy Information Center | [EPIC, Coalition Call on Congress to Oppose Including FISA Section 702 Reauthorization In NDAA](https://epic.org/epic-coalition-call-on-congress-to-oppose-including-fisa-section-702-reauthorization-in-ndaa/) |
 | 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
