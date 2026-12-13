@@ -7292,6 +7292,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "6cd7b23f44f36bd2": {
+   "at": "2026-12-13T15:17:42Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Year-in-review of VPPA litigation; law-firm retrospective with some practical relevance but no new single development; rated low. Overlaps with the Supreme Court VPPA ruling already covered, adding no new fact.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "6d2a4c80a61e10ec": {
    "at": "2026-10-27T15:18:25Z",
    "categories": [],
@@ -17423,8 +17434,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 293,
-   "usd": 14.4877
+   "calls": 294,
+   "usd": 14.4884
   }
  }
 }

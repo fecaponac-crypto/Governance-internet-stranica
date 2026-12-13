@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-13T13:30:58Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-13T15:17:42Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$14.49** of $45 budget (293 calls)
+AI spend this month: **$14.49** of $45 budget (294 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (2) Year-in-review of VPPA litigation; law-firm retrospective with some practical relevance but no new single development; rated low. Overlaps with the Supreme Court VPPA ruling already covered, adding no new fact.
 - (1) Vendor blog marketing comparing open data sharing standards; no genuine launch, acquisition or research finding.
 - (1) Vendor product feature explainer on Iceberg observability; marketing rather than a genuine launch or research finding.
 - (1) Vendor blog marketing promoting its own product and an analyst rating; no genuine launch, acquisition or research finding.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (2) Vendor blog on data drift monitoring; generic how-to, not news.
 - (1) Vendor how-to blog on data products; marketing rather than genuine launch or research.
 - (2) Political nominations for cyber agencies; no data governance angle.
-- (2) Survey research on public trust in online human verification amid AI bots; significant research with limited practitioner action.

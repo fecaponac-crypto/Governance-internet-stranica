@@ -11,11 +11,11 @@ Most read:
      8  /enforcement/
 
 Countries:
-    57  US
-    33  SG
-    31  CN
-    10  NL
-     8  ES
+    80  US
+    30  CN
+    30  SG
+    20  FR
+    10  BR
 
 Where visitors came from:
    181  (direct)
