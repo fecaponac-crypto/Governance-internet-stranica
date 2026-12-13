@@ -5848,6 +5848,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "55c7ced91908f252": {
+   "at": "2026-12-13T12:17:37Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing comparing open data sharing standards; no genuine launch, acquisition or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "55ea60e6066a8a04": {
    "at": "2026-11-12T19:57:34Z",
    "categories": [
@@ -9069,6 +9080,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor how-to on Airflow pipeline debugging.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "86f1df567b299d75": {
+   "at": "2026-12-13T12:17:37Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product feature explainer on Iceberg observability; marketing rather than a genuine launch or research finding.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17401,8 +17423,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 292,
-   "usd": 14.4869
+   "calls": 293,
+   "usd": 14.4877
   }
  }
 }

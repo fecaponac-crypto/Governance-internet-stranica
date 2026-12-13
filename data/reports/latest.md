@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-13T09:17:22Z** · sources checked: 81 · failed: 0 · new items this run: 0
+Last run: **2026-12-13T12:17:25Z** · sources checked: 81 · failed: 0 · new items this run: 2
 
-## New items, last 48 hours (40)
+## New items, last 48 hours (25)
 
 ### High priority sources
 
@@ -26,15 +26,9 @@ Last run: **2026-12-13T09:17:22Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | CDO Magazine | [Data Management How to Build a Data Governance Framework People Will Actually Use](https://www.cdomagazine.tech/data-management/how-to-build-a-data-governance-framework-people-will-actually-use) |
 | 2026-12-11 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Cohere, AutoNation, and Davis Polk](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-cohere-autonation-and-davis-polk) |
 | 2026-12-11 | Euractiv | [EXCLUSIVE: EPP split on need for US-proof sovereign EU clouds](https://www.rapporteur.com/news/exclusive-epp-split-on-need-for-us-proof-sovereign-eu-clouds/) |
-| 2026-12-11 | CDO Magazine | [Leadership Moves AutoNation Names Lindsay Liszewski SVP and Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/autonation-names-lindsay-liszewski-svp-and-chief-data-officer) |
-| 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY släpper vägledningsserie om DSO:s roll och involvering i verksamheten](https://www.imy.se/nyheter/imy-slapper-vagledningsserie-om-dsos-roll-och-involvering-i-verksamheten/) |
-| 2026-12-11 | CNIL (France) | [Algorithmes et décisions : comment savoir si les règles relatives aux décisions automatisées s’appliquent ?](https://www.cnil.fr/fr/decisions-automatisees-quelles-regles) |
-| 2026-12-11 | Euractiv | [Virkkunen confirms project to develop AI tools to patch cyber flaws](https://www.rapporteur.com/news/virkkunen-confirms-challenge-to-develop-ai-tools-to-patch-cyber-flaws/) |
-| 2026-12-11 | Alation Blog | [December 11, 2026 What Is a Data Catalog? Importance, Benefits & Features Learn what a data catalog is and why enterprises still need one to give people and AI agents trusted data. Read More](https://www.alation.com/blog/what-is-a-data-catalog/) |
-| 2026-12-11 | AEPD — Spanish Data Protection Agency | [Las Autoridades de Protección de Datos acuerdan criterios comunes sobre la publicación de calificaciones universitarias](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/las-autoridades-de-proteccion-de-datos-acuerdan-criterios) |
-| 2026-12-11 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EU-domstolen bekräftar EDPB-beslut om Meta](https://www.imy.se/nyheter/eu-domstolen-bekraftar-edpb-beslut-om-meta/) |
-| 2026-12-11 | DATAVERSITY | [Why Financial Data Quality Requires More Than Accurate Numbers](https://www.dataversity.net/articles/why-financial-data-quality-requires-more-than-accurate-numbers/) |
 | 2026-12-11 | Collibra Blog | [Bring Your Own Model: Collibra now connects to the GPT models you already run](https://www.collibra.com/blog/bring-your-own-model-collibra-now-connects-to-openai-models) |
+| 2026-11-30 | Snowflake Blog | [Open Data Sharing : pourquoi les standards ouverts sont essentiels \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/fr/blog/open-data-sharing-vs-databricks-opensharing) |
+| 2026-11-24 | Snowflake Blog | [Observabilité d’Iceberg dans Snowflake Horizon Catalog](https://www.snowflake.com/content/snowflake-site/global/fr/blog/iceberg-observability-horizon-catalog) |
 
 ### Low priority sources
 
@@ -49,15 +43,6 @@ Last run: **2026-12-13T09:17:22Z** · sources checked: 81 · failed: 0 · new it
 | 2026-12-11 | Computer Weekly — IT security | [Home Office ‘blocking’ prominent expert from giving evidence on ‘backdoor’ order, says Apple](https://www.computerweekly.com/news/366655912/Home-Office-blocking-prominent-expert-from-giving-evidence-on-backdoor-order-says-Apple) |
 | 2026-12-11 | MIT Technology Review | [The Download: AI’s IVF gamble and Nvidia’s anti-smuggling plan](https://www.technologyreview.com/2026/12/11/1152456/the-download-ai-ivf-biocreep-nvidia-chip-smuggling/) |
 | 2026-12-11 | Computer Weekly — IT security | [US investigates more hacks of defence infrastructure](https://www.computerweekly.com/news/366655893/US-investigates-more-hacks-of-defence-infrastructure) |
-| 2026-12-11 | MIT Technology Review | [AI is infiltrating IVF. We don’t know if it’s actually helping.](https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/) |
-| 2026-12-11 | AlgorithmWatch | [Statement zum Energieeffizienzgesetz: AlgorithmWatch kritisiert Abschwächungen der Regeln für Rechenzentren](https://algorithmwatch.org/de/enefg-kritik-abschwachungen-regeln-rechenzentren/) |
-| 2026-12-11 | EPIC — Electronic Privacy Information Center | [Massachusetts Legislature Passes Social Media Legislation That Combats Manipulative Design. Now, It Should Pass a Strong Data Privacy Law.](https://epic.org/massachusetts-legislature-passes-social-media-legislation-that-combats-manipulative-design-now-it-should-pass-a-strong-data-privacy-law/) |
-| 2026-12-10 | EPIC — Electronic Privacy Information Center | [EPIC, Coalition Call on Congress to Oppose Including FISA Section 702 Reauthorization In NDAA](https://epic.org/epic-coalition-call-on-congress-to-oppose-including-fisa-section-702-reauthorization-in-ndaa/) |
-| 2026-12-09 | EPIC — Electronic Privacy Information Center | [Supreme Court Unanimously Agrees with EPIC, Upholds Video Privacy Protection Act in Major Win for Consumer Privacy](https://epic.org/supreme-court-unanimously-agrees-with-epic-upholds-video-privacy-protection-act-in-major-win-for-consumer-privacy/) |
-| 2026-12-09 | EPIC — Electronic Privacy Information Center | [A Privacy-Lover’s Gift Guide](https://epic.org/a-privacy-lovers-gift-guide/) |
-| 2026-12-08 | EPIC — Electronic Privacy Information Center | [EPIC Urges FTC to Protect Consumers from Impersonation Scams with New Recommendations](https://epic.org/epic-urges-ftc-to-protect-consumers-from-impersonation-scams-with-new-recommendations/) |
-| 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Law: Amazon Ruling Gives Online Retailers a Boost Against AI Shoppers](https://epic.org/bloomberg-law-amazon-ruling-gives-online-retailers-a-boost-against-ai-shoppers/) |
-| 2026-12-03 | EPIC — Electronic Privacy Information Center | [Bloomberg Government: Privacy, Child Safety Groups Pitch Model Bill to State Lawmakers](https://epic.org/bloomberg-government-privacy-child-safety-groups-pitch-model-bill-to-state-lawmakers/) |
 
 ## Source problems
 
