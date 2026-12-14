@@ -1606,6 +1606,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "17f5ce3ab385143d": {
+   "at": "2026-12-14T06:17:35Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic newsletter issue with no specific governance news or concrete content in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "17faeada10e472c5": {
    "at": "2026-11-24T13:47:32Z",
    "categories": [
@@ -17434,8 +17443,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 295,
-   "usd": 14.7578
+   "calls": 296,
+   "usd": 14.7585
   }
  }
 }

@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-14T05:42:06Z",
+ "updated": "2026-12-14T06:17:38Z",
  "portal": {
   "published_total": 245,
   "published_this_month": 65,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 386,
-  "runs": 131,
-  "runs_with_failed_sources": 28,
+  "items_collected": 387,
+  "runs": 132,
+  "runs_with_failed_sources": 29,
   "triage_decisions": {
-   "skipped": 294,
+   "skipped": 295,
    "failed": 12,
    "drafted": 68,
    "duplicate": 13
   },
-  "ai_spend_usd": 14.4884,
+  "ai_spend_usd": 14.7585,
   "sources_active": 81,
   "sources_failing_now": 1
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 380,
-  "visits": 380,
+  "page_views": 400,
+  "visits": 400,
   "bots_excluded": true,
   "by_day": [
    {
@@ -94,8 +94,8 @@
    },
    {
     "date": "2026-12-14",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 30,
+    "visits": 30
    }
   ],
   "top_pages": [
@@ -120,16 +120,12 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/white-house-orders-us-federal-agencies-to-inventory-and-risk-assess-in/",
-    "page_views": 10
-   },
-   {
-    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
-    "page_views": 10
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "page_views": 20
    },
    {
     "requestPath": "/news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/",
@@ -137,6 +133,10 @@
    },
    {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
     "page_views": 10
    }
   ],
@@ -166,11 +166,7 @@
     "page_views": 10
    },
    {
-    "countryName": "IN",
-    "page_views": 10
-   },
-   {
-    "countryName": "CA",
+    "countryName": "AE",
     "page_views": 10
    },
    {
@@ -178,14 +174,18 @@
     "page_views": 10
    },
    {
-    "countryName": "AE",
+    "countryName": "IN",
+    "page_views": 10
+   },
+   {
+    "countryName": "CA",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 380
+    "page_views": 400
    }
   ]
  },
