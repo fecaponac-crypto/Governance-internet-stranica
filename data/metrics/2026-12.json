@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-14T09:17:50Z",
+ "updated": "2026-12-14T12:17:54Z",
  "portal": {
   "published_total": 245,
   "published_this_month": 65,
@@ -12,18 +12,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 389,
-  "runs": 133,
-  "runs_with_failed_sources": 30,
+  "items_collected": 397,
+  "runs": 134,
+  "runs_with_failed_sources": 31,
   "triage_decisions": {
-   "skipped": 297,
+   "skipped": 305,
    "failed": 12,
    "drafted": 68,
    "duplicate": 13
   },
-  "ai_spend_usd": 14.7593,
+  "ai_spend_usd": 14.7603,
   "sources_active": 81,
-  "sources_failing_now": 3
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 65,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 410,
-  "visits": 400,
+  "page_views": 420,
+  "visits": 410,
   "bots_excluded": true,
   "by_day": [
    {
@@ -94,8 +94,8 @@
    },
    {
     "date": "2026-12-14",
-    "page_views": 40,
-    "visits": 30
+    "page_views": 50,
+    "visits": 40
    }
   ],
   "top_pages": [
@@ -132,18 +132,18 @@
     "page_views": 10
    },
    {
-    "requestPath": "/opinion/",
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
     "page_views": 10
    },
    {
-    "requestPath": "/institutions/nist/",
+    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
     "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 110
+    "page_views": 120
    },
    {
     "countryName": "SG",
@@ -185,7 +185,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 400
+    "page_views": 410
    },
    {
     "refererHost": "datagovernancesignal.com",
