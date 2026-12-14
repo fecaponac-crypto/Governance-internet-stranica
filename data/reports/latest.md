@@ -1,17 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-14T00:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-14T03:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (7)
+## New items, last 48 hours (4)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-13 | Privacy World (Squire Patton Boggs) | [Making a List, Checking It Twice: 2026 VPPA Year in Review](https://www.privacyworld.blog/2026/12/making-a-list-checking-it-twice-2026-vppa-year-in-review/) |
-| 2026-12-12 | CDO Magazine | [Artificial Intelligence 84% of Technology Leaders Expect AI to Deliver, but Just 3% Have the Foundation to Scale It](https://www.cdomagazine.tech/aiml/84-of-technology-leaders-expect-ai-to-deliver-but-just-3-have-the-foundation-to-scale-it) |
-| 2026-12-12 | CDO Magazine | [US Federal News Bureau White House Directs Agencies to Inventory and Assess Internet-Facing Systems](https://www.cdomagazine.tech/us-federal-news-bureau/white-house-directs-agencies-to-inventory-and-assess-internet-facing-systems) |
-| 2026-12-12 | CDO Magazine | [Community When AI Makes the Decisions, Who Defines the Business? New York Executives Look Ahead to 2027](https://www.cdomagazine.tech/community/when-ai-makes-the-decisions-who-defines-the-business-new-york-executives-look-ahead-to-2027) |
 | 2026-11-30 | Snowflake Blog | [Open Data Sharing : pourquoi les standards ouverts sont essentiels \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/fr/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-24 | Snowflake Blog | [Observabilité d’Iceberg dans Snowflake Horizon Catalog](https://www.snowflake.com/content/snowflake-site/global/fr/blog/iceberg-observability-horizon-catalog) |
 
@@ -24,7 +21,7 @@ Last run: **2026-12-14T00:17:23Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 3× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 

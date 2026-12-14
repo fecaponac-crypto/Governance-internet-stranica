@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-14T00:17:37Z",
+ "updated": "2026-12-14T03:17:42Z",
  "portal": {
   "published_total": 245,
   "published_this_month": 65,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 386,
-  "runs": 129,
-  "runs_with_failed_sources": 26,
+  "runs": 130,
+  "runs_with_failed_sources": 27,
   "triage_decisions": {
    "skipped": 294,
    "failed": 12,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 370,
-  "visits": 370,
+  "page_views": 380,
+  "visits": 380,
   "bots_excluded": true,
   "by_day": [
    {
@@ -91,6 +91,11 @@
     "date": "2026-12-13",
     "page_views": 20,
     "visits": 20
+   },
+   {
+    "date": "2026-12-14",
+    "page_views": 10,
+    "visits": 10
    }
   ],
   "top_pages": [
@@ -138,7 +143,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 100
+    "page_views": 110
    },
    {
     "countryName": "SG",
@@ -180,7 +185,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 370
+    "page_views": 380
    }
   ]
  },

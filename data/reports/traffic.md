@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-14T00:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-14T03:17:42Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**370 visits · 370 page views** this month (bots excluded)
+**380 visits · 380 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -19,6 +19,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-10 | 20 | 20 |
 | 2026-12-12 | 20 | 20 |
 | 2026-12-13 | 20 | 20 |
+| 2026-12-14 | 10 | 10 |
 
 ## Top pages
 
@@ -35,7 +36,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Countries
 
-- US — 100
+- US — 110
 - SG — 80
 - CN — 50
 - FR — 20
@@ -48,4 +49,4 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 370
+- (direct) — 380
