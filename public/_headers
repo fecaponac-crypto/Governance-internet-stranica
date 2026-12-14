@@ -1,0 +1,15 @@
+# Security headers for every page and file served by Cloudflare (Workers static assets).
+# Keep in sync with docs/specifikacija.md ("Sigurnost"). Test pages, search and the feedback
+# buttons after any change: a too-strict Content-Security-Policy silently breaks them.
+#
+# script-src needs 'unsafe-inline' because Astro inlines small module scripts on every page,
+# 'wasm-unsafe-eval' for Pagefind search, and Cloudflare Web Analytics loads its beacon from
+# static.cloudflareinsights.com and reports to cloudflareinsights.com.
+/*
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'none'; base-uri 'self'; form-action 'self' https://buttondown.com; object-src 'none'; upgrade-insecure-requests
