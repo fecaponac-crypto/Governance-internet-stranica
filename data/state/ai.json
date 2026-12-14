@@ -187,6 +187,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "038595ef4d7dc6c1": {
+   "at": "2026-12-14T21:17:35Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive interview on data and AI leader role; generic thought-leadership without concrete guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "03936593fd28ea14": {
    "at": "2026-12-02T15:17:42Z",
    "categories": [
@@ -9499,6 +9510,23 @@
    "relevant": false,
    "same_story_as": "gm-agrees-to-pay-220-million-to-36-attorneys-general-over-sale-of-driv"
   },
+  "8b53b0518ffdf098": {
+   "at": "2026-12-14T21:17:35Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "nist-opens-comment-on-draft-ir-8605-control-overlays-for-securing-si-s",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/275",
+   "primary_found": true,
+   "reason": "NIST proposing security and privacy controls for AI systems is a standards development with practical governance relevance, though the excerpt is missing and this may overlap with NIST items already covered.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8bd5822fadd8e197": {
    "at": "2026-12-11T09:17:36Z",
    "categories": [],
@@ -14507,6 +14535,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d20d21a17a6db4d3": {
+   "at": "2026-12-14T21:17:35Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Law enforcement takedown of ransomware; cybercrime news without a direct data governance consequence for practitioners.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d23aa81233d568e0": {
    "at": "2026-12-08T15:17:38Z",
    "categories": [
@@ -15038,6 +15077,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "CJEU judgments on climate and energy legislation; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "da320be0b3249bbc": {
+   "at": "2026-12-14T21:17:35Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "State policy on algorithmic wage and price setting; no excerpt or clear data governance angle beyond title, and not covered by existing items.",
    "relevant": false,
    "same_story_as": null
   },
@@ -16102,6 +16152,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Organic farming/CBD case; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "e9ae9253e0505c06": {
+   "at": "2026-12-14T21:17:35Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Funding round for a database vendor; funding is not a governance-market story and has no governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17717,8 +17778,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 300,
-   "usd": 14.7625
+   "calls": 303,
+   "usd": 14.8666
   }
  }
 }

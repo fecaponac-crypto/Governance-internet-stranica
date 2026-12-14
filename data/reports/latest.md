@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-14T18:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 12
+Last run: **2026-12-14T21:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 5
 
-## New items, last 48 hours (30)
+## New items, last 48 hours (35)
 
 ### High priority sources
 
@@ -14,6 +14,10 @@ Last run: **2026-12-14T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-14 | CDO Magazine | [Leadership From Governance to Agentic AI: Huntington’s Ursula Cottone on the Evolving Data and AI Leader Role](https://www.cdomagazine.tech/leadership/from-governance-to-agentic-ai-huntingtons-ursula-cottone-on-the-evolving-data-and-ai-leader-role) |
+| 2026-12-14 | CDO Magazine | [Artificial Intelligence Virginia Governor Proposes Limits on Algorithmic Wage and Price Setting](https://www.cdomagazine.tech/aiml/virginia-governor-proposes-limits-on-algorithmic-wage-and-price-setting) |
+| 2026-12-14 | CDO Magazine | [US Federal News Bureau NIST Proposes Security and Privacy Controls for AI Systems](https://www.cdomagazine.tech/us-federal-news-bureau/nist-proposes-security-and-privacy-controls-for-ai-systems) |
+| 2026-12-14 | SiliconANGLE — Big Data | [Relational database startup ClickHouse raises $500M at $25B valuation](https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/) |
 | 2026-12-14 | Future of Privacy Forum | [Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026](https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/) |
 | 2026-12-14 | Future of Privacy Forum | [Legislative Restrictions for Chatbots in Mental Health Treatment Contexts](https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/) |
 | 2026-12-14 | Alation Blog | [December 14, 2026 Canonical Data Models Explained: Benefits, Tools, and How to Get Started How canonical data models cut integration work, when they pay off, how to build one without creating a bottleneck, and… Read More](https://www.alation.com/blog/canonical-data-models-explained-benefits-tools-getting-started/) |
@@ -39,6 +43,7 @@ Last run: **2026-12-14T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [What Is Data Context? The Four Dimensions and How to Keep Them Current](https://datahub.com/blog/what-is-data-context/) |
 | 2026-12-14 | Google Cloud Blog — Data Analytics | [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) |
 | 2026-12-14 | Autorité de protection des données (Belgium) | [Portail APD indisponible ce 15/12 entre 9:00 et 13:30](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/14/portail-apd-indisponible-ce-1512-entre-900-et-1330) |
+| 2026-12-14 | Computer Weekly — IT security | [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown) |
 | 2026-12-14 | European Digital Rights (EDRi) | [People targeted by spyware bring their demands for justice to the European Parliament](https://edri.org/our-work/people-targeted-by-spyware-bring-their-demands-for-justice-to-the-european-parliament/) |
 | 2026-12-14 | LfDI Baden-Württemberg (Germany) | [Datenfreiheit #56: Datenschutz, Informationsfreiheit, Kettensäge](https://www.baden-wuerttemberg.datenschutz.de/datenfreiheit-56-datenschutz-informationsfreiheit-kettensaege/) |
 | 2026-12-14 | Data Engineering Weekly | [Data Engineering Weekly #300](https://www.dataengineeringweekly.com/p/data-engineering-weekly-300) |
@@ -52,7 +57,7 @@ Last run: **2026-12-14T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 9× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 10× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 

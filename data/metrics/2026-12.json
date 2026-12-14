@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-14T18:17:47Z",
+ "updated": "2026-12-14T21:18:07Z",
  "portal": {
   "published_total": 245,
   "published_this_month": 65,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 413,
-  "runs": 136,
-  "runs_with_failed_sources": 33,
+  "items_collected": 418,
+  "runs": 137,
+  "runs_with_failed_sources": 34,
   "triage_decisions": {
-   "skipped": 321,
+   "skipped": 325,
    "failed": 12,
-   "drafted": 68,
+   "drafted": 69,
    "duplicate": 13
   },
-  "ai_spend_usd": 14.7625,
+  "ai_spend_usd": 14.8666,
   "sources_active": 81,
   "sources_failing_now": 1
  },
@@ -33,7 +33,7 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 420,
+  "page_views": 440,
   "visits": 410,
   "bots_excluded": true,
   "by_day": [
@@ -94,7 +94,7 @@
    },
    {
     "date": "2026-12-14",
-    "page_views": 50,
+    "page_views": 70,
     "visits": 40
    }
   ],
@@ -128,15 +128,15 @@
     "page_views": 20
    },
    {
+    "requestPath": "/opinion/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/",
     "page_views": 10
    },
    {
     "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 10
-   },
-   {
-    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
     "page_views": 10
    }
   ],
@@ -158,23 +158,23 @@
     "page_views": 20
    },
    {
-    "countryName": "DE",
-    "page_views": 20
-   },
-   {
     "countryName": "FR",
     "page_views": 20
    },
    {
-    "countryName": "IN",
+    "countryName": "HR",
+    "page_views": 20
+   },
+   {
+    "countryName": "DE",
+    "page_views": 20
+   },
+   {
+    "countryName": "NL",
     "page_views": 10
    },
    {
     "countryName": "AE",
-    "page_views": 10
-   },
-   {
-    "countryName": "NL",
     "page_views": 10
    },
    {
@@ -189,7 +189,7 @@
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 10
+    "page_views": 30
    }
   ]
  },
