@@ -93,6 +93,38 @@ const jsonLd = {
   .prose :global(ul) {
     padding-left: 1.2rem;
   }
+  .prose :global(h3) {
+    font-size: 1.1rem;
+    margin: 1.6rem 0 0.5rem;
+  }
+  /* Tables scroll sideways on narrow screens instead of widening the page. */
+  .prose :global(table) {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    margin: 1.4rem 0;
+  }
+  .prose :global(th),
+  .prose :global(td) {
+    text-align: left;
+    vertical-align: top;
+    padding: 0.45rem 0.6rem;
+    border-bottom: 1px solid var(--rule);
+  }
+  .prose :global(th) {
+    border-bottom: 2px solid var(--ink-3);
+  }
+  @media (max-width: 480px) {
+    .prose :global(table) {
+      font-size: 0.78rem;
+    }
+    .prose :global(th),
+    .prose :global(td) {
+      padding: 0.4rem 0.3rem;
+    }
+  }
   .disclosure {
     margin: 2.5rem 0;
     font-size: 0.85rem;
