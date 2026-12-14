@@ -36,10 +36,17 @@ export function storyLastmod(text, corrected) {
   return [field(front, 'date'), field(front, 'updated'), corrected].filter(Boolean).sort().at(-1);
 }
 
-/** Map of absolute URL -> YYYY-MM-DD for every story and listing page; stories dated in the future are left out. */
+/**
+ * Map of absolute URL -> YYYY-MM-DD for every story and listing page; stories dated in the future are left out.
+ * @param {string} root
+ * @param {string} site
+ * @param {string} [today]
+ * @returns {Record<string, string>}
+ */
 export function lastmodMap(root, site, today = new Date().toISOString().slice(0, 10)) {
   const corrPath = join(root, 'data/corrections.yaml');
   const corrections = existsSync(corrPath) ? correctionDates(readFileSync(corrPath, 'utf8')) : {};
+  /** @type {Record<string, string>} */
   const map = {};
   let newest = '';
   for (const [folder, prefix] of FOLDERS) {
