@@ -1,29 +1,29 @@
 {
  "month": "2026-12",
- "updated": "2026-12-14T06:17:38Z",
+ "updated": "2026-12-14T09:17:50Z",
  "portal": {
   "published_total": 245,
   "published_this_month": 65,
   "published_this_month_by_importance": {
    "3": 44,
-   "4": 11,
-   "2": 10
+   "2": 10,
+   "4": 11
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 387,
-  "runs": 132,
-  "runs_with_failed_sources": 29,
+  "items_collected": 389,
+  "runs": 133,
+  "runs_with_failed_sources": 30,
   "triage_decisions": {
-   "skipped": 295,
+   "skipped": 297,
    "failed": 12,
    "drafted": 68,
    "duplicate": 13
   },
-  "ai_spend_usd": 14.7585,
+  "ai_spend_usd": 14.7593,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 3
  },
  "editor": {
   "drafts_published": 65,
@@ -33,7 +33,7 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 400,
+  "page_views": 410,
   "visits": 400,
   "bots_excluded": true,
   "by_day": [
@@ -94,7 +94,7 @@
    },
    {
     "date": "2026-12-14",
-    "page_views": 30,
+    "page_views": 40,
     "visits": 30
    }
   ],
@@ -132,11 +132,11 @@
     "page_views": 10
    },
    {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "requestPath": "/opinion/",
     "page_views": 10
    },
    {
-    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
+    "requestPath": "/institutions/nist/",
     "page_views": 10
    }
   ],
@@ -154,15 +154,19 @@
     "page_views": 50
    },
    {
-    "countryName": "FR",
-    "page_views": 20
-   },
-   {
     "countryName": "JP",
     "page_views": 20
    },
    {
-    "countryName": "NL",
+    "countryName": "DE",
+    "page_views": 20
+   },
+   {
+    "countryName": "FR",
+    "page_views": 20
+   },
+   {
+    "countryName": "IN",
     "page_views": 10
    },
    {
@@ -170,11 +174,7 @@
     "page_views": 10
    },
    {
-    "countryName": "VN",
-    "page_views": 10
-   },
-   {
-    "countryName": "IN",
+    "countryName": "NL",
     "page_views": 10
    },
    {
@@ -186,6 +186,10 @@
    {
     "refererHost": "(direct)",
     "page_views": 400
+   },
+   {
+    "refererHost": "datagovernancesignal.com",
+    "page_views": 10
    }
   ]
  },

@@ -2395,6 +2395,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "222250b33166ba9f": {
+   "at": "2026-12-14T09:17:45Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion piece on AI governance with no concrete practitioner guidance or news hook visible in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "22500a8ec4c22a9e": {
    "at": "2026-11-11T17:10:58Z",
    "categories": [],
@@ -10471,6 +10482,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9c934d2cc4ff4889": {
+   "at": "2026-12-14T09:17:45Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic commentary on human oversight in agentic workflows; no news event or concrete practical guidance visible in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9cc27858941b2e27": {
    "at": "2026-12-04T12:17:41Z",
    "categories": [
@@ -17443,8 +17465,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 296,
-   "usd": 14.7585
+   "calls": 297,
+   "usd": 14.7593
   }
  }
 }
