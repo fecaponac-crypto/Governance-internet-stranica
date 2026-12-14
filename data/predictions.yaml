@@ -421,7 +421,11 @@
     url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
   made: 2026-12-07
   due: 2026-12-08
-  status: open
+  status: correct
+  resolved: 2026-12-14
+  evidence:
+    title: "DEV Community (zeniteq): Salesforce made personal-agent access and agent registration generally available on December 8, 2026"
+    url: https://dev.to/jimclydegm/salesforce-opens-agent-access-eases-claude-fee-plan-18k1
 - id: 2026-12-07-5
   claim: Salesforce Premium Agentic Security will reach general availability on 21 January 2027.
   by: Salesforce
