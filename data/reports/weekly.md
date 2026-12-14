@@ -1,27 +1,27 @@
-Data Governance Signal — week 6 Dec – 12 Dec 2026
+Data Governance Signal — week 7 Dec – 13 Dec 2026
 
-Visits:      196  (-2% on the week before: 200)
+Visits:      197  (-2% on the week before: 200)
 Page views:  206  (+3% on the week before: 200)
 
 Most read:
     28  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
-    16  /
     12  /news/spain-s-aepd-publishes-guide-on-biometric-access-control-tightening-ne/
+    10  /
+    10  /enforcement/
      9  /news/advocacy-groups-ask-dutch-privacy-regulator-to-investigate-microsoft-o/
-     8  /enforcement/
 
 Countries:
-    57  US
-    33  SG
-    31  CN
-    10  NL
+    55  US
+    36  SG
+    34  CN
+     8  NL
      8  ES
 
 Where visitors came from:
-   181  (direct)
-    10  datagovernancesignal.com
+   183  (direct)
+     9  datagovernancesignal.com
      4  www.bing.com
-     4  www.facebook.com
+     3  m.baidu.com
      3  chatgpt.com
 
 Published this week: 40 stories

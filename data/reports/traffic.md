@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-13T21:17:42Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-14T00:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**360 visits · 360 page views** this month (bots excluded)
+**370 visits · 370 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -18,7 +18,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-09 | 30 | 30 |
 | 2026-12-10 | 20 | 20 |
 | 2026-12-12 | 20 | 20 |
-| 2026-12-13 | 10 | 10 |
+| 2026-12-13 | 20 | 20 |
 
 ## Top pages
 
@@ -28,15 +28,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
+- /news/white-house-orders-us-federal-agencies-to-inventory-and-risk-assess-in/ — 10
 - /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
 - /news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/ — 10
-- /news/white-house-orders-us-federal-agencies-to-inventory-and-risk-assess-in/ — 10
-- /opinion/ — 10
+- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 10
 
 ## Countries
 
 - US — 100
-- SG — 70
+- SG — 80
 - CN — 50
 - FR — 20
 - JP — 20
@@ -48,4 +48,4 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 360
+- (direct) — 370
