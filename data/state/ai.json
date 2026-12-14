@@ -3700,6 +3700,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "379057645f508d6a": {
+   "at": "2026-12-14T15:17:36Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Advocacy event report on spyware victims meeting MEPs; no new regulation or enforcement with a data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3796d2a93a3b08de": {
    "at": "2026-11-25T12:17:37Z",
    "categories": [
@@ -5826,6 +5837,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5404ed8ea35c16f6": {
+   "at": "2026-12-14T15:17:36Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Notice of a temporary portal outage; no governance substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5421e35f45aaecb8": {
    "at": "2026-12-04T22:31:47Z",
    "categories": [
@@ -6450,6 +6470,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Policy commentary on data-centre economic development; no concrete data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5ebd2e9f7053746b": {
+   "at": "2026-12-14T15:17:36Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog on operating model for privacy expertise; generic thought-leadership without concrete new guidance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -15956,6 +15987,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ea118193ffb10794": {
+   "at": "2026-12-14T15:17:36Z",
+   "categories": [
+    "mdm",
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Explainer on canonical data models; vendor blog with general how-to content, so at most background value, and it leans toward generic thought-leadership.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "ea1a27d5dc27c15c": {
    "at": "2026-11-19T21:17:50Z",
    "categories": [
@@ -17540,8 +17583,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 298,
-   "usd": 14.7603
+   "calls": 299,
+   "usd": 14.7612
   }
  }
 }
