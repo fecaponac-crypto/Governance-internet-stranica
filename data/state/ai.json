@@ -2415,6 +2415,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "2240940b31ac6ae2": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog definition piece; generic thought-leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "22500a8ec4c22a9e": {
    "at": "2026-11-11T17:10:58Z",
    "categories": [],
@@ -4008,6 +4019,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "3d0dd91659ed91ef": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Analysis of emerging US legislative interest in AgeTech data protection and AI; background-level policy commentary with some privacy angle.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3d194c3cde7bb488": {
    "at": "2026-11-05T15:18:33Z",
    "categories": [
@@ -4935,6 +4958,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "476447014bb18753": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Military robotics media mention; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "47891174c123572e": {
    "at": "2026-11-17T18:17:58Z",
    "categories": [
@@ -5778,6 +5812,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "527a810ad3e03a3b": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Engineering internals of a cloud streaming service; no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "533702750fc1e62c": {
    "at": "2026-10-30T15:18:31Z",
    "categories": [],
@@ -5990,6 +6035,17 @@
    "importance": 2,
    "reason": "Guide to securely connecting Gemini Enterprise to warehouse data with governance controls; practical but largely a how-to, so modest importance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "5762eba7da0e3be1": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Feature story on AI voice clones without concrete governance development.",
+   "relevant": false,
    "same_story_as": null
   },
   "57c958c23ae4bd74": {
@@ -6743,6 +6799,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "64d147cd49dccafd": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Overview of state legislative restrictions on mental health chatbots; relevant to AI and data rules but analytical rather than a new decision.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "64daaf919430282b": {
    "at": "2026-11-06T12:18:30Z",
    "categories": [],
@@ -7448,6 +7516,17 @@
    "importance": 3,
    "reason": "Banks tightening AI agent controls after testing bypass is practical AI governance practice, though related to the supervisors story already covered.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "6e193bdfd5bda7d9": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic CDO role piece with no concrete content in excerpt.",
+   "relevant": false,
    "same_story_as": null
   },
   "6e405fffb2f24425": {
@@ -8368,6 +8447,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7aa6d15560249db4": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Think-tank media mention on chip export tracking; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7aaeb5f4a57fd1b6": {
    "at": "2026-11-17T18:17:58Z",
    "categories": [
@@ -8422,6 +8512,17 @@
    "of": "california-privacy-regulator-fines-hertz-1-55-million-over-ignored-opt",
    "reason": "Covers a CCPA opt-out enforcement settlement with Lyft, actionable for compliance teams.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "7b2f6f0ec0c83b29": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog listicle on lineage requirements; vendor marketing/how-to.",
+   "relevant": false,
    "same_story_as": null
   },
   "7b541a87643652cd": {
@@ -10070,6 +10171,17 @@
    "primary_found": true,
    "reason": "Comments to EDPB on draft guidelines on web scraping for AI training, a regulator consultation affecting how personal data is used for AI.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "9604fed234790a17": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Op-ed on military robotics; no data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "96111808951c976e": {
@@ -11722,6 +11834,17 @@
    "importance": 1,
    "reason": "Vendor blog opinion on job titles and word order; generic thought-leadership without actionable guidance.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "affb0da66da022f5": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "US House hearing on AI and cybersecurity policy foreshadowing 2027 debates; legislative process but no concrete obligation yet, worth knowing.",
+   "relevant": true,
    "same_story_as": null
   },
   "b01f8526dc73d1e3": {
@@ -15666,6 +15789,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e613e27d36d53744": {
+   "at": "2026-12-14T18:17:40Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing blog on AML fines and data gaps.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e67138ad05cfc5c1": {
    "at": "2026-12-07T08:35:19Z",
    "categories": [
@@ -17583,8 +17717,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 299,
-   "usd": 14.7612
+   "calls": 300,
+   "usd": 14.7625
   }
  }
 }

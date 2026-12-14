@@ -1,13 +1,21 @@
 # Inflow report
 
-Last run: **2026-12-14T15:17:25Z** · sources checked: 81 · failed: 1 · new items this run: 4
+Last run: **2026-12-14T18:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 12
 
-## New items, last 48 hours (18)
+## New items, last 48 hours (30)
+
+### High priority sources
+
+| Date | Source | Title |
+|---|---|---|
+| 2026-12-14 | IAPP — International Association of Privacy Professionals | [US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs](https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-14 | Future of Privacy Forum | [Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026](https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/) |
+| 2026-12-14 | Future of Privacy Forum | [Legislative Restrictions for Chatbots in Mental Health Treatment Contexts](https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/) |
 | 2026-12-14 | Alation Blog | [December 14, 2026 Canonical Data Models Explained: Benefits, Tools, and How to Get Started How canonical data models cut integration work, when they pay off, how to build one without creating a bottleneck, and… Read More](https://www.alation.com/blog/canonical-data-models-explained-benefits-tools-getting-started/) |
 | 2026-12-14 | OneTrust Blog | [The New Operating Model: Embedding Privacy Expertise Across the Business Privacy Automation](https://www.onetrust.com/blog/the-new-operating-model-embedding-privacy-expertise-across-the-business/) |
 | 2026-12-14 | CDO Magazine | [Leadership Moves City and County of Honolulu Names Jared Kuroiwa Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/city-and-county-of-honolulu-names-jared-kuroiwa-chief-data-officer) |
@@ -16,7 +24,9 @@ Last run: **2026-12-14T15:17:25Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Tech Policy Press | [Is EU Privacy Law Ready for Physical AI?](https://techpolicy.press/is-eu-privacy-law-ready-for-physical-ai) |
 | 2026-12-14 | Euractiv | [THE HACK: Sovereign cloud law splits groups](https://www.rapporteur.com/news/the-hack-sovereign-cloud-law-splits-groups/) |
 | 2026-12-14 | DATAVERSITY | [Ask a Data Ethicist: AI Governance – Where Do We Go From Here?](https://www.dataversity.net/articles/ask-a-data-ethicist-ai-governance-where-do-we-go-from-here/) |
+| 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
 | 2026-12-13 | Privacy World (Squire Patton Boggs) | [Making a List, Checking It Twice: 2026 VPPA Year in Review](https://www.privacyworld.blog/2026/12/making-a-list-checking-it-twice-2026-vppa-year-in-review/) |
+| 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
 | 2026-11-30 | Snowflake Blog | [Open Data Sharing : pourquoi les standards ouverts sont essentiels \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/fr/blog/open-data-sharing-vs-databricks-opensharing) |
 | 2026-11-24 | Snowflake Blog | [Observabilité d’Iceberg dans Snowflake Horizon Catalog](https://www.snowflake.com/content/snowflake-site/global/fr/blog/iceberg-observability-horizon-catalog) |
 
@@ -24,6 +34,10 @@ Last run: **2026-12-14T15:17:25Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-14 | DataHub Blog (open source metadata platform) | [Data Lineage Requirements: What to Ask For in a Context Platform](https://datahub.com/blog/data-lineage-requirements/) |
+| 2026-12-14 | MIT Technology Review | [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
+| 2026-12-14 | DataHub Blog (open source metadata platform) | [What Is Data Context? The Four Dimensions and How to Keep Them Current](https://datahub.com/blog/what-is-data-context/) |
+| 2026-12-14 | Google Cloud Blog — Data Analytics | [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) |
 | 2026-12-14 | Autorité de protection des données (Belgium) | [Portail APD indisponible ce 15/12 entre 9:00 et 13:30](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/14/portail-apd-indisponible-ce-1512-entre-900-et-1330) |
 | 2026-12-14 | European Digital Rights (EDRi) | [People targeted by spyware bring their demands for justice to the European Parliament](https://edri.org/our-work/people-targeted-by-spyware-bring-their-demands-for-justice-to-the-european-parliament/) |
 | 2026-12-14 | LfDI Baden-Württemberg (Germany) | [Datenfreiheit #56: Datenschutz, Informationsfreiheit, Kettensäge](https://www.baden-wuerttemberg.datenschutz.de/datenfreiheit-56-datenschutz-informationsfreiheit-kettensaege/) |
@@ -31,11 +45,14 @@ Last run: **2026-12-14T15:17:25Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Computer Weekly — IT security | [Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience](https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience) |
 | 2026-12-14 | Computer Weekly — IT security | [What happens when encryption expires before our secrets do?](https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do) |
 | 2026-12-14 | Computer Weekly — IT security | [Where to put the human in an agentic workflow](https://www.computerweekly.com/feature/Where-to-put-the-human-in-an-agentic-workflow) |
+| 2026-12-13 | Center for Security and Emerging Technology (CSET) | [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/) |
+| 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Humanoid robot soldier wows China air show, but combat use may be years away](https://cset.georgetown.edu/article/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away/) |
+| 2026-12-07 | Center for Security and Emerging Technology (CSET) | [Beyond humanoids: China’s military robotics ambitions](https://cset.georgetown.edu/article/beyond-humanoids-chinas-military-robotics-ambitions/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 8× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 9× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
