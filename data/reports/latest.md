@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-14T03:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-14T05:41:53Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
 ## New items, last 48 hours (4)
 
@@ -21,7 +21,7 @@ Last run: **2026-12-14T03:17:27Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 3× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 4× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
