@@ -1,8 +1,8 @@
 ---
 title: "NIST opens comment on draft IR 8605 control overlays for securing 'SI' systems"
-date: 2026-12-14
-dek: "The first two volumes of the COSIS series explain how existing security and privacy controls apply across the life cycle of statistical and machine learning systems. Comments close on 12 February 2027."
-whyItMatters: "The overlays treat life-cycle accountability across the supply chain as part of the control set, so data and AI system owners will need to show who handles data at each stage, including external providers. CDO Magazine suggests that data access, traceability and privacy safeguards become central controls. Teams that map AI systems to NIST controls should review the drafts and consider responding before February. They can also test whether their data inventories and lineage records could provide the evidence the overlays would require."
+date: 2026-12-11
+dek: "The first two volumes of the COSIS series set out a method for tailoring SP 800-53 controls to AI systems and propose a starting control set for predictive systems. Comments close on 12 February 2027."
+whyItMatters: "The overlays explain how each control applies at each stage of the system life cycle and are meant to support accountability across the supply chain, so data and AI system owners may need to show who handles data at each stage, including external providers. CDO Magazine suggests that data access, traceability and privacy safeguards become central controls. Teams that map AI systems to NIST controls should review the drafts and consider responding before February. They can also test whether their data inventories and lineage records could provide the evidence the overlays would require."
 categories: [ai-governance, security, privacy]
 institutions: [nist]
 whoShouldCare: ["CISO", "AI governance lead", "CDO", "DPO"]
@@ -29,8 +29,8 @@ card:
   caption: "Comment deadline for NIST's draft IR 8605 control overlays for SI systems"
 ---
 
-NIST has published initial public drafts of the first two volumes of Interagency Report 8605, **Control Overlays for SI Systems (COSIS)**: IR 8605 and IR 8605A. NIST notes that it now uses "super intelligence" (SI) in its communications, following a 29 September 2026 executive order. According to CDO Magazine, the drafts were released on 11 December and cover systems using statistical and machine learning techniques.
+NIST has published initial public drafts of the first two volumes of Interagency Report 8605, **Control Overlays for SI Systems (COSIS)**: IR 8605 and IR 8605A. NIST notes that it now uses "super intelligence" (SI) in its communications, following a 29 September 2026 executive order. The drafts were released on 11 December. IR 8605 sets out the overlay methodology, from scoping and a notional risk assessment to risk-to-control mapping and control tailoring. IR 8605A proposes a starting set of **SP 800-53 controls** for predictive systems.
 
-Each overlay adjusts organisation-defined parameters and shows how individual controls address specific cybersecurity and privacy risks. It also gives supplemental guidance on applying controls at each stage of the system life cycle, intended to support accountability across the supply chain.
+Each overlay adjusts organisation-defined parameters and shows how individual controls address specific cybersecurity and privacy risks. It also gives supplemental guidance on applying controls at each stage of the system life cycle, which NIST says is meant to encourage communication and accountability across the supply chain.
 
 Comments are open until **12 February 2027**, using NIST's templates. NIST plans further volumes in 2027 on generative and agentic systems and on secure software development.
