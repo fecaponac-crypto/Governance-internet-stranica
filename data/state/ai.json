@@ -1606,6 +1606,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "17f5ce3ab385143d": {
+   "at": "2026-12-14T06:17:35Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic newsletter issue with no specific governance news or concrete content in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "17faeada10e472c5": {
    "at": "2026-11-24T13:47:32Z",
    "categories": [
@@ -1927,6 +1936,15 @@
    "importance": 3,
    "reason": "Meta agreeing to change Instagram and Facebook complaint processes to avoid an EU fine under the DSA is a concrete change to reporting mechanisms, though the excerpt is brief and source reliability is moderate.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "1cf6cd92fe5c1f9a": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Podcast episode with no substantive news detail in the excerpt.",
+   "relevant": false,
    "same_story_as": null
   },
   "1d74e8f145eb674c": {
@@ -2386,6 +2404,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "222250b33166ba9f": {
+   "at": "2026-12-14T09:17:45Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion piece on AI governance with no concrete practitioner guidance or news hook visible in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "22500a8ec4c22a9e": {
    "at": "2026-11-11T17:10:58Z",
    "categories": [],
@@ -2423,6 +2452,18 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Investment scam survey; fraud news without a data governance, privacy or AI governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "22c9913202ecf038": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Analytical commentary on GDPR and physical AI with no new fact or concrete development; at most background opinion.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9150,6 +9191,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "87f6da49e23c5d52": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive vendor opinion piece on AI cyber security; generic thought-leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "8815af7e70941b21": {
    "at": "2026-11-13T18:17:41Z",
    "categories": [],
@@ -10459,6 +10509,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Report-style commentary on connected car privacy; general awareness piece without a specific new regulation, decision or guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "9c934d2cc4ff4889": {
+   "at": "2026-12-14T09:17:45Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic commentary on human oversight in agentic workflows; no news event or concrete practical guidance visible in the excerpt.",
    "relevant": false,
    "same_story_as": null
   },
@@ -12374,6 +12435,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor community showcase of a product's MCP server, not news of substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "b9b2738057363f81": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General consumer tips on online manipulation; no concrete governance consequence for organisations.",
    "relevant": false,
    "same_story_as": null
   },
@@ -14476,6 +14546,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d4b863dcfdbcba45": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion on quantum-cybersecurity investing; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d4c022aa68ef2403": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [
@@ -15133,6 +15212,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e0e1222e1b5d3a1b": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup with only headline teasers; no substantive detail to judge.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e10de946084425f9": {
    "at": "2026-11-19T06:17:40Z",
    "categories": [
@@ -15487,6 +15575,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e4f7320ab03bd260": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Leadership appointment news; hiring/people moves are not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e56748189ae13ff4": {
    "at": "2026-11-16T15:17:47Z",
    "categories": [
@@ -15822,6 +15919,15 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Advocacy recommendations to the FTC on impersonation scams; no pending binding rule yet.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "e99a30d9b7e0e09c": {
+   "at": "2026-12-14T12:17:46Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing playbook; generic thought-leadership without a genuine launch or research finding.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17434,8 +17540,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 294,
-   "usd": 14.4884
+   "calls": 298,
+   "usd": 14.7603
   }
  }
 }

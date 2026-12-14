@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-14T05:42:06Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-14T12:17:54Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**380 visits · 380 page views** this month (bots excluded)
+**410 visits · 420 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -19,7 +19,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-10 | 20 | 20 |
 | 2026-12-12 | 20 | 20 |
 | 2026-12-13 | 20 | 20 |
-| 2026-12-14 | 10 | 10 |
+| 2026-12-14 | 40 | 50 |
 
 ## Top pages
 
@@ -28,25 +28,26 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
-- /news/white-house-orders-us-federal-agencies-to-inventory-and-risk-assess-in/ — 10
-- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
 - /news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/ — 10
 - /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 10
+- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
 
 ## Countries
 
-- US — 110
+- US — 120
 - SG — 80
 - CN — 50
-- FR — 20
 - JP — 20
-- NL — 10
+- DE — 20
+- FR — 20
 - IN — 10
-- CA — 10
-- VN — 10
 - AE — 10
+- NL — 10
+- CA — 10
 
 ## Referrers
 
-- (direct) — 380
+- (direct) — 410
+- datagovernancesignal.com — 10

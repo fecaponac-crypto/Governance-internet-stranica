@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-14T05:42:05Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-14T12:17:46Z** · candidates 8 · scored 8 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$14.49** of $45 budget (294 calls)
+AI spend this month: **$14.76** of $45 budget (298 calls)
 
 ## This run
 
@@ -10,18 +10,18 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Leadership appointment news; hiring/people moves are not relevant.
+- (1) General consumer tips on online manipulation; no concrete governance consequence for organisations.
+- (1) Podcast episode with no substantive news detail in the excerpt.
+- (1) Vendor marketing playbook; generic thought-leadership without a genuine launch or research finding.
+- (2) Analytical commentary on GDPR and physical AI with no new fact or concrete development; at most background opinion.
+- (1) Newsletter roundup with only headline teasers; no substantive detail to judge.
+- (1) Executive vendor opinion piece on AI cyber security; generic thought-leadership.
+- (1) Opinion on quantum-cybersecurity investing; no data governance angle.
+- (1) Generic opinion piece on AI governance with no concrete practitioner guidance or news hook visible in the excerpt.
+- (1) Generic commentary on human oversight in agentic workflows; no news event or concrete practical guidance visible in the excerpt.
+- (1) Generic newsletter issue with no specific governance news or concrete content in the excerpt.
 - (2) Year-in-review of VPPA litigation; law-firm retrospective with some practical relevance but no new single development; rated low. Overlaps with the Supreme Court VPPA ruling already covered, adding no new fact.
 - (1) Vendor blog marketing comparing open data sharing standards; no genuine launch, acquisition or research finding.
 - (1) Vendor product feature explainer on Iceberg observability; marketing rather than a genuine launch or research finding.
 - (1) Vendor blog marketing promoting its own product and an analyst rating; no genuine launch, acquisition or research finding.
-- (2) Survey on AI readiness and data foundations for scaling AI; relevant to governed-data strategy, though it is a survey with no concrete regulatory consequence and the excerpt is empty.
-- (1) Event-style community/executive forum piece with generic thought-leadership framing and no concrete governance development or excerpt to judge from.
-- (2) Institutional deadlock over privacy watchdog appointment is a governance process item with limited direct practitioner impact; worth knowing.
-- (2) Dispute over Home Office backdoor order and expert evidence is a legal development on encryption and surveillance; limited direct governance consequence.
-- (1) Apparent cyber attack on DIY chains is a breach report with thin detail in excerpt; no clear governance angle beyond general security news.
-- (1) Vendor marketing blog on consent management with no news development.
-- (2) Vendor blog on ML monitoring; generic thought-leadership without governance news.
-- (1) Vendor blog event/thought-leadership promotion about expertise and AI; not news.
-- (2) Vendor blog on data drift monitoring; generic how-to, not news.
-- (1) Vendor how-to blog on data products; marketing rather than genuine launch or research.
-- (2) Political nominations for cyber agencies; no data governance angle.
