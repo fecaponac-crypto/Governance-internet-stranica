@@ -466,3 +466,80 @@
   made: 2026-12-07
   due: 2027-12-31
   status: open
+- id: 2026-12-14-1
+  claim: No participant in the CalPrivacy-led GPC sweep will have publicly announced an enforcement action or settlement arising from the sweep by 8 February 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Opt-out signals become an enforcement priority, three weeks before browsers must send them'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-14/
+  made: 2026-12-14
+  due: 2027-02-08
+  confidence: 80
+  status: open
+- id: 2026-12-14-2
+  claim: Meta will lodge an appeal to the Court of Justice against the General Court's judgment in Case T-8/24 by 28 February 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Opt-out signals become an enforcement priority, three weeks before browsers must send them'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-14/
+  made: 2026-12-14
+  due: 2027-02-28
+  confidence: 70
+  status: open
+- id: 2026-12-14-3
+  claim: CalPrivacy will publish consumer guidance on enabling opt-out preference signals at privacy.ca.gov by 31 March 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Opt-out signals become an enforcement priority, three weeks before browsers must send them'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-14/
+  made: 2026-12-14
+  due: 2027-03-31
+  confidence: 75
+  status: open
+- id: 2026-12-14-4
+  claim: At least one of Amazon or Microsoft will bring an action before the EU General Court challenging its DMA cloud gatekeeper designation by 28 February 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Opt-out signals become an enforcement priority, three weeks before browsers must send them'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-14/
+  made: 2026-12-14
+  due: 2027-02-28
+  confidence: 40
+  status: open
+- id: 2026-12-14-5
+  claim: CalPrivacy will post consumer guidance on turning on opt-out preference signals in browsers at privacy.ca.gov in early 2027.
+  by: California Privacy Protection Agency (CalPrivacy)
+  role: California state privacy regulator
+  quote: In early 2027 CalPrivacy will post guidance for consumers about how to turn on OOPS in browsers at privacy.ca.gov.
+  source:
+    title: CalPrivacy, Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers' Right to Opt-Out of the Sale of Their Personal Information through Opt-out Preference Signals
+    url: https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/
+  made: 2026-12-14
+  due: 2027-03-31
+  status: open
+- id: 2026-12-14-6
+  claim: Simple opt-out privacy tools will be available in all web browsers following the Opt Me Out Act.
+  by: California Privacy Protection Agency (CalPrivacy)
+  role: California state privacy regulator
+  quote: Thanks to the new law, simple privacy tools will soon be available in all web browsers
+  source:
+    title: CalPrivacy, Nationwide Partners Announce Bipartisan Privacy Sweep to Enforce Consumers' Right to Opt-Out of the Sale of Their Personal Information through Opt-out Preference Signals
+    url: https://privacy.ca.gov/2026/12/calprivacy-nationwide-partners-announce-bipartisan-privacy-sweep-opt-out-preference-signals/
+  made: 2026-12-14
+  due: 2027-01-01
+  status: open
+- id: 2026-12-14-7
+  claim: At the end of the six-month compliance period, the CNIL will verify the French finance ministry's compliance with the formal notice.
+  by: CNIL
+  role: French data protection authority
+  quote: À l’issue du délai de mise en conformité de six mois, la CNIL s’assurera du respect par le ministère de cette mise en demeure.
+  source:
+    title: 'Cybersécurité : la CNIL met en demeure la direction générale des finances publiques (DGFIP)'
+    url: https://www.cnil.fr/fr/mise-en-demeure-dgfip
+  made: 2026-12-14
+  due: 2027-06-30
+  status: open
