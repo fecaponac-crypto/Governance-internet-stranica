@@ -14,7 +14,7 @@ status:
   detail: "noyb has appealed the dismissal to Austria's Federal Administrative Court"
 enforcement:
   case: noyb-amazon-access-request-cnpd-dsb
-  action: "Complaint dismissed"
+  action: "Complaint"
   authority: "Austrian DSB, on a binding draft by Luxembourg's CNPD"
   parties: "Amazon Europe Core S.à r.l., Amazon EU S.à r.l., Amazon Services Europe S.à r.l., Amazon Media EU S.à r.l."
   framework: "GDPR"
