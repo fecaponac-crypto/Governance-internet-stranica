@@ -21,7 +21,7 @@ sources:
     title: "A risky bet on \"AI\": Why CADA won't deliver digital sovereignty, and what will"
     url: "https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/"
     primary: true
-related: []
+related: [digitaleurope-urges-eu-to-limit-strict-cloud-sovereignty-rules-to-sens]
 card:
   figure: "Open source"
   caption: "EDRi wants open source as default for publicly funded software under CADA"
