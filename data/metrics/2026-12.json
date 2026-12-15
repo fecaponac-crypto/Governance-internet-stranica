@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-14T21:18:07Z",
+ "updated": "2026-12-15T00:17:37Z",
  "portal": {
-  "published_total": 245,
-  "published_this_month": 65,
+  "published_total": 246,
+  "published_this_month": 66,
   "published_this_month_by_importance": {
-   "3": 44,
+   "3": 45,
    "4": 11,
    "2": 10
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 418,
-  "runs": 137,
-  "runs_with_failed_sources": 34,
+  "items_collected": 419,
+  "runs": 138,
+  "runs_with_failed_sources": 35,
   "triage_decisions": {
-   "skipped": 325,
+   "skipped": 326,
    "failed": 12,
    "drafted": 69,
    "duplicate": 13
   },
-  "ai_spend_usd": 14.8666,
+  "ai_spend_usd": 14.8673,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 65,
+  "drafts_published": 66,
   "drafts_rejected": 3
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 440,
-  "visits": 410,
+  "page_views": 450,
+  "visits": 420,
   "bots_excluded": true,
   "by_day": [
    {
@@ -94,8 +94,8 @@
    },
    {
     "date": "2026-12-14",
-    "page_views": 70,
-    "visits": 40
+    "page_views": 80,
+    "visits": 50
    }
   ],
   "top_pages": [
@@ -104,7 +104,7 @@
     "page_views": 60
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
@@ -124,6 +124,10 @@
     "page_views": 20
    },
    {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
     "page_views": 20
    },
@@ -132,60 +136,36 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/",
-    "page_views": 10
-   },
-   {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "requestPath": "/legislation/",
     "page_views": 10
    }
   ],
   "countries": [
    {
-    "countryName": "US",
-    "page_views": 120
-   },
-   {
-    "countryName": "SG",
-    "page_views": 80
-   },
-   {
-    "countryName": "CN",
-    "page_views": 50
-   },
-   {
-    "countryName": "JP",
-    "page_views": 20
-   },
-   {
     "countryName": "FR",
-    "page_views": 20
+    "page_views": 100
    },
    {
     "countryName": "HR",
-    "page_views": 20
+    "page_views": 100
    },
    {
-    "countryName": "DE",
-    "page_views": 20
+    "countryName": "PE",
+    "page_views": 100
    },
    {
-    "countryName": "NL",
-    "page_views": 10
+    "countryName": "HK",
+    "page_views": 100
    },
    {
-    "countryName": "AE",
-    "page_views": 10
-   },
-   {
-    "countryName": "CA",
-    "page_views": 10
+    "countryName": "JP",
+    "page_views": 100
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 410
+    "page_views": 420
    },
    {
     "refererHost": "datagovernancesignal.com",

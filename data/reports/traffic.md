@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-14T21:18:07Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-15T00:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**410 visits · 440 page views** this month (bots excluded)
+**420 visits · 450 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -19,35 +19,30 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-10 | 20 | 20 |
 | 2026-12-12 | 20 | 20 |
 | 2026-12-13 | 20 | 20 |
-| 2026-12-14 | 40 | 70 |
+| 2026-12-14 | 50 | 80 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
 - / — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - /opinion/ — 20
-- /news/greek-dpa-fines-teleperformance-greece-100-000-over-a-former-employee/ — 10
-- /news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/ — 10
+- /legislation/ — 10
 
 ## Countries
 
-- US — 120
-- SG — 80
-- CN — 50
-- JP — 20
-- FR — 20
-- HR — 20
-- DE — 20
-- NL — 10
-- AE — 10
-- CA — 10
+- FR — 100
+- HR — 100
+- PE — 100
+- HK — 100
+- JP — 100
 
 ## Referrers
 
-- (direct) — 410
+- (direct) — 420
 - datagovernancesignal.com — 30

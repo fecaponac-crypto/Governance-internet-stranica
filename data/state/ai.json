@@ -11426,6 +11426,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a90d38774f4c63c5": {
+   "at": "2026-12-15T00:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same Supreme Court VPPA ruling already covered in existing article.",
+   "relevant": false,
+   "same_story_as": "us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con"
+  },
   "a912434846b45192": {
    "at": "2026-10-28T12:18:28Z",
    "categories": [
@@ -17778,8 +17789,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 303,
-   "usd": 14.8666
+   "calls": 304,
+   "usd": 14.8673
   }
  }
 }

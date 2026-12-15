@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-14T21:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 5
+Last run: **2026-12-15T00:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
-## New items, last 48 hours (35)
+## New items, last 48 hours (36)
 
 ### High priority sources
 
@@ -14,6 +14,7 @@ Last run: **2026-12-14T21:17:24Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-14 | Data Matters (Sidley Austin) | [U.S. Supreme Court Rejects Narrow Reading of “Consumer” Under the Video Privacy Protection Act](https://datamatters.sidley.com/2026/12/14/u-s-supreme-court-rejects-narrow-reading-of-consumer-under-the-video-privacy-protection-act/) |
 | 2026-12-14 | CDO Magazine | [Leadership From Governance to Agentic AI: Huntington’s Ursula Cottone on the Evolving Data and AI Leader Role](https://www.cdomagazine.tech/leadership/from-governance-to-agentic-ai-huntingtons-ursula-cottone-on-the-evolving-data-and-ai-leader-role) |
 | 2026-12-14 | CDO Magazine | [Artificial Intelligence Virginia Governor Proposes Limits on Algorithmic Wage and Price Setting](https://www.cdomagazine.tech/aiml/virginia-governor-proposes-limits-on-algorithmic-wage-and-price-setting) |
 | 2026-12-14 | CDO Magazine | [US Federal News Bureau NIST Proposes Security and Privacy Controls for AI Systems](https://www.cdomagazine.tech/us-federal-news-bureau/nist-proposes-security-and-privacy-controls-for-ai-systems) |
@@ -57,7 +58,7 @@ Last run: **2026-12-14T21:17:24Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 10× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 11× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
