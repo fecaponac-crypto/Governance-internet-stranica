@@ -5,8 +5,8 @@ Page views:  194  (-16% on the week before: 230)
 
 Most read:
     11  /opinion/
-    10  /
     10  /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/
+    10  /
      8  /news/dutch-ap-expands-ai-fundamental-rights-impact-assessment-pilot-to-23-o/
      7  /enforcement/
 

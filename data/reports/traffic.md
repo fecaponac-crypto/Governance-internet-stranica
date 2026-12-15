@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-15T00:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-15T01:52:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**420 visits · 450 page views** this month (bots excluded)
+**430 visits · 460 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -20,6 +20,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-12 | 20 | 20 |
 | 2026-12-13 | 20 | 20 |
 | 2026-12-14 | 50 | 80 |
+| 2026-12-15 | 10 | 10 |
 
 ## Top pages
 
@@ -28,21 +29,26 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
-- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
+- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - /opinion/ — 20
-- /legislation/ — 10
+- /news/norway-s-datatilsynet-warns-ai-agents-left-running-after-staff-move-on/ — 10
 
 ## Countries
 
-- FR — 100
-- HR — 100
-- PE — 100
-- HK — 100
-- JP — 100
+- US — 130
+- SG — 80
+- CN — 50
+- FR — 20
+- HR — 20
+- DE — 20
+- JP — 20
+- HK — 10
+- NL — 10
+- AE — 10
 
 ## Referrers
 
-- (direct) — 420
+- (direct) — 430
 - datagovernancesignal.com — 30
