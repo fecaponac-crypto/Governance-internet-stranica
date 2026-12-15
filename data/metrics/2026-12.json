@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-15T06:18:11Z",
+ "updated": "2026-12-15T09:19:04Z",
  "portal": {
   "published_total": 246,
   "published_this_month": 66,
@@ -12,18 +12,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 420,
-  "runs": 141,
-  "runs_with_failed_sources": 38,
+  "items_collected": 428,
+  "runs": 142,
+  "runs_with_failed_sources": 39,
   "triage_decisions": {
-   "skipped": 326,
+   "skipped": 333,
    "failed": 12,
-   "drafted": 70,
+   "drafted": 71,
    "duplicate": 13
   },
-  "ai_spend_usd": 15.0467,
+  "ai_spend_usd": 15.143,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
   "drafts_published": 66,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 470,
-  "visits": 440,
+  "page_views": 480,
+  "visits": 450,
   "bots_excluded": true,
   "by_day": [
    {
@@ -99,14 +99,18 @@
    },
    {
     "date": "2026-12-15",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    }
   ],
   "top_pages": [
    {
     "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
     "page_views": 60
+   },
+   {
+    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
+    "page_views": 30
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
@@ -137,11 +141,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/",
+    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
     "page_views": 10
    }
   ],
@@ -156,7 +156,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 50
+    "page_views": 60
    },
    {
     "countryName": "FR",
@@ -190,7 +190,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 440
+    "page_views": 450
    },
    {
     "refererHost": "datagovernancesignal.com",

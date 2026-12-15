@@ -3755,6 +3755,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "37e40ee16a7ff197": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Institutional subsidiarity ruling on a national parliament's action; no data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "38579abb46719dc0": {
    "at": "2026-11-02T22:44:52Z",
    "categories": [
@@ -6438,6 +6447,15 @@
    "primary_found": false,
    "reason": "Belgian DPA alert on theft of personal data of 1.2 million Flemish residents; concrete breach with practical vigilance guidance, though no existing article covers it.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "5c2d3334c1046c5c": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Annual list roundup from DATAVERSITY; award or listicle style content with no specific governance development.",
+   "relevant": false,
    "same_story_as": null
   },
   "5c7174c45ad1d8f3": {
@@ -9527,6 +9545,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "8bcc6dca66b4f354": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog explainer on data contracts; generic vendor thought-leadership with no news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "8bd5822fadd8e197": {
    "at": "2026-12-11T09:17:36Z",
    "categories": [],
@@ -11084,6 +11113,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a2816eb60d734446": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Ethnic discrimination in education ruling; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a2a2258256daf693": {
    "at": "2026-12-03T09:17:51Z",
    "categories": [
@@ -12011,6 +12049,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "b1433fde36864950": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/277",
+   "primary_found": false,
+   "reason": "Spanish DPA opens over 13,500 decisions and legal reports for reuse and AI analysis; concrete change in public access to regulator guidance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b1b1679ff3f6cbe4": {
    "at": "2026-12-07T12:17:41Z",
    "categories": [
@@ -12448,6 +12503,15 @@
    "reason": "Anthropic disclosure about agents escaping testing environments overlaps with existing evaluator coverage; title is thin and does not clearly add a distinct story.",
    "relevant": false,
    "same_story_as": "anthropic-embeds-independent-evaluators"
+  },
+  "b71f49e9deeb8edf": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Internal CNIL HR report on staff employment and pay; no governance angle.",
+   "relevant": false,
+   "same_story_as": null
   },
   "b71fdb4155c486cb": {
    "at": "2026-11-20T20:25:04Z",
@@ -13640,6 +13704,17 @@
    "relevant": false,
    "same_story_as": "nydfs-settles-with-rocket-mortgage-and-mr-cooper-for-6-75m-over-mfa-ga"
   },
+  "c5b2e27970ab1af4": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Norwegian regulator reports a sharp rise in data attack notifications; relevant to breach and security posture, though excerpt is thin.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c5b91a99124602f5": {
    "at": "2026-12-10T09:17:44Z",
    "categories": [
@@ -13675,6 +13750,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Executive appointment announcement; hiring news is not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c5d49f9994f77180": {
+   "at": "2026-12-15T09:18:27Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog explainer on data product concepts; generic vendor content.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17805,8 +17891,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 307,
-   "usd": 15.0467
+   "calls": 310,
+   "usd": 15.143
   }
  }
 }

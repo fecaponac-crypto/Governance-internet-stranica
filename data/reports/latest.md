@@ -1,19 +1,25 @@
 # Inflow report
 
-Last run: **2026-12-15T06:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-15T09:17:28Z** · sources checked: 81 · failed: 2 · new items this run: 8
 
-## New items, last 48 hours (37)
+## New items, last 48 hours (45)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
+| 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-799/23 Commission v Slovakia (Ethnic discrimination in education)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260179en.pdf) |
 | 2026-12-14 | IAPP — International Association of Privacy Professionals | [US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs](https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | CNIL (France) | [Rapport social unique](https://www.cnil.fr/fr/rapport-social-unique) |
+| 2026-12-15 | Datatilsynet (Norway) | [Kraftig økning i meldinger om dataangrep til Datatilsynet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/) |
+| 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD abre más de 13.500 resoluciones e informes jurídicos a la reutilización y al análisis con inteligencia artificial](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-abre-mas-de-13500-resoluciones-e-inforermes-juridicos-a-reutilizacion-y-analisis-con-ia) |
+| 2026-12-15 | DATAVERSITY | [DATAVERSITY Top 20 of 2026](https://www.dataversity.net/articles/dataversity-top-20/) |
 | 2026-12-15 | noyb — European Center for Digital Rights | [noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon](https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon) |
 | 2026-12-14 | Data Matters (Sidley Austin) | [U.S. Supreme Court Rejects Narrow Reading of “Consumer” Under the Video Privacy Protection Act](https://datamatters.sidley.com/2026/12/14/u-s-supreme-court-rejects-narrow-reading-of-consumer-under-the-video-privacy-protection-act/) |
 | 2026-12-14 | CDO Magazine | [Leadership From Governance to Agentic AI: Huntington’s Ursula Cottone on the Evolving Data and AI Leader Role](https://www.cdomagazine.tech/leadership/from-governance-to-agentic-ai-huntingtons-ursula-cottone-on-the-evolving-data-and-ai-leader-role) |
@@ -40,6 +46,8 @@ Last run: **2026-12-15T06:17:24Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | Semarchy Blog | [Data Product vs. Data-as-a-Product: What’s the Difference?](https://semarchy.com/blog/data-product-vs-data-as-a-product/) |
+| 2026-12-15 | Semarchy Blog | [What Are Data Contracts?](https://semarchy.com/blog/what-are-data-contracts/) |
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [Data Lineage Requirements: What to Ask For in a Context Platform](https://datahub.com/blog/data-lineage-requirements/) |
 | 2026-12-14 | MIT Technology Review | [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [What Is Data Context? The Four Dimensions and How to Keep Them Current](https://datahub.com/blog/what-is-data-context/) |
@@ -59,7 +67,8 @@ Last run: **2026-12-15T06:17:24Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 14× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **European Banking Authority (EBA)** — failed 1× in a row: `ReadTimeout: HTTPSConnectionPool(host='www.eba.europa.eu', port=443): Read timed out. (read timeout=25)`
+- **ISO — News** — failed 15× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
