@@ -9811,6 +9811,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "911e4f27c0081ad2": {
+   "at": "2026-12-15T06:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "noyb-appeals-austrianluxembourg-decision-dismissing-its-2019-access-re",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/276",
+   "primary_found": true,
+   "reason": "noyb legal action against Luxembourg and Austrian DPAs over handling of a GDPR access-request complaint against Amazon; concerns enforcement practice on data subject rights, no existing article covers it.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "912fbe92d84fe001": {
    "at": "2026-11-26T15:17:38Z",
    "categories": [
@@ -17789,8 +17805,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 304,
-   "usd": 14.8673
+   "calls": 307,
+   "usd": 15.0467
   }
  }
 }

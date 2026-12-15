@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-15T03:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-15T06:18:11Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**430 visits · 460 page views** this month (bots excluded)
+**440 visits · 470 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -20,24 +20,24 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-12 | 20 | 20 |
 | 2026-12-13 | 20 | 20 |
 | 2026-12-14 | 50 | 80 |
-| 2026-12-15 | 10 | 10 |
+| 2026-12-15 | 20 | 20 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - / — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
-- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
 - /opinion/ — 20
-- /news/norway-s-datatilsynet-warns-ai-agents-left-running-after-staff-move-on/ — 10
+- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
+- /news/advocate-general-says-dynamic-ip-addresses-can-be-personal-data-but-de/ — 10
 
 ## Countries
 
-- US — 130
+- US — 140
 - SG — 80
 - CN — 50
 - FR — 20
@@ -50,5 +50,5 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 430
+- (direct) — 440
 - datagovernancesignal.com — 30

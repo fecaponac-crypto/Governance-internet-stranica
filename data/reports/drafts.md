@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-15T03:17:36Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-15T06:17:34Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$14.87** of $45 budget (304 calls)
+AI spend this month: **$15.05** of $45 budget (307 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **noyb appeals Austrian–Luxembourg decision dismissing its 2019 access-request complaint against Amazon** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/276
 
 ## Recently skipped by triage
 
