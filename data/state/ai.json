@@ -12206,6 +12206,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "afd3a5924a11713a": {
+   "at": "2026-12-15T23:13:01Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic commentary on agent privileged access without a concrete new development; thought-leadership style piece with no new facts.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "afd7c1dcbafb4394": {
    "at": "2026-11-12T19:57:34Z",
    "categories": [
@@ -12375,6 +12386,17 @@
    "importance": 2,
    "reason": "Practical piece linking DSAR handling to data governance readiness; mostly general commentary from a lower-reliability outlet, so kept at worth knowing.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "b1d3b9374b733e19": {
+   "at": "2026-12-15T23:13:01Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing about an analyst leadership placement, not a genuine launch, acquisition or research finding.",
+   "relevant": false,
    "same_story_as": null
   },
   "b1e13078289432af": {
@@ -12884,6 +12906,17 @@
    "importance": 3,
    "of": "commission-designates-aws-and-microsoft-azure-as-the-first-dma-gatekee",
    "reason": "Covers EU Data Act cloud switching rules affecting CIO negotiating leverage and vendor lock-in, a concrete governance consequence for data platforms.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "b7836f0c88d8b4b3": {
+   "at": "2026-12-15T23:13:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "FPF report on Latin American data protection enforcement decisions gives practical cross-jurisdiction insight; a research report rather than breaking news, so modest importance.",
    "relevant": true,
    "same_story_as": null
   },
@@ -18294,8 +18327,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 341,
-   "usd": 17.1911
+   "calls": 342,
+   "usd": 17.1919
   }
  }
 }

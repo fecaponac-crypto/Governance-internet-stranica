@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-15T21:17:33Z** · sources checked: 81 · failed: 4 · new items this run: 3
+Last run: **2026-12-15T23:12:50Z** · sources checked: 81 · failed: 1 · new items this run: 3
 
-## New items, last 48 hours (75)
+## New items, last 48 hours (78)
 
 ### High priority sources
 
@@ -23,7 +23,9 @@ Last run: **2026-12-15T21:17:33Z** · sources checked: 81 · failed: 4 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | Future of Privacy Forum | [FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America](https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/) |
 | 2026-12-15 | OneTrust Blog | [The Role of the Privacy Office in Building an AI-Ready Enterprise AI Governance](https://www.onetrust.com/blog/the-role-of-the-privacy-office-in-building-an-ai-ready-enterprise/) |
+| 2026-12-15 | Microsoft Security Blog (incl. Purview) | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/) |
 | 2026-12-15 | CDO Magazine | [Digital Transformation Where Do Data and AI Create Real Enterprise Value? InPwr’s James Guidry Examines Three Technology Areas](https://www.cdomagazine.tech/digital-transformation/where-do-data-and-ai-create-real-enterprise-value-inpwrs-james-guidry-examines-three-technology-areas) |
 | 2026-12-15 | Alation Blog | [December 15, 2026 AI Governance Tools: 5 Leading Platforms Compared for Enterprises Five AI governance tools compared on inventory, regulatory mapping, workflows, and data foundations, plus how… Read More](https://www.alation.com/blog/ai-governance-tools/) |
 | 2026-12-15 | Data Matters (Sidley Austin) | [White House Issues NSPM-19, Strengthening American Cybersecurity in the Era of Super Intelligence: Implications for Funding, Incident Reporting, and Enforcement](https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/) |
@@ -66,6 +68,7 @@ Last run: **2026-12-15T21:17:33Z** · sources checked: 81 · failed: 4 · new it
 |---|---|---|
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/) |
 | 2026-12-15 | Google Cloud Blog — Data Analytics | [Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/) |
+| 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
 | 2026-12-15 | Computer Weekly — IT security | [Trusting agentic AI needs evidence, not vendor claims](https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims) |
 | 2026-12-15 | Precisely Blog | [Precisely Ironstream™ software brings IBM Z and IBM i into AI and observability](https://www.precisely.com/blog/cat-ibm-security/precisely-ironstream-software-brings-ibm-z-and-ibm-i-into-ai-and-observability/) |
 | 2026-12-15 | Computer Weekly — IT security | [Sainsbury’s latest UK business caught in Christmas cyber chaos](https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos) |
@@ -96,11 +99,8 @@ Last run: **2026-12-15T21:17:33Z** · sources checked: 81 · failed: 4 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
-- **ISO — News** — failed 19× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
-- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
+- **ISO — News** — failed 20× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
