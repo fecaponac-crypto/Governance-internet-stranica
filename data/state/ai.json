@@ -3139,6 +3139,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "2adbc6eaa62f5e39": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor comparison listicle, how-to style marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "2aeef20a7ae4c479": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [],
@@ -5333,6 +5342,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "4b49dab1de24b2da": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Breach news on a retailer with thin governance angle; low-reliability source and no concrete regulatory consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4b4b8357bb6643a1": {
    "at": "2026-11-16T18:17:45Z",
    "categories": [
@@ -7035,6 +7053,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "65ce97126c29a85a": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "security",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sweden-s-imy-reports-sharp-rise-in-breach-notifications-from-cyber-att",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/284",
+   "primary_found": false,
+   "reason": "Swedish regulator reports sharp rise in data breach notifications from intrusions, relevant to breach practice.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "65ee2a7efc923159": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -8666,6 +8701,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7aef75ea504c340c": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Testimony on military robotics, no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7b088942478bfea6": {
    "at": "2026-12-04T18:17:40Z",
    "categories": [],
@@ -8788,6 +8832,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Senate hold on CISA nominee is political process news, not a governance development in itself; overlaps with item 1 story.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "7cd3fe9b70e3a279": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership with vendor angle, no concrete governance news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9757,6 +9810,19 @@
    "error": "source not readable: HTTP 403",
    "importance": 3,
    "reason": "EU countries and Commissioner warn against facial recognition on smart glasses; regulator-level policy development with privacy implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "8c6c1597c45b4c3d": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "security",
+    "privacy"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu",
+   "reason": "Spanish AEPD reminder on strengthening security measures amid rising breaches; regulator guidance.",
    "relevant": true,
    "same_story_as": null
   },
@@ -11668,6 +11734,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a9257601ab834439": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "claims": 21,
+   "decision": "drafted",
+   "draft": "colorado-adopts-admt-rules-setting-presumption-of-material-influence-a",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/282",
+   "primary_found": true,
+   "reason": "Colorado adopts ADMT rules with concrete deployer and developer requirements.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a93c696d51d89767": {
    "at": "2026-11-05T15:18:33Z",
    "categories": [
@@ -12583,6 +12666,19 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Analyst retrospective on data and AI trends; some practitioner value but generic opinion, low importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "b5fb991eab43bb4e": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "cisa-warns-attackers-are-using-agentic-offensive-frameworks-to-speed-u",
+   "reason": "CISA and FBI alerts on malicious agentic AI use; notable for security teams managing AI agents.",
    "relevant": true,
    "same_story_as": null
   },
@@ -15149,6 +15245,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d74dd75dcea328f3": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "State aid ruling on Fehmarn Belt, no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d795f34684ade4cf": {
    "at": "2026-12-01T12:17:48Z",
    "categories": [
@@ -15960,6 +16065,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e376be3128611e0b": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Academic/analytical piece on DSA Article 28 age assurance; limited practitioner guidance, background-level.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e39a2f42a5da657c": {
    "at": "2026-11-12T09:17:32Z",
    "categories": [
@@ -16652,6 +16769,23 @@
    "importance": 1,
    "reason": "Newsletter roundup with vague excerpt; no specific data governance story identifiable from title and excerpt.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "ec36fcdb06465244": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "security",
+    "regulation"
+   ],
+   "claims": 22,
+   "decision": "drafted",
+   "draft": "trump-s-nspm-19-directs-us-agencies-to-offer-conditional-civil-penalty",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/283",
+   "primary_found": true,
+   "reason": "US presidential memorandum on cybersecurity incident reporting and enforcement affecting organisations.",
+   "relevant": true,
    "same_story_as": null
   },
   "ec4ea59350319b4f": {
@@ -17518,6 +17652,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f98d52ba889ea3ab": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Technical how-to on querying geospatial data, not governance news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f98e64db3340979f": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -17993,6 +18136,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ff8b9e4bdeb71560": {
+   "at": "2026-12-15T18:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor product feature announcement on lineage; modest product update, borderline vendor marketing.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "ff8c4388280a062e": {
    "at": "2026-11-24T21:17:40Z",
    "categories": [
@@ -18101,8 +18255,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 322,
-   "usd": 15.7346
+   "calls": 338,
+   "usd": 17.0694
   }
  }
 }

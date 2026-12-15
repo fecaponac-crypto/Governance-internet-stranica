@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-15T15:19:07Z",
+ "updated": "2026-12-15T18:21:15Z",
  "portal": {
   "published_total": 249,
   "published_this_month": 69,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 445,
-  "runs": 144,
-  "runs_with_failed_sources": 41,
+  "items_collected": 458,
+  "runs": 145,
+  "runs_with_failed_sources": 42,
   "triage_decisions": {
-   "skipped": 346,
+   "skipped": 354,
    "failed": 12,
-   "drafted": 75,
-   "duplicate": 13
+   "drafted": 78,
+   "duplicate": 15
   },
-  "ai_spend_usd": 15.7346,
+  "ai_spend_usd": 17.0694,
   "sources_active": 81,
   "sources_failing_now": 1
  },

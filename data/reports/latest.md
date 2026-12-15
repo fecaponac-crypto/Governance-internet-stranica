@@ -1,13 +1,17 @@
 # Inflow report
 
-Last run: **2026-12-15T15:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 11
+Last run: **2026-12-15T18:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 13
 
-## New items, last 48 hours (60)
+## New items, last 48 hours (72)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court In Case C-337/24 P Denmark v Commission (Fehmarn Belt)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260180en.pdf) |
+| 2026-12-15 | IAPP — International Association of Privacy Professionals | [Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn](https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn) |
+| 2026-12-15 | Inside Privacy (Covington & Burling) | [CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks](https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/) |
+| 2026-12-15 | Inside Privacy (Covington & Burling) | [Colorado Adopts ADMT Rules: Key Requirements for Deployers and Developers of ADMT](https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/) |
 | 2026-12-15 | IAPP — International Association of Privacy Professionals | [Personalized pricing: The current US regulatory landscape](https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request](https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
@@ -18,9 +22,15 @@ Last run: **2026-12-15T15:17:23Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | CDO Magazine | [Digital Transformation Where Do Data and AI Create Real Enterprise Value? InPwr’s James Guidry Examines Three Technology Areas](https://www.cdomagazine.tech/digital-transformation/where-do-data-and-ai-create-real-enterprise-value-inpwrs-james-guidry-examines-three-technology-areas) |
+| 2026-12-15 | Alation Blog | [December 15, 2026 AI Governance Tools: 5 Leading Platforms Compared for Enterprises Five AI governance tools compared on inventory, regulatory mapping, workflows, and data foundations, plus how… Read More](https://www.alation.com/blog/ai-governance-tools/) |
+| 2026-12-15 | Data Matters (Sidley Austin) | [White House Issues NSPM-19, Strengthening American Cybersecurity in the Era of Super Intelligence: Implications for Funding, Incident Reporting, and Enforcement](https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/) |
+| 2026-12-15 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Kraftig ökning av personuppgiftsincidenter som beror på dataintrång](https://www.imy.se/nyheter/kraftig-okning-av-personuppgiftsincidenter-som-beror-pa-dataintrang/) |
+| 2026-12-15 | Ataccama Blog | [Ataccama lineage is now everywhere your data is](https://www.ataccama.com/blog/ataccama-lineage-is-now-everywhere-your-data-is) |
 | 2026-12-15 | CDO Magazine | [Artificial Intelligence Gartner Finds Only 41% of Organizations Have a Formal AI Governance Framework](https://www.cdomagazine.tech/aiml/gartner-finds-only-41-of-organizations-have-a-formal-ai-governance-framework) |
 | 2026-12-15 | CDO Magazine | [US Federal News Bureau AI-Assisted Hacks Hit Nearly 80 US Government Agencies](https://www.cdomagazine.tech/us-federal-news-bureau/ai-assisted-hacks-hit-nearly-80-us-government-agencies) |
 | 2026-12-15 | CDO Magazine | [AI Governance The AI Governance Paradox: When Findings Outpace Decisions](https://www.cdomagazine.tech/ai-governance/the-ai-governance-paradox-when-findings-outpace-decisions) |
+| 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales) |
 | 2026-12-15 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar polisens användning av dna-baserade släktforskningsdatabaser](https://www.imy.se/nyheter/imy-granskar-polisens-anvandning-av-dna-baserade-slaktforskningsdatabaser/) |
 | 2026-12-15 | CDO Magazine | [Leadership Moves FDA Appoints Tiffany Branch Chief Data and Information Governance Officer and Director of ODIG](https://www.cdomagazine.tech/leadership-moves/fda-appoints-tiffany-branch-chief-data-and-information-governance-officer-and-director-of-odig) |
 | 2026-12-15 | CNIL (France) | [Rapport social unique](https://www.cnil.fr/fr/rapport-social-unique) |
@@ -46,14 +56,16 @@ Last run: **2026-12-15T15:17:23Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Euractiv | [THE HACK: Sovereign cloud law splits groups](https://www.rapporteur.com/news/the-hack-sovereign-cloud-law-splits-groups/) |
 | 2026-12-14 | DATAVERSITY | [Ask a Data Ethicist: AI Governance – Where Do We Go From Here?](https://www.dataversity.net/articles/ask-a-data-ethicist-ai-governance-where-do-we-go-from-here/) |
 | 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
-| 2026-12-13 | Privacy World (Squire Patton Boggs) | [Making a List, Checking It Twice: 2026 VPPA Year in Review](https://www.privacyworld.blog/2026/12/making-a-list-checking-it-twice-2026-vppa-year-in-review/) |
 | 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | Center for Security and Emerging Technology (CSET) | [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/) |
+| 2026-12-15 | Google Cloud Blog — Data Analytics | [Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/) |
 | 2026-12-15 | Precisely Blog | [Precisely Ironstream™ software brings IBM Z and IBM i into AI and observability](https://www.precisely.com/blog/cat-ibm-security/precisely-ironstream-software-brings-ibm-z-and-ibm-i-into-ai-and-observability/) |
+| 2026-12-15 | Computer Weekly — IT security | [Sainsbury’s latest UK business caught in Christmas cyber chaos](https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos) |
 | 2026-12-15 | European Digital Rights (EDRi) | [A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will](https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/) |
 | 2026-12-15 | Semarchy Blog | [What Is Semantic Drift and How Can You Stop It?](https://semarchy.com/blog/what-is-semantic-drift/) |
 | 2026-12-15 | Semarchy Blog | [What Is a Data Product Marketplace? Definition, Benefits & Types](https://semarchy.com/blog/data-product-marketplace/) |
@@ -82,7 +94,7 @@ Last run: **2026-12-15T15:17:23Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 17× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 18× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
