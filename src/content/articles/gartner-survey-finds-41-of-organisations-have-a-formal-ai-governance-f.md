@@ -16,7 +16,7 @@ sources:
   - name: "CDO Magazine"
     title: "Gartner finds only 41% of organizations have a formal AI governance framework"
     url: "https://www.cdomagazine.tech/aiml/gartner-finds-only-41-of-organizations-have-a-formal-ai-governance-framework"
-related: [tdwi-survey-finds-unstructured-data-is-the-top-governance-challenge-fo]
+related: [tdwi-survey-finds-unstructured-data-is-the-top-governance-challenge-fo, ey-survey-99-of-organisations-using-ai-agents-report-an-issue-or-near]
 card:
   figure: "41%"
   caption: "Share of organisations with a formal AI governance framework, per Gartner"
