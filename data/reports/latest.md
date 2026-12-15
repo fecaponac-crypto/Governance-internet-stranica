@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-15T09:17:28Z** · sources checked: 81 · failed: 2 · new items this run: 8
+Last run: **2026-12-15T12:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 6
 
-## New items, last 48 hours (45)
+## New items, last 48 hours (49)
 
 ### High priority sources
 
@@ -16,7 +16,10 @@ Last run: **2026-12-15T09:17:28Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | CDO Magazine | [Leadership Moves FDA Appoints Tiffany Branch Chief Data and Information Governance Officer and Director of ODIG](https://www.cdomagazine.tech/leadership-moves/fda-appoints-tiffany-branch-chief-data-and-information-governance-officer-and-director-of-odig) |
 | 2026-12-15 | CNIL (France) | [Rapport social unique](https://www.cnil.fr/fr/rapport-social-unique) |
+| 2026-12-15 | Ataccama Blog | [Top-rated for AI readiness, engineering and governance: How Ataccama is building data quality for the age of AI agents](https://www.ataccama.com/blog/top-rated-for-ai-readiness-engineering-and-governance-how-ataccama-is-building-data-quality-for-the-age-of-ai-agents) |
+| 2026-12-15 | Ataccama Blog | [On demand: Beyond predictions: Designing the human + agent data team for 2027](https://www.ataccama.com/webinar/on-demand-beyond-predictions-designing-the-human-agent-data-team-for-2027) |
 | 2026-12-15 | Datatilsynet (Norway) | [Kraftig økning i meldinger om dataangrep til Datatilsynet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/) |
 | 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD abre más de 13.500 resoluciones e informes jurídicos a la reutilización y al análisis con inteligencia artificial](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-abre-mas-de-13500-resoluciones-e-inforermes-juridicos-a-reutilizacion-y-analisis-con-ia) |
 | 2026-12-15 | DATAVERSITY | [DATAVERSITY Top 20 of 2026](https://www.dataversity.net/articles/dataversity-top-20/) |
@@ -39,13 +42,14 @@ Last run: **2026-12-15T09:17:28Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
 | 2026-12-13 | Privacy World (Squire Patton Boggs) | [Making a List, Checking It Twice: 2026 VPPA Year in Review](https://www.privacyworld.blog/2026/12/making-a-list-checking-it-twice-2026-vppa-year-in-review/) |
 | 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
-| 2026-11-30 | Snowflake Blog | [Open Data Sharing : pourquoi les standards ouverts sont essentiels \| Snowflake](https://www.snowflake.com/content/snowflake-site/global/fr/blog/open-data-sharing-vs-databricks-opensharing) |
-| 2026-11-24 | Snowflake Blog | [Observabilité d’Iceberg dans Snowflake Horizon Catalog](https://www.snowflake.com/content/snowflake-site/global/fr/blog/iceberg-observability-horizon-catalog) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | European Digital Rights (EDRi) | [A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will](https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/) |
+| 2026-12-15 | Semarchy Blog | [What Is Semantic Drift and How Can You Stop It?](https://semarchy.com/blog/what-is-semantic-drift/) |
+| 2026-12-15 | Semarchy Blog | [What Is a Data Product Marketplace? Definition, Benefits & Types](https://semarchy.com/blog/data-product-marketplace/) |
 | 2026-12-15 | Semarchy Blog | [Data Product vs. Data-as-a-Product: What’s the Difference?](https://semarchy.com/blog/data-product-vs-data-as-a-product/) |
 | 2026-12-15 | Semarchy Blog | [What Are Data Contracts?](https://semarchy.com/blog/what-are-data-contracts/) |
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [Data Lineage Requirements: What to Ask For in a Context Platform](https://datahub.com/blog/data-lineage-requirements/) |
@@ -67,8 +71,7 @@ Last run: **2026-12-15T09:17:28Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **European Banking Authority (EBA)** — failed 1× in a row: `ReadTimeout: HTTPSConnectionPool(host='www.eba.europa.eu', port=443): Read timed out. (read timeout=25)`
-- **ISO — News** — failed 15× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 16× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 
