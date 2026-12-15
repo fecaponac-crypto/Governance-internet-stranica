@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-15T18:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 13
+Last run: **2026-12-15T21:17:33Z** · sources checked: 81 · failed: 4 · new items this run: 3
 
-## New items, last 48 hours (72)
+## New items, last 48 hours (75)
 
 ### High priority sources
 
@@ -13,6 +13,7 @@ Last run: **2026-12-15T18:17:24Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | Inside Privacy (Covington & Burling) | [CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks](https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/) |
 | 2026-12-15 | Inside Privacy (Covington & Burling) | [Colorado Adopts ADMT Rules: Key Requirements for Deployers and Developers of ADMT](https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/) |
 | 2026-12-15 | IAPP — International Association of Privacy Professionals | [Personalized pricing: The current US regulatory landscape](https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape) |
+| 2026-12-15 | Hunton Privacy & Information Security Law Blog | [CalPrivacy Announces 2027 Inflation Adjustments to CCPA Monetary Thresholds, Fine and Penalty Amounts](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request](https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-799/23 Commission v Slovakia (Ethnic discrimination in education)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260179en.pdf) |
@@ -22,6 +23,7 @@ Last run: **2026-12-15T18:17:24Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | OneTrust Blog | [The Role of the Privacy Office in Building an AI-Ready Enterprise AI Governance](https://www.onetrust.com/blog/the-role-of-the-privacy-office-in-building-an-ai-ready-enterprise/) |
 | 2026-12-15 | CDO Magazine | [Digital Transformation Where Do Data and AI Create Real Enterprise Value? InPwr’s James Guidry Examines Three Technology Areas](https://www.cdomagazine.tech/digital-transformation/where-do-data-and-ai-create-real-enterprise-value-inpwrs-james-guidry-examines-three-technology-areas) |
 | 2026-12-15 | Alation Blog | [December 15, 2026 AI Governance Tools: 5 Leading Platforms Compared for Enterprises Five AI governance tools compared on inventory, regulatory mapping, workflows, and data foundations, plus how… Read More](https://www.alation.com/blog/ai-governance-tools/) |
 | 2026-12-15 | Data Matters (Sidley Austin) | [White House Issues NSPM-19, Strengthening American Cybersecurity in the Era of Super Intelligence: Implications for Funding, Incident Reporting, and Enforcement](https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/) |
@@ -64,6 +66,7 @@ Last run: **2026-12-15T18:17:24Z** · sources checked: 81 · failed: 1 · new it
 |---|---|---|
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/) |
 | 2026-12-15 | Google Cloud Blog — Data Analytics | [Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/) |
+| 2026-12-15 | Computer Weekly — IT security | [Trusting agentic AI needs evidence, not vendor claims](https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims) |
 | 2026-12-15 | Precisely Blog | [Precisely Ironstream™ software brings IBM Z and IBM i into AI and observability](https://www.precisely.com/blog/cat-ibm-security/precisely-ironstream-software-brings-ibm-z-and-ibm-i-into-ai-and-observability/) |
 | 2026-12-15 | Computer Weekly — IT security | [Sainsbury’s latest UK business caught in Christmas cyber chaos](https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos) |
 | 2026-12-15 | European Digital Rights (EDRi) | [A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will](https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/) |
@@ -93,9 +96,11 @@ Last run: **2026-12-15T18:17:24Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 18× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
+- **ISO — News** — failed 19× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

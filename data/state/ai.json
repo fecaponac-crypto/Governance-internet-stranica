@@ -5351,6 +5351,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "4b49db7e680aab93": {
+   "at": "2026-12-15T21:17:45Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "calprivacy-raises-ccpa-revenue-threshold-to-28-49m-and-lifts-fines-for",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/285",
+   "primary_found": true,
+   "reason": "Official regulator inflation adjustment to CCPA thresholds and fines effective 1 January 2027; concrete compliance impact, sourced from a reliable law-firm blog reporting an agency announcement.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "4b4b8357bb6643a1": {
    "at": "2026-11-16T18:17:45Z",
    "categories": [
@@ -6213,6 +6230,17 @@
    "importance": 2,
    "reason": "Coverage of stakeholder concerns over proposed AI rules on human review; background on regulatory debate, lower importance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "57e4ba042ed4d203": {
+   "at": "2026-12-15T21:17:45Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Generic opinion piece on agentic AI evidence; no new development or concrete guidance.",
+   "relevant": false,
    "same_story_as": null
   },
   "57e8b99945e8a314": {
@@ -10016,6 +10044,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor customer modernization story; marketing content.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "90b392eb9d9bed55": {
+   "at": "2026-12-15T21:17:45Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic vendor blog thought-leadership on privacy office role; no concrete news or actionable new fact.",
    "relevant": false,
    "same_story_as": null
   },
@@ -18255,8 +18294,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 338,
-   "usd": 17.0694
+   "calls": 341,
+   "usd": 17.1911
   }
  }
 }
