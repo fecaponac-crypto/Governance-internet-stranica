@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-15T12:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 6
+Last run: **2026-12-15T15:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 11
 
-## New items, last 48 hours (49)
+## New items, last 48 hours (60)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | IAPP — International Association of Privacy Professionals | [Personalized pricing: The current US regulatory landscape](https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape) |
+| 2026-12-15 | European Data Protection Board (EDPB) | [Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request](https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-799/23 Commission v Slovakia (Ethnic discrimination in education)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260179en.pdf) |
 | 2026-12-14 | IAPP — International Association of Privacy Professionals | [US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs](https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs) |
@@ -16,6 +18,10 @@ Last run: **2026-12-15T12:17:26Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | CDO Magazine | [Artificial Intelligence Gartner Finds Only 41% of Organizations Have a Formal AI Governance Framework](https://www.cdomagazine.tech/aiml/gartner-finds-only-41-of-organizations-have-a-formal-ai-governance-framework) |
+| 2026-12-15 | CDO Magazine | [US Federal News Bureau AI-Assisted Hacks Hit Nearly 80 US Government Agencies](https://www.cdomagazine.tech/us-federal-news-bureau/ai-assisted-hacks-hit-nearly-80-us-government-agencies) |
+| 2026-12-15 | CDO Magazine | [AI Governance The AI Governance Paradox: When Findings Outpace Decisions](https://www.cdomagazine.tech/ai-governance/the-ai-governance-paradox-when-findings-outpace-decisions) |
+| 2026-12-15 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar polisens användning av dna-baserade släktforskningsdatabaser](https://www.imy.se/nyheter/imy-granskar-polisens-anvandning-av-dna-baserade-slaktforskningsdatabaser/) |
 | 2026-12-15 | CDO Magazine | [Leadership Moves FDA Appoints Tiffany Branch Chief Data and Information Governance Officer and Director of ODIG](https://www.cdomagazine.tech/leadership-moves/fda-appoints-tiffany-branch-chief-data-and-information-governance-officer-and-director-of-odig) |
 | 2026-12-15 | CNIL (France) | [Rapport social unique](https://www.cnil.fr/fr/rapport-social-unique) |
 | 2026-12-15 | Ataccama Blog | [Top-rated for AI readiness, engineering and governance: How Ataccama is building data quality for the age of AI agents](https://www.ataccama.com/blog/top-rated-for-ai-readiness-engineering-and-governance-how-ataccama-is-building-data-quality-for-the-age-of-ai-agents) |
@@ -47,11 +53,16 @@ Last run: **2026-12-15T12:17:26Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-15 | Precisely Blog | [Precisely Ironstream™ software brings IBM Z and IBM i into AI and observability](https://www.precisely.com/blog/cat-ibm-security/precisely-ironstream-software-brings-ibm-z-and-ibm-i-into-ai-and-observability/) |
 | 2026-12-15 | European Digital Rights (EDRi) | [A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will](https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/) |
 | 2026-12-15 | Semarchy Blog | [What Is Semantic Drift and How Can You Stop It?](https://semarchy.com/blog/what-is-semantic-drift/) |
 | 2026-12-15 | Semarchy Blog | [What Is a Data Product Marketplace? Definition, Benefits & Types](https://semarchy.com/blog/data-product-marketplace/) |
 | 2026-12-15 | Semarchy Blog | [Data Product vs. Data-as-a-Product: What’s the Difference?](https://semarchy.com/blog/data-product-vs-data-as-a-product/) |
+| 2026-12-15 | Computer Weekly — IT security | [Inside Black Hat’s Network Operations Centre](https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre) |
 | 2026-12-15 | Semarchy Blog | [What Are Data Contracts?](https://semarchy.com/blog/what-are-data-contracts/) |
+| 2026-12-15 | Computer Weekly — IT security | [How Cloud First turned public sector resilience into lock-in](https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in) |
+| 2026-12-15 | Computer Weekly — IT security | [BT announces UK’s first intercity quantum-secure connection](https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection) |
+| 2026-12-14 | EPIC — Electronic Privacy Information Center | [EPIC, Just Futures Law, and EFF file Amicus Brief in M.O. et al. v. Helland, Urging the DC District Court to Vacate ICE’s GPS Monitoring Rule](https://epic.org/epic-just-futures-law-and-eff-file-amicus-brief-in-m-o-et-al-v-helland-urging-the-dc-district-court-to-vacate-ices-gps-monitoring-rule/) |
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [Data Lineage Requirements: What to Ask For in a Context Platform](https://datahub.com/blog/data-lineage-requirements/) |
 | 2026-12-14 | MIT Technology Review | [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [What Is Data Context? The Four Dimensions and How to Keep Them Current](https://datahub.com/blog/what-is-data-context/) |
@@ -71,7 +82,7 @@ Last run: **2026-12-15T12:17:26Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 16× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 17× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Microsoft Security Blog (incl. Purview)** — no new items for more than 45 days
 - **Partnership on AI** — no new items for more than 45 days
 

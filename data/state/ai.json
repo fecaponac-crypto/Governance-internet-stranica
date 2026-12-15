@@ -243,6 +243,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "0497d62f749398e6": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Quantum network infrastructure announcement with no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "04ddf2e8ebf77369": {
    "at": "2026-11-19T06:17:40Z",
    "categories": [
@@ -477,6 +488,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "08215375dc8a6973": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event feature about a conference network operations centre; no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "08224082fe9a85d1": {
    "at": "2026-11-24T11:10:42Z",
    "categories": [],
@@ -652,6 +674,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "09da1597c9aec0b5": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "greek-dpa-fines-medical-student-eur-20-000-over-sti-test-data-and-an-u",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/281",
+   "primary_found": true,
+   "reason": "EDPB-published fine for unlawful health data processing and access request failure; practical enforcement precedent.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "0ab7d7b15551c6c5": {
    "at": "2026-11-16T09:17:49Z",
    "categories": [],
@@ -659,6 +697,18 @@
    "importance": 1,
    "reason": "Email security adoption report; not data governance focused.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "0ac1e54a787e7fbe": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "US regulatory landscape on personalized pricing has data privacy angle; overview piece from reliable source, modest importance.",
+   "relevant": true,
    "same_story_as": null
   },
   "0ace32e399cccd3f": {
@@ -3815,6 +3865,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "3863e62114987eac": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Amicus brief on ICE GPS monitoring data collection; privacy litigation with limited direct governance consequence for most organisations.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "38640011eaa35ef0": {
    "at": "2026-11-13T15:17:40Z",
    "categories": [
@@ -4761,6 +4822,23 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/246",
    "primary_found": false,
    "reason": "Proposal to increase fines for data protection violations in Argentina is a legislative step affecting organisations' data obligations.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "441a60c5348bf3a5": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "ai-governance",
+    "analytics"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "gartner-survey-finds-41-of-organisations-have-a-formal-ai-governance-f",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/279",
+   "primary_found": false,
+   "reason": "Gartner research finding that only 41% have formal AI governance framework is significant research for governance practitioners.",
    "relevant": true,
    "same_story_as": null
   },
@@ -6440,6 +6518,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "5be3fb81ab5bd162": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sweden-s-imy-opens-review-of-police-use-of-dna-based-genealogy-databas",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/280",
+   "primary_found": false,
+   "reason": "Swedish IMY formal review of police use of DNA genealogy databases; regulator enforcement with privacy implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "5beb549952c16245": {
    "at": "2026-11-26T11:48:05Z",
    "categories": [],
@@ -7559,6 +7653,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "General feature on government surveillance dragnets; no concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6d93431c3620e797": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing for observability tooling, not a genuine launch with governance significance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10829,6 +10934,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9d4ebc4f562d16b9": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Covered at least in part by existing AI-enabled attack coverage; low-quality aggregator with no new governance fact.",
+   "relevant": false,
+   "same_story_as": "uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene"
+  },
   "9d6d1cfd5f212116": {
    "at": "2026-11-12T21:17:59Z",
    "categories": [
@@ -12097,6 +12213,17 @@
    "primary_found": true,
    "reason": "EDPB coordinated enforcement action on automated decision-making in recruitment is a regulator enforcement focus with practical implications for HR data governance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "b12945fbf9cfc432": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion column on AI governance findings without concrete new development.",
+   "relevant": false,
    "same_story_as": null
   },
   "b1433fde36864950": {
@@ -16137,6 +16264,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e76b5bfd538c2243": {
+   "at": "2026-12-15T15:17:34Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion on public sector cloud lock-in; no concrete data governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e7a846bd42d73cd1": {
    "at": "2026-12-11T10:55:53Z",
    "categories": [
@@ -17963,8 +18101,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 314,
-   "usd": 15.3261
+   "calls": 322,
+   "usd": 15.7346
   }
  }
 }
