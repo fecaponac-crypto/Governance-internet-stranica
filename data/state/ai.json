@@ -4493,6 +4493,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "40929d2dcf508d5e": {
+   "at": "2026-12-16T06:17:38Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "OpenAI proposal for a federal agency to oversee advanced AI is a policy proposal from an industry player; worth knowing but not a binding development.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "40c60187814de0d8": {
    "at": "2026-12-09T09:17:40Z",
    "categories": [],
@@ -5279,6 +5291,17 @@
    "primary_found": true,
    "reason": "NYDFS cybersecurity fines for lack of MFA, reporting and over-retention give concrete enforcement lessons on controls versus policies; not an existing article.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "4a17b0cc6c91e47a": {
+   "at": "2026-12-16T06:17:38Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor engineering blog on internal billing architecture; no governance consequence for practitioners.",
+   "relevant": false,
    "same_story_as": null
   },
   "4a7b5a6955d7aeea": {
@@ -8573,6 +8596,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "78e906489e82eb0f": {
+   "at": "2026-12-16T06:17:38Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "AI pricing shift to tokens is a procurement and cost topic with no clear data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "78ebe931be45b0d0": {
    "at": "2026-12-03T12:17:42Z",
    "categories": [],
@@ -11250,6 +11284,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a121fceb2da0e48e": {
+   "at": "2026-12-16T06:17:38Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Survey on staff bypassing AI restrictions is research with a practical shadow-AI governance angle, though sourced only from a headline with no detail.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a1315722d2a3abf3": {
    "at": "2026-12-04T18:17:40Z",
    "categories": [],
@@ -11486,6 +11532,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Horizon Europe research association agreement with no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "a4f9f2d25cb8ac7e": {
+   "at": "2026-12-16T06:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Promotional explainer video about freedom of information, not a governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -18162,6 +18217,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "febb326a2e4940b3": {
+   "at": "2026-12-16T06:17:38Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "us-senators-propose-frontier-model-visibility-act-with-72-hour-risk-no",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/286",
+   "primary_found": true,
+   "reason": "Introduction of a federal bill to expand oversight of frontier AI models is a legislative step with potential governance obligations; rated notable, though excerpt is absent and details are thin.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fec0035d2d6355d9": {
    "at": "2026-11-13T18:17:41Z",
    "categories": [],
@@ -18347,8 +18419,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 343,
-   "usd": 17.1926
+   "calls": 346,
+   "usd": 17.3105
   }
  }
 }

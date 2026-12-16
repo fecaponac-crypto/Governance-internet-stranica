@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-16T03:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-16T06:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 6
 
-## New items, last 48 hours (80)
+## New items, last 48 hours (85)
 
 ### High priority sources
 
@@ -24,6 +24,11 @@ Last run: **2026-12-16T03:17:26Z** · sources checked: 81 · failed: 1 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-16 | Snowflake Blog | [Snowflake and Core42 Explore Sovereign Data Solutions in the UAE](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae) |
+| 2026-12-16 | CDO Magazine | [US Federal News Bureau Senators Introduce Frontier Model Visibility Act to Expand Federal Oversight of Advanced AI](https://www.cdomagazine.tech/us-federal-news-bureau/senators-introduce-frontier-model-visibility-act-to-expand-federal-oversight-of-advanced-ai) |
+| 2026-12-16 | CDO Magazine | [Artificial Intelligence OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems](https://www.cdomagazine.tech/aiml/openai-proposes-new-federal-agency-to-oversee-advanced-ai-systems) |
+| 2026-12-16 | CDO Magazine | [Artificial Intelligence 59% of Federal Workers Have Bypassed Their Organizations’ AI Restrictions, Survey Finds](https://www.cdomagazine.tech/aiml/59-of-federal-workers-have-bypassed-their-organizations-ai-restrictions-survey-finds) |
+| 2026-12-16 | CDO Magazine | [US Federal News Bureau Federal Agencies Face New Challenges as AI Pricing Shifts to Tokens](https://www.cdomagazine.tech/us-federal-news-bureau/federal-agencies-face-new-challenges-as-ai-pricing-shifts-to-tokens) |
+| 2026-12-16 | Databricks Blog | [Building Databricks’ cross-cloud billing and rating engine](https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine) |
 | 2026-12-16 | CDO Magazine | [Community Boston’s Data and AI Leaders Rethink Enterprise Transformation at Inaugural CDO Magazine Leadership Summit](https://www.cdomagazine.tech/community/bostons-data-and-ai-leaders-rethink-enterprise-transformation-at-inaugural-cdo-magazine-leadership-summit) |
 | 2026-12-15 | Future of Privacy Forum | [FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America](https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/) |
 | 2026-12-15 | OneTrust Blog | [The Role of the Privacy Office in Building an AI-Ready Enterprise AI Governance](https://www.onetrust.com/blog/the-role-of-the-privacy-office-in-building-an-ai-ready-enterprise/) |
@@ -68,6 +73,7 @@ Last run: **2026-12-16T03:17:26Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | LfDI Baden-Württemberg (Germany) | [Kaffee und Informationsfreiheit (2) zum Nachschauen: IF geht mit Erklärvideos zur Schule](https://www.baden-wuerttemberg.datenschutz.de/kaffee-und-informationsfreiheit-2-zum-nachschauen-if-geht-mit-erklaervideos-zur-schule/) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/) |
 | 2026-12-15 | Google Cloud Blog — Data Analytics | [Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/) |
 | 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
@@ -91,7 +97,6 @@ Last run: **2026-12-16T03:17:26Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Computer Weekly — IT security | [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown) |
 | 2026-12-14 | European Digital Rights (EDRi) | [People targeted by spyware bring their demands for justice to the European Parliament](https://edri.org/our-work/people-targeted-by-spyware-bring-their-demands-for-justice-to-the-european-parliament/) |
 | 2026-12-14 | LfDI Baden-Württemberg (Germany) | [Datenfreiheit #56: Datenschutz, Informationsfreiheit, Kettensäge](https://www.baden-wuerttemberg.datenschutz.de/datenfreiheit-56-datenschutz-informationsfreiheit-kettensaege/) |
-| 2026-12-14 | Data Engineering Weekly | [Data Engineering Weekly #300](https://www.dataengineeringweekly.com/p/data-engineering-weekly-300) |
 | 2026-12-14 | Computer Weekly — IT security | [Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience](https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience) |
 | 2026-12-14 | Computer Weekly — IT security | [What happens when encryption expires before our secrets do?](https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do) |
 | 2026-12-14 | Computer Weekly — IT security | [Where to put the human in an agentic workflow](https://www.computerweekly.com/feature/Where-to-put-the-human-in-an-agentic-workflow) |
@@ -102,7 +107,7 @@ Last run: **2026-12-16T03:17:26Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 22× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 23× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
