@@ -1,8 +1,8 @@
 ---
 title: "EU supervisors designate 19 ICT providers as critical under DORA, swapping two Oracle and Digital Realty entities"
-date: 2026-12-15
+date: 2026-12-16
 dek: "The second annual list names cloud, data-centre, telecoms and IT services firms; the EBA remains Lead Overseer and the Joint DORA Oversight will engage with the providers throughout 2027."
-whyItMatters: "The list is built from financial entities' own registers of information, so the accuracy of supplier entity data in those registers directly shapes which providers fall under EU oversight. The Oracle and Digital Realty changes show supervisors naming specific legal entities and replacing one group entity with another, which means vendor master data should capture the correct contracting entity and group parent. Third-party risk and data teams should reconcile their contracts and registers against the 19 named entities and expect overseers' findings on these providers to feed into their own ICT risk assessments."
+whyItMatters: "The list is built from financial entities' own registers of information, so the accuracy of supplier entity data in those registers directly shapes which providers fall under EU oversight. The Oracle and Digital Realty changes show supervisors naming specific legal entities and replacing one group entity with another, which means vendor master data should capture the correct contracting entity and group parent. Third-party risk and data teams should reconcile their contracts and registers against the 19 named entities."
 categories: [regulation, security, mdm]
 institutions: [eba, eiopa]
 legislation: [eu-dora]
