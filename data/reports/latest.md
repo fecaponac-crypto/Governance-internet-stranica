@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-16T21:06:41Z** · sources checked: 81 · failed: 1 · new items this run: 7
+Last run: **2026-12-16T21:17:36Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
-## New items, last 48 hours (104)
+## New items, last 48 hours (100)
 
 ### High priority sources
 
@@ -74,15 +74,12 @@ Last run: **2026-12-16T21:06:41Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | DATAVERSITY | [DATAVERSITY Top 20 of 2026](https://www.dataversity.net/articles/dataversity-top-20/) |
 | 2026-12-15 | noyb — European Center for Digital Rights | [noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon](https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon) |
 | 2026-12-14 | Data Matters (Sidley Austin) | [U.S. Supreme Court Rejects Narrow Reading of “Consumer” Under the Video Privacy Protection Act](https://datamatters.sidley.com/2026/12/14/u-s-supreme-court-rejects-narrow-reading-of-consumer-under-the-video-privacy-protection-act/) |
-| 2026-12-14 | CDO Magazine | [Leadership From Governance to Agentic AI: Huntington’s Ursula Cottone on the Evolving Data and AI Leader Role](https://www.cdomagazine.tech/leadership/from-governance-to-agentic-ai-huntingtons-ursula-cottone-on-the-evolving-data-and-ai-leader-role) |
-| 2026-12-14 | CDO Magazine | [Artificial Intelligence Virginia Governor Proposes Limits on Algorithmic Wage and Price Setting](https://www.cdomagazine.tech/aiml/virginia-governor-proposes-limits-on-algorithmic-wage-and-price-setting) |
-| 2026-12-14 | CDO Magazine | [US Federal News Bureau NIST Proposes Security and Privacy Controls for AI Systems](https://www.cdomagazine.tech/us-federal-news-bureau/nist-proposes-security-and-privacy-controls-for-ai-systems) |
-| 2026-12-14 | SiliconANGLE — Big Data | [Relational database startup ClickHouse raises $500M at $25B valuation](https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | The Record (Recorded Future News) | [Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai) |
 | 2026-12-16 | Center for Data Innovation | [New York City Should Think Twice Before Rewriting How Amazon Delivers Packages](https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/) |
 | 2026-12-16 | The Record (Recorded Future News) | [CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) |
 | 2026-12-16 | The Record (Recorded Future News) | [Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) |
@@ -121,12 +118,11 @@ Last run: **2026-12-16T21:06:41Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | Computer Weekly — IT security | [How Cloud First turned public sector resilience into lock-in](https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in) |
 | 2026-12-15 | Computer Weekly — IT security | [BT announces UK’s first intercity quantum-secure connection](https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection) |
 | 2026-12-14 | EPIC — Electronic Privacy Information Center | [EPIC, Just Futures Law, and EFF file Amicus Brief in M.O. et al. v. Helland, Urging the DC District Court to Vacate ICE’s GPS Monitoring Rule](https://epic.org/epic-just-futures-law-and-eff-file-amicus-brief-in-m-o-et-al-v-helland-urging-the-dc-district-court-to-vacate-ices-gps-monitoring-rule/) |
-| 2026-12-14 | Computer Weekly — IT security | [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 29× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 30× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

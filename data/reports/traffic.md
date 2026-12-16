@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-16T21:07:00Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-16T21:17:53Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **460 visits · 500 page views** this month (bots excluded)
 
@@ -34,7 +34,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /opinion/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 10
+- /news/cnil-publicly-orders-french-finance-ministry-to-secure-tax-data-after/ — 10
 
 ## Countries
 

@@ -1,27 +1,27 @@
 {
  "month": "2026-12",
- "updated": "2026-12-16T21:07:00Z",
+ "updated": "2026-12-16T21:17:53Z",
  "portal": {
   "published_total": 262,
   "published_this_month": 82,
   "published_this_month_by_importance": {
-   "3": 54,
+   "2": 12,
    "4": 16,
-   "2": 12
+   "3": 54
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 517,
-  "runs": 156,
-  "runs_with_failed_sources": 53,
+  "items_collected": 518,
+  "runs": 157,
+  "runs_with_failed_sources": 54,
   "triage_decisions": {
    "drafted": 86,
-   "skipped": 402,
+   "skipped": 403,
    "failed": 15,
    "duplicate": 15
   },
-  "ai_spend_usd": 18.8823,
+  "ai_spend_usd": 18.883,
   "sources_active": 81,
   "sources_failing_now": 1
  },
@@ -146,7 +146,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/cnil-publicly-orders-french-finance-ministry-to-secure-tax-data-after/",
     "page_views": 10
    }
   ],

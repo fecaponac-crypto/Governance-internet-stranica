@@ -4582,6 +4582,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "404e8f36cebfb045": {
+   "at": "2026-12-16T21:17:49Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic US national security and intelligence agenda; the AI mention lacks a concrete data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "40737e5320b53cac": {
    "at": "2026-11-25T15:17:34Z",
    "categories": [
@@ -18925,8 +18936,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 379,
-   "usd": 18.8823
+   "calls": 380,
+   "usd": 18.883
   }
  }
 }
