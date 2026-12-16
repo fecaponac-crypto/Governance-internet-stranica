@@ -25,10 +25,17 @@ enforcement:
   jurisdiction: "UK"
   amount: 102900
   currency: "GBP"
-  law: "General Data Protection Regulation (security of processing)"
-  date: 2026-12-16
+  law: "UK GDPR Articles 5(1)(f) and 32(1)"
+  date: 2026-12-11
   final: true
 sources:
+  - name: "Information Commission"
+    title: "Dumfries and Galloway NHS Board"
+    url: "https://ico.org.uk/action-weve-taken/enforcement/2026/12/dumfries-and-galloway-nhs-board/"
+    primary: true
+  - name: "Information Commission"
+    title: "Penalty Notice: Dumfries and Galloway NHS Board"
+    url: "https://ico.org.uk/media2/fxjhjpwo/dumfries-and-galloway-nhs-board-mpn.pdf"
   - name: "The Record (Recorded Future News)"
     title: "Scottish health board warned twice before hackers stole two decades of patient data"
     url: "https://therecord.media/nhs-cyberattack-scotland-ransomware"
@@ -38,10 +45,8 @@ card:
   caption: "Fine on NHS Dumfries and Galloway after ransomware exposed 474,741+ people's data"
 ---
 
-The Information Commission, formerly the Information Commissioner's Office, has fined NHS Dumfries and Galloway **£102,900** after a 2024 ransomware attack by the INC Ransom group, according to The Record. The breach affected **at least 474,741 people**, and 7.1 million of more than 8.7 million stolen files were published online.
+The Information Commission, formerly the Information Commissioner's Office, has fined NHS Dumfries and Galloway **£102,900** after a 2024 ransomware attack by the INC Ransom group. The penalty notice, dated 11 December and announced on 16 December, finds infringements of **Articles 5(1)(f) and 32(1) of the UK GDPR**. The breach affected **at least 474,741 people**, and 7.1 million of more than 8.7 million stolen files were published online.
 
-According to the penalty notice, attackers entered in February 2024 through a VPN using valid credentials for an account that should not have had remote access, after two auditor warnings. The board allowed five-character passwords, lacked multifactor authentication for remote access and administrator accounts, granted excessive access rights and could not detect large-scale data theft. The regulator found failings dating back nearly six years, to when the GDPR took effect.
+According to the penalty notice, attackers entered in February 2024 through a VPN using valid credentials for an account that should not have had remote access. The Record reports that auditors had warned the board twice in the preceding months. The board allowed five-character passwords, lacked multifactor authentication for remote access and administrator accounts, granted excessive access rights and could not detect large-scale data theft. The regulator found failings dating back nearly six years, to when the GDPR took effect.
 
-A £490,000 starting figure was cut for cooperation, public-service funding and early settlement. The board admitted the violations, agreed not to appeal and has paid in full.
-
-*Editor's note: This draft relies solely on a secondary news report by The Record; the regulator's penalty notice was not provided.*
+A £490,000 starting figure was cut for cooperation, public-service funding and early settlement. The board admitted the violations and agreed not to appeal; according to The Record, the regulator confirmed the fine has been paid in full.
