@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2026-12-16T00:17:40Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-16T03:17:40Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$17.19** of $45 budget (343 calls)
 
@@ -10,8 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) Vendor MoU to explore a sovereign offering; partnership announcement rather than a genuine launch, acquisition or research finding, so vendor marketing.
 - (1) Event coverage of a leadership summit; event promotion with no governance news content.
+- (2) Vendor MoU to explore a sovereign offering; partnership announcement rather than a genuine launch, acquisition or research finding, so vendor marketing.
 - (1) Generic commentary on agent privileged access without a concrete new development; thought-leadership style piece with no new facts.
 - (1) Vendor marketing about an analyst leadership placement, not a genuine launch, acquisition or research finding.
 - (2) FPF report on Latin American data protection enforcement decisions gives practical cross-jurisdiction insight; a research report rather than breaking news, so modest importance.
