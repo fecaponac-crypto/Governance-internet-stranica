@@ -9783,6 +9783,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "89016aea9929a2be": {
+   "at": "2026-12-16T12:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Title-only item about an AI-assisted Medicare claims pilot; no excerpt or detail to judge a concrete data governance consequence, and insufficient information to invent one.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "89ab5b4ce90b3bbc": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [
@@ -17181,6 +17190,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ed343bb8dac3e773": {
+   "at": "2026-12-16T12:17:38Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment announcement (hiring/leadership news) with no governance-substance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ede4c5cea90f0ed1": {
    "at": "2026-10-24T16:54:01Z",
    "categories": [
@@ -18598,8 +18616,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 357,
-   "usd": 17.7687
+   "calls": 358,
+   "usd": 17.7694
   }
  }
 }

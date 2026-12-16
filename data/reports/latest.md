@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-16T11:45:48Z** · sources checked: 81 · failed: 1 · new items this run: 12
+Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (98)
+## New items, last 48 hours (100)
 
 ### High priority sources
 
@@ -28,6 +28,8 @@ Last run: **2026-12-16T11:45:48Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | CDO Magazine | [Leadership Moves Hertz Appoints John Koester SVP and Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/hertz-appoints-john-koester-svp-and-chief-information-security-officer) |
+| 2026-12-16 | CDO Magazine | [US Federal News Bureau CMS Says AI-Assisted Medicare Review Pilot Is Identifying Potentially Improper Claims](https://www.cdomagazine.tech/us-federal-news-bureau/cms-says-ai-assisted-medicare-review-pilot-is-identifying-potentially-improper-claims) |
 | 2026-12-16 | CNIL (France) | [FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux](https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence Wipro Survey Finds Only One in Four Enterprises Has Achieved End-to-End AI Transformation](https://www.cdomagazine.tech/aiml/wipro-survey-finds-only-one-in-four-enterprises-has-achieved-end-to-end-ai-transformation) |
 | 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
@@ -120,7 +122,7 @@ Last run: **2026-12-16T11:45:48Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 25× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 26× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
