@@ -2136,6 +2136,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1ef32d1bbefc7a12": {
+   "at": "2026-12-16T00:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event coverage of a leadership summit; event promotion with no governance news content.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1f2e9df832f88829": {
    "at": "2026-11-05T12:18:37Z",
    "categories": [],
@@ -14291,6 +14300,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c9427c0f9120a5ed": {
+   "at": "2026-12-16T00:17:40Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor MoU to explore a sovereign offering; partnership announcement rather than a genuine launch, acquisition or research finding, so vendor marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c96168cf1b6ecbc8": {
    "at": "2026-10-29T18:18:27Z",
    "categories": [
@@ -18327,8 +18347,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 342,
-   "usd": 17.1919
+   "calls": 343,
+   "usd": 17.1926
   }
  }
 }

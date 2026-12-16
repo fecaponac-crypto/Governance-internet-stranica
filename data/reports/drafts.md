@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-15T23:13:01Z** · candidates 3 · scored 3 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-16T00:17:40Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$17.19** of $45 budget (342 calls)
+AI spend this month: **$17.19** of $45 budget (343 calls)
 
 ## This run
 
@@ -10,9 +10,11 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) FPF report on Latin American data protection enforcement decisions gives practical cross-jurisdiction insight; a research report rather than breaking news, so modest importance.
-- (1) Vendor marketing about an analyst leadership placement, not a genuine launch, acquisition or research finding.
+- (2) Vendor MoU to explore a sovereign offering; partnership announcement rather than a genuine launch, acquisition or research finding, so vendor marketing.
+- (1) Event coverage of a leadership summit; event promotion with no governance news content.
 - (1) Generic commentary on agent privileged access without a concrete new development; thought-leadership style piece with no new facts.
+- (1) Vendor marketing about an analyst leadership placement, not a genuine launch, acquisition or research finding.
+- (2) FPF report on Latin American data protection enforcement decisions gives practical cross-jurisdiction insight; a research report rather than breaking news, so modest importance.
 - (2) Generic opinion piece on agentic AI evidence; no new development or concrete guidance.
 - (1) Generic vendor blog thought-leadership on privacy office role; no concrete news or actionable new fact.
 - (1) Vendor comparison listicle, how-to style marketing.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (2) Academic/analytical piece on DSA Article 28 age assurance; limited practitioner guidance, background-level.
 - (1) Technical how-to on querying geospatial data, not governance news.
 - (2) Vendor product feature announcement on lineage; modest product update, borderline vendor marketing.
-- (1) Quantum network infrastructure announcement with no data governance angle.
-- (1) Event feature about a conference network operations centre; no governance angle.

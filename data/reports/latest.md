@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-15T23:12:50Z** · sources checked: 81 · failed: 1 · new items this run: 3
+Last run: **2026-12-16T00:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (78)
+## New items, last 48 hours (80)
 
 ### High priority sources
 
@@ -23,6 +23,8 @@ Last run: **2026-12-15T23:12:50Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Snowflake Blog | [Snowflake and Core42 Explore Sovereign Data Solutions in the UAE](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae) |
+| 2026-12-16 | CDO Magazine | [Community Boston’s Data and AI Leaders Rethink Enterprise Transformation at Inaugural CDO Magazine Leadership Summit](https://www.cdomagazine.tech/community/bostons-data-and-ai-leaders-rethink-enterprise-transformation-at-inaugural-cdo-magazine-leadership-summit) |
 | 2026-12-15 | Future of Privacy Forum | [FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America](https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/) |
 | 2026-12-15 | OneTrust Blog | [The Role of the Privacy Office in Building an AI-Ready Enterprise AI Governance](https://www.onetrust.com/blog/the-role-of-the-privacy-office-in-building-an-ai-ready-enterprise/) |
 | 2026-12-15 | Microsoft Security Blog (incl. Purview) | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/) |
@@ -100,7 +102,7 @@ Last run: **2026-12-15T23:12:50Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 20× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 21× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
