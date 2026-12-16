@@ -1,27 +1,27 @@
 # Drafts report
 
-Last run: **2026-12-16T18:17:41Z** · candidates 11 · scored 11 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-16T21:06:54Z** · candidates 7 · scored 7 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$18.88** of $45 budget (378 calls)
+AI spend this month: **$18.88** of $45 budget (379 calls)
 
 ## This run
 
-- ✅ (✏️ 3 corrected automatically) **Google to pay record $1bn to settle FTC charges over Gemini chatbot defaults for under-13s** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/292
+_No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) Analysis of US state attorney general landscape after midterms, relevant to privacy enforcement, but a light analytical piece with limited concrete consequence.
-- (1) Generic trend piece on AI guidance in legal profession; not data governance focused.
-- (1) Executive interview with generic thought-leadership on accountability; no concrete new development.
-- (1) Analyst recognition/award-style vendor marketing announcement.
-- (2) Vendor blog on a regulator sweep; vendor commentary without a genuine launch or new primary fact, low value.
-- (1) Vendor product feature announcement for Dataflow autoscaling; no governance angle.
+- (1) Delivery logistics policy with no data governance angle.
+- (3) NemesIIS flaw story is already covered via the Trend Micro article; this report adds ransomware detail but is the same vulnerability story, so treated as duplicate.
+- (2) Australian cyberattack and PM AI comments are a different country's story, but cyber-incident coverage with little governance angle; low relevance.
+- (3) State attorneys general lawsuit against AI developers over model risks; notable for AI governance, though details in excerpt are thin and contain inconsistencies.
+- (2) Google Cloud blog product-marketing piece on semantic models; vendor marketing rather than a genuine launch or research.
+- (2) Third-party supply chain breach exposing fan personal data; practical breach news but low-tier source and limited governance detail.
+- (1) Generic explainer on the data steward role; no concrete news or actionable guidance in excerpt.
 - (1) Customer case study vendor marketing on lakehouse architecture.
 - (2) EBA alert on regulator cooperation and designation of ICT third-party providers under DORA; relevant to DORA oversight but the excerpt is thin.
-- (1) Vendor blog promoting its own framework; marketing rather than genuine launch or research.
+- (1) Generic trend piece on AI guidance in legal profession; not data governance focused.
 - (2) Retail data breach disclosure wave in UK; a security incident with some data governance relevance but a low-reliability source with HTML excerpt.
-- (1) Holiday foot-traffic analysis with no data governance angle; vendor content.
-- (1) Opinion piece on agent permissions without new facts or concrete regulatory development.
-- (1) Congratulatory personnel news about a regulator official; hiring/people news without governance substance.
-- (2) Commentary on autonomous agents changing data governance stakes; generic thought leadership with limited concrete guidance, so low importance.
-- (1) Vendor blog marketing for Alation without a genuine launch or research finding.
+- (1) Executive interview with generic thought-leadership on accountability; no concrete new development.
+- (1) Analyst recognition/award-style vendor marketing announcement.
+- (2) Analysis of US state attorney general landscape after midterms, relevant to privacy enforcement, but a light analytical piece with limited concrete consequence.
+- (1) Vendor blog promoting its own framework; marketing rather than genuine launch or research.

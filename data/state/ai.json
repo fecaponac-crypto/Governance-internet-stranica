@@ -2754,6 +2754,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "24d5705315e06601": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Google Cloud blog product-marketing piece on semantic models; vendor marketing rather than a genuine launch or research.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "24d6806924c8d95b": {
    "at": "2026-11-13T09:17:41Z",
    "categories": [
@@ -3745,6 +3756,17 @@
    "reason": "Generic newsletter with no specific governance news.",
    "relevant": false,
    "same_story_as": null
+  },
+  "341b9d0a6d95b099": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Australian cyberattack and PM AI comments are a different country's story, but cyber-incident coverage with little governance angle; low relevance.",
+   "relevant": false,
+   "same_story_as": "uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene"
   },
   "347053b5b61d6f50": {
    "at": "2026-11-20T18:17:39Z",
@@ -5474,6 +5496,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Podcast episode on social media and hate speech; no clear data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "4ac1d568744ee6e6": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic explainer on the data steward role; no concrete news or actionable guidance in excerpt.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8482,6 +8513,15 @@
    "importance": 2,
    "reason": "Generic opinion on centralised versus decentralised AI governance models; some operating-model value but no concrete guidance visible.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "747e0308b51fc375": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Delivery logistics policy with no data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "7536bd626e7b48c8": {
@@ -12318,6 +12358,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ab60c85c03ff18a4": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "NemesIIS flaw story is already covered via the Trend Micro article; this report adds ransomware detail but is the same vulnerability story, so treated as duplicate.",
+   "relevant": false,
+   "same_story_as": "trend-micro-says-hackers-stole-partner-portal-passwords-via-microsoft"
+  },
   "ab96aea88e038380": {
    "at": "2026-11-03T09:18:33Z",
    "categories": [
@@ -15713,6 +15764,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d6014188e611e5ae": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "State attorneys general lawsuit against AI developers over model risks; notable for AI governance, though details in excerpt are thin and contain inconsistencies.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d636cf169e9ff1fb": {
    "at": "2026-11-04T12:18:37Z",
    "categories": [],
@@ -16429,6 +16491,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "EDPB launches Privacy for Kids children's digital education platform; regulator initiative with modest practitioner relevance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "e16e23eaf2fa87df": {
+   "at": "2026-12-16T21:06:54Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Third-party supply chain breach exposing fan personal data; practical breach news but low-tier source and limited governance detail.",
    "relevant": true,
    "same_story_as": null
   },
@@ -18852,8 +18925,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 378,
-   "usd": 18.8812
+   "calls": 379,
+   "usd": 18.8823
   }
  }
 }

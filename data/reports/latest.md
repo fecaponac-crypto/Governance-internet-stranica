@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-16T18:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 11
+Last run: **2026-12-16T21:06:41Z** · sources checked: 81 · failed: 1 · new items this run: 7
 
-## New items, last 48 hours (109)
+## New items, last 48 hours (104)
 
 ### High priority sources
 
@@ -25,7 +25,6 @@ Last run: **2026-12-16T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-799/23 Commission v Slovakia (Ethnic discrimination in education)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260179en.pdf) |
-| 2026-12-14 | IAPP — International Association of Privacy Professionals | [US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs](https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs) |
 
 ### Medium priority sources
 
@@ -45,6 +44,7 @@ Last run: **2026-12-16T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence Wipro Survey Finds Only One in Four Enterprises Has Achieved End-to-End AI Transformation](https://www.cdomagazine.tech/aiml/wipro-survey-finds-only-one-in-four-enterprises-has-achieved-end-to-end-ai-transformation) |
 | 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
 | 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
+| 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
 | 2026-12-16 | Snowflake Blog | [Snowflake and Core42 Explore Sovereign Data Solutions in the UAE](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau Senators Introduce Frontier Model Visibility Act to Expand Federal Oversight of Advanced AI](https://www.cdomagazine.tech/us-federal-news-bureau/senators-introduce-frontier-model-visibility-act-to-expand-federal-oversight-of-advanced-ai) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems](https://www.cdomagazine.tech/aiml/openai-proposes-new-federal-agency-to-oversee-advanced-ai-systems) |
@@ -78,20 +78,22 @@ Last run: **2026-12-16T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | CDO Magazine | [Artificial Intelligence Virginia Governor Proposes Limits on Algorithmic Wage and Price Setting](https://www.cdomagazine.tech/aiml/virginia-governor-proposes-limits-on-algorithmic-wage-and-price-setting) |
 | 2026-12-14 | CDO Magazine | [US Federal News Bureau NIST Proposes Security and Privacy Controls for AI Systems](https://www.cdomagazine.tech/us-federal-news-bureau/nist-proposes-security-and-privacy-controls-for-ai-systems) |
 | 2026-12-14 | SiliconANGLE — Big Data | [Relational database startup ClickHouse raises $500M at $25B valuation](https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/) |
-| 2026-12-14 | Future of Privacy Forum | [Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026](https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/) |
-| 2026-12-14 | Future of Privacy Forum | [Legislative Restrictions for Chatbots in Mental Health Treatment Contexts](https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/) |
-| 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
-| 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Center for Data Innovation | [New York City Should Think Twice Before Rewriting How Amazon Delivers Packages](https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/) |
+| 2026-12-16 | The Record (Recorded Future News) | [CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) |
+| 2026-12-16 | The Record (Recorded Future News) | [Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) |
+| 2026-12-16 | The Record (Recorded Future News) | [States sue AI giants to halt development of new models](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models) |
+| 2026-12-16 | Google Cloud Blog — Data Analytics | [Closing the loop from AI insights to action with one semantic model](https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/) |
 | 2026-12-16 | Google Cloud Blog — Data Analytics | [Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming](https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/) |
 | 2026-12-16 | Google Cloud Blog — Data Analytics | [How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse](https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/) |
 | 2026-12-16 | European Banking Authority (EBA) | [EBA E-mail alert 16 December, 2026](https://www.eba.europa.eu/node/20372) |
 | 2026-12-16 | DataHub Blog (open source metadata platform) | [Agents Are Replaceable. Context Isn’t.](https://datahub.com/blog/ctx-from-datahub/) |
 | 2026-12-16 | Precisely Blog | [The December glow-up: holiday light shows and foot traffic](https://www.precisely.com/blog/cat-location-intelligence/the-december-glow-up-holiday-light-shows-and-foot-traffic/) |
+| 2026-12-16 | Computer Weekly — IT security | [Liverpool fans caught up in third-party breach](https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach) |
 | 2026-12-16 | The Record (Recorded Future News) | [Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware) |
 | 2026-12-16 | MIT Technology Review | [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
 | 2026-12-16 | MIT Technology Review | [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
@@ -119,19 +121,12 @@ Last run: **2026-12-16T18:17:29Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | Computer Weekly — IT security | [How Cloud First turned public sector resilience into lock-in](https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in) |
 | 2026-12-15 | Computer Weekly — IT security | [BT announces UK’s first intercity quantum-secure connection](https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection) |
 | 2026-12-14 | EPIC — Electronic Privacy Information Center | [EPIC, Just Futures Law, and EFF file Amicus Brief in M.O. et al. v. Helland, Urging the DC District Court to Vacate ICE’s GPS Monitoring Rule](https://epic.org/epic-just-futures-law-and-eff-file-amicus-brief-in-m-o-et-al-v-helland-urging-the-dc-district-court-to-vacate-ices-gps-monitoring-rule/) |
-| 2026-12-14 | DataHub Blog (open source metadata platform) | [Data Lineage Requirements: What to Ask For in a Context Platform](https://datahub.com/blog/data-lineage-requirements/) |
-| 2026-12-14 | MIT Technology Review | [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
-| 2026-12-14 | DataHub Blog (open source metadata platform) | [What Is Data Context? The Four Dimensions and How to Keep Them Current](https://datahub.com/blog/what-is-data-context/) |
-| 2026-12-14 | Google Cloud Blog — Data Analytics | [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) |
 | 2026-12-14 | Computer Weekly — IT security | [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown) |
-| 2026-12-13 | Center for Security and Emerging Technology (CSET) | [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/) |
-| 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Humanoid robot soldier wows China air show, but combat use may be years away](https://cset.georgetown.edu/article/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away/) |
-| 2026-12-07 | Center for Security and Emerging Technology (CSET) | [Beyond humanoids: China’s military robotics ambitions](https://cset.georgetown.edu/article/beyond-humanoids-chinas-military-robotics-ambitions/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 28× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 29× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
