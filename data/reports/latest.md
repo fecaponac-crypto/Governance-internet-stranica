@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new items this run: 10
+Last run: **2026-12-16T18:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 11
 
-## New items, last 48 hours (102)
+## New items, last 48 hours (109)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | IAPP — International Association of Privacy Professionals | [Election effects: How the 2026 midterms changed the US state attorneys general landscape](https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape) |
+| 2026-12-16 | IAPP — International Association of Privacy Professionals | [Global trends in guidance for AI in the legal profession](https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Le congratulazioni del Garante italiano a Bruno Gencarelli](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10335013) |
 | 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
@@ -29,6 +31,9 @@ Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | CDO Magazine | [Data Analytics Regeneron’s Janice Griffiths-Hemans on Why Stakeholder Accountability and Connected Data Outweigh Reactive Reporting](https://www.cdomagazine.tech/data-analytics/regenerons-janice-griffiths-hemans-on-why-stakeholder-accountability-and-connected-data-outweigh-reactive-reporting) |
+| 2026-12-16 | Informatica Blog | [Gartner® names Salesforce (Informatica) a Leader in Metadata Management Solutions for the 2nd consecutive year Master Data Management](https://www.informatica.com/blogs/salesforce-informatica-recognized-as-a-leader-in-2026-gartner-magic-quadrant-for-metadata.html) |
+| 2026-12-16 | OneTrust Blog | [Seven States Join CalPrivacy's New GPC Sweep: Is Your Opt-Out Actually Working? Consent & Preferences](https://www.onetrust.com/blog/seven-states-join-calprivacys-new-gpc-sweep-is-your-opt-out-actually-working/) |
 | 2026-12-16 | CDO Magazine | [AI Governance How Autonomous AI Agents Are Changing the Stakes for Data Governance](https://www.cdomagazine.tech/ai-governance/how-autonomous-ai-agents-are-changing-the-stakes-for-data-governance) |
 | 2026-12-16 | Alation Blog | [December 16, 2026 Unstructured Data for AI: Why the Next Trust Problem is in Your Inbox Data teams fixed the tables. The context AI needs most sits in emails nobody governs. Here's where to start. Read More](https://www.alation.com/blog/unstructured-data-for-ai-why-the-next-trust-problem-is-in-your-inbox-hawker-recap/) |
 | 2026-12-16 | Euractiv | [Commission accepts AliExpress’ pledges to tackle illegal products](https://www.rapporteur.com/news/commission-accepts-aliexpress-pledges-to-tackle-illegal-products/) |
@@ -36,6 +41,7 @@ Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | CDO Magazine | [Leadership Moves Hertz Appoints John Koester SVP and Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/hertz-appoints-john-koester-svp-and-chief-information-security-officer) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau CMS Says AI-Assisted Medicare Review Pilot Is Identifying Potentially Improper Claims](https://www.cdomagazine.tech/us-federal-news-bureau/cms-says-ai-assisted-medicare-review-pilot-is-identifying-potentially-improper-claims) |
 | 2026-12-16 | CNIL (France) | [FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux](https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes) |
+| 2026-12-16 | US Federal Trade Commission | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence Wipro Survey Finds Only One in Four Enterprises Has Achieved End-to-End AI Transformation](https://www.cdomagazine.tech/aiml/wipro-survey-finds-only-one-in-four-enterprises-has-achieved-end-to-end-ai-transformation) |
 | 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
 | 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
@@ -74,8 +80,6 @@ Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-14 | SiliconANGLE — Big Data | [Relational database startup ClickHouse raises $500M at $25B valuation](https://siliconangle.com/2026/12/14/relational-database-startup-clickhouse-raises-500m-at-25b-valuation/) |
 | 2026-12-14 | Future of Privacy Forum | [Emergent Aging, Caregiving, and AgeTech Data Protection and AI Legislation in 2026](https://fpf.org/blog/emergent-aging-caregiving-and-agetech-data-protection-and-ai-legislation-in-2026/) |
 | 2026-12-14 | Future of Privacy Forum | [Legislative Restrictions for Chatbots in Mental Health Treatment Contexts](https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/) |
-| 2026-12-14 | Alation Blog | [December 14, 2026 Canonical Data Models Explained: Benefits, Tools, and How to Get Started How canonical data models cut integration work, when they pay off, how to build one without creating a bottleneck, and… Read More](https://www.alation.com/blog/canonical-data-models-explained-benefits-tools-getting-started/) |
-| 2026-12-14 | OneTrust Blog | [The New Operating Model: Embedding Privacy Expertise Across the Business Privacy Automation](https://www.onetrust.com/blog/the-new-operating-model-embedding-privacy-expertise-across-the-business/) |
 | 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
 | 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
 
@@ -83,12 +87,17 @@ Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Google Cloud Blog — Data Analytics | [Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming](https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/) |
+| 2026-12-16 | Google Cloud Blog — Data Analytics | [How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse](https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/) |
+| 2026-12-16 | European Banking Authority (EBA) | [EBA E-mail alert 16 December, 2026](https://www.eba.europa.eu/node/20372) |
+| 2026-12-16 | DataHub Blog (open source metadata platform) | [Agents Are Replaceable. Context Isn’t.](https://datahub.com/blog/ctx-from-datahub/) |
 | 2026-12-16 | Precisely Blog | [The December glow-up: holiday light shows and foot traffic](https://www.precisely.com/blog/cat-location-intelligence/the-december-glow-up-holiday-light-shows-and-foot-traffic/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware) |
 | 2026-12-16 | MIT Technology Review | [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
 | 2026-12-16 | MIT Technology Review | [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
 | 2026-12-16 | Stibo Systems Blog | [Beyond data quality: Why AI needs product context](https://www.stibosystems.com/blog/beyond-data-quality-why-ai-needs-product-context) |
 | 2026-12-16 | Gaia-X | [Mapping the data space landscape: Gaia-X Hub Austria launches new interactive radar](https://gaia-x.eu/mapping-the-data-space-landscape-gaia-x-hub-austria-launches-new-interactive-radar/) |
+| 2026-12-16 | Computer Weekly — IT security | [More UK retailers swamped by wave of breaches](https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches) |
 | 2026-12-16 | Computer Weekly — IT security | [Agentic autonomy must be earned, not granted](https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted) |
 | 2026-12-16 | The Record (Recorded Future News) | [Hackers target Israeli company with military ties in destructive cyberattack](https://therecord.media/hackers-target-israeli-company-with-military-ties-iran) |
 | 2026-12-16 | LfDI Baden-Württemberg (Germany) | [Kaffee und Informationsfreiheit (2) zum Nachschauen: IF geht mit Erklärvideos zur Schule](https://www.baden-wuerttemberg.datenschutz.de/kaffee-und-informationsfreiheit-2-zum-nachschauen-if-geht-mit-erklaervideos-zur-schule/) |
@@ -114,9 +123,7 @@ Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-14 | MIT Technology Review | [The AI clone economy](https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/) |
 | 2026-12-14 | DataHub Blog (open source metadata platform) | [What Is Data Context? The Four Dimensions and How to Keep Them Current](https://datahub.com/blog/what-is-data-context/) |
 | 2026-12-14 | Google Cloud Blog — Data Analytics | [Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits](https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/) |
-| 2026-12-14 | Autorité de protection des données (Belgium) | [Portail APD indisponible ce 15/12 entre 9:00 et 13:30](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/14/portail-apd-indisponible-ce-1512-entre-900-et-1330) |
 | 2026-12-14 | Computer Weekly — IT security | [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown) |
-| 2026-12-14 | European Digital Rights (EDRi) | [People targeted by spyware bring their demands for justice to the European Parliament](https://edri.org/our-work/people-targeted-by-spyware-bring-their-demands-for-justice-to-the-european-parliament/) |
 | 2026-12-13 | Center for Security and Emerging Technology (CSET) | [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/) |
 | 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Humanoid robot soldier wows China air show, but combat use may be years away](https://cset.georgetown.edu/article/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away/) |
 | 2026-12-07 | Center for Security and Emerging Technology (CSET) | [Beyond humanoids: China’s military robotics ambitions](https://cset.georgetown.edu/article/beyond-humanoids-chinas-military-robotics-ambitions/) |
@@ -124,8 +131,7 @@ Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **European Data Protection Supervisor (EDPS)** — failed 1× in a row: `SSLError: HTTPSConnectionPool(host='www.edps.europa.eu', port=443): Max retries exceeded with url: /feed/news_en (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.edps.europa.eu'. (_ssl.c:`
-- **ISO — News** — failed 27× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 28× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

@@ -1,7 +1,14 @@
 Data Governance Signal — week 9 Dec – 15 Dec 2026
 
-Visits:      170  (-29% on the week before: 240)
-Page views:  200  (-17% on the week before: 240)
+Visits:      157  (-35% on the week before: 240)
+Page views:  177  (-26% on the week before: 240)
+
+Most read:
+    11  /
+    11  /opinion/
+     9  /news/dutch-ap-expands-ai-fundamental-rights-impact-assessment-pilot-to-23-o/
+     8  /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/
+     7  /enforcement/
 
 Countries:
     44  US
