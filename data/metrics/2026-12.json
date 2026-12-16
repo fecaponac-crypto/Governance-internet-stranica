@@ -1,29 +1,29 @@
 {
  "month": "2026-12",
- "updated": "2026-12-16T12:17:42Z",
+ "updated": "2026-12-16T15:20:23Z",
  "portal": {
   "published_total": 259,
   "published_this_month": 79,
   "published_this_month_by_importance": {
-   "2": 12,
+   "3": 54,
    "4": 13,
-   "3": 54
+   "2": 12
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 489,
-  "runs": 153,
-  "runs_with_failed_sources": 50,
+  "items_collected": 499,
+  "runs": 154,
+  "runs_with_failed_sources": 51,
   "triage_decisions": {
-   "drafted": 83,
-   "skipped": 377,
+   "drafted": 85,
+   "skipped": 385,
    "failed": 15,
    "duplicate": 15
   },
-  "ai_spend_usd": 17.7694,
+  "ai_spend_usd": 18.6144,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
   "drafts_published": 79,
@@ -33,175 +33,9 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 490,
-  "visits": 460,
-  "bots_excluded": true,
-  "by_day": [
-   {
-    "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-03",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-04",
-    "page_views": 60,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-05",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-06",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 70
-   },
-   {
-    "date": "2026-12-08",
-    "page_views": 50,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-09",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-10",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-12",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-13",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-14",
-    "page_views": 80,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-15",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-16",
-    "page_views": 10,
-    "visits": 10
-   }
-  ],
-  "top_pages": [
-   {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 60
-   },
-   {
-    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/opinion/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
-    "page_views": 10
-   }
-  ],
-  "countries": [
-   {
-    "countryName": "US",
-    "page_views": 140
-   },
-   {
-    "countryName": "SG",
-    "page_views": 80
-   },
-   {
-    "countryName": "CN",
-    "page_views": 60
-   },
-   {
-    "countryName": "FR",
-    "page_views": 20
-   },
-   {
-    "countryName": "HR",
-    "page_views": 20
-   },
-   {
-    "countryName": "DE",
-    "page_views": 20
-   },
-   {
-    "countryName": "JP",
-    "page_views": 20
-   },
-   {
-    "countryName": "HK",
-    "page_views": 10
-   },
-   {
-    "countryName": "NL",
-    "page_views": 10
-   },
-   {
-    "countryName": "AE",
-    "page_views": 10
-   }
-  ],
-  "referrers": [
-   {
-    "refererHost": "(direct)",
-    "page_views": 460
-   },
-   {
-    "refererHost": "datagovernancesignal.com",
-    "page_views": 30
-   }
-  ]
+  "page_views": 0,
+  "visits": 0,
+  "note": "no Web Analytics data for the site yet"
  },
  "feedback": null
 }

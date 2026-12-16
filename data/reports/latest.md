@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 2
+Last run: **2026-12-16T15:17:25Z** · sources checked: 81 · failed: 2 · new items this run: 10
 
-## New items, last 48 hours (100)
+## New items, last 48 hours (102)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Le congratulazioni del Garante italiano a Bruno Gencarelli](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10335013) |
 | 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
 | 2026-12-16 | Court of Justice of the EU — Press releases | [Judgment of the General Court in Case T-15/25 Nvidia v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf) |
@@ -28,6 +29,10 @@ Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | CDO Magazine | [AI Governance How Autonomous AI Agents Are Changing the Stakes for Data Governance](https://www.cdomagazine.tech/ai-governance/how-autonomous-ai-agents-are-changing-the-stakes-for-data-governance) |
+| 2026-12-16 | Alation Blog | [December 16, 2026 Unstructured Data for AI: Why the Next Trust Problem is in Your Inbox Data teams fixed the tables. The context AI needs most sits in emails nobody governs. Here's where to start. Read More](https://www.alation.com/blog/unstructured-data-for-ai-why-the-next-trust-problem-is-in-your-inbox-hawker-recap/) |
+| 2026-12-16 | Euractiv | [Commission accepts AliExpress’ pledges to tackle illegal products](https://www.rapporteur.com/news/commission-accepts-aliexpress-pledges-to-tackle-illegal-products/) |
+| 2026-12-16 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EDPB klargör vad som räknas som brottsuppgifter](https://www.imy.se/nyheter/edpb-klargor-vad-som-raknas-som-brottsuppgifter/) |
 | 2026-12-16 | CDO Magazine | [Leadership Moves Hertz Appoints John Koester SVP and Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/hertz-appoints-john-koester-svp-and-chief-information-security-officer) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau CMS Says AI-Assisted Medicare Review Pilot Is Identifying Potentially Improper Claims](https://www.cdomagazine.tech/us-federal-news-bureau/cms-says-ai-assisted-medicare-review-pilot-is-identifying-potentially-improper-claims) |
 | 2026-12-16 | CNIL (France) | [FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux](https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes) |
@@ -71,11 +76,6 @@ Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Future of Privacy Forum | [Legislative Restrictions for Chatbots in Mental Health Treatment Contexts](https://fpf.org/blog/legislative-restrictions-for-chatbots-in-mental-health-treatment-contexts/) |
 | 2026-12-14 | Alation Blog | [December 14, 2026 Canonical Data Models Explained: Benefits, Tools, and How to Get Started How canonical data models cut integration work, when they pay off, how to build one without creating a bottleneck, and… Read More](https://www.alation.com/blog/canonical-data-models-explained-benefits-tools-getting-started/) |
 | 2026-12-14 | OneTrust Blog | [The New Operating Model: Embedding Privacy Expertise Across the Business Privacy Automation](https://www.onetrust.com/blog/the-new-operating-model-embedding-privacy-expertise-across-the-business/) |
-| 2026-12-14 | CDO Magazine | [Leadership Moves City and County of Honolulu Names Jared Kuroiwa Chief Data Officer](https://www.cdomagazine.tech/leadership-moves/city-and-county-of-honolulu-names-jared-kuroiwa-chief-data-officer) |
-| 2026-12-14 | CNIL (France) | [8 conseils de la CNIL et VIGINUM pour sensibiliser aux risques de manipulation en ligne](https://www.cnil.fr/fr/conseils-risques-manipulation) |
-| 2026-12-14 | Ataccama Blog | [A CDO’s guide to communicating the business value of data governance](https://www.ataccama.com/ebook/a-cdos-guide-to-communicating-the-business-value-of-data-governance) |
-| 2026-12-14 | Tech Policy Press | [Is EU Privacy Law Ready for Physical AI?](https://techpolicy.press/is-eu-privacy-law-ready-for-physical-ai) |
-| 2026-12-14 | Euractiv | [THE HACK: Sovereign cloud law splits groups](https://www.rapporteur.com/news/the-hack-sovereign-cloud-law-splits-groups/) |
 | 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
 | 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
 
@@ -83,8 +83,13 @@ Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Precisely Blog | [The December glow-up: holiday light shows and foot traffic](https://www.precisely.com/blog/cat-location-intelligence/the-december-glow-up-holiday-light-shows-and-foot-traffic/) |
+| 2026-12-16 | The Record (Recorded Future News) | [Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware) |
+| 2026-12-16 | MIT Technology Review | [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
+| 2026-12-16 | MIT Technology Review | [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
 | 2026-12-16 | Stibo Systems Blog | [Beyond data quality: Why AI needs product context](https://www.stibosystems.com/blog/beyond-data-quality-why-ai-needs-product-context) |
 | 2026-12-16 | Gaia-X | [Mapping the data space landscape: Gaia-X Hub Austria launches new interactive radar](https://gaia-x.eu/mapping-the-data-space-landscape-gaia-x-hub-austria-launches-new-interactive-radar/) |
+| 2026-12-16 | Computer Weekly — IT security | [Agentic autonomy must be earned, not granted](https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted) |
 | 2026-12-16 | The Record (Recorded Future News) | [Hackers target Israeli company with military ties in destructive cyberattack](https://therecord.media/hackers-target-israeli-company-with-military-ties-iran) |
 | 2026-12-16 | LfDI Baden-Württemberg (Germany) | [Kaffee und Informationsfreiheit (2) zum Nachschauen: IF geht mit Erklärvideos zur Schule](https://www.baden-wuerttemberg.datenschutz.de/kaffee-und-informationsfreiheit-2-zum-nachschauen-if-geht-mit-erklaervideos-zur-schule/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability](https://therecord.media/trend-micro-nemesiis-breach) |
@@ -112,9 +117,6 @@ Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Autorité de protection des données (Belgium) | [Portail APD indisponible ce 15/12 entre 9:00 et 13:30](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/14/portail-apd-indisponible-ce-1512-entre-900-et-1330) |
 | 2026-12-14 | Computer Weekly — IT security | [UK police support Akira ransomware takedown](https://www.computerweekly.com/news/366655935/UK-police-support-Akira-ransomware-takedown) |
 | 2026-12-14 | European Digital Rights (EDRi) | [People targeted by spyware bring their demands for justice to the European Parliament](https://edri.org/our-work/people-targeted-by-spyware-bring-their-demands-for-justice-to-the-european-parliament/) |
-| 2026-12-14 | LfDI Baden-Württemberg (Germany) | [Datenfreiheit #56: Datenschutz, Informationsfreiheit, Kettensäge](https://www.baden-wuerttemberg.datenschutz.de/datenfreiheit-56-datenschutz-informationsfreiheit-kettensaege/) |
-| 2026-12-14 | Computer Weekly — IT security | [Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience](https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience) |
-| 2026-12-14 | Computer Weekly — IT security | [What happens when encryption expires before our secrets do?](https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do) |
 | 2026-12-13 | Center for Security and Emerging Technology (CSET) | [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/) |
 | 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Humanoid robot soldier wows China air show, but combat use may be years away](https://cset.georgetown.edu/article/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away/) |
 | 2026-12-07 | Center for Security and Emerging Technology (CSET) | [Beyond humanoids: China’s military robotics ambitions](https://cset.georgetown.edu/article/beyond-humanoids-chinas-military-robotics-ambitions/) |
@@ -122,7 +124,8 @@ Last run: **2026-12-16T12:17:27Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 26× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **European Data Protection Supervisor (EDPS)** — failed 1× in a row: `SSLError: HTTPSConnectionPool(host='www.edps.europa.eu', port=443): Max retries exceeded with url: /feed/news_en (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.edps.europa.eu'. (_ssl.c:`
+- **ISO — News** — failed 27× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

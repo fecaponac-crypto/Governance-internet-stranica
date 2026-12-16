@@ -3761,6 +3761,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "358afb00df00b022": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "uk-information-commission-fines-nhs-dumfries-and-galloway-102-900-over",
+   "flagged": 2,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/290",
+   "primary_found": false,
+   "reason": "ICO fine on Scottish health board over ransomware breach exposing sensitive patient data; enforcement with practical lessons on security and warnings ignored.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "35bbaca504ba6b40": {
    "at": "2026-10-28T20:17:45Z",
    "categories": [
@@ -5822,6 +5839,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "4f5c4e1172fe5ff9": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Holiday foot-traffic analysis with no data governance angle; vendor content.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4f5c50bcdabffd16": {
    "at": "2026-11-17T15:18:29Z",
    "categories": [
@@ -5981,6 +6007,15 @@
    "primary_found": true,
    "reason": "CNIL fine of Fnac Darty for third-party trackers without consent; enforcement with practical consent implications. Duplicates existing draft on Fnac entities EUR 7 million.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "515bb244bbdede58": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion piece on agent permissions without new facts or concrete regulatory development.",
+   "relevant": false,
    "same_story_as": null
   },
   "5190fd8a8848d0dc": {
@@ -6593,6 +6628,15 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Analyst blog opinion on AI governance metrics; thought-leadership without concrete usable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5b0bda6f8743c329": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Congratulatory personnel news about a regulator official; hiring/people news without governance substance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9659,6 +9703,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "86f24b9d056c199d": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [
+    "ai-governance",
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Commentary on autonomous agents changing data governance stakes; generic thought leadership with limited concrete guidance, so low importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "871f2eeb80490f2d": {
    "at": "2026-10-30T18:02:32Z",
    "categories": [
@@ -11046,6 +11102,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "9baedf5ecd21ea24": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing for Alation without a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9bcb10a9534553de": {
    "at": "2026-10-27T21:18:11Z",
    "categories": [],
@@ -11116,6 +11181,15 @@
    "importance": 3,
    "reason": "EDPS opinion on EU-US framework agreement for information exchange on identity verification and vetting; regulator opinion with data protection implications.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "9c6fc1342b26ac5a": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic vendor-style thought leadership on data security; no specific development.",
+   "relevant": false,
    "same_story_as": null
   },
   "9c7e1e2664348b56": {
@@ -12668,6 +12742,15 @@
    "relevant": false,
    "same_story_as": "new-york-enacts-youth-chatbot-safety-law-with-age-assurance-and-age-da"
   },
+  "b2d0e62c15955100": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic infrastructure thought leadership sponsored-style piece without concrete governance guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b2e4f88e60c44998": {
    "at": "2026-12-01T18:17:45Z",
    "categories": [
@@ -13865,6 +13948,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Political nomination news without data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c0c8e91e1deb7ee3": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "DSA enforcement on consumer product safety rather than data governance; outside core coverage.",
    "relevant": false,
    "same_story_as": null
   },
@@ -18042,6 +18134,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "fa183821b0cc6baa": {
+   "at": "2026-12-16T15:17:39Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 13,
+   "decision": "drafted",
+   "draft": "edpb-narrows-gdpr-article-10-to-data-about-criminal-proceedings-not-me",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/291",
+   "primary_found": true,
+   "reason": "EDPB opinion giving EU-wide interpretation of criminal offence data under GDPR; affects how organisations classify and handle such data.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fa1f50764b02803d": {
    "at": "2026-11-25T15:17:34Z",
    "categories": [
@@ -18616,8 +18725,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 358,
-   "usd": 17.7694
+   "calls": 372,
+   "usd": 18.6144
   }
  }
 }

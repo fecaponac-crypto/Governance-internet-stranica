@@ -1,27 +1,28 @@
 # Drafts report
 
-Last run: **2026-12-16T12:17:38Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-16T15:17:39Z** · candidates 10 · scored 10 · selected 2 · drafted 2 · failed 0 · queued for next run 0
 
-AI spend this month: **$17.77** of $45 budget (358 calls)
+AI spend this month: **$18.61** of $45 budget (372 calls)
 
 ## This run
 
-_No drafts this run._
+- ⚠️ 2 claims to check **UK Information Commission fines NHS Dumfries and Galloway £102,900 over ransomware theft of patient data** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/290
+- ✅ (✏️ 2 corrected automatically) **EDPB narrows GDPR Article 10 to data about criminal proceedings, not mere suspicions of crime** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/291
 
 ## Recently skipped by triage
 
-- (1) Executive appointment announcement (hiring/leadership news) with no governance-substance angle.
+- (1) Congratulatory personnel news about a regulator official; hiring/people news without governance substance.
+- (2) Commentary on autonomous agents changing data governance stakes; generic thought leadership with limited concrete guidance, so low importance.
+- (1) Vendor blog marketing for Alation without a genuine launch or research finding.
+- (1) Holiday foot-traffic analysis with no data governance angle; vendor content.
+- (1) Generic infrastructure thought leadership sponsored-style piece without concrete governance guidance.
+- (1) Generic vendor-style thought leadership on data security; no specific development.
+- (2) DSA enforcement on consumer product safety rather than data governance; outside core coverage.
+- (1) Opinion piece on agent permissions without new facts or concrete regulatory development.
 - (1) Title-only item about an AI-assisted Medicare claims pilot; no excerpt or detail to judge a concrete data governance consequence, and insufficient information to invent one.
+- (1) Executive appointment announcement (hiring/leadership news) with no governance-substance angle.
 - (2) EDPB opinion approving French GDPR processor certification criteria as a European seal; practical but niche.
 - (1) Survey on AI transformation without a concrete governance angle.
 - (1) Destructive malware attack on a company; general cyber news without a specific data governance angle.
 - (3) Same story as EDPB Opinion 38/2026 on Article 10 GDPR (item 10), the original official source.
 - (2) Vendor blog marketing for product data context; not a genuine launch or research finding.
-- (1) Project radar launch by Gaia-X hub; limited governance consequence and not a major development.
-- (1) Competition law merger-review judgment on Nvidia/Run:ai; no data governance, privacy or AI governance angle.
-- (1) Generic opinion piece with no concrete practitioner guidance or news.
-- (1) Anniversary promotion of CNIL's FantomApp; awareness/event-style news with no concrete governance consequence.
-- (2) OpenAI proposal for a federal agency to oversee advanced AI is a policy proposal from an industry player; worth knowing but not a binding development.
-- (1) Vendor engineering blog on internal billing architecture; no governance consequence for practitioners.
-- (1) AI pricing shift to tokens is a procurement and cost topic with no clear data governance angle.
-- (2) Survey on staff bypassing AI restrictions is research with a practical shadow-AI governance angle, though sourced only from a headline with no detail.
