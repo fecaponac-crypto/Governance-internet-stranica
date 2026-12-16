@@ -35,6 +35,6 @@ card:
 
 Italy's data protection authority, the Garante, has fined the operator of the website trovanumeri.com **€70,000** for publishing people's names, home addresses and telephone numbers without authorisation. The penalty was imposed in decision no. 133 of 26 February 2026 and announced on 16 December 2026. The Garante had **already prohibited the processing in 2023**, but the publication continued.
 
-The authority treated the breach as serious for several reasons. These were the wide online exposure of contact data, including details absent from general phone directories, the high number of people affected and a violation lasting several years. It also judged the conduct intentional, noting that the operator never published its identity on the site and took no steps to limit harm.
+The authority treated the breach as serious for several reasons. These were the wide online exposure of contact data, including details absent from general phone directories, the high number of people affected and a violation lasting several years. It also judged the conduct intentional, noting that the operator never published its identity on the site and took no steps to limit harm. In some cases the published data belonged to people with particular confidentiality needs regarding their phone number and home address.
 
 Complainants said they could not get their data erased. There was no controller contact information and the deletion request form did not work. The published data was also indexed by search engines.
