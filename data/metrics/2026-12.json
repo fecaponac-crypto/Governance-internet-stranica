@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-16T06:18:11Z",
+ "updated": "2026-12-16T09:17:42Z",
  "portal": {
-  "published_total": 255,
-  "published_this_month": 75,
+  "published_total": 256,
+  "published_this_month": 76,
   "published_this_month_by_importance": {
-   "3": 51,
+   "3": 52,
    "4": 12,
    "2": 12
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 472,
-  "runs": 150,
-  "runs_with_failed_sources": 47,
+  "items_collected": 475,
+  "runs": 151,
+  "runs_with_failed_sources": 48,
   "triage_decisions": {
-   "skipped": 366,
+   "skipped": 369,
    "failed": 12,
    "drafted": 80,
    "duplicate": 15
   },
-  "ai_spend_usd": 17.3105,
+  "ai_spend_usd": 17.3113,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 75,
+  "drafts_published": 76,
   "drafts_rejected": 4
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 480,
-  "visits": 450,
+  "page_views": 490,
+  "visits": 460,
   "bots_excluded": true,
   "by_day": [
    {
@@ -101,6 +101,11 @@
     "date": "2026-12-15",
     "page_views": 30,
     "visits": 30
+   },
+   {
+    "date": "2026-12-16",
+    "page_views": 10,
+    "visits": 10
    }
   ],
   "top_pages": [
@@ -121,11 +126,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
@@ -190,7 +195,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 450
+    "page_views": 460
    },
    {
     "refererHost": "datagovernancesignal.com",

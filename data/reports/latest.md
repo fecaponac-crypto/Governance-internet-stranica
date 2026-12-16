@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-16T06:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 6
+Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 3
 
-## New items, last 48 hours (85)
+## New items, last 48 hours (88)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Court of Justice of the EU — Press releases | [Judgment of the General Court in Case T-15/25 Nvidia v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court In Case C-337/24 P Denmark v Commission (Fehmarn Belt)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260180en.pdf) |
 | 2026-12-15 | IAPP — International Association of Privacy Professionals | [Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn](https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn) |
 | 2026-12-15 | Inside Privacy (Covington & Burling) | [CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks](https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/) |
@@ -23,6 +24,8 @@ Last run: **2026-12-16T06:17:27Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | CNIL (France) | [FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux](https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes) |
+| 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
 | 2026-12-16 | Snowflake Blog | [Snowflake and Core42 Explore Sovereign Data Solutions in the UAE](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau Senators Introduce Frontier Model Visibility Act to Expand Federal Oversight of Advanced AI](https://www.cdomagazine.tech/us-federal-news-bureau/senators-introduce-frontier-model-visibility-act-to-expand-federal-oversight-of-advanced-ai) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems](https://www.cdomagazine.tech/aiml/openai-proposes-new-federal-agency-to-oversee-advanced-ai-systems) |
@@ -107,7 +110,7 @@ Last run: **2026-12-16T06:17:27Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 23× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 24× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

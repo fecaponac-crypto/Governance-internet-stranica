@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-16T06:18:11Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-16T09:17:42Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**450 visits · 480 page views** this month (bots excluded)
+**460 visits · 490 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -21,6 +21,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-13 | 20 | 20 |
 | 2026-12-14 | 50 | 80 |
 | 2026-12-15 | 30 | 30 |
+| 2026-12-16 | 10 | 10 |
 
 ## Top pages
 
@@ -28,8 +29,8 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 - / — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
 - /opinion/ — 20
@@ -50,5 +51,5 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 450
+- (direct) — 460
 - datagovernancesignal.com — 30
