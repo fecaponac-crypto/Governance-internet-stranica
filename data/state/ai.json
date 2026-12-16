@@ -148,6 +148,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "023f5dcb05746c5a": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/287",
+   "primary_found": false,
+   "reason": "Italian DPA fine of EUR 70,000 for unauthorised publication of personal data is a concrete enforcement action.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "02b4f2519fee04a1": {
    "at": "2026-11-19T09:17:49Z",
    "categories": [
@@ -3578,6 +3594,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "32d0cebfad5760e2": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EDPB opinion approving French GDPR processor certification criteria as a European seal; practical but niche.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3326f8c8453fd84c": {
    "at": "2026-10-27T00:18:07Z",
    "categories": [],
@@ -3793,6 +3820,22 @@
    "importance": 1,
    "reason": "Vague expert commentary on agentic AI threats with no concrete new development; generic thought-leadership.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "3749dfefdf536ce4": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "trend-micro-says-hackers-stole-partner-portal-passwords-via-microsoft",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/288",
+   "primary_found": true,
+   "reason": "Breach of a major cybersecurity firm exposing personal information via a Microsoft vulnerability is notable for data security posture.",
+   "relevant": true,
    "same_story_as": null
   },
   "376d7b2f3e102883": {
@@ -5221,6 +5264,18 @@
    "importance": 1,
    "reason": "Vendor customer story about a wastewater monitoring pipeline with no clear governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "48d71a42363a4ece": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "failed",
+   "error": "source not readable: ReadTimeout",
+   "importance": 3,
+   "reason": "McKinsey analysis on agents and master data management is practical MDM guidance, though partly thought-leadership.",
+   "relevant": true,
    "same_story_as": null
   },
   "494b2ca83142c229": {
@@ -8165,6 +8220,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "71cf1ebc8c160b91": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Survey on AI transformation without a concrete governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "71f8ee46301a9e1b": {
    "at": "2026-11-02T12:18:24Z",
    "categories": [],
@@ -9638,6 +9704,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "87c6fdee3d286fd7": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "regulation"
+   ],
+   "claims": 13,
+   "decision": "drafted",
+   "draft": "eu-supervisors-designate-19-ict-providers-as-critical-under-dora-swapp",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/289",
+   "primary_found": false,
+   "reason": "Designation of 19 critical ICT third-party providers under DORA affects third-party data governance obligations.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "87f6da49e23c5d52": {
    "at": "2026-12-14T12:17:46Z",
    "categories": [],
@@ -10894,6 +10976,17 @@
    "importance": 3,
    "reason": "Newsletter on AI Office proposal for independent external evaluators of GPAI models with systemic risk and incident reporting gaps; concrete AI Act governance development.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "9afa20649552b320": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Destructive malware attack on a company; general cyber news without a specific data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "9afb530081cdd8e3": {
@@ -12525,6 +12618,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b223d0895ffc506b": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Nomination of a new EU privacy supervisor (EDPS) is a notable institutional development for data protection.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b23fc9e2d2ca1bbd": {
    "at": "2026-12-07T06:17:43Z",
    "categories": [
@@ -13997,6 +14102,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c3d9abfd9e02bd6e": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 0 characters readable",
+   "importance": 3,
+   "reason": "Official EDPB opinion on processing personal data under GDPR Article 10 on criminal offence data; original source.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c40c2f0172d8c31e": {
    "at": "2026-12-03T15:18:07Z",
    "categories": [
@@ -14372,6 +14489,17 @@
    "reason": "Vendor ebook marketing for data readiness.",
    "relevant": false,
    "same_story_as": null
+  },
+  "c889180b8f37b69a": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same story as EDPB Opinion 38/2026 on Article 10 GDPR (item 10), the original official source.",
+   "relevant": false,
+   "same_story_as": "item:c3d9abfd9e02bd6e"
   },
   "c8c7167627ccba85": {
    "at": "2026-10-29T18:18:27Z",
@@ -16270,6 +16398,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e3b3362cf3214a05": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog marketing for product data context; not a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e3c3dd9269d56829": {
    "at": "2026-10-26T15:18:52Z",
    "categories": [],
@@ -16390,6 +16529,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Leadership appointment news; hiring/people moves are not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "e52e4df2b391936d": {
+   "at": "2026-12-16T11:46:01Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Project radar launch by Gaia-X hub; limited governance consequence and not a major development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -18448,8 +18598,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 347,
-   "usd": 17.3113
+   "calls": 357,
+   "usd": 17.7687
   }
  }
 }

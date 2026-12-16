@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new items this run: 3
+Last run: **2026-12-16T11:45:48Z** · sources checked: 81 · failed: 1 · new items this run: 12
 
-## New items, last 48 hours (88)
+## New items, last 48 hours (98)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
+| 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
 | 2026-12-16 | Court of Justice of the EU — Press releases | [Judgment of the General Court in Case T-15/25 Nvidia v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court In Case C-337/24 P Denmark v Commission (Fehmarn Belt)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260180en.pdf) |
 | 2026-12-15 | IAPP — International Association of Privacy Professionals | [Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn](https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn) |
@@ -16,6 +18,8 @@ Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | IAPP — International Association of Privacy Professionals | [Personalized pricing: The current US regulatory landscape](https://iapp.org/news/a/personalized-pricing-the-current-us-regulatory-landscape) |
 | 2026-12-15 | Hunton Privacy & Information Security Law Blog | [CalPrivacy Announces 2027 Inflation Adjustments to CCPA Monetary Thresholds, Fine and Penalty Amounts](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request](https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en) |
+| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 38/2026 on the processing of personal data under Article 10 GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en) |
+| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
 | 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-799/23 Commission v Slovakia (Ethnic discrimination in education)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260179en.pdf) |
 | 2026-12-14 | IAPP — International Association of Privacy Professionals | [US House subcommittee hearing foreshadows 2027 policy debates on major AI, cybersecurity needs](https://iapp.org/news/a/us-house-subcommittee-hearing-foreshadows-2027-policy-debates-on-major-ai-cybersecurity-needs) |
@@ -25,6 +29,8 @@ Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-16 | CNIL (France) | [FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux](https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes) |
+| 2026-12-16 | CDO Magazine | [Artificial Intelligence Wipro Survey Finds Only One in Four Enterprises Has Achieved End-to-End AI Transformation](https://www.cdomagazine.tech/aiml/wipro-survey-finds-only-one-in-four-enterprises-has-achieved-end-to-end-ai-transformation) |
+| 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
 | 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
 | 2026-12-16 | Snowflake Blog | [Snowflake and Core42 Explore Sovereign Data Solutions in the UAE](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau Senators Introduce Frontier Model Visibility Act to Expand Federal Oversight of Advanced AI](https://www.cdomagazine.tech/us-federal-news-bureau/senators-introduce-frontier-model-visibility-act-to-expand-federal-oversight-of-advanced-ai) |
@@ -68,7 +74,6 @@ Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | Ataccama Blog | [A CDO’s guide to communicating the business value of data governance](https://www.ataccama.com/ebook/a-cdos-guide-to-communicating-the-business-value-of-data-governance) |
 | 2026-12-14 | Tech Policy Press | [Is EU Privacy Law Ready for Physical AI?](https://techpolicy.press/is-eu-privacy-law-ready-for-physical-ai) |
 | 2026-12-14 | Euractiv | [THE HACK: Sovereign cloud law splits groups](https://www.rapporteur.com/news/the-hack-sovereign-cloud-law-splits-groups/) |
-| 2026-12-14 | DATAVERSITY | [Ask a Data Ethicist: AI Governance – Where Do We Go From Here?](https://www.dataversity.net/articles/ask-a-data-ethicist-ai-governance-where-do-we-go-from-here/) |
 | 2026-12-14 | Collibra Blog | [Why Anti Money Laundering (AML) fines keep breaking records: data and AI gaps](https://www.collibra.com/blog/why-anti-money-laundering-aml-fines-keep-breaking-records-data-and-ai-gaps) |
 | 2026-12-09 | DATAVERSITY | [The Evolving Role of the Chief Data Officer](https://www.dataversity.net/articles/the-changing-role-of-the-chief-data-officer/) |
 
@@ -76,7 +81,13 @@ Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | Stibo Systems Blog | [Beyond data quality: Why AI needs product context](https://www.stibosystems.com/blog/beyond-data-quality-why-ai-needs-product-context) |
+| 2026-12-16 | Gaia-X | [Mapping the data space landscape: Gaia-X Hub Austria launches new interactive radar](https://gaia-x.eu/mapping-the-data-space-landscape-gaia-x-hub-austria-launches-new-interactive-radar/) |
+| 2026-12-16 | The Record (Recorded Future News) | [Hackers target Israeli company with military ties in destructive cyberattack](https://therecord.media/hackers-target-israeli-company-with-military-ties-iran) |
 | 2026-12-16 | LfDI Baden-Württemberg (Germany) | [Kaffee und Informationsfreiheit (2) zum Nachschauen: IF geht mit Erklärvideos zur Schule](https://www.baden-wuerttemberg.datenschutz.de/kaffee-und-informationsfreiheit-2-zum-nachschauen-if-geht-mit-erklaervideos-zur-schule/) |
+| 2026-12-16 | The Record (Recorded Future News) | [Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability](https://therecord.media/trend-micro-nemesiis-breach) |
+| 2026-12-16 | McKinsey Insights | [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them) |
+| 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/) |
 | 2026-12-15 | Google Cloud Blog — Data Analytics | [Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/) |
 | 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
@@ -102,7 +113,6 @@ Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-14 | LfDI Baden-Württemberg (Germany) | [Datenfreiheit #56: Datenschutz, Informationsfreiheit, Kettensäge](https://www.baden-wuerttemberg.datenschutz.de/datenfreiheit-56-datenschutz-informationsfreiheit-kettensaege/) |
 | 2026-12-14 | Computer Weekly — IT security | [Sanjay Poonen, CEO, Cohesity: The next frontier in cyber security is AI-powered resilience](https://www.computerweekly.com/news/366655897/Sanjay-Poonen-CEO-Cohesity-The-next-frontier-in-cyber-security-is-AI-powered-resilience) |
 | 2026-12-14 | Computer Weekly — IT security | [What happens when encryption expires before our secrets do?](https://www.computerweekly.com/news/366655895/What-happens-when-encryption-expires-before-our-secrets-do) |
-| 2026-12-14 | Computer Weekly — IT security | [Where to put the human in an agentic workflow](https://www.computerweekly.com/feature/Where-to-put-the-human-in-an-agentic-workflow) |
 | 2026-12-13 | Center for Security and Emerging Technology (CSET) | [The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China](https://cset.georgetown.edu/article/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china/) |
 | 2026-12-11 | Center for Security and Emerging Technology (CSET) | [Humanoid robot soldier wows China air show, but combat use may be years away](https://cset.georgetown.edu/article/humanoid-robot-soldier-wows-china-air-show-but-combat-use-may-be-years-away/) |
 | 2026-12-07 | Center for Security and Emerging Technology (CSET) | [Beyond humanoids: China’s military robotics ambitions](https://cset.georgetown.edu/article/beyond-humanoids-chinas-military-robotics-ambitions/) |
@@ -110,7 +120,7 @@ Last run: **2026-12-16T09:17:27Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 24× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 25× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

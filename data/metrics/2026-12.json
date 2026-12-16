@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-16T09:17:42Z",
+ "updated": "2026-12-16T11:48:58Z",
  "portal": {
   "published_total": 256,
   "published_this_month": 76,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 475,
-  "runs": 151,
-  "runs_with_failed_sources": 48,
+  "items_collected": 487,
+  "runs": 152,
+  "runs_with_failed_sources": 49,
   "triage_decisions": {
-   "skipped": 369,
-   "failed": 12,
-   "drafted": 80,
+   "drafted": 83,
+   "skipped": 375,
+   "failed": 15,
    "duplicate": 15
   },
-  "ai_spend_usd": 17.3113,
+  "ai_spend_usd": 17.7687,
   "sources_active": 81,
   "sources_failing_now": 1
  },
@@ -33,24 +33,29 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 490,
-  "visits": 460,
+  "page_views": 480,
+  "visits": 450,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-02",
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-03",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    },
    {
     "date": "2026-12-04",
-    "page_views": 60,
-    "visits": 60
+    "page_views": 80,
+    "visits": 80
    },
    {
     "date": "2026-12-05",
@@ -59,23 +64,23 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 70
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-08",
-    "page_views": 50,
-    "visits": 50
+    "page_views": 40,
+    "visits": 40
    },
    {
     "date": "2026-12-09",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-10",
@@ -83,24 +88,24 @@
     "visits": 20
    },
    {
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "page_views": 20,
     "visits": 20
    },
    {
     "date": "2026-12-13",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-14",
-    "page_views": 80,
-    "visits": 50
+    "page_views": 90,
+    "visits": 60
    },
    {
     "date": "2026-12-15",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-16",
@@ -110,61 +115,69 @@
   ],
   "top_pages": [
    {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
+    "requestPath": "/",
     "page_views": 60
    },
    {
-    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 50
+   },
+   {
+    "requestPath": "/news/aws-makes-context-business-data-map-generally-available-and-previews-g/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "requestPath": "/category/privacy/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
     "page_views": 20
    },
    {
-    "requestPath": "/opinion/",
+    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/collibra-makes-guardian-agents-and-agent-contracts-generally-available/",
+    "requestPath": "/news/ey-survey-99-of-organisations-using-ai-agents-report-an-issue-or-near/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/eu-court-of-justice-upholds-commission-s-broad-keyword-based-document/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/epic-sues-odni-to-obtain-fisc-opinion-that-recertified-section-702-sur/",
+    "page_views": 10
+   },
+   {
+    "requestPath": "/news/gartner-survey-finds-41-of-organisations-have-a-formal-ai-governance-f/",
     "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 140
+    "page_views": 120
+   },
+   {
+    "countryName": "CN",
+    "page_views": 90
    },
    {
     "countryName": "SG",
     "page_views": 80
    },
    {
-    "countryName": "CN",
-    "page_views": 60
+    "countryName": "VN",
+    "page_views": 40
    },
    {
-    "countryName": "FR",
+    "countryName": "ID",
+    "page_views": 30
+   },
+   {
+    "countryName": "AE",
     "page_views": 20
    },
    {
@@ -176,30 +189,26 @@
     "page_views": 20
    },
    {
-    "countryName": "JP",
-    "page_views": 20
-   },
-   {
-    "countryName": "HK",
+    "countryName": "CA",
     "page_views": 10
    },
    {
     "countryName": "NL",
-    "page_views": 10
-   },
-   {
-    "countryName": "AE",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 460
+    "page_views": 440
    },
    {
     "refererHost": "datagovernancesignal.com",
     "page_views": 30
+   },
+   {
+    "refererHost": "cn.bing.com",
+    "page_views": 10
    }
   ]
  },
