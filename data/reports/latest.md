@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-17T09:17:21Z** · sources checked: 81 · failed: 1 · new items this run: 9
+Last run: **2026-12-17T09:55:34Z** · sources checked: 81 · failed: 1 · new items this run: 4
 
-## New items, last 48 hours (111)
+## New items, last 48 hours (107)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Dean Spielmann in Case C-751/22 P Shopify v EUIPO](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260188en.pdf) |
+| 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Tamara Ćapeta in Case C-529/25 Consulting Finanse J&M Kresa](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260187en.pdf) |
 | 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Stéphanie Laulhé Shaelou in Case C-892/24 Commission v United Kingdom (Extended family members)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260186en.pdf) |
 | 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Joined Cases C-440/24 P Latvia v Aven and C-441/24 P Latvia v Fridman](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260185en.pdf) |
 | 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-291/25 P Ryanair v Commission (Rescue loan to TAP)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260184en.pdf) |
@@ -29,14 +31,13 @@ Last run: **2026-12-17T09:17:21Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | European Data Protection Board (EDPB) | [Medical student fined EUR 20 000 for unlawful processing of health data and failure to respond to an access request](https://www.edpb.europa.eu/news/medical-student-fined-eur-20-000-for-unlawful-processing-of-health-data-and-failure-to-respond_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 38/2026 on the processing of personal data under Article 10 GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
-| 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-553/24 Assemblée nationale v Parliament and Council](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260181en.pdf) |
-| 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-799/23 Commission v Slovakia (Ethnic discrimination in education)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260179en.pdf) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-17 | DATAVERSITY | [Data and AI Governance Trends in 2027](https://www.dataversity.net/articles/data-and-ai-governance-trends/) |
+| 2026-12-17 | AEPD — Spanish Data Protection Agency | [La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional) |
 | 2026-12-17 | Euractiv | [THE HACK: Who is the EU’s privacy supervisor-to-be?](https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/) |
 | 2026-12-17 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället](https://www.imy.se/nyheter/imy-foreslar-forbud-mot-smarta-glasogon-i-vissa-delar-av-samhallet/) |
 | 2026-12-17 | Forrester Blogs | [Singapore Redefines Its Cyber Defense Strategy. Now Comes The Hard Part](https://www.forrester.com/blogs/singapore-redefines-its-cyber-defense-strategy-now-comes-the-hard-part/) |
@@ -78,17 +79,14 @@ Last run: **2026-12-17T09:17:21Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales) |
 | 2026-12-15 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar polisens användning av dna-baserade släktforskningsdatabaser](https://www.imy.se/nyheter/imy-granskar-polisens-anvandning-av-dna-baserade-slaktforskningsdatabaser/) |
 | 2026-12-15 | CDO Magazine | [Leadership Moves FDA Appoints Tiffany Branch Chief Data and Information Governance Officer and Director of ODIG](https://www.cdomagazine.tech/leadership-moves/fda-appoints-tiffany-branch-chief-data-and-information-governance-officer-and-director-of-odig) |
-| 2026-12-15 | CNIL (France) | [Rapport social unique](https://www.cnil.fr/fr/rapport-social-unique) |
 | 2026-12-15 | Ataccama Blog | [Top-rated for AI readiness, engineering and governance: How Ataccama is building data quality for the age of AI agents](https://www.ataccama.com/blog/top-rated-for-ai-readiness-engineering-and-governance-how-ataccama-is-building-data-quality-for-the-age-of-ai-agents) |
 | 2026-12-15 | Ataccama Blog | [On demand: Beyond predictions: Designing the human + agent data team for 2027](https://www.ataccama.com/webinar/on-demand-beyond-predictions-designing-the-human-agent-data-team-for-2027) |
-| 2026-12-15 | Datatilsynet (Norway) | [Kraftig økning i meldinger om dataangrep til Datatilsynet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/) |
-| 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD abre más de 13.500 resoluciones e informes jurídicos a la reutilización y al análisis con inteligencia artificial](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-abre-mas-de-13500-resoluciones-e-inforermes-juridicos-a-reutilizacion-y-analisis-con-ia) |
-| 2026-12-15 | DATAVERSITY | [DATAVERSITY Top 20 of 2026](https://www.dataversity.net/articles/dataversity-top-20/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Computer Weekly — IT security | [Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest](https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest) |
 | 2026-12-16 | DataGalaxy | [Data governance policy: a practical guide to building one that works](https://www.datagalaxy.com/en/blog/data-governance-policy-guide/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai) |
 | 2026-12-16 | Center for Data Innovation | [New York City Should Think Twice Before Rewriting How Amazon Delivers Packages](https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/) |
@@ -123,9 +121,7 @@ Last run: **2026-12-17T09:17:21Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | European Digital Rights (EDRi) | [A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will](https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/) |
 | 2026-12-15 | Semarchy Blog | [What Is Semantic Drift and How Can You Stop It?](https://semarchy.com/blog/what-is-semantic-drift/) |
 | 2026-12-15 | Semarchy Blog | [What Is a Data Product Marketplace? Definition, Benefits & Types](https://semarchy.com/blog/data-product-marketplace/) |
-| 2026-12-15 | Semarchy Blog | [Data Product vs. Data-as-a-Product: What’s the Difference?](https://semarchy.com/blog/data-product-vs-data-as-a-product/) |
 | 2026-12-15 | Computer Weekly — IT security | [Inside Black Hat’s Network Operations Centre](https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre) |
-| 2026-12-15 | Semarchy Blog | [What Are Data Contracts?](https://semarchy.com/blog/what-are-data-contracts/) |
 | 2026-12-15 | Computer Weekly — IT security | [How Cloud First turned public sector resilience into lock-in](https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in) |
 | 2026-12-15 | Computer Weekly — IT security | [BT announces UK’s first intercity quantum-secure connection](https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection) |
 | 2026-12-14 | EPIC — Electronic Privacy Information Center | [EPIC, Just Futures Law, and EFF file Amicus Brief in M.O. et al. v. Helland, Urging the DC District Court to Vacate ICE’s GPS Monitoring Rule](https://epic.org/epic-just-futures-law-and-eff-file-amicus-brief-in-m-o-et-al-v-helland-urging-the-dc-district-court-to-vacate-ices-gps-monitoring-rule/) |
@@ -133,7 +129,7 @@ Last run: **2026-12-17T09:17:21Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 35× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 36× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

@@ -296,6 +296,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "054874c02f6e9f43": {
+   "at": "2026-12-17T09:55:44Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "CJEU opinion on jurisdiction in a Polish finance case has no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "054dac34e8988ed7": {
    "at": "2026-11-04T15:19:16Z",
    "categories": [
@@ -2739,6 +2748,17 @@
    "importance": 1,
    "reason": "Customer story on governed dbt foundation; thought-leadership rather than news.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "2419d3eecdd8ea35": {
+   "at": "2026-12-17T09:55:44Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Computer Weekly reports possible Meta review of Instagram memorialisation safeguards after an inquest; a privacy and account access issue but low-tier source and expected rather than decided action.",
+   "relevant": true,
    "same_story_as": null
   },
   "2420e5efbbf9cf82": {
@@ -6081,6 +6101,18 @@
    "importance": 1,
    "reason": "Promoted content from a sponsor study; vendor-style marketing with limited governance news value.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "50808943faaa6648": {
+   "at": "2026-12-17T09:55:44Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Ibero-American data protection network adds AI to its name and cooperation scope; a modest regulator governance development worth knowing.",
+   "relevant": true,
    "same_story_as": null
   },
   "50dcc273211cdf95": {
@@ -15323,6 +15355,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ced19ac56a354e0b": {
+   "at": "2026-12-17T09:55:44Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "CJEU opinion on EU trademark distinctiveness (Shopify v EUIPO) has no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ceea0ceffe697a71": {
    "at": "2026-10-29T18:18:27Z",
    "categories": [
@@ -19090,8 +19131,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 395,
-   "usd": 19.4637
+   "calls": 396,
+   "usd": 19.4646
   }
  }
 }
