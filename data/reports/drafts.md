@@ -1,15 +1,16 @@
 # Drafts report
 
-Last run: **2026-12-16T21:17:49Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-17T00:17:36Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$18.88** of $45 budget (380 calls)
+AI spend this month: **$18.99** of $45 budget (383 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **Databricks raises $4bn at $236bn valuation and launches Unity Ontology business context layer for AI agents** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/293
 
 ## Recently skipped by triage
 
+- (2) Practical guide on building a data governance policy with roles and KPIs; specialist vendor-adjacent content but offers usable steps, so rated as background-to-worth-knowing.
 - (1) Generic US national security and intelligence agenda; the AI mention lacks a concrete data governance angle.
 - (2) Google Cloud blog product-marketing piece on semantic models; vendor marketing rather than a genuine launch or research.
 - (2) Australian cyberattack and PM AI comments are a different country's story, but cyber-incident coverage with little governance angle; low relevance.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (2) Retail data breach disclosure wave in UK; a security incident with some data governance relevance but a low-reliability source with HTML excerpt.
 - (1) Executive interview with generic thought-leadership on accountability; no concrete new development.
 - (1) Analyst recognition/award-style vendor marketing announcement.
-- (2) Analysis of US state attorney general landscape after midterms, relevant to privacy enforcement, but a light analytical piece with limited concrete consequence.

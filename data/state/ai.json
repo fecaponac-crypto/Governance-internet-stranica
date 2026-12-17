@@ -1607,6 +1607,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "162741e88071f2ab": {
+   "at": "2026-12-17T00:17:36Z",
+   "categories": [
+    "market"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/293",
+   "primary_found": true,
+   "reason": "Significant funding round for a major data platform vendor; market news with some relevance to governed data platforms, though not a direct governance development.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "162d9664025f5457": {
    "at": "2026-10-28T20:17:45Z",
    "categories": [
@@ -11832,6 +11848,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "a3834ae1ea1804a9": {
+   "at": "2026-12-17T00:17:36Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Practical guide on building a data governance policy with roles and KPIs; specialist vendor-adjacent content but offers usable steps, so rated as background-to-worth-knowing.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a383a1695a2a7221": {
    "at": "2026-12-15T12:17:39Z",
    "categories": [
@@ -18936,8 +18963,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 380,
-   "usd": 18.883
+   "calls": 383,
+   "usd": 18.9913
   }
  }
 }

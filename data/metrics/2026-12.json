@@ -1,27 +1,27 @@
 {
  "month": "2026-12",
- "updated": "2026-12-16T21:17:53Z",
+ "updated": "2026-12-17T00:18:01Z",
  "portal": {
   "published_total": 262,
   "published_this_month": 82,
   "published_this_month_by_importance": {
-   "2": 12,
+   "3": 54,
    "4": 16,
-   "3": 54
+   "2": 12
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 518,
-  "runs": 157,
-  "runs_with_failed_sources": 54,
+  "items_collected": 520,
+  "runs": 158,
+  "runs_with_failed_sources": 55,
   "triage_decisions": {
-   "drafted": 86,
-   "skipped": 403,
+   "drafted": 87,
+   "skipped": 404,
    "failed": 15,
    "duplicate": 15
   },
-  "ai_spend_usd": 18.883,
+  "ai_spend_usd": 18.9913,
   "sources_active": 81,
   "sources_failing_now": 1
  },
@@ -146,7 +146,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/cnil-publicly-orders-french-finance-ministry-to-secure-tax-data-after/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 10
    }
   ],
@@ -192,16 +192,7 @@
     "page_views": 10
    }
   ],
-  "referrers": [
-   {
-    "refererHost": "(direct)",
-    "page_views": 460
-   },
-   {
-    "refererHost": "datagovernancesignal.com",
-    "page_views": 40
-   }
-  ]
+  "referrers": []
  },
  "feedback": null
 }

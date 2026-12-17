@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-16T21:17:36Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-17T00:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (100)
+## New items, last 48 hours (101)
 
 ### High priority sources
 
@@ -30,6 +30,7 @@ Last run: **2026-12-16T21:17:36Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | SiliconANGLE — Big Data | [Databricks raises $4B following latest revenue growth milestone](https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/) |
 | 2026-12-16 | CDO Magazine | [Data Analytics Regeneron’s Janice Griffiths-Hemans on Why Stakeholder Accountability and Connected Data Outweigh Reactive Reporting](https://www.cdomagazine.tech/data-analytics/regenerons-janice-griffiths-hemans-on-why-stakeholder-accountability-and-connected-data-outweigh-reactive-reporting) |
 | 2026-12-16 | Informatica Blog | [Gartner® names Salesforce (Informatica) a Leader in Metadata Management Solutions for the 2nd consecutive year Master Data Management](https://www.informatica.com/blogs/salesforce-informatica-recognized-as-a-leader-in-2026-gartner-magic-quadrant-for-metadata.html) |
 | 2026-12-16 | OneTrust Blog | [Seven States Join CalPrivacy's New GPC Sweep: Is Your Opt-Out Actually Working? Consent & Preferences](https://www.onetrust.com/blog/seven-states-join-calprivacys-new-gpc-sweep-is-your-opt-out-actually-working/) |
@@ -73,12 +74,12 @@ Last run: **2026-12-16T21:17:36Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD abre más de 13.500 resoluciones e informes jurídicos a la reutilización y al análisis con inteligencia artificial](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-abre-mas-de-13500-resoluciones-e-inforermes-juridicos-a-reutilizacion-y-analisis-con-ia) |
 | 2026-12-15 | DATAVERSITY | [DATAVERSITY Top 20 of 2026](https://www.dataversity.net/articles/dataversity-top-20/) |
 | 2026-12-15 | noyb — European Center for Digital Rights | [noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon](https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon) |
-| 2026-12-14 | Data Matters (Sidley Austin) | [U.S. Supreme Court Rejects Narrow Reading of “Consumer” Under the Video Privacy Protection Act](https://datamatters.sidley.com/2026/12/14/u-s-supreme-court-rejects-narrow-reading-of-consumer-under-the-video-privacy-protection-act/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-16 | DataGalaxy | [Data governance policy: a practical guide to building one that works](https://www.datagalaxy.com/en/blog/data-governance-policy-guide/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai) |
 | 2026-12-16 | Center for Data Innovation | [New York City Should Think Twice Before Rewriting How Amazon Delivers Packages](https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/) |
 | 2026-12-16 | The Record (Recorded Future News) | [CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) |
@@ -122,7 +123,7 @@ Last run: **2026-12-16T21:17:36Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 30× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 31× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
