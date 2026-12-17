@@ -18638,6 +18638,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "fcaa836cefdedf4b": {
+   "at": "2026-12-17T03:17:44Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Council and Parliament appear to have resolved deadlock over appointing the next EDPS, a development affecting EU data protection supervision; no existing article covers it.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fcb37b844331eed7": {
    "at": "2026-11-23T12:17:36Z",
    "categories": [
@@ -18980,8 +18993,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 386,
-   "usd": 19.0897
+   "calls": 387,
+   "usd": 19.0904
   }
  }
 }

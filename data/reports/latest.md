@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-17T01:47:33Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-17T03:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
-## New items, last 48 hours (102)
+## New items, last 48 hours (103)
 
 ### High priority sources
 
@@ -31,6 +31,7 @@ Last run: **2026-12-17T01:47:33Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Euractiv | [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) |
 | 2026-12-16 | SiliconANGLE — Big Data | [Databricks raises $4B following latest revenue growth milestone](https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/) |
 | 2026-12-16 | CDO Magazine | [Data Analytics Regeneron’s Janice Griffiths-Hemans on Why Stakeholder Accountability and Connected Data Outweigh Reactive Reporting](https://www.cdomagazine.tech/data-analytics/regenerons-janice-griffiths-hemans-on-why-stakeholder-accountability-and-connected-data-outweigh-reactive-reporting) |
 | 2026-12-16 | Informatica Blog | [Gartner® names Salesforce (Informatica) a Leader in Metadata Management Solutions for the 2nd consecutive year Master Data Management](https://www.informatica.com/blogs/salesforce-informatica-recognized-as-a-leader-in-2026-gartner-magic-quadrant-for-metadata.html) |
@@ -124,7 +125,7 @@ Last run: **2026-12-17T01:47:33Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 32× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 33× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-17T01:47:43Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-17T03:17:44Z** · candidates 1 · scored 1 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$19.09** of $45 budget (386 calls)
+AI spend this month: **$19.09** of $45 budget (387 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Covington sets out three-step approach for companies to review 'surveillance pricing' practices** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/294
+- ❌ [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) — source not readable: HTTP 403
 
 ## Recently skipped by triage
 
