@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-17T09:55:34Z** · sources checked: 81 · failed: 1 · new items this run: 4
+Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new items this run: 7
 
-## New items, last 48 hours (107)
+## New items, last 48 hours (114)
 
 ### High priority sources
 
@@ -36,6 +36,10 @@ Last run: **2026-12-17T09:55:34Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | CDO Magazine | [Leadership Moves TD Bank Group Names Jason Cowles Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/td-bank-group-names-jason-cowles-chief-ai-officer) |
+| 2026-12-17 | Tech Policy Press | [EU TikTok Fine Raises Questions About Regulation of Addictive Design](https://techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design) |
+| 2026-12-17 | European Parliament — Press releases | [Press release - From online shopping to cloud services: EU and South Korea cut digital barriers](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/) |
+| 2026-12-17 | POLITICO Europe — Technology | [EU slaps TikTok with record €1.9 billion fine over addictive design](https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-17 | DATAVERSITY | [Data and AI Governance Trends in 2027](https://www.dataversity.net/articles/data-and-ai-governance-trends/) |
 | 2026-12-17 | AEPD — Spanish Data Protection Agency | [La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional) |
 | 2026-12-17 | Euractiv | [THE HACK: Who is the EU’s privacy supervisor-to-be?](https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/) |
@@ -86,6 +90,9 @@ Last run: **2026-12-17T09:55:34Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | MIT Technology Review | [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) |
+| 2026-12-17 | LfDI Baden-Württemberg (Germany) | [Bericht über die Tätigkeit: LfDI Rede Datenschutz und Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/bericht-ueber-die-taetigkeit-lfdi-rede-datenschutz-und-informationsfreiheit/) |
+| 2026-12-17 | DataGalaxy | [Product Update November](https://www.datagalaxy.com/en/blog/product-update-november/) |
 | 2026-12-17 | Computer Weekly — IT security | [Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest](https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest) |
 | 2026-12-16 | DataGalaxy | [Data governance policy: a practical guide to building one that works](https://www.datagalaxy.com/en/blog/data-governance-policy-guide/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai) |
@@ -129,7 +136,7 @@ Last run: **2026-12-17T09:55:34Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 36× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 37× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

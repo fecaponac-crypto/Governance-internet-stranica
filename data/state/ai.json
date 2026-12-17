@@ -4517,6 +4517,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "3f010788c8ff77eb": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Annual parliamentary speech by a German regulator; general activity report without specific new obligations, low practitioner value.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3f01dd2ef14acfcd": {
    "at": "2026-11-30T21:17:40Z",
    "categories": [
@@ -5121,6 +5132,17 @@
    "primary_found": false,
    "reason": "Unauthorized access to systems at a US Treasury bureau is a notable security incident with some governance relevance, though details are limited in the excerpt.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "44fd3a0e109e0cd3": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Geopolitics of rare earths; no data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "450af0b102063c12": {
@@ -7078,6 +7100,17 @@
    "primary_found": true,
    "reason": "California AI safety bills introduced for 2027 are a legislative step affecting AI obligations; notable for practitioners tracking US state AI rules, though the excerpt is empty so detail is limited.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "5f3566279e058455": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product update release notes; vendor marketing.",
+   "relevant": false,
    "same_story_as": null
   },
   "5f3749aed060b60d": {
@@ -10515,6 +10548,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "90a02915f4e4d70c": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 11,
+   "decision": "drafted",
+   "draft": "european-commission-fines-tiktok-1-9bn-under-the-digital-services-act",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/297",
+   "primary_found": true,
+   "reason": "Commission fine on TikTok over addictive design, with orders on infinite scrolling and autoplay; DSA enforcement with broad platform implications, primary source-like report.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "90b392eb9d9bed55": {
    "at": "2026-12-15T21:17:45Z",
    "categories": [
@@ -10936,6 +10986,17 @@
    "importance": 2,
    "reason": "Funding round for a data query engine vendor; minor market news.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "9590d97ddb69f3c0": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment news; hiring/leadership move without governance consequence.",
+   "relevant": false,
    "same_story_as": null
   },
   "9593371aeb505d4c": {
@@ -12023,6 +12084,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a4d5c20b3274a24c": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Commentary on the TikTok fine; not a new fact beyond item 3, and addictive design is a consumer-protection angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a4f9f2d25cb8ac7e": {
    "at": "2026-12-16T06:17:38Z",
    "categories": [],
@@ -12452,6 +12525,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog opinion on consultants and AI transformation; generic thought leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "aa6a30513458a1ba": {
+   "at": "2026-12-17T12:17:33Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Trade agreement with South Korea; digital trade rather than data governance practice, marginal relevance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -19131,8 +19215,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 396,
-   "usd": 19.4646
+   "calls": 401,
+   "usd": 19.6859
   }
  }
 }
