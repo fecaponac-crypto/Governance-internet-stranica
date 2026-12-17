@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new items this run: 7
+Last run: **2026-12-17T15:17:21Z** · sources checked: 81 · failed: 1 · new items this run: 13
 
-## New items, last 48 hours (114)
+## New items, last 48 hours (121)
 
 ### High priority sources
 
@@ -36,7 +36,14 @@ Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | CDO Magazine | [Change & Literacy Why AI Is Delivering on Big Data’s Promise and What CDOs Should Do Next](https://www.cdomagazine.tech/change-literacy/why-ai-is-delivering-on-big-datas-promise-and-what-cdos-should-do-next) |
+| 2026-12-17 | Alation Blog | [December 17, 2026 The Rising Need for Data Governance in Healthcare How healthcare data governance protects PHI, supports HIPAA compliance, and makes data ready for AI, with a six-step… Read More](https://www.alation.com/blog/data-governance-in-healthcare/) |
+| 2026-12-17 | Future of Privacy Forum | [The State of State AI: Legislative Approaches to AI in 2026](https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/) |
+| 2026-12-17 | AZOP — Croatian Personal Data Protection Agency | [EDPB usvojio mišljenje o primjeni članka 10. GDPR-a i odobrio novi Europski pečat za zaštitu podataka](https://azop.hr/edpb-usvojio-misljenje-o-clanku-10-gdpr-a-i-odobrio-novi-europski-pecat-za-zastitu-podataka/) |
+| 2026-12-17 | Euractiv | [EPP shadow calls other MEPs ‘luddites’, derailing sovereign cloud talks](https://www.rapporteur.com/news/epp-shadow-calls-other-meps-luddites-derailing-sovereign-cloud-talks/) |
+| 2026-12-17 | European Data Protection Supervisor (EDPS) | [EDPS releases guidance on derogations to transfer personal data outside the EU](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu) |
 | 2026-12-17 | CDO Magazine | [Leadership Moves TD Bank Group Names Jason Cowles Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/td-bank-group-names-jason-cowles-chief-ai-officer) |
+| 2026-12-17 | CNIL (France) | [Ordre du jour de la séance plénière du 17 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026) |
 | 2026-12-17 | Tech Policy Press | [EU TikTok Fine Raises Questions About Regulation of Addictive Design](https://techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design) |
 | 2026-12-17 | European Parliament — Press releases | [Press release - From online shopping to cloud services: EU and South Korea cut digital barriers](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/) |
 | 2026-12-17 | POLITICO Europe — Technology | [EU slaps TikTok with record €1.9 billion fine over addictive design](https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
@@ -46,6 +53,7 @@ Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället](https://www.imy.se/nyheter/imy-foreslar-forbud-mot-smarta-glasogon-i-vissa-delar-av-samhallet/) |
 | 2026-12-17 | Forrester Blogs | [Singapore Redefines Its Cyber Defense Strategy. Now Comes The Hard Part](https://www.forrester.com/blogs/singapore-redefines-its-cyber-defense-strategy-now-comes-the-hard-part/) |
 | 2026-12-17 | Euractiv | [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) |
+| 2026-12-17 | Collibra Blog | [Now, bring your Anthropic models to Collibra’s AI](https://www.collibra.com/blog/bring-your-anthropic-models-to-collibra) |
 | 2026-12-16 | SiliconANGLE — Big Data | [Databricks raises $4B following latest revenue growth milestone](https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/) |
 | 2026-12-16 | CDO Magazine | [Data Analytics Regeneron’s Janice Griffiths-Hemans on Why Stakeholder Accountability and Connected Data Outweigh Reactive Reporting](https://www.cdomagazine.tech/data-analytics/regenerons-janice-griffiths-hemans-on-why-stakeholder-accountability-and-connected-data-outweigh-reactive-reporting) |
 | 2026-12-16 | Informatica Blog | [Gartner® names Salesforce (Informatica) a Leader in Metadata Management Solutions for the 2nd consecutive year Master Data Management](https://www.informatica.com/blogs/salesforce-informatica-recognized-as-a-leader-in-2026-gartner-magic-quadrant-for-metadata.html) |
@@ -82,14 +90,15 @@ Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | CDO Magazine | [AI Governance The AI Governance Paradox: When Findings Outpace Decisions](https://www.cdomagazine.tech/ai-governance/the-ai-governance-paradox-when-findings-outpace-decisions) |
 | 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales) |
 | 2026-12-15 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY granskar polisens användning av dna-baserade släktforskningsdatabaser](https://www.imy.se/nyheter/imy-granskar-polisens-anvandning-av-dna-baserade-slaktforskningsdatabaser/) |
-| 2026-12-15 | CDO Magazine | [Leadership Moves FDA Appoints Tiffany Branch Chief Data and Information Governance Officer and Director of ODIG](https://www.cdomagazine.tech/leadership-moves/fda-appoints-tiffany-branch-chief-data-and-information-governance-officer-and-director-of-odig) |
-| 2026-12-15 | Ataccama Blog | [Top-rated for AI readiness, engineering and governance: How Ataccama is building data quality for the age of AI agents](https://www.ataccama.com/blog/top-rated-for-ai-readiness-engineering-and-governance-how-ataccama-is-building-data-quality-for-the-age-of-ai-agents) |
-| 2026-12-15 | Ataccama Blog | [On demand: Beyond predictions: Designing the human + agent data team for 2027](https://www.ataccama.com/webinar/on-demand-beyond-predictions-designing-the-human-agent-data-team-for-2027) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Modern Data 101 | [Did Digital Transformation Miss Data Transformation?](https://moderndata101.substack.com/p/did-digital-transformation-miss-data-transformation) |
+| 2026-12-17 | The Record (Recorded Future News) | [Google agrees to $1 billion fine for requiring AI search for children](https://therecord.media/google-ai-overview-ftc) |
+| 2026-12-17 | Precisely Blog | [Ask the experts: your top Precisely AI Studio questions, answered](https://www.precisely.com/blog/engineering/ask-the-experts-your-top-precisely-ai-studio-questions-answered/) |
+| 2026-12-17 | The Record (Recorded Future News) | [Germany commandeers Android malware to alert victims to device infections](https://therecord.media/germany-android-malware-infection) |
 | 2026-12-17 | MIT Technology Review | [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) |
 | 2026-12-17 | LfDI Baden-Württemberg (Germany) | [Bericht über die Tätigkeit: LfDI Rede Datenschutz und Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/bericht-ueber-die-taetigkeit-lfdi-rede-datenschutz-und-informationsfreiheit/) |
 | 2026-12-17 | DataGalaxy | [Product Update November](https://www.datagalaxy.com/en/blog/product-update-november/) |
@@ -105,6 +114,7 @@ Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Google Cloud Blog — Data Analytics | [How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse](https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/) |
 | 2026-12-16 | European Banking Authority (EBA) | [EBA E-mail alert 16 December, 2026](https://www.eba.europa.eu/node/20372) |
 | 2026-12-16 | DataHub Blog (open source metadata platform) | [Agents Are Replaceable. Context Isn’t.](https://datahub.com/blog/ctx-from-datahub/) |
+| 2026-12-16 | AlgorithmWatch | [Zukunft D](https://algorithmwatch.org/de/zukunft-d/) |
 | 2026-12-16 | Precisely Blog | [The December glow-up: holiday light shows and foot traffic](https://www.precisely.com/blog/cat-location-intelligence/the-december-glow-up-holiday-light-shows-and-foot-traffic/) |
 | 2026-12-16 | Computer Weekly — IT security | [Liverpool fans caught up in third-party breach](https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach) |
 | 2026-12-16 | The Record (Recorded Future News) | [Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware) |
@@ -125,9 +135,6 @@ Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | Computer Weekly — IT security | [Trusting agentic AI needs evidence, not vendor claims](https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims) |
 | 2026-12-15 | Precisely Blog | [Precisely Ironstream™ software brings IBM Z and IBM i into AI and observability](https://www.precisely.com/blog/cat-ibm-security/precisely-ironstream-software-brings-ibm-z-and-ibm-i-into-ai-and-observability/) |
 | 2026-12-15 | Computer Weekly — IT security | [Sainsbury’s latest UK business caught in Christmas cyber chaos](https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos) |
-| 2026-12-15 | European Digital Rights (EDRi) | [A risky bet on “AI”: Why CADA won’t deliver digital sovereignty, and what will](https://edri.org/our-work/a-risky-bet-on-ai-why-cada-wont-deliver-digital-sovereignty-and-what-will/) |
-| 2026-12-15 | Semarchy Blog | [What Is Semantic Drift and How Can You Stop It?](https://semarchy.com/blog/what-is-semantic-drift/) |
-| 2026-12-15 | Semarchy Blog | [What Is a Data Product Marketplace? Definition, Benefits & Types](https://semarchy.com/blog/data-product-marketplace/) |
 | 2026-12-15 | Computer Weekly — IT security | [Inside Black Hat’s Network Operations Centre](https://www.computerweekly.com/news/366655862/Inside-Black-Hats-Network-Operations-Centre) |
 | 2026-12-15 | Computer Weekly — IT security | [How Cloud First turned public sector resilience into lock-in](https://www.computerweekly.com/opinion/How-Cloud-First-turned-public-sector-resilience-into-lock-in) |
 | 2026-12-15 | Computer Weekly — IT security | [BT announces UK’s first intercity quantum-secure connection](https://www.computerweekly.com/news/366655806/BT-announces-UKs-first-intercity-quantum-secure-connection) |
@@ -136,7 +143,7 @@ Last run: **2026-12-17T12:17:22Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 37× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 38× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

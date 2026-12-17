@@ -1596,6 +1596,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "15a0646b94b7dd15": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing for model integration; not a genuine launch of significance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "15c10a2030dc1760": {
    "at": "2026-11-23T12:50:52Z",
    "categories": [
@@ -1811,6 +1822,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor product launch of an AI agent for spatial pipelines; governance angle is weak and it reads as vendor marketing.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "1906612cd7e13b73": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic conversation/opinion piece with no concrete governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -3846,6 +3868,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "356863ea8f486748": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "strategy",
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "CDO-focused piece on AI and big data governance; generic thought-leadership with limited concrete guidance, so low importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "356c289b136167c5": {
    "at": "2026-12-03T21:17:36Z",
    "categories": [
@@ -4123,6 +4157,19 @@
    "relevant": true,
    "same_story_as": null
   },
+  "39128e4209a78f04": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 141 characters readable",
+   "importance": 3,
+   "reason": "EDPS supervisory guidance on international transfer derogations for EU institutions; practical regulator guidance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3963147d9274ef53": {
    "at": "2026-11-05T17:26:42Z",
    "categories": [],
@@ -4238,6 +4285,17 @@
    "importance": 1,
    "reason": "Vendor marketing for Monte Carlo and Databricks Genie traces; not a genuine launch with governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "3baaf8146c2473d5": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Early-stage EU sovereign cloud legislative debate with no progress; marginal process step.",
+   "relevant": true,
    "same_story_as": null
   },
   "3baee4a2ec2f1a3e": {
@@ -5242,6 +5300,23 @@
    "importance": 1,
    "reason": "Earnings and stock movement news for MongoDB with no governance, data quality or master data angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "45cc5f02bd6eb653": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/298",
+   "primary_found": false,
+   "reason": "Future of Privacy Forum report on state AI legislation in 2026; notable survey of legal approaches affecting organisations.",
+   "relevant": true,
    "same_story_as": null
   },
   "45f8b4bd6721f89b": {
@@ -6505,6 +6580,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "56f13d73199c04bc": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Project description on democracy and digitalisation from a civil society programme; no clear data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "57291b9b5a149d21": {
    "at": "2026-11-19T20:41:02Z",
    "categories": [
@@ -6962,6 +7048,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Annual list roundup from DATAVERSITY; award or listicle style content with no specific governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5c60a1e52dc501e7": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog promotional content on healthcare data governance; not genuine launch or research.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11832,6 +11929,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a134e0d3ef4e9666": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "CNIL plenary agenda only, no substantive content in excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "a142125c26a19ae7": {
    "at": "2026-11-27T15:17:37Z",
    "categories": [],
@@ -13172,6 +13280,19 @@
    "relevant": true,
    "same_story_as": null
   },
+  "b386514133bf9aeb": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "google-to-pay-record-1bn-to-settle-ftc-charges-over-gemini-chatbot-def",
+   "reason": "FTC settlement with Google over AI search for children; relevant enforcement with data angle, though details are limited to excerpt.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b3f2f0fc6a52b89a": {
    "at": "2026-12-10T00:17:52Z",
    "categories": [
@@ -13802,6 +13923,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ba23b520043f7ffe": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product Q&A and how-to content; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ba380c45cb6fb5af": {
    "at": "2026-11-19T18:17:45Z",
    "categories": [],
@@ -14136,6 +14268,19 @@
    "importance": 1,
    "reason": "Vendor recognition in Gartner Magic Quadrant; award-style marketing.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "be59951fc22f29fc": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "edpb-narrows-gdpr-article-10-to-data-about-criminal-proceedings-not-me",
+   "reason": "EDPB adopted opinion on Article 10 GDPR and a new European data protection seal; regulator guidance with practical implications.",
+   "relevant": true,
    "same_story_as": null
   },
   "beb6c472a0ad53d7": {
@@ -17549,6 +17694,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ea27dcd337a51427": {
+   "at": "2026-12-17T15:17:34Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Malware takedown story with limited governance angle for data practitioners.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ea2d2759bc88b66e": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -19215,8 +19371,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 401,
-   "usd": 19.6859
+   "calls": 409,
+   "usd": 20.083
   }
  }
 }

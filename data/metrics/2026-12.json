@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-17T12:18:25Z",
+ "updated": "2026-12-17T15:18:55Z",
  "portal": {
-  "published_total": 266,
-  "published_this_month": 86,
+  "published_total": 267,
+  "published_this_month": 87,
   "published_this_month_by_importance": {
    "3": 56,
-   "4": 17,
+   "4": 18,
    "2": 13
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 542,
-  "runs": 164,
-  "runs_with_failed_sources": 61,
+  "items_collected": 555,
+  "runs": 165,
+  "runs_with_failed_sources": 62,
   "triage_decisions": {
-   "drafted": 91,
-   "skipped": 421,
-   "failed": 16,
-   "duplicate": 15
+   "drafted": 92,
+   "skipped": 430,
+   "failed": 17,
+   "duplicate": 17
   },
-  "ai_spend_usd": 19.6859,
+  "ai_spend_usd": 20.083,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 86,
+  "drafts_published": 87,
   "drafts_rejected": 4
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 520,
-  "visits": 480,
+  "page_views": 530,
+  "visits": 490,
   "bots_excluded": true,
   "by_day": [
    {
@@ -109,8 +109,8 @@
    },
    {
     "date": "2026-12-17",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    }
   ],
   "top_pages": [
@@ -135,11 +135,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    },
    {
@@ -170,7 +170,7 @@
    },
    {
     "countryName": "DE",
-    "page_views": 30
+    "page_views": 40
    },
    {
     "countryName": "FR",
@@ -200,7 +200,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 480
+    "page_views": 490
    },
    {
     "refererHost": "datagovernancesignal.com",
