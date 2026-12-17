@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-17T18:17:27Z** · sources checked: 81 · failed: 2 · new items this run: 3
+Last run: **2026-12-17T21:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 7
 
-## New items, last 48 hours (119)
+## New items, last 48 hours (126)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | IAPP — International Association of Privacy Professionals | [One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy](https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy) |
+| 2026-12-17 | Inside Privacy (Covington & Burling) | [The EU Digital Omnibus: Key Issues to Watch in 2027](https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [US House Democrats unveil AI Bill of Rights for 120th Congress](https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [Where Vietnam's Data Security Law fits alongside privacy, cybersecurity and AI rules](https://iapp.org/news/a/where-vietnams-data-security-law-fits-alongside-privacy-cybersecurity-and-ai-rules) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Key developments of 2026, looking toward 2027](https://iapp.org/news/a/notes-from-the-asia-pacific-region-key-developments-of-2026-looking-toward-2027) |
@@ -40,6 +42,7 @@ Last run: **2026-12-17T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | OneTrust Blog | [From GPC to Do Not Sell compliance: A marketing ops guide to Universal Opt-Outs Consent & Preferences](https://www.onetrust.com/blog/from-gpc-to-do-not-sell-compliance-a-marketing-ops-guide-to-universal-opt-outs/) |
 | 2026-12-17 | CDO Magazine | [AI Governance Governing Agentic AI: Amy Ritualo and Adita Karkera on Guardrails, Impact, and Workforce Change at the State Department](https://www.cdomagazine.tech/ai-governance/governing-agentic-ai-amy-ritualo-and-adita-karkera-on-guardrails-impact-and-workforce-change-at-the-state-department) |
 | 2026-12-17 | CDO Magazine | [AI Governance Guardrails That Learn: A Conversation Between Amy Ritualo and Deloitte on How the State Department Is Governing Agentic Artificial Intelligence](https://www.cdomagazine.tech/ai-governance/guardrails-that-learn-a-conversation-between-amy-ritualo-and-deloitte-on-how-the-state-department-is-governing-agentic-artificial-intelligence) |
 | 2026-12-17 | Euractiv | [Plan B(iesen)](https://www.rapporteur.com/news/plan-biesen/) |
@@ -92,6 +95,9 @@ Last run: **2026-12-17T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Partnership on AI | [2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It](https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/) |
+| 2026-12-17 | Partnership on AI | [A Preview of PAI’s Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention](https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/) |
+| 2026-12-17 | Precisely Blog | [2027 AI predictions: how trust, context, and cost will shape AI](https://www.precisely.com/blog/ai-ready-data/2027-ai-predictions-how-trust-context-and-cost-will-shape-ai/) |
 | 2026-12-17 | Center for Security and Emerging Technology (CSET) | [4 Ways the Emerging Technology Observatory Supported Tech Policymaking in 2026](https://cset.georgetown.edu/article/4-ways-the-emerging-technology-observatory-supported-tech-policymaking-in-2026/) |
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Threat Actors Wreaking Havoc on Organizations with ARTEX](https://www.dataprivacyandsecurityinsider.com/2026/12/threat-actors-wreaking-havoc-on-organizations-with-artex/) |
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Late Packages and Missing Stars: The FTC’s Complaint Against SHEIN](https://www.dataprivacyandsecurityinsider.com/2026/12/late-packages-and-missing-stars-the-ftcs-complaint-against-shein/) |
@@ -134,6 +140,7 @@ Last run: **2026-12-17T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | The Record (Recorded Future News) | [Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability](https://therecord.media/trend-micro-nemesiis-breach) |
 | 2026-12-16 | McKinsey Insights | [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them) |
 | 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
+| 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
 | 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
 | 2026-12-15 | Computer Weekly — IT security | [Trusting agentic AI needs evidence, not vendor claims](https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims) |
 | 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/answers/business-value-of-a-data-program/) |
@@ -141,9 +148,7 @@ Last run: **2026-12-17T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **European Banking Authority (EBA)** — failed 2× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://www.eba.europa.eu/rss.xml`
-- **ISO — News** — failed 40× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Partnership on AI** — no new items for more than 45 days
+- **ISO — News** — failed 41× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
