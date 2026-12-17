@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-17T03:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-17T06:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (103)
+## New items, last 48 hours (102)
 
 ### High priority sources
 
@@ -75,7 +75,6 @@ Last run: **2026-12-17T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | Datatilsynet (Norway) | [Kraftig økning i meldinger om dataangrep til Datatilsynet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/kraftig-okning-i-meldinger-om-dataangrep-til-datatilsynet/) |
 | 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD abre más de 13.500 resoluciones e informes jurídicos a la reutilización y al análisis con inteligencia artificial](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-abre-mas-de-13500-resoluciones-e-inforermes-juridicos-a-reutilizacion-y-analisis-con-ia) |
 | 2026-12-15 | DATAVERSITY | [DATAVERSITY Top 20 of 2026](https://www.dataversity.net/articles/dataversity-top-20/) |
-| 2026-12-15 | noyb — European Center for Digital Rights | [noyb takes Luxembourgish and Austrian DPAs to court for shielding Amazon](https://noyb.eu/en/noyb-takes-luxembourgish-and-austrian-dpas-court-shielding-amazon) |
 
 ### Low priority sources
 
@@ -125,7 +124,7 @@ Last run: **2026-12-17T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 33× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 34× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
