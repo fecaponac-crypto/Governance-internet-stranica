@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-17T17:56:09Z** · sources checked: 81 · failed: 2 · new items this run: 19
+Last run: **2026-12-17T18:17:27Z** · sources checked: 81 · failed: 2 · new items this run: 3
 
-## New items, last 48 hours (129)
+## New items, last 48 hours (119)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | IAPP — International Association of Privacy Professionals | [US House Democrats unveil AI Bill of Rights for 120th Congress](https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [Where Vietnam's Data Security Law fits alongside privacy, cybersecurity and AI rules](https://iapp.org/news/a/where-vietnams-data-security-law-fits-alongside-privacy-cybersecurity-and-ai-rules) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Key developments of 2026, looking toward 2027](https://iapp.org/news/a/notes-from-the-asia-pacific-region-key-developments-of-2026-looking-toward-2027) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [A view from Brussels: Applying Pascal's wisdom to understand simplification](https://iapp.org/news/a/a-view-from-brussels-applying-pascal-s-wisdom-to-understand-simplification) |
@@ -29,19 +30,17 @@ Last run: **2026-12-17T17:56:09Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
 | 2026-12-16 | Court of Justice of the EU — Press releases | [Judgment of the General Court in Case T-15/25 Nvidia v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf) |
-| 2026-12-15 | Court of Justice of the EU — Press releases | [Judgment of the Court In Case C-337/24 P Denmark v Commission (Fehmarn Belt)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260180en.pdf) |
-| 2026-12-15 | IAPP — International Association of Privacy Professionals | [Regulating through platform design: A normative assessment of the DSA's Article 28 and the age-assurance turn](https://iapp.org/news/a/regulating-through-platform-design-a-normative-assessment-of-the-dsas-article-28-and-the-age-assurance-turn) |
-| 2026-12-15 | Inside Privacy (Covington & Burling) | [CISA and FBI Issue Alerts on Malicious Use of Agentic AI Frameworks](https://www.insideprivacy.com/artificial-intelligence/cisa-and-fbi-issue-alerts-on-malicious-use-of-agentic-ai-frameworks/) |
-| 2026-12-15 | Inside Privacy (Covington & Burling) | [Colorado Adopts ADMT Rules: Key Requirements for Deployers and Developers of ADMT](https://www.insideprivacy.com/state-privacy/colorado-adopts-admt-rules-key-requirements-for-deployers-and-developers-of-admt/) |
 | 2026-12-15 | Hunton Privacy & Information Security Law Blog | [CalPrivacy Announces 2027 Inflation Adjustments to CCPA Monetary Thresholds, Fine and Penalty Amounts](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 38/2026 on the processing of personal data under Article 10 GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
+| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the Spanish DPA draft decision regarding the approval of the requirements for accreditation of a certification body](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-spanish-dpa-draft-decision-regarding_en) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | CDO Magazine | [AI Governance Governing Agentic AI: Amy Ritualo and Adita Karkera on Guardrails, Impact, and Workforce Change at the State Department](https://www.cdomagazine.tech/ai-governance/governing-agentic-ai-amy-ritualo-and-adita-karkera-on-guardrails-impact-and-workforce-change-at-the-state-department) |
 | 2026-12-17 | CDO Magazine | [AI Governance Guardrails That Learn: A Conversation Between Amy Ritualo and Deloitte on How the State Department Is Governing Agentic Artificial Intelligence](https://www.cdomagazine.tech/ai-governance/guardrails-that-learn-a-conversation-between-amy-ritualo-and-deloitte-on-how-the-state-department-is-governing-agentic-artificial-intelligence) |
 | 2026-12-17 | Euractiv | [Plan B(iesen)](https://www.rapporteur.com/news/plan-biesen/) |
 | 2026-12-17 | CDO Magazine | [Change & Literacy Why AI Is Delivering on Big Data’s Promise and What CDOs Should Do Next](https://www.cdomagazine.tech/change-literacy/why-ai-is-delivering-on-big-datas-promise-and-what-cdos-should-do-next) |
@@ -88,12 +87,6 @@ Last run: **2026-12-17T17:56:09Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-15 | Future of Privacy Forum | [FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America](https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/) |
 | 2026-12-15 | OneTrust Blog | [The Role of the Privacy Office in Building an AI-Ready Enterprise AI Governance](https://www.onetrust.com/blog/the-role-of-the-privacy-office-in-building-an-ai-ready-enterprise/) |
 | 2026-12-15 | Microsoft Security Blog (incl. Purview) | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/) |
-| 2026-12-15 | CDO Magazine | [Digital Transformation Where Do Data and AI Create Real Enterprise Value? InPwr’s James Guidry Examines Three Technology Areas](https://www.cdomagazine.tech/digital-transformation/where-do-data-and-ai-create-real-enterprise-value-inpwrs-james-guidry-examines-three-technology-areas) |
-| 2026-12-15 | Alation Blog | [December 15, 2026 AI Governance Tools: 5 Leading Platforms Compared for Enterprises Five AI governance tools compared on inventory, regulatory mapping, workflows, and data foundations, plus how… Read More](https://www.alation.com/blog/ai-governance-tools/) |
-| 2026-12-15 | Data Matters (Sidley Austin) | [White House Issues NSPM-19, Strengthening American Cybersecurity in the Era of Super Intelligence: Implications for Funding, Incident Reporting, and Enforcement](https://datamatters.sidley.com/2026/12/15/white-house-issues-nspm-19-strengthening-american-cybersecurity-in-the-era-of-super-intelligence-implications-for-funding-incident-reporting-and-enforcement/) |
-| 2026-12-15 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Kraftig ökning av personuppgiftsincidenter som beror på dataintrång](https://www.imy.se/nyheter/kraftig-okning-av-personuppgiftsincidenter-som-beror-pa-dataintrang/) |
-| 2026-12-15 | Ataccama Blog | [Ataccama lineage is now everywhere your data is](https://www.ataccama.com/blog/ataccama-lineage-is-now-everywhere-your-data-is) |
-| 2026-12-15 | AEPD — Spanish Data Protection Agency | [La AEPD recuerda la necesidad de reforzar las medidas de seguridad ante el incremento de brechas de datos personales](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-recuerda-necesidad-reforzar-medidas-seguridad-ante-incremento-brechas-datos-personales) |
 
 ### Low priority sources
 
@@ -141,18 +134,15 @@ Last run: **2026-12-17T17:56:09Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | The Record (Recorded Future News) | [Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability](https://therecord.media/trend-micro-nemesiis-breach) |
 | 2026-12-16 | McKinsey Insights | [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them) |
 | 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
-| 2026-12-15 | Center for Security and Emerging Technology (CSET) | [CSET Research Fellow Sam Bresnick Testifies Before U.S. House Foreign Affairs Subcommittee on South and Central Asia](https://cset.georgetown.edu/article/cset-research-fellow-sam-bresnick-testifies-before-u-s-house-foreign-affairs-subcommittee-on-south-and-central-asia/) |
-| 2026-12-15 | Google Cloud Blog — Data Analytics | [Query Google Maps Platform Geospatial Analytics in BigQuery with AI agents and skills](https://cloud.google.com/blog/products/data-analytics/build-geospatial-ai-agents-with-adk-skills-on-google-cloud/) |
 | 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
 | 2026-12-15 | Computer Weekly — IT security | [Trusting agentic AI needs evidence, not vendor claims](https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims) |
-| 2026-12-15 | Computer Weekly — IT security | [Sainsbury’s latest UK business caught in Christmas cyber chaos](https://www.computerweekly.com/news/366655973/Sainsburys-latest-UK-business-caught-in-Christmas-cyber-chaos) |
 | 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/answers/business-value-of-a-data-program/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **European Banking Authority (EBA)** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://www.eba.europa.eu/rss.xml`
-- **ISO — News** — failed 39× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **European Banking Authority (EBA)** — failed 2× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://www.eba.europa.eu/rss.xml`
+- **ISO — News** — failed 40× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)
