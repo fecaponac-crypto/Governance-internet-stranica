@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-17T21:17:28Z** · sources checked: 81 · failed: 1 · new items this run: 7
+Last run: **2026-12-17T22:08:31Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (126)
+## New items, last 48 hours (123)
 
 ### High priority sources
 
@@ -32,7 +32,6 @@ Last run: **2026-12-17T21:17:28Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
 | 2026-12-16 | Court of Justice of the EU — Press releases | [Judgment of the General Court in Case T-15/25 Nvidia v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf) |
-| 2026-12-15 | Hunton Privacy & Information Security Law Blog | [CalPrivacy Announces 2027 Inflation Adjustments to CCPA Monetary Thresholds, Fine and Penalty Amounts](https://www.hunton.com/privacy-and-cybersecurity-law-blog/calprivacy-announces-2027-inflation-adjustments-to-ccpa-monetary-thresholds-fine-and-penalty-amounts) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 38/2026 on the processing of personal data under Article 10 GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
@@ -88,7 +87,6 @@ Last run: **2026-12-17T21:17:28Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Databricks Blog | [Building Databricks’ cross-cloud billing and rating engine](https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine) |
 | 2026-12-16 | CDO Magazine | [Community Boston’s Data and AI Leaders Rethink Enterprise Transformation at Inaugural CDO Magazine Leadership Summit](https://www.cdomagazine.tech/community/bostons-data-and-ai-leaders-rethink-enterprise-transformation-at-inaugural-cdo-magazine-leadership-summit) |
 | 2026-12-15 | Future of Privacy Forum | [FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America](https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/) |
-| 2026-12-15 | OneTrust Blog | [The Role of the Privacy Office in Building an AI-Ready Enterprise AI Governance](https://www.onetrust.com/blog/the-role-of-the-privacy-office-in-building-an-ai-ready-enterprise/) |
 | 2026-12-15 | Microsoft Security Blog (incl. Purview) | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/) |
 
 ### Low priority sources
@@ -142,13 +140,12 @@ Last run: **2026-12-17T21:17:28Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
 | 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
-| 2026-12-15 | Computer Weekly — IT security | [Trusting agentic AI needs evidence, not vendor claims](https://www.computerweekly.com/opinion/Trusting-agentic-AI-needs-evidence-not-vendor-claims) |
 | 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/answers/business-value-of-a-data-program/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 41× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 42× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
