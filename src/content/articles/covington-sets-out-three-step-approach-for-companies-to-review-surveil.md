@@ -1,6 +1,6 @@
 ---
 title: "Covington sets out three-step approach for companies to review 'surveillance pricing' practices"
-date: 2026-12-17
+date: 2026-12-16
 dek: "The law firm says companies should map the data and tools behind individual prices, run a legal gap analysis and keep a single verified account of their pricing practices before regulators ask."
 whyItMatters: "Covington's approach is in effect a data lineage exercise. Teams need to trace which personal data, including loyalty and transaction records, feed pricing and offer engines, and that includes engines run by third parties or franchisees. Metadata and catalogue owners could tag the pricing models and their input data sources so that privacy and legal teams can check quickly whether prices are individualised. Change-management controls for pricing tools and data sources are the point where new surveillance-pricing obligations would be caught."
 categories: [privacy, regulation, metadata]
@@ -20,7 +20,7 @@ sources:
     title: "Surveillance Pricing Toolkit: Staying Ahead of the Curve"
     url: "https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/"
     primary: true
-related: []
+related: [new-york-city-council-passes-ban-on-surveillance-pricing-using-persona]
 card:
   figure: "3 steps"
   caption: "Covington's approach: map pricing data, run a legal gap analysis, set guardrails"
