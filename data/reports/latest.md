@@ -1,13 +1,18 @@
 # Inflow report
 
-Last run: **2026-12-17T06:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-17T09:17:21Z** · sources checked: 81 · failed: 1 · new items this run: 9
 
-## New items, last 48 hours (102)
+## New items, last 48 hours (111)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Stéphanie Laulhé Shaelou in Case C-892/24 Commission v United Kingdom (Extended family members)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260186en.pdf) |
+| 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Joined Cases C-440/24 P Latvia v Aven and C-441/24 P Latvia v Fridman](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260185en.pdf) |
+| 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-291/25 P Ryanair v Commission (Rescue loan to TAP)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260184en.pdf) |
+| 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-308/25 Isolanti Group](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260183en.pdf) |
+| 2026-12-17 | Autoriteit Persoonsgegevens (Netherlands) | [AP: veel meer datalekken door cyberaanvallen](https://autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen) |
 | 2026-12-17 | Inside Privacy (Covington & Burling) | [Surveillance Pricing Toolkit: Staying Ahead of the Curve](https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Election effects: How the 2026 midterms changed the US state attorneys general landscape](https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Global trends in guidance for AI in the legal profession](https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession) |
@@ -31,6 +36,10 @@ Last run: **2026-12-17T06:17:26Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | DATAVERSITY | [Data and AI Governance Trends in 2027](https://www.dataversity.net/articles/data-and-ai-governance-trends/) |
+| 2026-12-17 | Euractiv | [THE HACK: Who is the EU’s privacy supervisor-to-be?](https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/) |
+| 2026-12-17 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället](https://www.imy.se/nyheter/imy-foreslar-forbud-mot-smarta-glasogon-i-vissa-delar-av-samhallet/) |
+| 2026-12-17 | Forrester Blogs | [Singapore Redefines Its Cyber Defense Strategy. Now Comes The Hard Part](https://www.forrester.com/blogs/singapore-redefines-its-cyber-defense-strategy-now-comes-the-hard-part/) |
 | 2026-12-17 | Euractiv | [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) |
 | 2026-12-16 | SiliconANGLE — Big Data | [Databricks raises $4B following latest revenue growth milestone](https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/) |
 | 2026-12-16 | CDO Magazine | [Data Analytics Regeneron’s Janice Griffiths-Hemans on Why Stakeholder Accountability and Connected Data Outweigh Reactive Reporting](https://www.cdomagazine.tech/data-analytics/regenerons-janice-griffiths-hemans-on-why-stakeholder-accountability-and-connected-data-outweigh-reactive-reporting) |
@@ -124,7 +133,7 @@ Last run: **2026-12-17T06:17:26Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 34× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 35× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

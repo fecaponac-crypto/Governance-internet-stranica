@@ -1607,6 +1607,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1606f0a286cbaadc": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup teaser without substantive detail on the privacy supervisor.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "162741e88071f2ab": {
    "at": "2026-12-17T00:17:36Z",
    "categories": [
@@ -5162,6 +5171,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "45758e8f65cee461": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "VAT tax ruling; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "45b47381922a32e2": {
    "at": "2026-12-04T12:17:41Z",
    "categories": [
@@ -6921,6 +6939,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5d190eb5d240cdd6": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic trends post with no detail in excerpt; no concrete guidance visible.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5d9db4eee5be8d47": {
    "at": "2026-11-19T09:17:49Z",
    "categories": [],
@@ -7027,6 +7054,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Weekly roundup of executive appointments across unrelated companies; hiring/people news without a governance-specific angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "5f3d69caab41661f": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "EU free movement case about extended family residence; no data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -9348,6 +9384,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "7e5a0c554d9b0b64": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Sanctions case on Ukraine war measures; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7ec0a1f043c605c3": {
    "at": "2026-12-08T09:17:37Z",
    "categories": [
@@ -9844,6 +9889,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Vendor product launch of bring-your-own-model support in a governance catalogue; genuine launch but modest significance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "86d1207c7709db4a": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [
+    "security",
+    "privacy"
+   ],
+   "claims": 15,
+   "decision": "drafted",
+   "draft": "dutch-ap-reports-surge-in-cyber-attack-data-breaches-with-signs-ai-is",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/296",
+   "primary_found": false,
+   "reason": "Dutch DPA reports rapid rise in cyberattack breach notifications with signs of AI use; practical breach-trend signal.",
    "relevant": true,
    "same_story_as": null
   },
@@ -12258,6 +12320,15 @@
    "reason": "Covers the Norwegian Datatilsynet Xandr fine already tracked as an existing draft story.",
    "relevant": false,
    "same_story_as": "noyb-complaint-behind-cnil-s-eur-7-million-fine-on-fnac-app-tracker-th"
+  },
+  "a96b859121f2aafc": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General cybersecurity strategy commentary without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
   },
   "a96dd06b3ee75757": {
    "at": "2026-11-13T11:03:03Z",
@@ -15850,6 +15921,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d69ce5a53087937f": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "State aid judgment; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d6a902f6498606c4": {
    "at": "2026-11-26T09:17:36Z",
    "categories": [
@@ -17024,6 +17104,23 @@
    "importance": 1,
    "reason": "Interview with a vendor executive; generic thought-leadership.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "e708e3f8b20bf262": {
+   "at": "2026-12-17T09:17:32Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sweden-s-imy-calls-for-inquiry-into-banning-smart-glasses-in-schools-h",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/295",
+   "primary_found": false,
+   "reason": "Swedish regulator proposes government inquiry into bans on smart glasses, a privacy regulatory development with governance implications.",
+   "relevant": true,
    "same_story_as": null
   },
   "e714003212bdaa48": {
@@ -18993,8 +19090,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 387,
-   "usd": 19.0904
+   "calls": 395,
+   "usd": 19.4637
   }
  }
 }
