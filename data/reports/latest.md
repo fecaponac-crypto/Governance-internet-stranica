@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-17T00:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 2
+Last run: **2026-12-17T01:47:33Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
-## New items, last 48 hours (101)
+## New items, last 48 hours (102)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-17 | Inside Privacy (Covington & Burling) | [Surveillance Pricing Toolkit: Staying Ahead of the Curve](https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Election effects: How the 2026 midterms changed the US state attorneys general landscape](https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Global trends in guidance for AI in the legal profession](https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Le congratulazioni del Garante italiano a Bruno Gencarelli](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10335013) |
@@ -123,7 +124,7 @@ Last run: **2026-12-17T00:17:24Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 31× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 32× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 - **Partnership on AI** — no new items for more than 45 days
 
 ## Check manually (weekly)

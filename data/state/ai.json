@@ -7112,6 +7112,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "60ff3f30f89008d3": {
+   "at": "2026-12-17T01:47:43Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "covington-sets-out-three-step-approach-for-companies-to-review-surveil",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/294",
+   "primary_found": false,
+   "reason": "Law-firm analysis of surveillance pricing scrutiny across federal, state and municipal regulators; gives practical compliance framing for organisations using personal data in pricing, so rated notable rather than news.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "612622baf17ef78e": {
    "at": "2026-10-28T15:18:34Z",
    "categories": [],
@@ -18963,8 +18980,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 383,
-   "usd": 18.9913
+   "calls": 386,
+   "usd": 19.0897
   }
  }
 }

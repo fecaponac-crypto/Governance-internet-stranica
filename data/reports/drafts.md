@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-17T00:17:36Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-17T01:47:43Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$18.99** of $45 budget (383 calls)
+AI spend this month: **$19.09** of $45 budget (386 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Databricks raises $4bn at $236bn valuation and launches Unity Ontology business context layer for AI agents** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/293
+- ℹ️ not fact-checked **Covington sets out three-step approach for companies to review 'surveillance pricing' practices** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/294
 
 ## Recently skipped by triage
 

@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-17T00:18:01Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-17T01:48:07Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **460 visits · 500 page views** this month (bots excluded)
 
@@ -48,3 +48,8 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - HK — 10
 - NL — 10
 - AE — 10
+
+## Referrers
+
+- (direct) — 460
+- datagovernancesignal.com — 40
