@@ -17,8 +17,8 @@ Countries:
     42  US
     30  SG
     24  CN
-    15  NL
     15  HR
+    15  NL
 
 Where visitors came from:
    182  (direct)

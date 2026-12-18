@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-18T18:17:40Z",
+ "updated": "2026-12-18T19:46:56Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
@@ -12,9 +12,9 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 649,
-  "runs": 178,
-  "runs_with_failed_sources": 75,
+  "items_collected": 653,
+  "runs": 179,
+  "runs_with_failed_sources": 76,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -128,7 +128,7 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
    {
@@ -136,15 +136,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    },
    {
@@ -152,11 +148,15 @@
     "page_views": 20
    },
    {
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "requestPath": "/",
     "page_views": 20
    }
   ],
