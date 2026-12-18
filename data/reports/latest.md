@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T12:17:36Z** · sources checked: 81 · failed: 1 · new items this run: 16
+Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new items this run: 4
 
-## New items, last 48 hours (122)
+## New items, last 48 hours (126)
 
 ### High priority sources
 
@@ -39,11 +39,14 @@ Last run: **2026-12-18T12:17:36Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Datatilsynet (Norway) | [Høringssvar om forslag til kvalitetsregister for selvmord](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/horingssvar-om-forslag-til-kvalitetsregister-for-selvmord/) |
+| 2026-12-18 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: TD Bank Group, FDA, and Hertz](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-td-bank-group-fda-and-hertz) |
 | 2026-12-18 | CDO Magazine | [Leadership Moves Heluna Health Welcomes Jasmine Frost as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/heluna-health-welcomes-jasmine-frost-as-chief-information-officer) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau NIST Seeks Forensic Experts’ Input on Detecting AI-Generated Deepfakes](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-forensic-experts-input-on-detecting-ai-generated-deepfakes) |
 | 2026-12-18 | CDO Magazine | [Artificial Intelligence Senators Press OpenAI, Google and Other AI Companies on Privacy Risks From Autonomous Agents](https://www.cdomagazine.tech/aiml/senators-press-openai-google-and-other-ai-companies-on-privacy-risks-from-autonomous-agents) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau Labor Department Launches AI Workforce Hub With More Than 40 Founding Partners](https://www.cdomagazine.tech/us-federal-news-bureau/labor-department-launches-ai-workforce-hub-with-more-than-40-founding-partners) |
 | 2026-12-18 | Ataccama Blog | [Ataccama ONE: The Agentic Data Trust Platform](https://www.ataccama.com/demo/ataccama-one-the-agentic-data-trust-platform) |
+| 2026-12-18 | AEPD — Spanish Data Protection Agency | [La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos) |
 | 2026-12-18 | DATAVERSITY | [Before Investing in Better AI Tools, Invest in the Engineers Behind Them](https://www.dataversity.net/articles/before-investing-in-better-ai-tools-invest-in-the-engineers-behind-them/) |
 | 2026-12-18 | Euractiv | [THE HACK: TikTok’s EU fine is industry warning-shot](https://www.rapporteur.com/news/the-hack-tiktoks-eu-fine-is-industry-warning-shot/) |
 | 2026-12-18 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Verksamheter behöver påskynda övergången till kvantsäkra lösningar](https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/) |
@@ -87,6 +90,7 @@ Last run: **2026-12-18T12:17:36Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Autorité de protection des données (Belgium) | [Sous la loupe: Est-il facile de déchiffrer un Numéro de Registre National haché?](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/sous-la-loupe-est-il-facile-de-dechiffrer-un-numero-de-registre-national-hache) |
 | 2026-12-18 | Autorité de protection des données (Belgium) | [Modification de la loi organique de l’APD et nouveau ROI](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi) |
 | 2026-12-18 | Data Engineering Weekly | [DEW 2027 Predictions — The Year the Data Architecture Changes](https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the) |
 | 2026-12-18 | The Record (Recorded Future News) | [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) |
@@ -144,7 +148,7 @@ Last run: **2026-12-18T12:17:36Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 48× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 49× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
