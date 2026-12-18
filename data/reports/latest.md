@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T05:27:48Z** · sources checked: 81 · failed: 1 · new items this run: 2
+Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (122)
+## New items, last 48 hours (116)
 
 ### High priority sources
 
@@ -81,11 +81,6 @@ Last run: **2026-12-18T05:27:48Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
 | 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
 | 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
-| 2026-12-16 | CDO Magazine | [US Federal News Bureau Senators Introduce Frontier Model Visibility Act to Expand Federal Oversight of Advanced AI](https://www.cdomagazine.tech/us-federal-news-bureau/senators-introduce-frontier-model-visibility-act-to-expand-federal-oversight-of-advanced-ai) |
-| 2026-12-16 | CDO Magazine | [Artificial Intelligence OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems](https://www.cdomagazine.tech/aiml/openai-proposes-new-federal-agency-to-oversee-advanced-ai-systems) |
-| 2026-12-16 | CDO Magazine | [Artificial Intelligence 59% of Federal Workers Have Bypassed Their Organizations’ AI Restrictions, Survey Finds](https://www.cdomagazine.tech/aiml/59-of-federal-workers-have-bypassed-their-organizations-ai-restrictions-survey-finds) |
-| 2026-12-16 | CDO Magazine | [US Federal News Bureau Federal Agencies Face New Challenges as AI Pricing Shifts to Tokens](https://www.cdomagazine.tech/us-federal-news-bureau/federal-agencies-face-new-challenges-as-ai-pricing-shifts-to-tokens) |
-| 2026-12-16 | Databricks Blog | [Building Databricks’ cross-cloud billing and rating engine](https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine) |
 
 ### Low priority sources
 
@@ -134,7 +129,6 @@ Last run: **2026-12-18T05:27:48Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Computer Weekly — IT security | [More UK retailers swamped by wave of breaches](https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches) |
 | 2026-12-16 | Computer Weekly — IT security | [Agentic autonomy must be earned, not granted](https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted) |
 | 2026-12-16 | The Record (Recorded Future News) | [Hackers target Israeli company with military ties in destructive cyberattack](https://therecord.media/hackers-target-israeli-company-with-military-ties-iran) |
-| 2026-12-16 | LfDI Baden-Württemberg (Germany) | [Kaffee und Informationsfreiheit (2) zum Nachschauen: IF geht mit Erklärvideos zur Schule](https://www.baden-wuerttemberg.datenschutz.de/kaffee-und-informationsfreiheit-2-zum-nachschauen-if-geht-mit-erklaervideos-zur-schule/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability](https://therecord.media/trend-micro-nemesiis-breach) |
 | 2026-12-16 | McKinsey Insights | [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them) |
 | 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
@@ -144,7 +138,7 @@ Last run: **2026-12-18T05:27:48Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 45× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 46× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

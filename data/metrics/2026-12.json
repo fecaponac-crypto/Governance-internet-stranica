@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-18T05:28:03Z",
+ "updated": "2026-12-18T06:17:45Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 588,
-  "runs": 172,
-  "runs_with_failed_sources": 69,
+  "runs": 173,
+  "runs_with_failed_sources": 70,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -128,11 +128,11 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    },
    {
@@ -148,15 +148,15 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
     "page_views": 20
    },
    {
     "requestPath": "/opinion/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 20
    }
   ],
