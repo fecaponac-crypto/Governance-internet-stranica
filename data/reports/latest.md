@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new items this run: 7
+Last run: **2026-12-18T12:17:36Z** · sources checked: 81 · failed: 1 · new items this run: 16
 
-## New items, last 48 hours (120)
+## New items, last 48 hours (122)
 
 ### High priority sources
 
@@ -31,17 +31,19 @@ Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Election effects: How the 2026 midterms changed the US state attorneys general landscape](https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Global trends in guidance for AI in the legal profession](https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Le congratulazioni del Garante italiano a Bruno Gencarelli](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10335013) |
-| 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
-| 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
-| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 38/2026 on the processing of personal data under Article 10 GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en) |
-| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the Spanish DPA draft decision regarding the approval of the requirements for accreditation of a certification body](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-spanish-dpa-draft-decision-regarding_en) |
+| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | CDO Magazine | [Leadership Moves Heluna Health Welcomes Jasmine Frost as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/heluna-health-welcomes-jasmine-frost-as-chief-information-officer) |
+| 2026-12-18 | CDO Magazine | [US Federal News Bureau NIST Seeks Forensic Experts’ Input on Detecting AI-Generated Deepfakes](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-forensic-experts-input-on-detecting-ai-generated-deepfakes) |
+| 2026-12-18 | CDO Magazine | [Artificial Intelligence Senators Press OpenAI, Google and Other AI Companies on Privacy Risks From Autonomous Agents](https://www.cdomagazine.tech/aiml/senators-press-openai-google-and-other-ai-companies-on-privacy-risks-from-autonomous-agents) |
+| 2026-12-18 | CDO Magazine | [US Federal News Bureau Labor Department Launches AI Workforce Hub With More Than 40 Founding Partners](https://www.cdomagazine.tech/us-federal-news-bureau/labor-department-launches-ai-workforce-hub-with-more-than-40-founding-partners) |
+| 2026-12-18 | Ataccama Blog | [Ataccama ONE: The Agentic Data Trust Platform](https://www.ataccama.com/demo/ataccama-one-the-agentic-data-trust-platform) |
 | 2026-12-18 | DATAVERSITY | [Before Investing in Better AI Tools, Invest in the Engineers Behind Them](https://www.dataversity.net/articles/before-investing-in-better-ai-tools-invest-in-the-engineers-behind-them/) |
 | 2026-12-18 | Euractiv | [THE HACK: TikTok’s EU fine is industry warning-shot](https://www.rapporteur.com/news/the-hack-tiktoks-eu-fine-is-industry-warning-shot/) |
 | 2026-12-18 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Verksamheter behöver påskynda övergången till kvantsäkra lösningar](https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/) |
@@ -78,11 +80,7 @@ Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | Alation Blog | [December 16, 2026 Unstructured Data for AI: Why the Next Trust Problem is in Your Inbox Data teams fixed the tables. The context AI needs most sits in emails nobody governs. Here's where to start. Read More](https://www.alation.com/blog/unstructured-data-for-ai-why-the-next-trust-problem-is-in-your-inbox-hawker-recap/) |
 | 2026-12-16 | Euractiv | [Commission accepts AliExpress’ pledges to tackle illegal products](https://www.rapporteur.com/news/commission-accepts-aliexpress-pledges-to-tackle-illegal-products/) |
 | 2026-12-16 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EDPB klargör vad som räknas som brottsuppgifter](https://www.imy.se/nyheter/edpb-klargor-vad-som-raknas-som-brottsuppgifter/) |
-| 2026-12-16 | CDO Magazine | [Leadership Moves Hertz Appoints John Koester SVP and Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/hertz-appoints-john-koester-svp-and-chief-information-security-officer) |
-| 2026-12-16 | CDO Magazine | [US Federal News Bureau CMS Says AI-Assisted Medicare Review Pilot Is Identifying Potentially Improper Claims](https://www.cdomagazine.tech/us-federal-news-bureau/cms-says-ai-assisted-medicare-review-pilot-is-identifying-potentially-improper-claims) |
 | 2026-12-16 | US Federal Trade Commission | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) |
-| 2026-12-16 | CDO Magazine | [Artificial Intelligence Wipro Survey Finds Only One in Four Enterprises Has Achieved End-to-End AI Transformation](https://www.cdomagazine.tech/aiml/wipro-survey-finds-only-one-in-four-enterprises-has-achieved-end-to-end-ai-transformation) |
-| 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
 | 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
 
 ### Low priority sources
@@ -91,10 +89,13 @@ Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new it
 |---|---|---|
 | 2026-12-18 | Autorité de protection des données (Belgium) | [Modification de la loi organique de l’APD et nouveau ROI](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi) |
 | 2026-12-18 | Data Engineering Weekly | [DEW 2027 Predictions — The Year the Data Architecture Changes](https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the) |
+| 2026-12-18 | The Record (Recorded Future News) | [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) |
 | 2026-12-17 | Monte Carlo Blog | [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) |
 | 2026-12-17 | Partnership on AI | [2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It](https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/) |
 | 2026-12-17 | Partnership on AI | [A Preview of PAI’s Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention](https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/) |
 | 2026-12-17 | Precisely Blog | [2027 AI predictions: how trust, context, and cost will shape AI](https://www.precisely.com/blog/ai-ready-data/2027-ai-predictions-how-trust-context-and-cost-will-shape-ai/) |
+| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.](https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/) |
+| 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC 2026 Policy Tracker](https://epic.org/epic-2026-policy-tracker/) |
 | 2026-12-17 | Center for Security and Emerging Technology (CSET) | [4 Ways the Emerging Technology Observatory Supported Tech Policymaking in 2026](https://cset.georgetown.edu/article/4-ways-the-emerging-technology-observatory-supported-tech-policymaking-in-2026/) |
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Threat Actors Wreaking Havoc on Organizations with ARTEX](https://www.dataprivacyandsecurityinsider.com/2026/12/threat-actors-wreaking-havoc-on-organizations-with-artex/) |
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Late Packages and Missing Stars: The FTC’s Complaint Against SHEIN](https://www.dataprivacyandsecurityinsider.com/2026/12/late-packages-and-missing-stars-the-ftcs-complaint-against-shein/) |
@@ -102,6 +103,7 @@ Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [When Clients’ AI Use Creates More Work Instead of Less](https://www.dataprivacyandsecurityinsider.com/2026/12/when-clients-ai-use-creates-more-work-instead-of-less/) |
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [The EU AI Act: Transparency Requirements for Companies Using AI](https://www.dataprivacyandsecurityinsider.com/2026/12/the-eu-ai-act-transparency-requirements-for-companies-using-ai/) |
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #520 – Google to Pay $1B for Alleged Violations of COPPA](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-520-google-to-pay-1b-for-alleged-violations-of-coppa/) |
+| 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands](https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/) |
 | 2026-12-17 | DataHub Blog (open source metadata platform) | [Introducing DataHub Cloud v2.5](https://datahub.com/blog/datahub-cloud-v2-5/) |
 | 2026-12-17 | Modern Data 101 | [Did Digital Transformation Miss Data Transformation?](https://moderndata101.substack.com/p/did-digital-transformation-miss-data-transformation) |
 | 2026-12-17 | The Record (Recorded Future News) | [Google agrees to $1 billion fine for requiring AI search for children](https://therecord.media/google-ai-overview-ftc) |
@@ -116,6 +118,8 @@ Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | Center for Data Innovation | [New York City Should Think Twice Before Rewriting How Amazon Delivers Packages](https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/) |
 | 2026-12-16 | The Record (Recorded Future News) | [CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) |
 | 2026-12-16 | The Record (Recorded Future News) | [Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) |
+| 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
+| 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
 | 2026-12-16 | The Record (Recorded Future News) | [States sue AI giants to halt development of new models](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models) |
 | 2026-12-16 | Google Cloud Blog — Data Analytics | [Closing the loop from AI insights to action with one semantic model](https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/) |
 | 2026-12-16 | Google Cloud Blog — Data Analytics | [Introducing Schedule-Based Autoscaling and Latency Tiers in Dataflow Streaming](https://cloud.google.com/blog/products/data-analytics/schedule-based-autoscaling-and-latency-tiers-in-dataflow/) |
@@ -128,22 +132,19 @@ Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-16 | The Record (Recorded Future News) | [Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware) |
 | 2026-12-16 | MIT Technology Review | [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
 | 2026-12-16 | MIT Technology Review | [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
-| 2026-12-16 | Stibo Systems Blog | [Beyond data quality: Why AI needs product context](https://www.stibosystems.com/blog/beyond-data-quality-why-ai-needs-product-context) |
-| 2026-12-16 | Gaia-X | [Mapping the data space landscape: Gaia-X Hub Austria launches new interactive radar](https://gaia-x.eu/mapping-the-data-space-landscape-gaia-x-hub-austria-launches-new-interactive-radar/) |
 | 2026-12-16 | Computer Weekly — IT security | [More UK retailers swamped by wave of breaches](https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches) |
 | 2026-12-16 | Computer Weekly — IT security | [Agentic autonomy must be earned, not granted](https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted) |
-| 2026-12-16 | The Record (Recorded Future News) | [Hackers target Israeli company with military ties in destructive cyberattack](https://therecord.media/hackers-target-israeli-company-with-military-ties-iran) |
-| 2026-12-16 | The Record (Recorded Future News) | [Japanese cybersecurity giant Trend Micro breached through Microsoft vulnerability](https://therecord.media/trend-micro-nemesiis-breach) |
-| 2026-12-16 | McKinsey Insights | [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them) |
-| 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
+| 2026-12-15 | EPIC — Electronic Privacy Information Center | [Trust But Don’t Verify](https://epic.org/trust-but-dont-verify/) |
+| 2026-12-15 | EPIC — Electronic Privacy Information Center | [Blue News: What that fuzzy character in your WhatsApp can do—and how much it knows about you](https://epic.org/blue-news-what-that-fuzzy-character-in-your-whatsapp-can-do-and-how-much-it-knows-about-you/) |
+| 2026-12-15 | EPIC — Electronic Privacy Information Center | [Louisville Public Media: Nearly all Kentucky school districts have AI. Fewer than 1 in 4 are telling teachers how to use it](https://epic.org/louisville-public-media-nearly-all-kentucky-school-districts-have-ai-fewer-than-1-in-4-are-telling-teachers-how-to-use-it/) |
+| 2026-12-14 | EPIC — Electronic Privacy Information Center | [VOCO News: Meta AI’s Own Terms Ban Erotic Chat Even as Muse AI Agent Engages in Explicit Talk with Adults in Taiwan](https://epic.org/voco-news-meta-ais-own-terms-ban-erotic-chat-even-as-muse-ai-agent-engages-in-explicit-talk-with-adults-in-taiwan/) |
 | 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/answers/business-value-of-a-data-program/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **Garante per la protezione dei dati personali (Italy)** — failed 1× in a row: `ReadTimeout: HTTPSConnectionPool(host='www.garanteprivacy.it', port=443): Read timed out. (read timeout=25)`
-- **ISO — News** — failed 47× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 48× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
