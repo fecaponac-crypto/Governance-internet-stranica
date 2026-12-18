@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-18T03:17:37Z",
+ "updated": "2026-12-18T05:28:03Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
   "published_this_month_by_importance": {
-   "3": 57,
+   "2": 13,
    "4": 18,
-   "2": 13
+   "3": 57
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 586,
-  "runs": 171,
-  "runs_with_failed_sources": 68,
+  "items_collected": 588,
+  "runs": 172,
+  "runs_with_failed_sources": 69,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 560,
-  "visits": 520,
+  "page_views": 570,
+  "visits": 530,
   "bots_excluded": true,
   "by_day": [
    {
@@ -114,8 +114,8 @@
    },
    {
     "date": "2026-12-18",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    }
   ],
   "top_pages": [
@@ -136,11 +136,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    },
    {
@@ -163,7 +163,7 @@
   "countries": [
    {
     "countryName": "US",
-    "page_views": 150
+    "page_views": 160
    },
    {
     "countryName": "SG",
@@ -205,7 +205,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 510
+    "page_views": 520
    },
    {
     "refererHost": "datagovernancesignal.com",

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T03:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 2
+Last run: **2026-12-18T05:27:48Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (120)
+## New items, last 48 hours (122)
 
 ### High priority sources
 
@@ -41,6 +41,8 @@ Last run: **2026-12-18T03:17:24Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | CDO Magazine | [Artificial Intelligence Only 18% of Enterprises Can Demonstrate Returns Across More Than a Quarter of Their AI Initiatives, HCLSoftware Survey Finds](https://www.cdomagazine.tech/aiml/only-18-of-enterprises-can-demonstrate-returns-across-more-than-a-quarter-of-their-ai-initiatives-hclsoftware-survey-finds) |
+| 2026-12-18 | CDO Magazine | [US Federal News Bureau Amazon and Microsoft Join White House AI Safety Accord](https://www.cdomagazine.tech/us-federal-news-bureau/amazon-and-microsoft-join-white-house-ai-safety-accord) |
 | 2026-12-17 | OneTrust Blog | [From GPC to Do Not Sell compliance: A marketing ops guide to Universal Opt-Outs Consent & Preferences](https://www.onetrust.com/blog/from-gpc-to-do-not-sell-compliance-a-marketing-ops-guide-to-universal-opt-outs/) |
 | 2026-12-17 | CDO Magazine | [AI Governance Governing Agentic AI: Amy Ritualo and Adita Karkera on Guardrails, Impact, and Workforce Change at the State Department](https://www.cdomagazine.tech/ai-governance/governing-agentic-ai-amy-ritualo-and-adita-karkera-on-guardrails-impact-and-workforce-change-at-the-state-department) |
 | 2026-12-17 | CDO Magazine | [AI Governance Guardrails That Learn: A Conversation Between Amy Ritualo and Deloitte on How the State Department Is Governing Agentic Artificial Intelligence](https://www.cdomagazine.tech/ai-governance/guardrails-that-learn-a-conversation-between-amy-ritualo-and-deloitte-on-how-the-state-department-is-governing-agentic-artificial-intelligence) |
@@ -142,7 +144,7 @@ Last run: **2026-12-18T03:17:24Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 44× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 45× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
