@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new items this run: 4
+Last run: **2026-12-18T15:17:33Z** · sources checked: 81 · failed: 1 · new items this run: 27
 
-## New items, last 48 hours (126)
+## New items, last 48 hours (143)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: New Lawful Access Act sparks concerns over rejected safeguards](https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards) |
+| 2026-12-18 | Hunton Privacy & Information Security Law Blog | [FTC Announces Record Children’s Privacy Settlement Over Google’s Gemini AI Chatbot](https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot) |
 | 2026-12-18 | European Data Protection Board (EDPB) | [End of year message from EDPB Chair Anu Talus](https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en) |
 | 2026-12-18 | Autoriteit Persoonsgegevens (Netherlands) | [AP wil Europese aanpak van verboden AI-uitkleedapps](https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy](https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy) |
@@ -30,7 +32,6 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Inside Privacy (Covington & Burling) | [Surveillance Pricing Toolkit: Staying Ahead of the Curve](https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Election effects: How the 2026 midterms changed the US state attorneys general landscape](https://iapp.org/news/a/election-effects-how-the-2026-midterms-changed-the-us-state-attorneys-general-landscape) |
 | 2026-12-16 | IAPP — International Association of Privacy Professionals | [Global trends in guidance for AI in the legal profession](https://iapp.org/news/a/global-trends-in-guidance-for-ai-in-the-legal-profession) |
-| 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Le congratulazioni del Garante italiano a Bruno Gencarelli](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10335013) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the Spanish DPA draft decision regarding the approval of the requirements for accreditation of a certification body](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-spanish-dpa-draft-decision-regarding_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
@@ -39,12 +40,30 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Datatilsynet (Norway) | [Biometri-proxyar som vernar personvernet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/biometri-proxyar-som-vernar-personvernet/) |
+| 2026-12-18 | CDO Magazine | [Data Privacy & Ethics How Can Leaders Act on Insights Without Exposing Sensitive Information? CT.gov’s Gopichand Mannava on Data-Layer Security](https://www.cdomagazine.tech/data-privacy/how-can-leaders-act-on-insights-without-exposing-sensitive-information-ct-govs-gopichand-mannava-on-data-layer-security) |
+| 2026-12-18 | Alation Blog | [December 18, 2026 AI Supply Chain Risk: Find Your Hidden AI Vendors A company thought its data stayed in Notion. Its prompts were sitting at Fireworks. Why a zero-retention promise didn't… Read More](https://www.alation.com/blog/ai-supply-chain-risk-find-your-hidden-ai-vendors/) |
+| 2026-12-18 | Future of Privacy Forum | [Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act](https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/) |
+| 2026-12-18 | Privacy World (Squire Patton Boggs) | [The UK’s National Cyber Action Plan: Key Takeaways for UK Businesses](https://www.privacyworld.blog/2026/12/the-uks-national-cyber-action-plan-key-takeaways-for-uk-businesses/) |
+| 2026-12-18 | Ataccama Blog | [ONE AI Agent: Closing data governance gaps](https://www.ataccama.com/demo/one-ai-agent-closing-data-governance-gaps) |
+| 2026-12-18 | Ataccama Blog | [ONE AI Agent: Data quality rule generation and application](https://www.ataccama.com/demo/one-ai-agent-data-quality-rule-generation-and-application) |
+| 2026-12-18 | Ataccama Blog | [ONE AI Agent: Identifying the right tables](https://www.ataccama.com/demo/one-ai-agent-identifying-the-right-tables) |
+| 2026-12-18 | Ataccama Blog | [ONE AI Agent: Self-service data preparation](https://www.ataccama.com/demo/one-ai-agent-self-service-data-preparation) |
+| 2026-12-18 | Ataccama Blog | [ONE AI Agent: Validating data quality rules](https://www.ataccama.com/demo/one-ai-agent-validating-data-quality-rules) |
+| 2026-12-18 | Future of Privacy Forum | [Demonstrating the Business Value of Privacy](https://fpf.org/blog/demonstrating-the-business-value-of-privacy/) |
+| 2026-12-18 | Ataccama Blog | [Reference data: Built-in data quality validations](https://www.ataccama.com/demo/reference-data-built-in-data-quality-validations) |
+| 2026-12-18 | Ataccama Blog | [Reference data: Flexible connectivity](https://www.ataccama.com/demo/reference-data-flexible-connectivity) |
+| 2026-12-18 | Ataccama Blog | [Reference data: Hierarchy management](https://www.ataccama.com/demo/reference-data-hierarchy-management) |
+| 2026-12-18 | Ataccama Blog | [Reference data: Data transformation](https://www.ataccama.com/demo/reference-data-transformation) |
+| 2026-12-18 | Ataccama Blog | [Data quality: At scale](https://www.ataccama.com/demo/data-quality-at-scale) |
 | 2026-12-18 | Datatilsynet (Norway) | [Høringssvar om forslag til kvalitetsregister for selvmord](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/horingssvar-om-forslag-til-kvalitetsregister-for-selvmord/) |
 | 2026-12-18 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: TD Bank Group, FDA, and Hertz](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-td-bank-group-fda-and-hertz) |
 | 2026-12-18 | CDO Magazine | [Leadership Moves Heluna Health Welcomes Jasmine Frost as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/heluna-health-welcomes-jasmine-frost-as-chief-information-officer) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau NIST Seeks Forensic Experts’ Input on Detecting AI-Generated Deepfakes](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-forensic-experts-input-on-detecting-ai-generated-deepfakes) |
 | 2026-12-18 | CDO Magazine | [Artificial Intelligence Senators Press OpenAI, Google and Other AI Companies on Privacy Risks From Autonomous Agents](https://www.cdomagazine.tech/aiml/senators-press-openai-google-and-other-ai-companies-on-privacy-risks-from-autonomous-agents) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau Labor Department Launches AI Workforce Hub With More Than 40 Founding Partners](https://www.cdomagazine.tech/us-federal-news-bureau/labor-department-launches-ai-workforce-hub-with-more-than-40-founding-partners) |
+| 2026-12-18 | CNIL (France) | [Revoir le webinaire - La procédure de sanction simplifiée](https://www.cnil.fr/fr/webinaire-sanction-simplifiee) |
+| 2026-12-18 | CNIL (France) | [Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL](https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales) |
 | 2026-12-18 | Ataccama Blog | [Ataccama ONE: The Agentic Data Trust Platform](https://www.ataccama.com/demo/ataccama-one-the-agentic-data-trust-platform) |
 | 2026-12-18 | AEPD — Spanish Data Protection Agency | [La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos) |
 | 2026-12-18 | DATAVERSITY | [Before Investing in Better AI Tools, Invest in the Engineers Behind Them](https://www.dataversity.net/articles/before-investing-in-better-ai-tools-invest-in-the-engineers-behind-them/) |
@@ -52,6 +71,7 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Verksamheter behöver påskynda övergången till kvantsäkra lösningar](https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/) |
 | 2026-12-18 | CDO Magazine | [Artificial Intelligence Only 18% of Enterprises Can Demonstrate Returns Across More Than a Quarter of Their AI Initiatives, HCLSoftware Survey Finds](https://www.cdomagazine.tech/aiml/only-18-of-enterprises-can-demonstrate-returns-across-more-than-a-quarter-of-their-ai-initiatives-hclsoftware-survey-finds) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau Amazon and Microsoft Join White House AI Safety Accord](https://www.cdomagazine.tech/us-federal-news-bureau/amazon-and-microsoft-join-white-house-ai-safety-accord) |
+| 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
 | 2026-12-17 | OneTrust Blog | [From GPC to Do Not Sell compliance: A marketing ops guide to Universal Opt-Outs Consent & Preferences](https://www.onetrust.com/blog/from-gpc-to-do-not-sell-compliance-a-marketing-ops-guide-to-universal-opt-outs/) |
 | 2026-12-17 | CDO Magazine | [AI Governance Governing Agentic AI: Amy Ritualo and Adita Karkera on Guardrails, Impact, and Workforce Change at the State Department](https://www.cdomagazine.tech/ai-governance/governing-agentic-ai-amy-ritualo-and-adita-karkera-on-guardrails-impact-and-workforce-change-at-the-state-department) |
 | 2026-12-17 | CDO Magazine | [AI Governance Guardrails That Learn: A Conversation Between Amy Ritualo and Deloitte on How the State Department Is Governing Agentic Artificial Intelligence](https://www.cdomagazine.tech/ai-governance/guardrails-that-learn-a-conversation-between-amy-ritualo-and-deloitte-on-how-the-state-department-is-governing-agentic-artificial-intelligence) |
@@ -79,10 +99,6 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | CDO Magazine | [Data Analytics Regeneron’s Janice Griffiths-Hemans on Why Stakeholder Accountability and Connected Data Outweigh Reactive Reporting](https://www.cdomagazine.tech/data-analytics/regenerons-janice-griffiths-hemans-on-why-stakeholder-accountability-and-connected-data-outweigh-reactive-reporting) |
 | 2026-12-16 | Informatica Blog | [Gartner® names Salesforce (Informatica) a Leader in Metadata Management Solutions for the 2nd consecutive year Master Data Management](https://www.informatica.com/blogs/salesforce-informatica-recognized-as-a-leader-in-2026-gartner-magic-quadrant-for-metadata.html) |
 | 2026-12-16 | OneTrust Blog | [Seven States Join CalPrivacy's New GPC Sweep: Is Your Opt-Out Actually Working? Consent & Preferences](https://www.onetrust.com/blog/seven-states-join-calprivacys-new-gpc-sweep-is-your-opt-out-actually-working/) |
-| 2026-12-16 | CDO Magazine | [AI Governance How Autonomous AI Agents Are Changing the Stakes for Data Governance](https://www.cdomagazine.tech/ai-governance/how-autonomous-ai-agents-are-changing-the-stakes-for-data-governance) |
-| 2026-12-16 | Alation Blog | [December 16, 2026 Unstructured Data for AI: Why the Next Trust Problem is in Your Inbox Data teams fixed the tables. The context AI needs most sits in emails nobody governs. Here's where to start. Read More](https://www.alation.com/blog/unstructured-data-for-ai-why-the-next-trust-problem-is-in-your-inbox-hawker-recap/) |
-| 2026-12-16 | Euractiv | [Commission accepts AliExpress’ pledges to tackle illegal products](https://www.rapporteur.com/news/commission-accepts-aliexpress-pledges-to-tackle-illegal-products/) |
-| 2026-12-16 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EDPB klargör vad som räknas som brottsuppgifter](https://www.imy.se/nyheter/edpb-klargor-vad-som-raknas-som-brottsuppgifter/) |
 | 2026-12-16 | US Federal Trade Commission | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) |
 | 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
 
@@ -90,10 +106,15 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Insurance: How to Choose Software You Can Trust With Every Number](https://datahub.com/blog/data-lineage-for-insurance/) |
+| 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Financial Services: How to Choose Software You Can Defend to a Regulator](https://datahub.com/blog/data-lineage-for-financial-services/) |
 | 2026-12-18 | Autorité de protection des données (Belgium) | [Sous la loupe: Est-il facile de déchiffrer un Numéro de Registre National haché?](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/sous-la-loupe-est-il-facile-de-dechiffrer-un-numero-de-registre-national-hache) |
 | 2026-12-18 | Autorité de protection des données (Belgium) | [Modification de la loi organique de l’APD et nouveau ROI](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi) |
+| 2026-12-18 | Computer Weekly — IT security | [The agentic tightrope: balancing AI autonomy with enterprise control](https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control) |
+| 2026-12-18 | Computer Weekly — IT security | [Hire AI agents like you hire staff members](https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members) |
 | 2026-12-18 | Data Engineering Weekly | [DEW 2027 Predictions — The Year the Data Architecture Changes](https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the) |
 | 2026-12-18 | The Record (Recorded Future News) | [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) |
+| 2026-12-18 | Eckerson Group | [Slides: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/slides-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
 | 2026-12-17 | Monte Carlo Blog | [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) |
 | 2026-12-17 | Partnership on AI | [2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It](https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/) |
 | 2026-12-17 | Partnership on AI | [A Preview of PAI’s Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention](https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/) |
@@ -131,13 +152,9 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | European Banking Authority (EBA) | [EBA E-mail alert 16 December, 2026](https://www.eba.europa.eu/node/20372) |
 | 2026-12-16 | DataHub Blog (open source metadata platform) | [Agents Are Replaceable. Context Isn’t.](https://datahub.com/blog/ctx-from-datahub/) |
 | 2026-12-16 | AlgorithmWatch | [Zukunft D](https://algorithmwatch.org/de/zukunft-d/) |
-| 2026-12-16 | Precisely Blog | [The December glow-up: holiday light shows and foot traffic](https://www.precisely.com/blog/cat-location-intelligence/the-december-glow-up-holiday-light-shows-and-foot-traffic/) |
 | 2026-12-16 | Computer Weekly — IT security | [Liverpool fans caught up in third-party breach](https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach) |
-| 2026-12-16 | The Record (Recorded Future News) | [Scottish health board warned twice before hackers stole two decades of patient data](https://therecord.media/nhs-cyberattack-scotland-ransomware) |
-| 2026-12-16 | MIT Technology Review | [Modernizing enterprise infrastructure for AI](https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/) |
-| 2026-12-16 | MIT Technology Review | [Making data security an advantage in the AI era](https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/) |
 | 2026-12-16 | Computer Weekly — IT security | [More UK retailers swamped by wave of breaches](https://www.computerweekly.com/news/366655588/More-UK-retailers-swamped-by-wave-of-breaches) |
-| 2026-12-16 | Computer Weekly — IT security | [Agentic autonomy must be earned, not granted](https://www.computerweekly.com/opinion/Agentic-autonomy-must-be-earned-not-granted) |
+| 2026-12-16 | Eckerson Group | [Webinar: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/webinar-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Trust But Don’t Verify](https://epic.org/trust-but-dont-verify/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Blue News: What that fuzzy character in your WhatsApp can do—and how much it knows about you](https://epic.org/blue-news-what-that-fuzzy-character-in-your-whatsapp-can-do-and-how-much-it-knows-about-you/) |
@@ -148,7 +165,7 @@ Last run: **2026-12-18T12:51:15Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 49× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 50× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

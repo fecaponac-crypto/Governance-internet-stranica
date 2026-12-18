@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-18T12:51:31Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-18T15:17:48Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**540 visits · 580 page views** this month (bots excluded)
+**550 visits · 590 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -23,20 +23,20 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-15 | 30 | 30 |
 | 2026-12-16 | 10 | 20 |
 | 2026-12-17 | 40 | 40 |
-| 2026-12-18 | 40 | 40 |
+| 2026-12-18 | 50 | 50 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
+- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
-- /opinion/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /opinion/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- / — 20
+- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 
 ## Countries
 
@@ -44,15 +44,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - SG — 80
 - CN — 60
 - DE — 40
+- JP — 20
 - ES — 20
 - BR — 20
-- FR — 20
-- JP — 20
 - HR — 20
-- ID — 10
+- FR — 20
+- BO — 10
 
 ## Referrers
 
-- (direct) — 520
+- (direct) — 530
 - datagovernancesignal.com — 40
 - www.aocr.org — 20

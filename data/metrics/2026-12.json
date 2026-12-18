@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-18T12:51:31Z",
+ "updated": "2026-12-18T15:17:48Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
@@ -12,9 +12,9 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 615,
-  "runs": 176,
-  "runs_with_failed_sources": 73,
+  "items_collected": 642,
+  "runs": 177,
+  "runs_with_failed_sources": 74,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 580,
-  "visits": 540,
+  "page_views": 590,
+  "visits": 550,
   "bots_excluded": true,
   "by_day": [
    {
@@ -114,8 +114,8 @@
    },
    {
     "date": "2026-12-18",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 50,
+    "visits": 50
    }
   ],
   "top_pages": [
@@ -128,7 +128,7 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    },
    {
@@ -136,7 +136,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
    {
@@ -144,11 +144,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/opinion/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/opinion/",
     "page_views": 20
    },
    {
@@ -156,7 +156,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/",
+    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
     "page_views": 20
    }
   ],
@@ -178,6 +178,10 @@
     "page_views": 40
    },
    {
+    "countryName": "JP",
+    "page_views": 20
+   },
+   {
     "countryName": "ES",
     "page_views": 20
    },
@@ -186,26 +190,22 @@
     "page_views": 20
    },
    {
-    "countryName": "FR",
-    "page_views": 20
-   },
-   {
-    "countryName": "JP",
-    "page_views": 20
-   },
-   {
     "countryName": "HR",
     "page_views": 20
    },
    {
-    "countryName": "ID",
+    "countryName": "FR",
+    "page_views": 20
+   },
+   {
+    "countryName": "BO",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 520
+    "page_views": 530
    },
    {
     "refererHost": "datagovernancesignal.com",
