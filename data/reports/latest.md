@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-17T22:08:31Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-18T00:17:49Z** · sources checked: 81 · failed: 5 · new items this run: 0
 
-## New items, last 48 hours (123)
+## New items, last 48 hours (118)
 
 ### High priority sources
 
@@ -79,15 +79,11 @@ Last run: **2026-12-17T22:08:31Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
 | 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
 | 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
-| 2026-12-16 | Snowflake Blog | [Snowflake and Core42 Explore Sovereign Data Solutions in the UAE](https://www.snowflake.com/content/snowflake-site/global/en/blog/snowflake-core42-sovereign-ai-uae) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau Senators Introduce Frontier Model Visibility Act to Expand Federal Oversight of Advanced AI](https://www.cdomagazine.tech/us-federal-news-bureau/senators-introduce-frontier-model-visibility-act-to-expand-federal-oversight-of-advanced-ai) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence OpenAI Proposes New Federal Agency to Oversee Advanced AI Systems](https://www.cdomagazine.tech/aiml/openai-proposes-new-federal-agency-to-oversee-advanced-ai-systems) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence 59% of Federal Workers Have Bypassed Their Organizations’ AI Restrictions, Survey Finds](https://www.cdomagazine.tech/aiml/59-of-federal-workers-have-bypassed-their-organizations-ai-restrictions-survey-finds) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau Federal Agencies Face New Challenges as AI Pricing Shifts to Tokens](https://www.cdomagazine.tech/us-federal-news-bureau/federal-agencies-face-new-challenges-as-ai-pricing-shifts-to-tokens) |
 | 2026-12-16 | Databricks Blog | [Building Databricks’ cross-cloud billing and rating engine](https://www.databricks.com/blog/building-databricks-cross-cloud-billing-and-rating-engine) |
-| 2026-12-16 | CDO Magazine | [Community Boston’s Data and AI Leaders Rethink Enterprise Transformation at Inaugural CDO Magazine Leadership Summit](https://www.cdomagazine.tech/community/bostons-data-and-ai-leaders-rethink-enterprise-transformation-at-inaugural-cdo-magazine-leadership-summit) |
-| 2026-12-15 | Future of Privacy Forum | [FPF releases report on Emerging Trends for Data Protection Enforcement in Latin America](https://fpf.org/blog/fpf-releases-report-on-emerging-trends-for-data-protection-enforcement-in-latin-america/) |
-| 2026-12-15 | Microsoft Security Blog (incl. Purview) | [Microsoft named an Overall Leader in the KuppingerCole Analysts Leadership Compass AI-SPM 2026](https://www.microsoft.com/en-us/security/blog/2026/12/15/microsoft-named-an-overall-leader-in-the-kuppingercole-analysts-leadership-compass-ai-spm-2026/) |
 
 ### Low priority sources
 
@@ -139,13 +135,15 @@ Last run: **2026-12-17T22:08:31Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | McKinsey Insights | [Agents need master data management, and it needs them](https://www.mckinsey.com/capabilities/tech-and-ai/our-insights/agents-need-master-data-management-and-it-needs-them) |
 | 2026-12-15 | European Insurance and Occupational Pensions Authority (EIOPA) | [EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation process](https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
-| 2026-12-15 | Computer Weekly — IT security | [Do your agents have the same privileged access as you?](https://www.computerweekly.com/opinion/Do-your-agents-have-the-same-privileges-access-as-you) |
 | 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/answers/business-value-of-a-data-program/) |
 
 ## Source problems
 
-- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 42× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
+- **ISO — News** — failed 43× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 

@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-17T22:08:47Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-18T00:18:02Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**490 visits · 530 page views** this month (bots excluded)
+**500 visits · 540 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -22,7 +22,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-14 | 50 | 80 |
 | 2026-12-15 | 30 | 30 |
 | 2026-12-16 | 10 | 20 |
-| 2026-12-17 | 30 | 30 |
+| 2026-12-17 | 40 | 40 |
 
 ## Top pages
 
@@ -31,8 +31,8 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - / — 20
 - /opinion/ — 20
 - /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
@@ -43,14 +43,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - SG — 80
 - CN — 60
 - DE — 40
-- FR — 20
-- HR — 20
 - JP — 20
-- IQ — 10
-- NL — 10
+- ES — 20
+- HR — 20
+- FR — 20
 - HK — 10
+- IQ — 10
 
 ## Referrers
 
 - (direct) — 490
 - datagovernancesignal.com — 40
+- www.aocr.org — 10

@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-17T22:08:47Z",
+ "updated": "2026-12-18T00:18:02Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
   "published_this_month_by_importance": {
    "3": 57,
-   "4": 18,
-   "2": 13
+   "2": 13,
+   "4": 18
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 584,
-  "runs": 169,
-  "runs_with_failed_sources": 66,
+  "runs": 170,
+  "runs_with_failed_sources": 67,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 20.083,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 5
  },
  "editor": {
   "drafts_published": 88,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 530,
-  "visits": 490,
+  "page_views": 540,
+  "visits": 500,
   "bots_excluded": true,
   "by_day": [
    {
@@ -109,8 +109,8 @@
    },
    {
     "date": "2026-12-17",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 40,
+    "visits": 40
    }
   ],
   "top_pages": [
@@ -135,11 +135,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    },
    {
@@ -173,7 +173,11 @@
     "page_views": 40
    },
    {
-    "countryName": "FR",
+    "countryName": "JP",
+    "page_views": 20
+   },
+   {
+    "countryName": "ES",
     "page_views": 20
    },
    {
@@ -181,19 +185,15 @@
     "page_views": 20
    },
    {
-    "countryName": "JP",
+    "countryName": "FR",
     "page_views": 20
    },
    {
-    "countryName": "IQ",
-    "page_views": 10
-   },
-   {
-    "countryName": "NL",
-    "page_views": 10
-   },
-   {
     "countryName": "HK",
+    "page_views": 10
+   },
+   {
+    "countryName": "IQ",
     "page_views": 10
    }
   ],
@@ -205,6 +205,10 @@
    {
     "refererHost": "datagovernancesignal.com",
     "page_views": 40
+   },
+   {
+    "refererHost": "www.aocr.org",
+    "page_views": 10
    }
   ]
  },
