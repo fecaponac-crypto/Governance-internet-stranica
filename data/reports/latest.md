@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T19:46:44Z** · sources checked: 81 · failed: 1 · new items this run: 4
+Last run: **2026-12-18T21:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (143)
+## New items, last 48 hours (136)
 
 ### High priority sources
 
@@ -96,7 +96,6 @@ Last run: **2026-12-18T19:46:44Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Euractiv | [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) |
 | 2026-12-17 | Collibra Blog | [Now, bring your Anthropic models to Collibra’s AI](https://www.collibra.com/blog/bring-your-anthropic-models-to-collibra) |
 | 2026-12-16 | SiliconANGLE — Big Data | [Databricks raises $4B following latest revenue growth milestone](https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/) |
-| 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
 
 ### Low priority sources
 
@@ -145,15 +144,9 @@ Last run: **2026-12-18T19:46:44Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Computer Weekly — IT security | [Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest](https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest) |
 | 2026-12-16 | DataGalaxy | [Data governance policy: a practical guide to building one that works](https://www.datagalaxy.com/en/blog/data-governance-policy-guide/) |
 | 2026-12-16 | The Record (Recorded Future News) | [Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai) |
-| 2026-12-16 | Center for Data Innovation | [New York City Should Think Twice Before Rewriting How Amazon Delivers Packages](https://datainnovation.org/2026/12/new-york-city-should-think-twice-before-rewriting-how-amazon-delivers-packages/) |
-| 2026-12-16 | The Record (Recorded Future News) | [CISA, cyber researchers warn of ransomware gangs using ‘NemesIIS’ bug](https://therecord.media/cisa-researchers-warn-of-ransomware-gangs-exploiting-nemesIIS) |
-| 2026-12-16 | The Record (Recorded Future News) | [Australia grapples with dozens of cyberattacks as PM blames AI](https://therecord.media/australia-grapples-with-cyberattacks-as-pm-blames-ai) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
-| 2026-12-16 | The Record (Recorded Future News) | [States sue AI giants to halt development of new models](https://therecord.media/states-sue-ai-giants-to-halt-development-of-new-models) |
-| 2026-12-16 | Google Cloud Blog — Data Analytics | [Closing the loop from AI insights to action with one semantic model](https://cloud.google.com/blog/products/data-analytics/one-semantic-model-for-insights-and-actions/) |
 | 2026-12-16 | AlgorithmWatch | [Zukunft D](https://algorithmwatch.org/de/zukunft-d/) |
-| 2026-12-16 | Computer Weekly — IT security | [Liverpool fans caught up in third-party breach](https://www.computerweekly.com/news/366655907/Liverpool-fans-caught-up-in-third-party-breach) |
 | 2026-12-16 | Eckerson Group | [Webinar: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/webinar-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Trust But Don’t Verify](https://epic.org/trust-but-dont-verify/) |
@@ -165,7 +158,8 @@ Last run: **2026-12-18T19:46:44Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 52× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **The EU AI Act Newsletter (Future of Life Institute)** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/eu-ai-act-newsletter`
+- **ISO — News** — failed 53× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
