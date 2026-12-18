@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T00:17:49Z** · sources checked: 81 · failed: 5 · new items this run: 0
+Last run: **2026-12-18T03:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (118)
+## New items, last 48 hours (120)
 
 ### High priority sources
 
@@ -89,6 +89,8 @@ Last run: **2026-12-18T00:17:49Z** · sources checked: 81 · failed: 5 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Data Engineering Weekly | [DEW 2027 Predictions — The Year the Data Architecture Changes](https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the) |
+| 2026-12-17 | Monte Carlo Blog | [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) |
 | 2026-12-17 | Partnership on AI | [2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It](https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/) |
 | 2026-12-17 | Partnership on AI | [A Preview of PAI’s Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention](https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/) |
 | 2026-12-17 | Precisely Blog | [2027 AI predictions: how trust, context, and cost will shape AI](https://www.precisely.com/blog/ai-ready-data/2027-ai-predictions-how-trust-context-and-cost-will-shape-ai/) |
@@ -139,11 +141,8 @@ Last run: **2026-12-18T00:17:49Z** · sources checked: 81 · failed: 5 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
-- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
-- **ISO — News** — failed 43× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
+- **ISO — News** — failed 44× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

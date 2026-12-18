@@ -3,8 +3,8 @@ Data Governance Signal — week 11 Dec – 17 Dec 2026
 !!! ACTION NEEDED: Anthropic API credits are used up (since 2026-12-17 17:56 UTC).
 !!! No new stories are being drafted. Top up at console.anthropic.com -> Settings -> Billing.
 
-Visits:      195  (-28% on the week before: 270)
-Page views:  214  (-21% on the week before: 270)
+Visits:      195  (+3% on the week before: 190)
+Page views:  214  (+13% on the week before: 190)
 
 Most read:
     15  /news/gov-uk-one-login-admin-access-flaw-still-unfixed-18-months-after-red-t/

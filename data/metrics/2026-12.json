@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-18T00:18:02Z",
+ "updated": "2026-12-18T03:17:37Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
   "published_this_month_by_importance": {
    "3": 57,
-   "2": 13,
-   "4": 18
+   "4": 18,
+   "2": 13
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 584,
-  "runs": 170,
-  "runs_with_failed_sources": 67,
+  "items_collected": 586,
+  "runs": 171,
+  "runs_with_failed_sources": 68,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 20.083,
   "sources_active": 81,
-  "sources_failing_now": 5
+  "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 88,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 540,
-  "visits": 500,
+  "page_views": 560,
+  "visits": 520,
   "bots_excluded": true,
   "by_day": [
    {
@@ -111,6 +111,11 @@
     "date": "2026-12-17",
     "page_views": 40,
     "visits": 40
+   },
+   {
+    "date": "2026-12-18",
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -123,15 +128,11 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
    {
@@ -139,7 +140,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
@@ -147,18 +148,22 @@
     "page_views": 20
    },
    {
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/opinion/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 140
+    "page_views": 150
    },
    {
     "countryName": "SG",
@@ -173,10 +178,6 @@
     "page_views": 40
    },
    {
-    "countryName": "JP",
-    "page_views": 20
-   },
-   {
     "countryName": "ES",
     "page_views": 20
    },
@@ -189,18 +190,22 @@
     "page_views": 20
    },
    {
+    "countryName": "JP",
+    "page_views": 20
+   },
+   {
     "countryName": "HK",
     "page_views": 10
    },
    {
-    "countryName": "IQ",
+    "countryName": "AE",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 490
+    "page_views": 510
    },
    {
     "refererHost": "datagovernancesignal.com",
