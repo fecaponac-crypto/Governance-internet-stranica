@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T15:17:33Z** · sources checked: 81 · failed: 1 · new items this run: 27
+Last run: **2026-12-18T18:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 7
 
-## New items, last 48 hours (143)
+## New items, last 48 hours (150)
 
 ### High priority sources
 
@@ -40,6 +40,7 @@ Last run: **2026-12-18T15:17:33Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Future of Privacy Forum | [New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027](https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/) |
 | 2026-12-18 | Datatilsynet (Norway) | [Biometri-proxyar som vernar personvernet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/biometri-proxyar-som-vernar-personvernet/) |
 | 2026-12-18 | CDO Magazine | [Data Privacy & Ethics How Can Leaders Act on Insights Without Exposing Sensitive Information? CT.gov’s Gopichand Mannava on Data-Layer Security](https://www.cdomagazine.tech/data-privacy/how-can-leaders-act-on-insights-without-exposing-sensitive-information-ct-govs-gopichand-mannava-on-data-layer-security) |
 | 2026-12-18 | Alation Blog | [December 18, 2026 AI Supply Chain Risk: Find Your Hidden AI Vendors A company thought its data stayed in Notion. Its prompts were sitting at Fireworks. Why a zero-retention promise didn't… Read More](https://www.alation.com/blog/ai-supply-chain-risk-find-your-hidden-ai-vendors/) |
@@ -106,6 +107,12 @@ Last run: **2026-12-18T15:17:33Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-586/) |
+| 2026-12-18 | Google Cloud Blog — Data Analytics | [Looker brings governed business metrics to the Data agent in ChatGPT Work](https://cloud.google.com/blog/products/business-intelligence/looker-governed-metrics-for-the-data-agent-in-chatgpt-work/) |
+| 2026-12-18 | Center for Data Innovation | [5 Q’s with Lex Roller, CEO of HIRO Industries](https://datainnovation.org/2026/12/5-qs-with-lex-roller-ceo-of-hiro-industries/) |
+| 2026-12-18 | Center for Data Innovation | [Mapping Global Buildings](https://datainnovation.org/2026/12/mapping-global-buildings/) |
+| 2026-12-18 | Center for Data Innovation | [Advancing Cancer Research](https://datainnovation.org/2026/12/advancing-cancer-research/) |
+| 2026-12-18 | The Record (Recorded Future News) | [British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) |
 | 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Insurance: How to Choose Software You Can Trust With Every Number](https://datahub.com/blog/data-lineage-for-insurance/) |
 | 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Financial Services: How to Choose Software You Can Defend to a Regulator](https://datahub.com/blog/data-lineage-for-financial-services/) |
 | 2026-12-18 | Autorité de protection des données (Belgium) | [Sous la loupe: Est-il facile de déchiffrer un Numéro de Registre National haché?](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/sous-la-loupe-est-il-facile-de-dechiffrer-un-numero-de-registre-national-hache) |
@@ -165,7 +172,7 @@ Last run: **2026-12-18T15:17:33Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 50× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 51× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
