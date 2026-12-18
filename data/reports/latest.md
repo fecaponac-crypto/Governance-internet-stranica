@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-18T09:17:35Z** · sources checked: 81 · failed: 2 · new items this run: 7
 
-## New items, last 48 hours (116)
+## New items, last 48 hours (120)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | European Data Protection Board (EDPB) | [End of year message from EDPB Chair Anu Talus](https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en) |
+| 2026-12-18 | Autoriteit Persoonsgegevens (Netherlands) | [AP wil Europese aanpak van verboden AI-uitkleedapps](https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy](https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy) |
 | 2026-12-17 | Inside Privacy (Covington & Burling) | [The EU Digital Omnibus: Key Issues to Watch in 2027](https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [US House Democrats unveil AI Bill of Rights for 120th Congress](https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress) |
@@ -31,7 +33,6 @@ Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Le congratulazioni del Garante italiano a Bruno Gencarelli](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10335013) |
 | 2026-12-16 | European Data Protection Board (EDPB) | [EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal](https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en) |
 | 2026-12-16 | Garante per la protezione dei dati personali (Italy) | [Pubblicazione non autorizzata di dati personali. Sanzione di 70.000 euro a trovanumeri.com](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10334505) |
-| 2026-12-16 | Court of Justice of the EU — Press releases | [Judgment of the General Court in Case T-15/25 Nvidia v Commission](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260182en.pdf) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 38/2026 on the processing of personal data under Article 10 GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-382026-on-the-processing-of-personal-data-under_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 39/2026 on the French DPA “GDPR Processor” certification criteria regarding their approval by the Board as European Data Protection Seal](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-392026-on-the-french-dpa-gdpr-processor-certification_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
@@ -41,6 +42,9 @@ Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | DATAVERSITY | [Before Investing in Better AI Tools, Invest in the Engineers Behind Them](https://www.dataversity.net/articles/before-investing-in-better-ai-tools-invest-in-the-engineers-behind-them/) |
+| 2026-12-18 | Euractiv | [THE HACK: TikTok’s EU fine is industry warning-shot](https://www.rapporteur.com/news/the-hack-tiktoks-eu-fine-is-industry-warning-shot/) |
+| 2026-12-18 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Verksamheter behöver påskynda övergången till kvantsäkra lösningar](https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/) |
 | 2026-12-18 | CDO Magazine | [Artificial Intelligence Only 18% of Enterprises Can Demonstrate Returns Across More Than a Quarter of Their AI Initiatives, HCLSoftware Survey Finds](https://www.cdomagazine.tech/aiml/only-18-of-enterprises-can-demonstrate-returns-across-more-than-a-quarter-of-their-ai-initiatives-hclsoftware-survey-finds) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau Amazon and Microsoft Join White House AI Safety Accord](https://www.cdomagazine.tech/us-federal-news-bureau/amazon-and-microsoft-join-white-house-ai-safety-accord) |
 | 2026-12-17 | OneTrust Blog | [From GPC to Do Not Sell compliance: A marketing ops guide to Universal Opt-Outs Consent & Preferences](https://www.onetrust.com/blog/from-gpc-to-do-not-sell-compliance-a-marketing-ops-guide-to-universal-opt-outs/) |
@@ -58,6 +62,7 @@ Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Tech Policy Press | [EU TikTok Fine Raises Questions About Regulation of Addictive Design](https://techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design) |
 | 2026-12-17 | European Parliament — Press releases | [Press release - From online shopping to cloud services: EU and South Korea cut digital barriers](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/) |
 | 2026-12-17 | POLITICO Europe — Technology | [EU slaps TikTok with record €1.9 billion fine over addictive design](https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
+| 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
 | 2026-12-17 | DATAVERSITY | [Data and AI Governance Trends in 2027](https://www.dataversity.net/articles/data-and-ai-governance-trends/) |
 | 2026-12-17 | AEPD — Spanish Data Protection Agency | [La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional) |
 | 2026-12-17 | Euractiv | [THE HACK: Who is the EU’s privacy supervisor-to-be?](https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/) |
@@ -75,17 +80,16 @@ Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-16 | Integritetsskyddsmyndigheten — IMY (Sweden) | [EDPB klargör vad som räknas som brottsuppgifter](https://www.imy.se/nyheter/edpb-klargor-vad-som-raknas-som-brottsuppgifter/) |
 | 2026-12-16 | CDO Magazine | [Leadership Moves Hertz Appoints John Koester SVP and Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/hertz-appoints-john-koester-svp-and-chief-information-security-officer) |
 | 2026-12-16 | CDO Magazine | [US Federal News Bureau CMS Says AI-Assisted Medicare Review Pilot Is Identifying Potentially Improper Claims](https://www.cdomagazine.tech/us-federal-news-bureau/cms-says-ai-assisted-medicare-review-pilot-is-identifying-potentially-improper-claims) |
-| 2026-12-16 | CNIL (France) | [FantomApp fête son premier anniversaire : un an pour accompagner les jeunes à mieux protéger leur vie privée sur les réseaux sociaux](https://www.cnil.fr/fr/fantomapp-un-an-pour-accompagner-les-jeunes) |
 | 2026-12-16 | US Federal Trade Commission | [FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law) |
 | 2026-12-16 | CDO Magazine | [Artificial Intelligence Wipro Survey Finds Only One in Four Enterprises Has Achieved End-to-End AI Transformation](https://www.cdomagazine.tech/aiml/wipro-survey-finds-only-one-in-four-enterprises-has-achieved-end-to-end-ai-transformation) |
 | 2026-12-16 | Euractiv | [Bruno Gencarelli backed to become next EU privacy supervisor](https://www.rapporteur.com/news/bruno-gencarelli-backed-to-become-next-eu-privacy-supervisor/) |
-| 2026-12-16 | DATAVERSITY | [Data Is Risky Business: The Map Was Never the Territory](https://www.dataversity.net/articles/data-is-risky-business-the-map-was-never-the-territory/) |
 | 2026-12-16 | DATAVERSITY | [Stewardship Journeys: What Is a Data Steward?](https://www.dataversity.net/articles/stewardship-journeys-what-is-a-data-steward/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | Autorité de protection des données (Belgium) | [Modification de la loi organique de l’APD et nouveau ROI](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi) |
 | 2026-12-18 | Data Engineering Weekly | [DEW 2027 Predictions — The Year the Data Architecture Changes](https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the) |
 | 2026-12-17 | Monte Carlo Blog | [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) |
 | 2026-12-17 | Partnership on AI | [2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It](https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/) |
@@ -138,7 +142,8 @@ Last run: **2026-12-18T06:17:30Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 46× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Garante per la protezione dei dati personali (Italy)** — failed 1× in a row: `ReadTimeout: HTTPSConnectionPool(host='www.garanteprivacy.it', port=443): Read timed out. (read timeout=25)`
+- **ISO — News** — failed 47× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

@@ -2,7 +2,7 @@
 
 > 🚨 **Anthropic API credits are used up — top up at console.anthropic.com → Settings → Billing.** No stories are being scored or drafted since 2026-12-17T17:56:22Z; waiting items are processed automatically after the top-up.
 
-Last run: **2026-12-18T06:17:42Z** · candidates 33 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-18T09:18:35Z** · candidates 40 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$20.08** of $45 budget (409 calls)
 
