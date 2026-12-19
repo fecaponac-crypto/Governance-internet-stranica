@@ -2,7 +2,7 @@
 title: "Sweden's IMY urges organisations with sensitive personal data to move to quantum-safe encryption by 2030"
 date: 2026-12-18
 dek: "The data protection authority links the call to GDPR security duties, warns of 'harvest now, decrypt later' attacks and says it can check compliance in supervision."
-whyItMatters: "IMY is treating cryptographic agility as part of the GDPR security obligation, so encryption choices become an auditable compliance matter rather than a purely technical one. Teams need to know where asymmetric cryptography protects personal data, especially long-lived categories such as health and biometric records, and plan migration accordingly. Data classification and retention metadata are useful inputs: data kept for decades is most exposed to harvested-ciphertext attacks."
+whyItMatters: "IMY links encryption to the GDPR security obligation, says it can check compliance in supervision and urges organisations to review their encryption continuously rather than treat it as static. Teams need to know where asymmetric cryptography protects personal data, especially long-lived categories such as health and biometric records, and plan migration accordingly. Data classification and retention metadata are useful inputs: data kept for decades is most exposed to harvested-ciphertext attacks."
 categories: [security, privacy, regulation]
 institutions: [imy]
 legislation: [eu-gdpr]
@@ -12,7 +12,7 @@ type: "Guidance"
 region: "Sweden"
 status:
   stage: "Published"
-  detail: "Supervisory statement; IMY expects migration during 2030 at the latest"
+  detail: "Statement; IMY urges migration during 2030 at the latest"
 whatToCheck:
   - "Inventory which systems holding extensive or sensitive personal data rely on asymmetric cryptography and record this in your asset or data catalogue."
   - "Identify long-lived data such as patient records and biometric data that would be exposed if encrypted copies harvested today were decrypted later."
@@ -22,7 +22,7 @@ sources:
     title: "Verksamheter behöver påskynda övergången till kvantsäkra lösningar"
     url: "https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/"
     primary: true
-related: [sweden-s-imy-reports-sharp-rise-in-breach-notifications-from-cyber-att]
+related: [sweden-s-imy-reports-sharp-rise-in-breach-notifications-from-cyber-att, new-york-dfs-links-post-quantum-cryptography-readiness-to-part-500-ass]
 card:
   figure: "2030"
   caption: "IMY's deadline for moving sensitive personal data to quantum-safe encryption"
