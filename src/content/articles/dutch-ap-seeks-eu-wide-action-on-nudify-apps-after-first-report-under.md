@@ -1,7 +1,7 @@
 ---
 title: "Dutch AP seeks EU-wide action on nudify apps after first report under AI Act ban"
 date: 2026-12-18
-dek: "A tip-off naming 19 websites and 8 AI models came shortly after the AI Act prohibition took effect. The Dutch regulator says it still lacks the legal powers to act on its own."
+dek: "A tip-off naming 19 websites and 8 AI models came shortly after the AI Act prohibition took effect. The Dutch regulator says it cannot yet enforce the ban because it still lacks the legal powers."
 whyItMatters: "The AP says responsibility runs along the whole AI chain, so developers and distributors of image-generation models cannot treat misuse as only the app provider's problem. Organisations that offer or embed image models in the EU should check whether those models can produce non-consensual nude imagery and document the safeguards. The case also shows that a prohibition can apply before national supervisors have powers to enforce it. AI governance leads should track when member-state enforcement starts, rather than assume enforcement will lag indefinitely."
 categories: [ai-governance, regulation, privacy]
 institutions: [dutch-ap]
