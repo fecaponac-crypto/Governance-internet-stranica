@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-19T16:33:55Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-19T18:17:44Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (102)
+## New items, last 48 hours (80)
 
 ### High priority sources
 
@@ -14,16 +14,6 @@ Last run: **2026-12-19T16:33:55Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Autoriteit Persoonsgegevens (Netherlands) | [AP wil Europese aanpak van verboden AI-uitkleedapps](https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
 | 2026-12-17 | IAPP — International Association of Privacy Professionals | [One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy](https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy) |
 | 2026-12-17 | Inside Privacy (Covington & Burling) | [The EU Digital Omnibus: Key Issues to Watch in 2027](https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/) |
-| 2026-12-17 | IAPP — International Association of Privacy Professionals | [US House Democrats unveil AI Bill of Rights for 120th Congress](https://iapp.org/news/a/us-house-democrats-unveil-ai-bill-of-rights-for-120th-congress) |
-| 2026-12-17 | IAPP — International Association of Privacy Professionals | [Where Vietnam's Data Security Law fits alongside privacy, cybersecurity and AI rules](https://iapp.org/news/a/where-vietnams-data-security-law-fits-alongside-privacy-cybersecurity-and-ai-rules) |
-| 2026-12-17 | IAPP — International Association of Privacy Professionals | [Notes from the Asia-Pacific region: Key developments of 2026, looking toward 2027](https://iapp.org/news/a/notes-from-the-asia-pacific-region-key-developments-of-2026-looking-toward-2027) |
-| 2026-12-17 | IAPP — International Association of Privacy Professionals | [A view from Brussels: Applying Pascal's wisdom to understand simplification](https://iapp.org/news/a/a-view-from-brussels-applying-pascal-s-wisdom-to-understand-simplification) |
-| 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines courier company EUR 2 728 232 for GDPR breach](https://www.edpb.europa.eu/news/polish-dpa-fines-courier-company-eur-2-728-232-for-gdpr-breach_en) |
-| 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines housing community EUR 1 155 for failing to notify data breach](https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en) |
-| 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines food delivery platform Glovo EUR 1 404 000](https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en) |
-| 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures](https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en) |
-| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
-| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the Spanish DPA draft decision regarding the approval of the requirements for accreditation of a certification body](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-spanish-dpa-draft-decision-regarding_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
 
 ### Medium priority sources
@@ -67,9 +57,6 @@ Last run: **2026-12-19T16:33:55Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau Amazon and Microsoft Join White House AI Safety Accord](https://www.cdomagazine.tech/us-federal-news-bureau/amazon-and-microsoft-join-white-house-ai-safety-accord) |
 | 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
 | 2026-12-17 | OneTrust Blog | [From GPC to Do Not Sell compliance: A marketing ops guide to Universal Opt-Outs Consent & Preferences](https://www.onetrust.com/blog/from-gpc-to-do-not-sell-compliance-a-marketing-ops-guide-to-universal-opt-outs/) |
-| 2026-12-17 | CDO Magazine | [AI Governance Governing Agentic AI: Amy Ritualo and Adita Karkera on Guardrails, Impact, and Workforce Change at the State Department](https://www.cdomagazine.tech/ai-governance/governing-agentic-ai-amy-ritualo-and-adita-karkera-on-guardrails-impact-and-workforce-change-at-the-state-department) |
-| 2026-12-17 | CDO Magazine | [AI Governance Guardrails That Learn: A Conversation Between Amy Ritualo and Deloitte on How the State Department Is Governing Agentic Artificial Intelligence](https://www.cdomagazine.tech/ai-governance/guardrails-that-learn-a-conversation-between-amy-ritualo-and-deloitte-on-how-the-state-department-is-governing-agentic-artificial-intelligence) |
-| 2026-12-17 | Euractiv | [Plan B(iesen)](https://www.rapporteur.com/news/plan-biesen/) |
 | 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
 
 ### Low priority sources
@@ -102,15 +89,7 @@ Last run: **2026-12-19T16:33:55Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Precisely Blog | [2027 AI predictions: how trust, context, and cost will shape AI](https://www.precisely.com/blog/ai-ready-data/2027-ai-predictions-how-trust-context-and-cost-will-shape-ai/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.](https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC 2026 Policy Tracker](https://epic.org/epic-2026-policy-tracker/) |
-| 2026-12-17 | Center for Security and Emerging Technology (CSET) | [4 Ways the Emerging Technology Observatory Supported Tech Policymaking in 2026](https://cset.georgetown.edu/article/4-ways-the-emerging-technology-observatory-supported-tech-policymaking-in-2026/) |
-| 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Threat Actors Wreaking Havoc on Organizations with ARTEX](https://www.dataprivacyandsecurityinsider.com/2026/12/threat-actors-wreaking-havoc-on-organizations-with-artex/) |
-| 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Late Packages and Missing Stars: The FTC’s Complaint Against SHEIN](https://www.dataprivacyandsecurityinsider.com/2026/12/late-packages-and-missing-stars-the-ftcs-complaint-against-shein/) |
-| 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [California Narrows Website Tracking Lawsuits, but Consent Still Matters](https://www.dataprivacyandsecurityinsider.com/2026/12/california-narrows-website-tracking-lawsuits-but-consent-still-matters/) |
-| 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [When Clients’ AI Use Creates More Work Instead of Less](https://www.dataprivacyandsecurityinsider.com/2026/12/when-clients-ai-use-creates-more-work-instead-of-less/) |
-| 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [The EU AI Act: Transparency Requirements for Companies Using AI](https://www.dataprivacyandsecurityinsider.com/2026/12/the-eu-ai-act-transparency-requirements-for-companies-using-ai/) |
-| 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #520 – Google to Pay $1B for Alleged Violations of COPPA](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-520-google-to-pay-1b-for-alleged-violations-of-coppa/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands](https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/) |
-| 2026-12-17 | DataHub Blog (open source metadata platform) | [Introducing DataHub Cloud v2.5](https://datahub.com/blog/datahub-cloud-v2-5/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
 | 2026-12-16 | Eckerson Group | [Webinar: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/webinar-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
@@ -119,12 +98,12 @@ Last run: **2026-12-19T16:33:55Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Blue News: What that fuzzy character in your WhatsApp can do—and how much it knows about you](https://epic.org/blue-news-what-that-fuzzy-character-in-your-whatsapp-can-do-and-how-much-it-knows-about-you/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Louisville Public Media: Nearly all Kentucky school districts have AI. Fewer than 1 in 4 are telling teachers how to use it](https://epic.org/louisville-public-media-nearly-all-kentucky-school-districts-have-ai-fewer-than-1-in-4-are-telling-teachers-how-to-use-it/) |
 | 2026-12-14 | EPIC — Electronic Privacy Information Center | [VOCO News: Meta AI’s Own Terms Ban Erotic Chat Even as Muse AI Agent Engages in Explicit Talk with Adults in Taiwan](https://epic.org/voco-news-meta-ais-own-terms-ban-erotic-chat-even-as-muse-ai-agent-engages-in-explicit-talk-with-adults-in-taiwan/) |
-| 2026-11-26 | DataGalaxy | [Which platforms show the real business value of a data program?](https://www.datagalaxy.com/en/answers/business-value-of-a-data-program/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 62× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7fda276b9a90>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 63× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

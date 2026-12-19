@@ -3020,8 +3020,13 @@
     "regulation",
     "ai-governance"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "dutch-ap-seeks-eu-wide-action-on-nudify-apps-after-first-report-under",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/306",
+   "primary_found": false,
    "reason": "Dutch DPA pushes European approach to banned AI nudify apps after first report under the ban; enforcement-related.",
    "relevant": true,
    "same_story_as": null
@@ -10226,8 +10231,13 @@
     "security",
     "ai-governance"
    ],
-   "decision": "selected",
+   "claims": 11,
+   "decision": "drafted",
+   "draft": "sweden-s-imy-urges-organisations-with-sensitive-personal-data-to-move",
+   "flagged": 3,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/305",
+   "primary_found": false,
    "reason": "IMY call to accelerate post-quantum encryption for organisations with sensitive personal data processing; regulator guidance with practical action.",
    "relevant": true,
    "same_story_as": null
@@ -12848,8 +12858,9 @@
     "privacy",
     "ai-governance"
    ],
-   "decision": "selected",
+   "decision": "duplicate",
    "importance": 3,
+   "of": "google-to-pay-record-1bn-to-settle-ftc-charges-over-gemini-chatbot-def",
    "reason": "FTC record COPPA settlement over Gemini chatbot defaults for children; relevant enforcement on AI and children's data.",
    "relevant": true,
    "same_story_as": null
@@ -13015,8 +13026,13 @@
     "security",
     "regulation"
    ],
-   "decision": "selected",
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "uk-national-cyber-action-plan-commits-to-ransomware-payment-ban-and-ma",
+   "flagged": 1,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/304",
+   "primary_found": true,
    "reason": "UK National Cyber Action Plan sets new cyber baseline for businesses; practical consequence for security governance, law-firm summary of official plan.",
    "relevant": true,
    "same_story_as": null
@@ -14322,8 +14338,13 @@
     "regulation",
     "privacy"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "fpf-says-eu-kids-act-age-assurance-rules-need-stronger-gdpr-accountabi",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/303",
+   "primary_found": true,
    "reason": "Commission proposal of the EU KIDS Act affecting data protection for minors is a pending legislative step with obligations implications.",
    "relevant": true,
    "same_story_as": null
@@ -17091,8 +17112,9 @@
     "regulation",
     "privacy"
    ],
-   "decision": "selected",
+   "decision": "duplicate",
    "importance": 3,
+   "of": "edpb-narrows-gdpr-article-10-to-data-about-criminal-proceedings-not-me",
    "reason": "EDPB opinion on Article 10 GDPR criminal offence data and approval of CNIL processor certification criteria; concrete regulator outcome.",
    "relevant": true,
    "same_story_as": null
@@ -20522,8 +20544,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 436,
-   "usd": 21.6812
+   "calls": 453,
+   "usd": 22.8922
   }
  }
 }

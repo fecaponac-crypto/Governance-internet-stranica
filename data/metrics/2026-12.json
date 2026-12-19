@@ -1,33 +1,33 @@
 {
  "month": "2026-12",
- "updated": "2026-12-19T16:39:09Z",
+ "updated": "2026-12-19T18:21:56Z",
  "portal": {
-  "published_total": 268,
-  "published_this_month": 88,
+  "published_total": 272,
+  "published_this_month": 92,
   "published_this_month_by_importance": {
+   "3": 59,
    "2": 13,
-   "4": 18,
-   "3": 57
+   "4": 20
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 657,
-  "runs": 189,
-  "runs_with_failed_sources": 86,
+  "runs": 190,
+  "runs_with_failed_sources": 87,
   "triage_decisions": {
-   "drafted": 96,
+   "drafted": 100,
    "skipped": 512,
    "failed": 17,
-   "duplicate": 19,
-   "selected": 14
+   "duplicate": 21,
+   "selected": 8
   },
-  "ai_spend_usd": 21.6812,
+  "ai_spend_usd": 22.8922,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
-  "drafts_published": 88,
+  "drafts_published": 92,
   "drafts_rejected": 4
  },
  "newsletter": {
@@ -134,10 +134,6 @@
     "page_views": 30
    },
    {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
@@ -151,6 +147,10 @@
    },
    {
     "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/",
     "page_views": 20
    },
    {
