@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-19T00:32:14Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-19T03:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
 ## New items, last 48 hours (135)
 
@@ -29,7 +29,6 @@ Last run: **2026-12-19T00:32:14Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-291/25 P Ryanair v Commission (Rescue loan to TAP)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260184en.pdf) |
 | 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-308/25 Isolanti Group](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260183en.pdf) |
 | 2026-12-17 | Autoriteit Persoonsgegevens (Netherlands) | [AP: veel meer datalekken door cyberaanvallen](https://autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen) |
-| 2026-12-17 | Inside Privacy (Covington & Burling) | [Surveillance Pricing Toolkit: Staying Ahead of the Curve](https://www.insideprivacy.com/surveillance/surveillance-pricing-toolkit-staying-ahead-of-the-curve/) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the Spanish DPA draft decision regarding the approval of the requirements for accreditation of a certification body](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-spanish-dpa-draft-decision-regarding_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
@@ -38,6 +37,7 @@ Last run: **2026-12-19T00:32:14Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-19 | Alation Blog | [December 18, 2026 How to Migrate Purview Data Governance Before November 2027 One year left. Three steps take your Purview governance work from assessed to approved to live, with nothing moving… Read More](https://www.alation.com/blog/purview-data-governance-migration/) |
 | 2026-12-18 | Future of Privacy Forum | [FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards](https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/) |
 | 2026-12-18 | Future of Privacy Forum | [New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027](https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/) |
 | 2026-12-18 | Datatilsynet (Norway) | [Biometri-proxyar som vernar personvernet](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/biometri-proxyar-som-vernar-personvernet/) |
@@ -157,7 +157,7 @@ Last run: **2026-12-19T00:32:14Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 55× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 56× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
