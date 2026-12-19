@@ -1,58 +1,59 @@
 # Traffic — 2026-12
 
-Updated 2026-12-19T00:17:38Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-19T00:32:27Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**550 visits · 590 page views** this month (bots excluded)
+**510 visits · 540 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 | Day | Visits | Page views |
 |---|---:|---:|
-| 2026-12-01 | 40 | 40 |
-| 2026-12-03 | 20 | 20 |
-| 2026-12-04 | 60 | 60 |
+| 2026-12-01 | 10 | 10 |
+| 2026-12-02 | 60 | 60 |
+| 2026-12-03 | 30 | 30 |
+| 2026-12-04 | 80 | 80 |
 | 2026-12-05 | 20 | 20 |
-| 2026-12-06 | 20 | 20 |
-| 2026-12-07 | 70 | 70 |
-| 2026-12-08 | 50 | 50 |
-| 2026-12-09 | 30 | 30 |
+| 2026-12-06 | 10 | 10 |
+| 2026-12-07 | 10 | 10 |
+| 2026-12-08 | 40 | 40 |
+| 2026-12-09 | 10 | 10 |
 | 2026-12-10 | 20 | 20 |
-| 2026-12-12 | 20 | 20 |
-| 2026-12-13 | 20 | 20 |
-| 2026-12-14 | 50 | 80 |
-| 2026-12-15 | 30 | 30 |
-| 2026-12-16 | 10 | 20 |
-| 2026-12-17 | 40 | 40 |
-| 2026-12-18 | 50 | 50 |
+| 2026-12-11 | 20 | 20 |
+| 2026-12-13 | 10 | 10 |
+| 2026-12-14 | 60 | 90 |
+| 2026-12-15 | 60 | 60 |
+| 2026-12-16 | 20 | 20 |
+| 2026-12-17 | 20 | 20 |
+| 2026-12-18 | 30 | 30 |
 
 ## Top pages
 
-- /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
-- /opinion/ — 20
-- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- / — 20
+- / — 60
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 50
+- /category/privacy/ — 30
+- /news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/ — 20
+- /news/aws-makes-context-business-data-map-generally-available-and-previews-g/ — 20
+- /news/ey-survey-99-of-organisations-using-ai-agents-report-an-issue-or-near/ — 20
+- /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 20
+- /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/ — 10
+- /institutions/dutch-ap/ — 10
+- /news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/ — 10
 
 ## Countries
 
-- US — 160
-- SG — 80
-- CN — 60
-- DE — 40
-- JP — 20
-- ES — 20
-- BR — 20
+- US — 150
+- SG — 90
+- CN — 90
+- VN — 40
+- DE — 30
+- ID — 30
+- AE — 20
 - HR — 20
-- FR — 20
-- BO — 10
+- NL — 10
+- CA — 10
 
 ## Referrers
 
-- (direct) — 530
-- datagovernancesignal.com — 40
-- www.aocr.org — 20
+- (direct) — 500
+- datagovernancesignal.com — 30
+- cn.bing.com — 10
