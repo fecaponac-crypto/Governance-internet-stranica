@@ -24,14 +24,14 @@ sources:
   - name: "IAPP"
     title: "One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy"
     url: "https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy"
-related: [noyb-ranks-meps-on-more-than-1-000-digital-omnibus-amendments-to-the-g]
+related: [noyb-ranks-meps-on-more-than-1-000-digital-omnibus-amendments-to-the-g, digital-omnibus-gdpr-reforms-likely-to-miss-february-2027-target-says, eu-kids-act-proposal-would-turn-minor-protection-guidance-into-audited]
 card:
   figure: "Q1 2027"
   caption: "When Commissioner McGrath hopes Parliament will set its Digital Omnibus position"
 ---
 
-Moritz Hennemann, who was appointed Germany's Federal Commissioner for Data Protection and Freedom of Information on 29 September, set out his views on the EU digital rulebook in an interview with the IAPP. He said AI Act and GDPR overlaps, including the links in **Articles 4a and 59 of the AI Act**, require "substantial interpretative effort".
+Moritz Hennemann, who took office as Germany's Federal Commissioner for Data Protection and Freedom of Information in September, set out his views on the EU digital rulebook in an interview with the IAPP on the sidelines of its Europe Congress in November. He said AI Act and GDPR overlaps, including the links in **Articles 4a and 59 of the AI Act**, require "substantial interpretative effort".
 
-Hennemann said the Digital Omnibus GDPR debate was "going in the right direction". He proposed that the GDPR **differentiate between controller risk levels**, with stricter rules for DMA gatekeepers and lighter ones for non-commercial controllers. He also suggested adding manufacturer liability for privacy by design, data broker rules and simpler cookie banners.
+Hennemann said the Digital Omnibus GDPR debate was "going in the right direction". He proposed that the GDPR **differentiate between controller risk levels**, with possibly stricter rules for DMA gatekeepers and more lenient ones for non-commercial controllers or those that process no sensitive data. He also suggested adding manufacturer liability for privacy by design, data broker rules and clearer cookie banner requirements.
 
-According to the IAPP, Commissioner Michael McGrath hopes Parliament will agree its Omnibus position in the first quarter of next year. On the proposed KIDS Act, Hennemann called for explicit legal grounds for age assurance.
+According to the IAPP, Commissioner Michael McGrath hopes Parliament will agree its Omnibus position in the first quarter of 2027. On the proposed KIDS Act, Hennemann called for explicit legal grounds for age assurance.
