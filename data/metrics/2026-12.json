@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-19T15:04:10Z",
+ "updated": "2026-12-19T15:18:54Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
   "published_this_month_by_importance": {
+   "3": 57,
    "2": 13,
-   "4": 18,
-   "3": 57
+   "4": 18
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 657,
-  "runs": 187,
-  "runs_with_failed_sources": 84,
+  "runs": 188,
+  "runs_with_failed_sources": 85,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 20.083,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
   "drafts_published": 88,
@@ -133,6 +133,10 @@
     "page_views": 30
    },
    {
+    "requestPath": "/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
@@ -146,10 +150,6 @@
    },
    {
     "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/",
     "page_views": 20
    },
    {

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-19T15:03:58Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-19T15:17:49Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (115)
+## New items, last 48 hours (102)
 
 ### High priority sources
 
@@ -70,15 +70,7 @@ Last run: **2026-12-19T15:03:58Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | CDO Magazine | [AI Governance Governing Agentic AI: Amy Ritualo and Adita Karkera on Guardrails, Impact, and Workforce Change at the State Department](https://www.cdomagazine.tech/ai-governance/governing-agentic-ai-amy-ritualo-and-adita-karkera-on-guardrails-impact-and-workforce-change-at-the-state-department) |
 | 2026-12-17 | CDO Magazine | [AI Governance Guardrails That Learn: A Conversation Between Amy Ritualo and Deloitte on How the State Department Is Governing Agentic Artificial Intelligence](https://www.cdomagazine.tech/ai-governance/guardrails-that-learn-a-conversation-between-amy-ritualo-and-deloitte-on-how-the-state-department-is-governing-agentic-artificial-intelligence) |
 | 2026-12-17 | Euractiv | [Plan B(iesen)](https://www.rapporteur.com/news/plan-biesen/) |
-| 2026-12-17 | CDO Magazine | [Change & Literacy Why AI Is Delivering on Big Data’s Promise and What CDOs Should Do Next](https://www.cdomagazine.tech/change-literacy/why-ai-is-delivering-on-big-datas-promise-and-what-cdos-should-do-next) |
-| 2026-12-17 | Alation Blog | [December 17, 2026 The Rising Need for Data Governance in Healthcare How healthcare data governance protects PHI, supports HIPAA compliance, and makes data ready for AI, with a six-step… Read More](https://www.alation.com/blog/data-governance-in-healthcare/) |
-| 2026-12-17 | Future of Privacy Forum | [The State of State AI: Legislative Approaches to AI in 2026](https://fpf.org/blog/the-state-of-state-ai-legislative-approaches-to-ai-in-2026/) |
-| 2026-12-17 | AZOP — Croatian Personal Data Protection Agency | [EDPB usvojio mišljenje o primjeni članka 10. GDPR-a i odobrio novi Europski pečat za zaštitu podataka](https://azop.hr/edpb-usvojio-misljenje-o-clanku-10-gdpr-a-i-odobrio-novi-europski-pecat-za-zastitu-podataka/) |
-| 2026-12-17 | Euractiv | [EPP shadow calls other MEPs ‘luddites’, derailing sovereign cloud talks](https://www.rapporteur.com/news/epp-shadow-calls-other-meps-luddites-derailing-sovereign-cloud-talks/) |
-| 2026-12-17 | European Data Protection Supervisor (EDPS) | [EDPS releases guidance on derogations to transfer personal data outside the EU](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu) |
-| 2026-12-17 | CNIL (France) | [Ordre du jour de la séance plénière du 17 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026) |
 | 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
-| 2026-12-17 | Collibra Blog | [Now, bring your Anthropic models to Collibra’s AI](https://www.collibra.com/blog/bring-your-anthropic-models-to-collibra) |
 
 ### Low priority sources
 
@@ -119,13 +111,8 @@ Last run: **2026-12-19T15:03:58Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #520 – Google to Pay $1B for Alleged Violations of COPPA](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-520-google-to-pay-1b-for-alleged-violations-of-coppa/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands](https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/) |
 | 2026-12-17 | DataHub Blog (open source metadata platform) | [Introducing DataHub Cloud v2.5](https://datahub.com/blog/datahub-cloud-v2-5/) |
-| 2026-12-17 | Modern Data 101 | [Did Digital Transformation Miss Data Transformation?](https://moderndata101.substack.com/p/did-digital-transformation-miss-data-transformation) |
-| 2026-12-17 | The Record (Recorded Future News) | [Google agrees to $1 billion fine for requiring AI search for children](https://therecord.media/google-ai-overview-ftc) |
-| 2026-12-17 | Precisely Blog | [Ask the experts: your top Precisely AI Studio questions, answered](https://www.precisely.com/blog/engineering/ask-the-experts-your-top-precisely-ai-studio-questions-answered/) |
-| 2026-12-17 | The Record (Recorded Future News) | [Germany commandeers Android malware to alert victims to device infections](https://therecord.media/germany-android-malware-infection) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
-| 2026-12-16 | AlgorithmWatch | [Zukunft D](https://algorithmwatch.org/de/zukunft-d/) |
 | 2026-12-16 | Eckerson Group | [Webinar: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/webinar-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Trust But Don’t Verify](https://epic.org/trust-but-dont-verify/) |
@@ -137,7 +124,8 @@ Last run: **2026-12-19T15:03:58Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 60× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f263cd57110>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 61× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
