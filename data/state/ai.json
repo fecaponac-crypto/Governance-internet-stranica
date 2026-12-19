@@ -6405,8 +6405,13 @@
    "categories": [
     "privacy"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "polish-dpa-fines-glovo-operator-pln-5-9m-for-collecting-id-scans-on-le",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/312",
+   "primary_found": true,
    "reason": "Polish DPA fine of EUR 1.4m on a food delivery platform for lawfulness and processing breaches; notable enforcement.",
    "relevant": true,
    "same_story_as": null
@@ -12368,8 +12373,13 @@
    "categories": [
     "privacy"
    ],
-   "decision": "selected",
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "polish-dpa-fines-dpd-poland-pln-11-46m-over-missing-haulier-contracts",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/313",
+   "primary_found": true,
    "reason": "EDPB-published Polish DPA fine of EUR 2.7m for processor and security failings; a substantial GDPR enforcement decision.",
    "relevant": true,
    "same_story_as": null
@@ -20570,8 +20580,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 474,
-   "usd": 24.3155
+   "calls": 481,
+   "usd": 25.0732
   }
  }
 }

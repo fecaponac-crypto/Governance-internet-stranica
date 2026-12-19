@@ -1,17 +1,13 @@
 # Drafts report
 
-Last run: **2026-12-19T19:09:01Z** · candidates 0 · scored 0 · selected 0 · drafted 5 · failed 1 · queued for next run 2
+Last run: **2026-12-19T21:17:36Z** · candidates 0 · scored 0 · selected 0 · drafted 2 · failed 0 · queued for next run 0
 
-AI spend this month: **$24.32** of $45 budget (474 calls)
+AI spend this month: **$25.07** of $45 budget (481 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **At least 22 brands in Britain report cyber incidents in 10 days, many via shared suppliers** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/307
-- ❌ [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) — source not readable: only 0 characters readable
-- ℹ️ not fact-checked **Germany's federal data protection commissioner Hennemann calls for risk-tiered GDPR rules and clearer age-assurance law** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/308
-- ℹ️ not fact-checked **US House Democrats release 10-point AI Bill of Rights to steer AI legislation in the 120th Congress** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/309
-- ℹ️ not fact-checked **Robinson+Cole says California's SB 690 narrows CIPA tracking suits but leaves consent timing exposed** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/310
-- ⚠️ 1 claims to check (✏️ 3 corrected automatically) **Robinson+Cole blog says EU AI Act Article 50 transparency duties now bite for generative AI on the market** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/311
+- ℹ️ not fact-checked **Polish DPA fines Glovo operator PLN 5.9m for collecting ID scans on legitimate-interest basis** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/312
+- ✅ **Polish DPA fines DPD Poland PLN 11.46m over missing haulier contracts and auto-generated staff authorisations** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/313
 
 ## Recently skipped by triage
 
