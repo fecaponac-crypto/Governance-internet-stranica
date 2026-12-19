@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-18T21:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-19T00:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (136)
+## New items, last 48 hours (135)
 
 ### High priority sources
 
@@ -95,12 +95,13 @@ Last run: **2026-12-18T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | Forrester Blogs | [Singapore Redefines Its Cyber Defense Strategy. Now Comes The Hard Part](https://www.forrester.com/blogs/singapore-redefines-its-cyber-defense-strategy-now-comes-the-hard-part/) |
 | 2026-12-17 | Euractiv | [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) |
 | 2026-12-17 | Collibra Blog | [Now, bring your Anthropic models to Collibra’s AI](https://www.collibra.com/blog/bring-your-anthropic-models-to-collibra) |
-| 2026-12-16 | SiliconANGLE — Big Data | [Databricks raises $4B following latest revenue growth milestone](https://siliconangle.com/2026/12/16/databricks-raises-4b-following-latest-revenue-growth-milestone/) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-18 | dbt Labs Blog | [Unstructured data is your killer AI feature. Here's why it belongs in your DAG.](https://www.getdbt.com/blog/unstructured-data-ai-dag) |
+| 2026-12-18 | Center for Data Innovation | [D.C. Needs a Clear Path for Robotaxis in 2027](https://datainnovation.org/2026/12/d-c-needs-a-clear-path-for-robotaxis-in-2027/) |
 | 2026-12-18 | Stibo Systems Blog | [Extending customer MDM beyond CRM with trusted architecture](https://www.stibosystems.com/blog/extending-customer-mdm-beyond-crm-with-trusted-architecture) |
 | 2026-12-18 | Center for Security and Emerging Technology (CSET) | [China’s military sought banned Nvidia chips for shadowy air base, records show](https://cset.georgetown.edu/article/chinas-military-sought-banned-nvidia-chips-for-shadowy-air-base-records-show/) |
 | 2026-12-18 | Center for Data Innovation | [10 Bits: The Data News Hotlist](https://datainnovation.org/2026/12/10-bits-the-data-news-hotlist-586/) |
@@ -142,8 +143,6 @@ Last run: **2026-12-18T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | LfDI Baden-Württemberg (Germany) | [Bericht über die Tätigkeit: LfDI Rede Datenschutz und Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/bericht-ueber-die-taetigkeit-lfdi-rede-datenschutz-und-informationsfreiheit/) |
 | 2026-12-17 | DataGalaxy | [Product Update November](https://www.datagalaxy.com/en/blog/product-update-november/) |
 | 2026-12-17 | Computer Weekly — IT security | [Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest](https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest) |
-| 2026-12-16 | DataGalaxy | [Data governance policy: a practical guide to building one that works](https://www.datagalaxy.com/en/blog/data-governance-policy-guide/) |
-| 2026-12-16 | The Record (Recorded Future News) | [Warner plans AI focus as Senate Intel Committee chair](https://therecord.media/warner-senate-intelligence-ai) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
 | 2026-12-16 | AlgorithmWatch | [Zukunft D](https://algorithmwatch.org/de/zukunft-d/) |
@@ -158,8 +157,7 @@ Last run: **2026-12-18T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **The EU AI Act Newsletter (Future of Life Institute)** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/eu-ai-act-newsletter`
-- **ISO — News** — failed 53× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 54× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
