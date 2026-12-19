@@ -9,8 +9,8 @@ whoShouldCare: ["DPO", "Legal & compliance", "Marketing technology owners", "Dat
 importance: 3
 format: "Analysis"
 byline:
-  name: "Robinson+Cole"
-  role: "a law firm, writing on its Data Privacy + Cybersecurity Insider blog"
+  name: "Kathryn Rattigan"
+  role: "Robinson+Cole, writing on the firm's Data Privacy + Cybersecurity Insider blog"
 type: "Regulation"
 region: "US (California)"
 status:
@@ -23,16 +23,19 @@ sources:
   - name: "Data Privacy + Cybersecurity Insider (Robinson+Cole)"
     title: "California Narrows Website Tracking Lawsuits, But Consent Still Matters"
     url: "https://www.dataprivacyandsecurityinsider.com/2026/12/california-narrows-website-tracking-lawsuits-but-consent-still-matters/"
+  - name: "Pillsbury"
+    title: "Governor Newsom signs SB 690, ending private CIPA pen register and trap-and-trace website tracking suits"
+    url: "https://www.pillsburylaw.com/en/news-and-insights/governor-newsom-sb690-private-cipa-pen-register-trap-trace-website-tracking-suits.html"
 related: []
 card:
   figure: "1 Jan 2027"
   caption: "Private CIPA pen register claims over websites and apps reserved to the California AG"
 ---
 
-In a blog post, law firm Robinson+Cole sets out its reading of California's **S.B. 690**, which from **1 January 2027** reserves civil enforcement of the California Invasion of Privacy Act's (CIPA) pen register and trap-and-trace provision to the state attorney general where the conduct occurs on a website, online application or mobile app.
+In a blog post, Robinson+Cole's Kathryn Rattigan sets out her reading of California's **S.B. 690**, signed by Governor Newsom on 30 September, which from **1 January 2027** reserves civil enforcement of the California Invasion of Privacy Act's (CIPA) pen register and trap-and-trace provision to the state attorney general where the conduct occurs on a website, online application or mobile app. The provision is Section 638.51 of the Penal Code.
 
-According to the firm, the change also reaches pending claims in actions filed in the two years before that date, which may give businesses grounds to seek dismissal. It stresses that the law does not legitimise cookies, pixels or other trackers and leaves other private CIPA claims in place.
+The change also reaches pending claims in actions filed in the two years before that date, which may give businesses grounds to seek dismissal; Pillsbury's summary of the enacted law confirms this lookback. Rattigan stresses that the law does not legitimise cookies, pixels or other trackers and leaves other private CIPA claims in place.
 
-The firm expects litigation to move to Section 631(a), where what a tracker transmits matters. In its view, sending search terms, chat messages or form entries to a vendor in real time differs from sending an IP address, and a consent banner shown after transmission likely will not cure the timing problem.
+She expects litigation to move to Section 631(a), where what a tracker transmits matters. In her view, sending search terms, chat messages or form entries to a vendor in real time differs from sending an IP address, and a consent banner shown after transmission likely will not cure the timing problem.
 
-*Editor's note: This article relies solely on a law firm's blog analysis rather than the text of S.B. 690.*
+*Editor's note: The bill's details were checked against law-firm summaries of the enacted text, not the chaptered bill itself.*
