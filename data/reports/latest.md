@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-19T21:17:26Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-19T23:53:39Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (80)
+## New items, last 48 hours (73)
 
 ### High priority sources
 
@@ -12,8 +12,6 @@ Last run: **2026-12-19T21:17:26Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Hunton Privacy & Information Security Law Blog | [FTC Announces Record Children’s Privacy Settlement Over Google’s Gemini AI Chatbot](https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot) |
 | 2026-12-18 | European Data Protection Board (EDPB) | [End of year message from EDPB Chair Anu Talus](https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en) |
 | 2026-12-18 | Autoriteit Persoonsgegevens (Netherlands) | [AP wil Europese aanpak van verboden AI-uitkleedapps](https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
-| 2026-12-17 | IAPP — International Association of Privacy Professionals | [One-on-one: Germany's BfDI commissioner unpacks the state of evolving EU digital policy](https://iapp.org/news/a/one-on-one-germany-s-bfdi-commissioner-unpacks-the-state-of-eu-digital-policy) |
-| 2026-12-17 | Inside Privacy (Covington & Burling) | [The EU Digital Omnibus: Key Issues to Watch in 2027](https://www.insideprivacy.com/artificial-intelligence/the-eu-digital-omnibus-key-issues-to-watch-in-2027/) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
 
 ### Medium priority sources
@@ -56,7 +54,6 @@ Last run: **2026-12-19T21:17:26Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | CDO Magazine | [Artificial Intelligence Only 18% of Enterprises Can Demonstrate Returns Across More Than a Quarter of Their AI Initiatives, HCLSoftware Survey Finds](https://www.cdomagazine.tech/aiml/only-18-of-enterprises-can-demonstrate-returns-across-more-than-a-quarter-of-their-ai-initiatives-hclsoftware-survey-finds) |
 | 2026-12-18 | CDO Magazine | [US Federal News Bureau Amazon and Microsoft Join White House AI Safety Accord](https://www.cdomagazine.tech/us-federal-news-bureau/amazon-and-microsoft-join-white-house-ai-safety-accord) |
 | 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
-| 2026-12-17 | OneTrust Blog | [From GPC to Do Not Sell compliance: A marketing ops guide to Universal Opt-Outs Consent & Preferences](https://www.onetrust.com/blog/from-gpc-to-do-not-sell-compliance-a-marketing-ops-guide-to-universal-opt-outs/) |
 | 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
 
 ### Low priority sources
@@ -84,16 +81,12 @@ Last run: **2026-12-19T21:17:26Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | The Record (Recorded Future News) | [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) |
 | 2026-12-18 | Eckerson Group | [Slides: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/slides-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
 | 2026-12-17 | Monte Carlo Blog | [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) |
-| 2026-12-17 | Partnership on AI | [2026 Made the Irrefutable Case for AI Safety. 2027 Must Be the Year to Act on It](https://partnershiponai.org/2026-made-the-irrefutable-case-for-ai-safety-2027-must-be-the-year-to-act-on-it/) |
-| 2026-12-17 | Partnership on AI | [A Preview of PAI’s Guidance on AI Chatbots and Suicide, Self-Harm, and Crisis Prevention](https://partnershiponai.org/a-preview-of-pais-guidance-on-ai-chatbots-and-suicide-self-harm-and-mental-health-crisis-prevention/) |
-| 2026-12-17 | Precisely Blog | [2027 AI predictions: how trust, context, and cost will shape AI](https://www.precisely.com/blog/ai-ready-data/2027-ai-predictions-how-trust-context-and-cost-will-shape-ai/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.](https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC 2026 Policy Tracker](https://epic.org/epic-2026-policy-tracker/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands](https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
 | 2026-12-16 | Eckerson Group | [Webinar: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/webinar-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
-| 2026-12-15 | Center for Security and Emerging Technology (CSET) | [Trump ‘in the middle of China and Congress’ on AI issue, expert says](https://cset.georgetown.edu/article/trump-in-the-middle-of-china-and-congress-on-ai-issue-expert-says/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Trust But Don’t Verify](https://epic.org/trust-but-dont-verify/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Blue News: What that fuzzy character in your WhatsApp can do—and how much it knows about you](https://epic.org/blue-news-what-that-fuzzy-character-in-your-whatsapp-can-do-and-how-much-it-knows-about-you/) |
 | 2026-12-15 | EPIC — Electronic Privacy Information Center | [Louisville Public Media: Nearly all Kentucky school districts have AI. Fewer than 1 in 4 are telling teachers how to use it](https://epic.org/louisville-public-media-nearly-all-kentucky-school-districts-have-ai-fewer-than-1-in-4-are-telling-teachers-how-to-use-it/) |
@@ -102,7 +95,7 @@ Last run: **2026-12-19T21:17:26Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 65× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 66× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

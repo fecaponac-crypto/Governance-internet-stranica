@@ -1,13 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-19T21:17:36Z** · candidates 0 · scored 0 · selected 0 · drafted 2 · failed 0 · queued for next run 0
+Last run: **2026-12-19T23:53:52Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$25.07** of $45 budget (481 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Polish DPA fines Glovo operator PLN 5.9m for collecting ID scans on legitimate-interest basis** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/312
-- ✅ **Polish DPA fines DPD Poland PLN 11.46m over missing haulier contracts and auto-generated staff authorisations** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/313
+_No drafts this run._
 
 ## Recently skipped by triage
 
