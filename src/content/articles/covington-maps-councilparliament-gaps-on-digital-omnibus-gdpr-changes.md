@@ -35,7 +35,7 @@ card:
   caption: "Proposed GDPR breach-notification deadline, up from 72 hours, backed by Council"
 ---
 
-Covington & Burling has published a review of where the EU co-legislators stand on the Digital Omnibus, the Commission's November 2025 proposal to simplify digital rules, including the GDPR and ePrivacy Directive. The Council's mandate for negotiations was agreed by member state ambassadors on 21 October 2026.
+Covington & Burling has published a review of where the EU co-legislators stand on the Digital Omnibus, the Commission's November 2025 proposal to simplify digital rules, including the GDPR and ePrivacy Directive. The Council adopted its negotiating mandate on 21 October 2026.
 
 According to Covington, the Council backs raising the breach-notification threshold to 'high risk' and extending the deadline **from 72 to 96 hours**. It would keep the existing personal data definition but add an Article 25a on pseudonymised data. It would retain Article 22's current approach to automated decisions. It would also keep cookie rules in the ePrivacy Directive, shorten the re-consent waiting period from six to four months and drop machine-readable consent signals.
 
