@@ -26,7 +26,7 @@ card:
   caption: "People whose IRS address data was transferred to ICE in August 2025"
 ---
 
-The US Government Accountability Office (GAO) published a report on 16 December finding "serious weaknesses" in how Immigration and Customs Enforcement (ICE) protects federal taxpayer information. Under an April 2025 memorandum between Treasury and DHS, ICE requested last known addresses for 1.28 million people, and **the IRS transferred data on about 47,000 individuals in August 2025**.
+The US Government Accountability Office (GAO) published a report on 16 December finding "serious weaknesses" in how Immigration and Customs Enforcement (ICE) protects federal taxpayer information. Under an April 2025 memorandum between Treasury and DHS, ICE requested in June 2025 the last known addresses of 1.28 million people with final orders of removal, and **the IRS transferred data on about 47,000 individuals in August 2025**.
 
 IRS guidelines require receiving agencies to designate senior officials responsible for safeguards. However, **as of October 2026 no ICE office or official, including the Office of the Chief Information Officer, had accepted that responsibility**. GAO also found that ICE did not begin considering broad safeguards until January 2026, that findings from a 2023 IRS inspection were still open, and that ICE did not notify the IRS when it redisclosed data to contractors.
 
