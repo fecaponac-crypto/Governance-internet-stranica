@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-19T15:17:49Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-19T16:33:55Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
 ## New items, last 48 hours (102)
 
@@ -124,8 +124,7 @@ Last run: **2026-12-19T15:17:49Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f263cd57110>, 'Connection to internationaldataspaces.org timed out. (connect ti`
-- **ISO — News** — failed 61× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 62× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

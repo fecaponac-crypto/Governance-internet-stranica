@@ -1,8 +1,5 @@
 Data Governance Signal — week 12 Dec – 18 Dec 2026
 
-!!! ACTION NEEDED: Anthropic API credits are used up (since 2026-12-17 17:56 UTC).
-!!! No new stories are being drafted. Top up at console.anthropic.com -> Settings -> Billing.
-
 Visits:      207  (-1% on the week before: 210)
 Page views:  226  (+8% on the week before: 210)
 

@@ -1,5 +1,4 @@
 {
- "credits_out_since": "2026-12-17T17:56:22Z",
  "processed": {
   "001bca83c3a99e70": {
    "at": "2026-11-04T15:19:16Z",
@@ -232,6 +231,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor educational explainer on data lineage; generic how-to content rather than news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "03a93889677d9f99": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Podcast promotion for a TechDispatch episode; event-style promotion.",
    "relevant": false,
    "same_story_as": null
   },
@@ -553,6 +561,15 @@
    "reason": "Advocacy press release about acquiring the SS7 report; same underlying story as the CISA report release.",
    "relevant": false,
    "same_story_as": "item:2f951fdbb728f7d2"
+  },
+  "0895681836ac448a": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Research dataset announcement without governance angle.",
+   "relevant": false,
+   "same_story_as": null
   },
   "08a54c7ccae17aeb": {
    "at": "2026-12-10T15:17:34Z",
@@ -913,6 +930,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "0d03ada032cedc01": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "State social media law focused on design and phone use rather than data governance; weak angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "0d07b8e34d86880c": {
    "at": "2026-11-23T12:17:36Z",
    "categories": [
@@ -1075,6 +1103,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Gift guide, not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "0ef0f9593e76f7a7": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Organisational annual summary of a think tank's activities, not a governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -1550,6 +1589,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "15039616751fc978": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic weekly data news roundup.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1529d81fdbffd5ef": {
    "at": "2026-12-11T09:17:36Z",
    "categories": [
@@ -1559,6 +1607,18 @@
    "importance": 3,
    "of": "eu-general-court-upholds-edpb-s-eea-wide-ban-on-meta-s-behavioural-adv",
    "reason": "General Court ruling upholding EDPB binding decision banning Meta behavioural advertising on Facebook and Instagram; a court decision with practical GDPR implications, reported by the Swedish regulator.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "152b28c2aeb5b439": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Introduction of a US House Democrats AI Bill of Rights, a pending US AI bill.",
    "relevant": true,
    "same_story_as": null
   },
@@ -2081,6 +2141,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1c2b2b4f00e4ece7": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter digest; TikTok fine already covered elsewhere and no new fact given.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1c3952feedf91c8f": {
    "at": "2026-10-30T15:18:31Z",
    "categories": [
@@ -2202,6 +2273,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1ed39bdef9ca400c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Interview overlapping with item 8 on the same State Department story; duplicate coverage.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1edbefda5ea152eb": {
    "at": "2026-11-17T15:18:29Z",
    "categories": [],
@@ -2226,6 +2308,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Event coverage of a leadership summit; event promotion with no governance news content.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "1f226cc5c2729d5b": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Local news quoting EPIC on school AI policy; no concrete regulatory development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -2923,6 +3014,27 @@
    "relevant": true,
    "same_story_as": null
   },
+  "25886dc90d588d7c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Dutch DPA pushes European approach to banned AI nudify apps after first report under the ban; enforcement-related.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "25a7168dfdd48e70": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Robotaxi policy with no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "25b1042911702daf": {
    "at": "2026-11-04T15:19:16Z",
    "categories": [
@@ -3207,6 +3319,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "290f263be42ee151": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor-style marketing narrative on AI supply chain risk without concrete new facts.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "291b33c92e244271": {
    "at": "2026-10-29T06:18:32Z",
    "categories": [
@@ -3278,6 +3401,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Gaia-X project status announcement for a textile data space; promotional, limited governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "2a49f2508b452254": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Advocacy blog on telecom security; not a governance development for data practitioners.",
    "relevant": false,
    "same_story_as": null
   },
@@ -3575,6 +3709,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "306da5f9ea2a6e39": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor-style how-to listicle on choosing a data platform to show business value; generic and promotional, not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3085371d8f724b4a": {
    "at": "2026-10-29T10:01:47Z",
    "categories": [
@@ -3722,6 +3867,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "32e68ab675a4c429": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post without launch or acquisition news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3326f8c8453fd84c": {
    "at": "2026-10-27T00:18:07Z",
    "categories": [],
@@ -3858,6 +4014,28 @@
    "relevant": false,
    "same_story_as": null
   },
+  "34ad8a8042976d8b": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post on reference data.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "34c90e44fb4a66f2": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing blog post on data quality without launch news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "34d462d00c444040": {
    "at": "2026-11-13T15:17:40Z",
    "categories": [
@@ -3866,6 +4044,18 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Digital identity card data protection gaps analysis from IAPP; practical privacy angle but modest impact and title-only judgement.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "3549fb1c86d78fe6": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Senators pressing AI companies on privacy risks from autonomous agents; oversight development but secondary coverage with little detail.",
    "relevant": true,
    "same_story_as": null
   },
@@ -3995,6 +4185,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "3762282ee8df1177": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "gao-finds-no-ice-office-has-accepted-responsibility-for-safeguarding-t",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/301",
+   "primary_found": true,
+   "reason": "GAO findings on weak safeguards for IRS taxpayer data shared with ICE are a government data-protection enforcement story with practical governance implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "376d7b2f3e102883": {
    "at": "2026-12-03T15:18:07Z",
    "categories": [
@@ -4049,6 +4256,17 @@
    "importance": 1,
    "reason": "Executive appointment announcement; hiring news is not relevant.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "37d921da8e224afa": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Small Polish fine for late breach notification; minor enforcement with a practical breach-notification lesson.",
+   "relevant": true,
    "same_story_as": null
   },
   "37dac8834acd5e00": {
@@ -4178,6 +4396,23 @@
    "importance": 1,
    "reason": "Vendor blog opinion on human-agent team structure; generic thought leadership.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "39b06781caabd282": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "canada-s-lawful-access-act-receives-royal-assent-opening-the-way-to-pr",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/302",
+   "primary_found": true,
+   "reason": "Canadian lawful access legislation raising concerns over rejected safeguards is a pending legislative development affecting data handling.",
+   "relevant": true,
    "same_story_as": null
   },
   "39daa83701dc9e8f": {
@@ -5017,6 +5252,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "42d94151549be0bf": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "covington-maps-councilparliament-gaps-on-digital-omnibus-gdpr-changes",
+   "flagged": 1,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/300",
+   "primary_found": true,
+   "reason": "Law-firm analysis of the Digital Omnibus proposal, a major pending EU file affecting GDPR obligations; provides issues to watch.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "431c55673c1f3293": {
    "at": "2026-11-09T15:19:19Z",
    "categories": [
@@ -5360,6 +5612,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "463010c0d58e507c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Open dataset of buildings; no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "4630d1bbc6ce53c7": {
    "at": "2026-12-04T22:31:47Z",
    "categories": [
@@ -5368,6 +5629,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Interview promotion on China's military AI chips; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "465177069ac5d113": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor buyer's guide for lineage software.",
    "relevant": false,
    "same_story_as": null
   },
@@ -5438,6 +5710,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor marketing piece on healthcare data for a CMS rule; not a news development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "47c9f54a8f102f9b": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post on reference data.",
    "relevant": false,
    "same_story_as": null
   },
@@ -6107,6 +6390,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "4f9e369cf65d8712": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Polish DPA fine of EUR 1.4m on a food delivery platform for lawfulness and processing breaches; notable enforcement.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "4fb4e00185c05935": {
    "at": "2026-11-16T21:17:43Z",
    "categories": [
@@ -6481,6 +6775,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "5471e7cdc539c680": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor how-to marketing guide on opt-out compliance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "548e068a71308280": {
    "at": "2026-12-07T15:17:48Z",
    "categories": [
@@ -6853,6 +7158,18 @@
    "importance": 2,
    "reason": "Open source AI hacking tool withdrawn; security tooling news with little data governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "5a1f2b0b26dfe53e": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "IAPP interview with Germany's BfDI on EU digital policy, a regulator perspective on pending digital rules.",
+   "relevant": true,
    "same_story_as": null
   },
   "5ad46b5b03756ecf": {
@@ -7251,6 +7568,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "5f956c6bcb1c4765": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion column on AI agents.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5fb65f9bfcc839c3": {
    "at": "2026-12-11T10:55:53Z",
    "categories": [
@@ -7290,6 +7618,17 @@
    "reason": "Advocacy testimony on edtech procurement; policy lobbying rather than a regulation, enforcement or decision, and the angle is mainly student privacy advocacy.",
    "relevant": false,
    "same_story_as": null
+  },
+  "60d9b64a39183926": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Commentary on the Google COPPA settlement, which is covered by item 10; adds no new fact.",
+   "relevant": false,
+   "same_story_as": "item:db72da946b200226"
   },
   "60e00f93ac0df240": {
    "at": "2026-12-10T21:17:57Z",
@@ -7427,6 +7766,17 @@
    "importance": 2,
    "reason": "Funding round for AI agent data-workload platform; a notable market development for data platforms, low-tier reliability source.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "6427d9e86ddfca62": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post on reference data.",
+   "relevant": false,
    "same_story_as": null
   },
   "648bcf2d243a470d": {
@@ -7576,6 +7926,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Product feature for dashboards in dbt repo; limited governance relevance, vendor product content.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "66415f3ddd2db2e6": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic advocacy thought-leadership with no concrete governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -7843,6 +8204,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Voter list litigation already covered by existing US court halt article; adds no new fact.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "687efec64f52eea8": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Story about Meta AI chat content policies and an AI agent's explicit conversations; a consumer-safety angle with no clear data governance implementation consequence, and it is secondary commentary quoting EPIC.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8202,6 +8574,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "6d9c28009f491f6c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "NIST request for input on deepfake detection; limited direct governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "6ded4aa1cdcfc264": {
    "at": "2026-11-11T15:17:41Z",
    "categories": [
@@ -8458,6 +8841,19 @@
    "importance": 1,
    "reason": "Event-style report on a conference visit with no concrete governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "70939894c4bd3a2d": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots",
+   "reason": "FPF analysis of state AI legislative trends and federal-state dynamics for 2027 gives practitioners a useful regulatory overview.",
+   "relevant": true,
    "same_story_as": null
   },
   "70968fb6869c13aa": {
@@ -8746,6 +9142,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "742d17785c5cccb4": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "German DSK conference minutes; procedural and low-visibility.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "746de3a09f78d237": {
    "at": "2026-11-11T17:10:58Z",
    "categories": [
@@ -8884,6 +9292,17 @@
    "reason": "Vendor blog about Snowflake Cortex agent costs; product marketing without governance news.",
    "relevant": false,
    "same_story_as": null
+  },
+  "76b11d1f56464242": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Duplicate of the EPIC press release covered by item 10.",
+   "relevant": false,
+   "same_story_as": "item:db72da946b200226"
   },
   "76eea3be6a20fe66": {
    "at": "2026-12-16T18:17:41Z",
@@ -9136,6 +9555,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "79cef40a98c5dfe7": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Webinar promotion; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "79f1faf5add20ed6": {
    "at": "2026-12-01T21:17:34Z",
    "categories": [
@@ -9173,6 +9603,28 @@
    "primary_found": false,
    "reason": "CNIL sanctions against local authorities for cybersecurity failings are concrete enforcement with security lessons for public bodies.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "7a367c0d35464448": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post on reference data.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "7a5513d5bbf54f65": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post without launch or acquisition news.",
+   "relevant": false,
    "same_story_as": null
   },
   "7a5fe18be0cbadb8": {
@@ -9597,6 +10049,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "7f52c942f02d7a7f": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post without launch or acquisition news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7f860703c4bd17e7": {
    "at": "2026-11-06T15:18:26Z",
    "categories": [
@@ -9757,6 +10220,29 @@
    "relevant": true,
    "same_story_as": null
   },
+  "814907e7de320abb": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "IMY call to accelerate post-quantum encryption for organisations with sensitive personal data processing; regulator guidance with practical action.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "816a2ce9398baa00": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor predictions piece, generic thought-leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "817776f4b63924a4": {
    "at": "2026-11-20T21:17:36Z",
    "categories": [
@@ -9765,6 +10251,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Law-firm analysis of Virginia privacy litigation trends; no new discrete development and not actionable news beyond commentary.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "81969014cfb01a90": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Export controls on chips; no data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10117,6 +10612,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "874894fc3a402e84": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EDPB opinion on Spanish accreditation requirements for certification bodies; regulator guidance affecting GDPR certification.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "874a29c320a093a6": {
    "at": "2026-10-30T00:18:24Z",
    "categories": [
@@ -10259,6 +10766,15 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Opinion piece on fairness under the AI Act with no new development or actionable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "89e5da1cf1c0930e": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Webinar promotion.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10569,6 +11085,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "8e63f6809e8a6606": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Political AI accord news without data governance angle; thin excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "8ebed046dcf7abdc": {
    "at": "2026-12-04T09:17:36Z",
    "categories": [],
@@ -10634,6 +11161,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic thought-leadership guide on agentic AI with no concrete governance development or new evidence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "906cd61567a9d870": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Generic thought-leadership on privacy business value; no concrete governance consequence.",
    "relevant": false,
    "same_story_as": null
   },
@@ -10834,6 +11372,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "92642746f4c04ccb": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security",
+    "privacy"
+   ],
+   "claims": 19,
+   "decision": "drafted",
+   "draft": "uk-information-commission-reprimands-hmrc-over-unpatched-server-flaw-t",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/299",
+   "primary_found": true,
+   "reason": "ICO reprimand of HMRC for failing to patch a known vulnerability leading to an 8.5 million-person breach with undisclosed notification; a major enforcement with practical lessons.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9274072b08baa96d": {
    "at": "2026-11-12T06:17:32Z",
    "categories": [
@@ -10846,12 +11401,34 @@
    "relevant": true,
    "same_story_as": "us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch"
   },
+  "92a4485aa0881eae": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Preview of guidance without substantive content in excerpt; insufficient detail.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "92ae03ffc14bc817": {
    "at": "2026-11-07T19:26:59Z",
    "categories": [],
    "decision": "skipped",
    "importance": 1,
    "reason": "Italian-language media warning about a personal data leak story on the dark web; no governance-practice angle clearly stated and excerpt is empty, so not suitable for the portal.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "92c6d422e980061e": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Consultation response on a suicide quality register; not a governance development for practitioners.",
    "relevant": false,
    "same_story_as": null
   },
@@ -11165,6 +11742,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "96408ecbe7cc4163": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Event roundup of a roundtable series; event promotion-style content with limited new substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "964a78edc9c624f5": {
    "at": "2026-11-05T09:18:28Z",
    "categories": [],
@@ -11404,6 +11992,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "994ddff7d7abba26": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Belgian DPA organic law amendment and new rules of procedure; institutional change with modest practitioner impact.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "99ab613d22040506": {
    "at": "2026-11-13T00:17:36Z",
    "categories": [],
@@ -11444,6 +12044,18 @@
    "reason": "Newsletter roundup with no single substantive story.",
    "relevant": false,
    "same_story_as": null
+  },
+  "9a58ab989f1c9426": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Duplicate of the EDPB Opinion 36/2026 covered by item 17.",
+   "relevant": false,
+   "same_story_as": "item:874894fc3a402e84"
   },
   "9a79f6f175dbf801": {
    "at": "2026-11-27T15:17:37Z",
@@ -11492,6 +12104,18 @@
    "importance": 1,
    "reason": "Promoted content and generic opinion on data centres; vendor-style marketing without governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "9b5803c0256eceef": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EDPB chair year-end message; general commentary with limited concrete consequence, low importance.",
+   "relevant": true,
    "same_story_as": null
   },
   "9b5c479ae17fe163": {
@@ -11678,6 +12302,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9ce5607fa59a6743": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Regional year-in-review of Asia-Pacific privacy developments; background useful to practitioners.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9d02716378a33948": {
    "at": "2026-11-17T18:17:58Z",
    "categories": [
@@ -11705,6 +12341,17 @@
    "importance": 1,
    "reason": "Generic thought-leadership opinion piece with no new concrete development or research finding.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "9d4e3ee3ae604d1d": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "EDPB-published Polish DPA fine of EUR 2.7m for processor and security failings; a substantial GDPR enforcement decision.",
+   "relevant": true,
    "same_story_as": null
   },
   "9d4ebc4f562d16b9": {
@@ -11777,6 +12424,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9ecd46e15c3c5f61": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-industry",
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Survey on AI returns; limited governance angle.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9ef1c3be796605f6": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -11845,6 +12504,18 @@
    "importance": 1,
    "reason": "Vendor blog (Alation) promoting its product through a customer story; marketing rather than genuine launch or research.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "9f722783e5e1914f": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Commentary on DOJ AI compliance guidance; the DOJ guidance itself is already covered by an existing article, so this adds opinion on a covered development. Rated low but arguably useful for ownership gaps in AI governance.",
+   "relevant": true,
    "same_story_as": null
   },
   "9fd9bb439318f305": {
@@ -12171,6 +12842,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a42922f5d697d65a": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "FTC record COPPA settlement over Gemini chatbot defaults for children; relevant enforcement on AI and children's data.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a47fbe05948e7343": {
    "at": "2026-11-12T11:18:33Z",
    "categories": [
@@ -12261,6 +12944,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a666cb4ed9b41442": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market",
+    "metadata",
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor product release adding agent querying, evals and lineage grouping; a genuine launch with a metadata and lineage angle.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a68a39b07149564d": {
    "at": "2026-11-09T12:18:30Z",
    "categories": [],
@@ -12311,6 +13007,18 @@
    "importance": 1,
    "reason": "Executive appointment announcement; hiring news is not relevant.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "a707613b010e8ed3": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security",
+    "regulation"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "UK National Cyber Action Plan sets new cyber baseline for businesses; practical consequence for security governance, law-firm summary of official plan.",
+   "relevant": true,
    "same_story_as": null
   },
   "a70bae1beb49f58a": {
@@ -12405,6 +13113,18 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/37",
    "primary_found": false,
    "reason": "California AB 1979 extends CMIA to health chatbots and limits AI use in clinical care; concrete governance consequence.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "a79a5f4900d3c6da": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EDPB opinion on Italian DPA certification criteria; regulator guidance on GDPR certification.",
    "relevant": true,
    "same_story_as": null
   },
@@ -13294,6 +14014,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "b3ae88d16a3bd3a8": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview-style piece without concrete news or practical guidance in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b3f2f0fc6a52b89a": {
    "at": "2026-12-10T00:17:52Z",
    "categories": [
@@ -13432,6 +14163,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "b4c3f41920767dcb": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "California S.B. 690 changes CIPA enforcement for website tracking from 2027, concrete change for tracking compliance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b4c609e59ffbb15e": {
    "at": "2026-10-30T15:18:31Z",
    "categories": [],
@@ -13551,6 +14294,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b610c41a190e24fd": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Explainer on Vietnam's Data Security Law alongside other rules; background for multinational compliance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b624e0d812aae0af": {
    "at": "2026-12-10T18:17:41Z",
    "categories": [
@@ -13562,12 +14316,35 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b6257ee1bb2f6d26": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Commission proposal of the EU KIDS Act affecting data protection for minors is a pending legislative step with obligations implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b647fb48f274e530": {
    "at": "2026-11-30T06:17:36Z",
    "categories": [],
    "decision": "skipped",
    "importance": 1,
    "reason": "Generic newsletter with no specific governance news in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "b65ef312507b0cb6": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post without launch or acquisition news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -13596,6 +14373,17 @@
    "primary_found": true,
    "reason": "GA of LookML semantic indexing in Knowledge Catalog is a concrete product launch relevant to semantic context for AI.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "b68cd31ab0f470ed": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Webinar slides promotion.",
+   "relevant": false,
    "same_story_as": null
   },
   "b6cda9d0a1531023": {
@@ -13863,6 +14651,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor community showcase of a product's MCP server, not news of substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "b9b03017f1a47eab": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion on enterprise agent governance without concrete guidance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -14504,6 +15303,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c0f95ab559a28e08": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing on modelling unstructured data in dbt; no genuine launch or research.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c12c7ae3b066a87d": {
    "at": "2026-10-25T16:25:44Z",
    "categories": [
@@ -14926,6 +15736,18 @@
    "relevant": false,
    "same_story_as": "nydfs-settles-with-rocket-mortgage-and-mr-cooper-for-6-75m-over-mfa-ga"
   },
+  "c5848a3023349e6a": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Litigation activity on DOJ demands for state voter rolls; a personal data court-fight with limited practitioner action.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c5b2e27970ab1af4": {
    "at": "2026-12-15T09:18:27Z",
    "categories": [
@@ -15012,6 +15834,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c6285d16adf466af": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "metadata",
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Vendor blog recapping a webinar; marketing rather than launch or research.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c654daa5b131fc3e": {
    "at": "2026-12-07T15:17:48Z",
    "categories": [
@@ -15053,6 +15887,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Data journalism on infrastructure dependence; not a governance development for practitioners.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c75f370aabfa567c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Media interview commentary on US-China AI competition with no concrete governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -15226,6 +16069,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c9bd49f14304e011": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive hiring news; not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c9c39e0d72549637": {
    "at": "2026-11-03T17:06:07Z",
    "categories": [
@@ -15287,6 +16141,17 @@
    "primary_found": false,
    "reason": "Pennsylvania AI Deceptive Advertising Act sets disclosure duties for synthetic content, a concrete new state obligation affecting how organisations govern AI-generated content.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "ca7c7bd048ca6fe5": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Swedish-language title with no excerpt; cannot judge substance beyond a title on biometric proxies.",
+   "relevant": false,
    "same_story_as": null
   },
   "cab5dffc8f320a6e": {
@@ -15365,6 +16230,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "cc226689f08bb1f0": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "cc3106d637883e59": {
    "at": "2026-11-27T15:17:37Z",
    "categories": [],
@@ -15433,6 +16309,17 @@
    "importance": 2,
    "reason": "Department of War adopting AI-aided classification and declassification management touches information governance and AI use in handling sensitive data; modest practitioner interest.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "cd3640a534b97652": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Threat report on ARTEX attacks; security topic but not a governance-focused development and no clear data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "cd4cc1b98df9dfc0": {
@@ -15524,6 +16411,17 @@
    "importance": 2,
    "reason": "Discusses why data quality governance efforts fail without an operating model, a practical strategy angle, though the excerpt is empty and the piece is somewhat generic.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "ce49af6e60ca3fdc": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Predictions piece, speculative.",
+   "relevant": false,
    "same_story_as": null
   },
   "ce4d8aef30665e2d": {
@@ -15702,6 +16600,17 @@
    "importance": 2,
    "reason": "Court ruling keeping a medical-privacy claim alive against an ed-tech provider after a data breach.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "cfffe618b49004c2": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Hiring news; not relevant.",
+   "relevant": false,
    "same_story_as": null
   },
   "d006fe960b7d9805": {
@@ -16012,6 +16921,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d3259b6b36cb0265": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing on lineage software selection; not a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d34e531d6f8c59b5": {
    "at": "2026-11-05T15:18:33Z",
    "categories": [
@@ -16032,6 +16952,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Congressional bill debate on Treasury payment data is policy commentary with limited practitioner action.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "d3c93b43afbd45cf": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Consumer feature on WhatsApp AI with only a quoted criticism; no new governance development.",
    "relevant": false,
    "same_story_as": null
   },
@@ -16126,6 +17055,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d4c47885a812af05": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "metadata",
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Looker semantic layer plugin for ChatGPT is a product launch linking governed metrics to AI, though largely vendor announcement.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d4c90c5ae2b0a963": {
    "at": "2026-10-29T21:19:01Z",
    "categories": [],
@@ -16144,6 +17085,30 @@
    "relevant": false,
    "same_story_as": null
   },
+  "d51e6a68e192cae3": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "EDPB opinion on Article 10 GDPR criminal offence data and approval of CNIL processor certification criteria; concrete regulator outcome.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "d55f97010d63c76c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation",
+    "ai-governance"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Explains the Article 50 AI Act transparency obligation now applying to generative AI users, with practical compliance relevance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "d5b6592f6215bbb0": {
    "at": "2026-12-04T18:17:40Z",
    "categories": [
@@ -16159,6 +17124,17 @@
    "primary_found": true,
    "reason": "DOJ guidance on corporate AI use and compliance with existing laws is regulator guidance practitioners should note.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "d5dc1bc0bd945e00": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Technical note on hashed national register numbers; niche with limited practitioner action, low value.",
+   "relevant": false,
    "same_story_as": null
   },
   "d6014188e611e5ae": {
@@ -16254,6 +17230,17 @@
    "reason": "Same DWP AI-enabled cyber-attack story already covered in existing article.",
    "relevant": true,
    "same_story_as": "uk-government-confirms-ai-enabled-cyber-attack-forced-dwp-to-take-bene"
+  },
+  "d7ec403bc5594d65": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Law-firm commentary on client AI use in legal practice; no data governance news.",
+   "relevant": false,
+   "same_story_as": null
   },
   "d7f0ef4f4846fa83": {
    "at": "2026-12-04T09:17:36Z",
@@ -16359,6 +17346,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d8b5cd82397f59bb": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter edition teaser with no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d8d9895cca1b8d12": {
    "at": "2026-10-26T18:18:09Z",
    "categories": [],
@@ -16393,6 +17389,17 @@
    "importance": 1,
    "reason": "Vendor blog post on AI checking, generic thought leadership without concrete guidance.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "d963f1fc0d661b20": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Small Polish fine for breach notification and DPO failures; useful as a practical reminder.",
+   "relevant": true,
    "same_story_as": null
   },
   "d964174bc5b53eb6": {
@@ -16455,6 +17462,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "da188670b275ec8d": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor migration how-to and marketing for Purview; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "da1e12d9a8c02ed0": {
    "at": "2026-12-04T14:55:01Z",
    "categories": [],
@@ -16495,6 +17513,17 @@
    "importance": 1,
    "reason": "Vendor marketing touting Gartner ranking; not a genuine launch, acquisition or research finding.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "da5dc26b98a40bde": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "selected",
+   "importance": 3,
+   "reason": "Wave of UK brand breaches via shared suppliers exposing personal data; notable for supplier risk governance.",
+   "relevant": true,
    "same_story_as": null
   },
   "daa5a36998e1881b": {
@@ -16591,6 +17620,19 @@
    "relevant": true,
    "same_story_as": null
   },
+  "db72da946b200226": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "duplicate",
+   "importance": 4,
+   "of": "google-to-pay-record-1bn-to-settle-ftc-charges-over-gemini-chatbot-def",
+   "reason": "Covers the FTC's record COPPA settlement with Google tied to Gemini AI rollout, with consequences for handling children's data and AI features.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "dbb09eb09bdf73eb": {
    "at": "2026-11-06T18:18:36Z",
    "categories": [
@@ -16616,6 +17658,28 @@
    "primary_found": true,
    "reason": "California CalPrivacy and OAG fines totalling $7.5 million for opt-out failures are concrete enforcement with practical consequences for tracking technology governance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "dc009cd74be6363c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "FTC consumer review complaint against SHEIN, consumer protection rather than data governance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "dc0d2c858b995b81": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Training outreach with Ukrainian judges; no concrete governance change.",
+   "relevant": false,
    "same_story_as": null
   },
   "dc6a0ab0abd1fabd": {
@@ -16959,6 +18023,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e1b19861f70849a9": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership on engineers.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e1d7ee99f6c41711": {
    "at": "2026-12-09T11:29:58Z",
    "categories": [
@@ -17188,6 +18263,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e4721afd54cea09e": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Brussels commentary on EU simplification agenda; opinion with limited actionable content.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e4a3eca3a3163037": {
    "at": "2026-12-09T18:17:41Z",
    "categories": [
@@ -17327,6 +18413,17 @@
    "primary_found": false,
    "reason": "Research study on fairer, more transparent credit scoring in Germany (FOCiS) with concrete demands; a significant report on algorithmic scoring governance, though the excerpt is in German and sourced from an advocacy group.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "e6a8703fca62c303": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing for customer MDM.",
+   "relevant": false,
    "same_story_as": null
   },
   "e6aa966aa009d0d7": {
@@ -17812,6 +18909,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ebefab12be2a042f": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing blog post without launch or acquisition news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ebf4a5e3d175c636": {
    "at": "2026-11-03T18:19:30Z",
    "categories": [
@@ -17948,6 +19056,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "edffacf9c4e9939b": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Interview on State Department agentic AI governance; practical but mostly anecdotal with no excerpt detail.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ee58f51374a8d552": {
    "at": "2026-12-02T00:18:22Z",
    "categories": [
@@ -17956,6 +19075,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog post on its own architecture; marketing rather than a genuine launch or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "ee82cb4229c3157c": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview with robotics CEO; no governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -18419,6 +19547,17 @@
    "importance": 2,
    "reason": "Cyber incident at a German transport ticketing provider; a security event with limited governance angle.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "f4a1b77ff3d56e13": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Government workforce initiative with no clear data governance angle; thin excerpt.",
+   "relevant": false,
    "same_story_as": null
   },
   "f4d01b70974625e9": {
@@ -19133,6 +20272,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "fe8c609570a1326f": {
+   "at": "2026-12-19T16:34:07Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Policy tracker overview without a specific development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fe8d75cae56f7a7d": {
    "at": "2026-11-24T11:10:42Z",
    "categories": [],
@@ -19372,8 +20522,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 409,
-   "usd": 20.083
+   "calls": 436,
+   "usd": 21.6812
   }
  }
 }
