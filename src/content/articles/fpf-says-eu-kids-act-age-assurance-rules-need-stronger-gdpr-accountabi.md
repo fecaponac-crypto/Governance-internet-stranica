@@ -25,7 +25,7 @@ sources:
   - name: "Future of Privacy Forum"
     title: "Rock, Paper, Privacy? When Data Protection Meets Minor Protection in the EU KIDS Act"
     url: "https://fpf.org/blog/rock-paper-privacy-when-data-protection-meets-minor-protection-in-the-eu-kids-act/"
-related: []
+related: [eu-kids-act-proposal-would-turn-minor-protection-guidance-into-audited]
 card:
   figure: "Under 15"
   caption: "Age below which independent account creation would be limited under the KIDS Act"
