@@ -16,14 +16,14 @@ type: "Regulation"
 region: "EU"
 status:
   stage: "In force"
-  detail: "Article 50 applies from 2 August 2026; the marking grace period for generative systems already on the market ended on 2 December 2026"
+  detail: "Applies from 2 August 2026; marking grace period for existing generative systems ended 2 December"
 whatToCheck:
   - "Map every customer interaction and content-production workflow that uses AI against the four Article 50 situations."
   - "Confirm that generative AI outputs carry machine-readable markings rather than relying only on visible disclaimers."
   - "Where the public-interest text exemption is used, check that human review or editorial control and the person or organisation holding editorial responsibility are documented."
 deadlines:
   - date: 2026-12-02
-    what: "End of the Omnibus grace period for Article 50(2) machine-readable marking by generative AI systems placed on the market before 2 August 2026"
+    what: "Omnibus grace period ends for Article 50(2) marking by generative AI systems on the market before 2 August 2026"
 sources:
   - name: "Data Privacy + Cybersecurity Insider (Robinson+Cole)"
     title: "The EU AI Act: Transparency Requirements for Companies Using AI"
