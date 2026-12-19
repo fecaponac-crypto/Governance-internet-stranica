@@ -41,6 +41,6 @@ card:
 
 The UK Information Commission has **reprimanded HM Revenue and Customs (HMRC)** after attackers exploited CVE-2017-10271, a known flaw in an Oracle WebLogic server, in late 2023. They took **8.5 million customer contact records**: names, addresses and the dates and times people contacted HMRC. According to The Record, HMRC learned of the flaw in March 2023. It judged the risk 'acceptable' because it planned to leave the data centre, but the migration slipped. Its own policy required high-risk fixes within 30 days.
 
-The National Cyber Security Centre alerted HMRC in January 2024. The Record reports that the regulator found the breach 'could have been avoided' and that HMRC had run no vulnerability scans or penetration tests on the systems. The regulator did not find that HMRC was required to notify those affected, and HMRC says it will not contact them.
+The National Cyber Security Centre alerted HMRC in January 2024. The Record reports that the regulator found the breach 'could have been avoided', that HMRC had run no vulnerability scans or penetration tests on the systems, and that it had breached data protection law from 2018 until 2024. Patching began only in February 2024 and finished that December. The regulator had already reprimanded HMRC over security in January 2022. The regulator did not find that HMRC was required to notify those affected, and HMRC says it will not contact them.
 
 HMRC says it accepts the findings in full. It expects to close its remaining legacy data centres by the end of 2028.
