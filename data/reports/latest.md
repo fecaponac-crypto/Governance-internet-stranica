@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-19T06:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-19T09:16:53Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
 ## New items, last 48 hours (135)
 
@@ -157,7 +157,8 @@ Last run: **2026-12-19T06:17:24Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 57× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 58× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **noyb — European Center for Digital Rights** — failed 1× in a row: `ConnectionError: HTTPSConnectionPool(host='noyb.eu', port=443): Max retries exceeded with url: /en/rss (Caused by NewConnectionError("HTTPSConnection(host='noyb.eu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))`
 
 ## Check manually (weekly)
 

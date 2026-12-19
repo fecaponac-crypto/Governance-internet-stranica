@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-19T06:17:36Z",
+ "updated": "2026-12-19T09:17:06Z",
  "portal": {
   "published_total": 268,
   "published_this_month": 88,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 657,
-  "runs": 184,
-  "runs_with_failed_sources": 81,
+  "runs": 185,
+  "runs_with_failed_sources": 82,
   "triage_decisions": {
    "drafted": 92,
    "skipped": 430,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 20.083,
   "sources_active": 81,
-  "sources_failing_now": 1
+  "sources_failing_now": 2
  },
  "editor": {
   "drafts_published": 88,
@@ -133,6 +133,10 @@
     "page_views": 30
    },
    {
+    "requestPath": "/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
@@ -149,19 +153,15 @@
     "page_views": 20
    },
    {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/opinion/",
     "page_views": 20
    }
   ],
