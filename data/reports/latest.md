@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-19T03:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-19T06:17:24Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
 ## New items, last 48 hours (135)
 
@@ -37,6 +37,7 @@ Last run: **2026-12-19T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-19 | CDO Magazine | [US Federal News Bureau GAO Finds Serious Weaknesses in ICE’s Safeguards for IRS Taxpayer Data](https://www.cdomagazine.tech/us-federal-news-bureau/gao-finds-serious-weaknesses-in-ices-safeguards-for-irs-taxpayer-data) |
 | 2026-12-19 | Alation Blog | [December 18, 2026 How to Migrate Purview Data Governance Before November 2027 One year left. Three steps take your Purview governance work from assessed to approved to live, with nothing moving… Read More](https://www.alation.com/blog/purview-data-governance-migration/) |
 | 2026-12-18 | Future of Privacy Forum | [FPF Roundtable Looks Inside AI Agents to Map Privacy Risks and Safeguards](https://fpf.org/blog/fpf-roundtable-looks-inside-ai-agents-to-map-privacy-risks-and-safeguards/) |
 | 2026-12-18 | Future of Privacy Forum | [New FPF Report Examines State AI Legislative Landscape & What’s Ahead in 2027](https://fpf.org/press-releases/new-fpf-report-examines-state-ai-legislative-landscape-whats-ahead-in-2027/) |
@@ -93,7 +94,6 @@ Last run: **2026-12-19T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-17 | Euractiv | [THE HACK: Who is the EU’s privacy supervisor-to-be?](https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/) |
 | 2026-12-17 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället](https://www.imy.se/nyheter/imy-foreslar-forbud-mot-smarta-glasogon-i-vissa-delar-av-samhallet/) |
 | 2026-12-17 | Forrester Blogs | [Singapore Redefines Its Cyber Defense Strategy. Now Comes The Hard Part](https://www.forrester.com/blogs/singapore-redefines-its-cyber-defense-strategy-now-comes-the-hard-part/) |
-| 2026-12-17 | Euractiv | [Who is Bruno Gencarelli, the EU privacy supervisor-to-be?](https://www.rapporteur.com/news/who-is-bruno-gencarelli-the-eu-privacy-supervisor-to-be/) |
 | 2026-12-17 | Collibra Blog | [Now, bring your Anthropic models to Collibra’s AI](https://www.collibra.com/blog/bring-your-anthropic-models-to-collibra) |
 
 ### Low priority sources
@@ -157,7 +157,7 @@ Last run: **2026-12-19T03:17:31Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 56× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 57× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-19T03:17:45Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-19T06:17:36Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**550 visits · 590 page views** this month (bots excluded)
+**560 visits · 600 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -24,25 +24,26 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-16 | 10 | 20 |
 | 2026-12-17 | 40 | 40 |
 | 2026-12-18 | 50 | 50 |
+| 2026-12-19 | 10 | 10 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
 - /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
-- /opinion/ — 20
-- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - / — 20
+- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
+- /news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/ — 20
 
 ## Countries
 
 - US — 160
 - SG — 80
-- CN — 60
+- CN — 70
 - DE — 40
 - JP — 20
 - ES — 20
@@ -53,6 +54,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 530
+- (direct) — 540
 - datagovernancesignal.com — 40
 - www.aocr.org — 20
