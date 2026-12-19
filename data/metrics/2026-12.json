@@ -1,57 +1,62 @@
 {
  "month": "2026-12",
- "updated": "2026-12-19T18:21:56Z",
+ "updated": "2026-12-19T19:12:58Z",
  "portal": {
-  "published_total": 272,
-  "published_this_month": 92,
+  "published_total": 276,
+  "published_this_month": 96,
   "published_this_month_by_importance": {
-   "3": 59,
+   "3": 61,
    "2": 13,
-   "4": 20
+   "4": 22
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 657,
-  "runs": 190,
-  "runs_with_failed_sources": 87,
+  "runs": 191,
+  "runs_with_failed_sources": 88,
   "triage_decisions": {
-   "drafted": 100,
+   "drafted": 105,
    "skipped": 512,
-   "failed": 17,
+   "failed": 18,
    "duplicate": 21,
-   "selected": 8
+   "selected": 2
   },
-  "ai_spend_usd": 22.8922,
+  "ai_spend_usd": 24.3155,
   "sources_active": 81,
-  "sources_failing_now": 2
+  "sources_failing_now": 5
  },
  "editor": {
-  "drafts_published": 92,
+  "drafts_published": 96,
   "drafts_rejected": 4
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 610,
-  "visits": 570,
+  "page_views": 540,
+  "visits": 510,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-02",
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-03",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    },
    {
     "date": "2026-12-04",
-    "page_views": 60,
-    "visits": 60
+    "page_views": 80,
+    "visits": 80
    },
    {
     "date": "2026-12-05",
@@ -60,23 +65,23 @@
    },
    {
     "date": "2026-12-06",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 70
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-08",
-    "page_views": 50,
-    "visits": 50
+    "page_views": 40,
+    "visits": 40
    },
    {
     "date": "2026-12-09",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-10",
@@ -84,92 +89,87 @@
     "visits": 20
    },
    {
-    "date": "2026-12-12",
+    "date": "2026-12-11",
     "page_views": 20,
     "visits": 20
    },
    {
     "date": "2026-12-13",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 10,
+    "visits": 10
    },
    {
     "date": "2026-12-14",
-    "page_views": 80,
-    "visits": 50
+    "page_views": 90,
+    "visits": 60
    },
    {
     "date": "2026-12-15",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 60,
+    "visits": 60
    },
    {
     "date": "2026-12-16",
     "page_views": 20,
-    "visits": 10
+    "visits": 20
    },
    {
     "date": "2026-12-17",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-18",
-    "page_views": 50,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-19",
-    "page_views": 20,
-    "visits": 20
+    "page_views": 30,
+    "visits": 30
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
+    "requestPath": "/",
     "page_views": 60
    },
    {
-    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 50
+   },
+   {
+    "requestPath": "/category/privacy/",
     "page_views": 30
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/italy-s-garante-fines-sicuritalia-eur-2-055-million-for-geolocating-se/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "requestPath": "/news/aws-makes-context-business-data-map-generally-available-and-previews-g/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/ey-survey-99-of-organisations-using-ai-agents-report-an-issue-or-near/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
     "page_views": 20
    },
    {
-    "requestPath": "/",
-    "page_views": 20
+    "requestPath": "/news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/",
+    "page_views": 10
    },
    {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 20
+    "requestPath": "/institutions/dutch-ap/",
+    "page_views": 10
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
+    "requestPath": "/news/sweden-s-imy-investigates-camera-surveillance-with-audio-recording-at/",
+    "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 160
+    "page_views": 150
    },
    {
     "countryName": "SG",
@@ -177,22 +177,22 @@
    },
    {
     "countryName": "CN",
-    "page_views": 70
+    "page_views": 90
    },
    {
-    "countryName": "DE",
+    "countryName": "VN",
     "page_views": 40
    },
    {
-    "countryName": "JP",
-    "page_views": 20
+    "countryName": "DE",
+    "page_views": 30
    },
    {
-    "countryName": "ES",
-    "page_views": 20
+    "countryName": "ID",
+    "page_views": 30
    },
    {
-    "countryName": "BR",
+    "countryName": "AE",
     "page_views": 20
    },
    {
@@ -200,26 +200,26 @@
     "page_views": 20
    },
    {
-    "countryName": "FR",
-    "page_views": 20
+    "countryName": "NL",
+    "page_views": 10
    },
    {
-    "countryName": "BO",
+    "countryName": "CA",
     "page_views": 10
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 550
+    "page_views": 500
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 40
+    "page_views": 30
    },
    {
-    "refererHost": "www.aocr.org",
-    "page_views": 20
+    "refererHost": "cn.bing.com",
+    "page_views": 10
    }
   ]
  },

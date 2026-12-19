@@ -1,17 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-19T18:18:45Z** · candidates 0 · scored 0 · selected 0 · drafted 4 · failed 0 · queued for next run 8
+Last run: **2026-12-19T19:09:01Z** · candidates 0 · scored 0 · selected 0 · drafted 5 · failed 1 · queued for next run 2
 
-AI spend this month: **$22.89** of $45 budget (453 calls)
+AI spend this month: **$24.32** of $45 budget (474 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **FPF says EU KIDS Act age assurance rules need stronger GDPR accountability and a defined role for DPAs** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/303
-- ⚠️ 1 claims to check (✏️ 2 corrected automatically) **UK National Cyber Action Plan commits to ransomware payment ban and mandatory reporting for larger firms** — importance 4 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/304
-- ↩️ Not drafted, already covered: [FTC Announces Record Children’s Privacy Settlement Over Google’s Gemini AI Chatbot](https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot) repeats `google-to-pay-record-1bn-to-settle-ftc-charges-over-gemini-chatbot-def`
-- ↩️ Not drafted, already covered: [Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL](https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales) repeats `edpb-narrows-gdpr-article-10-to-data-about-criminal-proceedings-not-me`
-- ⚠️ 3 claims to check **Sweden's IMY urges organisations with sensitive personal data to move to quantum-safe encryption by 2030** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/305
-- ℹ️ not fact-checked **Dutch AP seeks EU-wide action on nudify apps after first report under AI Act ban** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/306
+- ℹ️ not fact-checked **At least 22 brands in Britain report cyber incidents in 10 days, many via shared suppliers** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/307
+- ❌ [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) — source not readable: only 0 characters readable
+- ℹ️ not fact-checked **Germany's federal data protection commissioner Hennemann calls for risk-tiered GDPR rules and clearer age-assurance law** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/308
+- ℹ️ not fact-checked **US House Democrats release 10-point AI Bill of Rights to steer AI legislation in the 120th Congress** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/309
+- ℹ️ not fact-checked **Robinson+Cole says California's SB 690 narrows CIPA tracking suits but leaves consent timing exposed** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/310
+- ⚠️ 1 claims to check (✏️ 3 corrected automatically) **Robinson+Cole blog says EU AI Act Article 50 transparency duties now bite for generative AI on the market** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/311
 
 ## Recently skipped by triage
 
@@ -29,3 +29,4 @@ AI spend this month: **$22.89** of $45 budget (453 calls)
 - (1) Vendor-style how-to listicle on choosing a data platform to show business value; generic and promotional, not news.
 - (1) Vendor product marketing blog post without launch or acquisition news.
 - (1) Vendor product marketing blog post on reference data.
+- (1) Vendor marketing blog post on data quality without launch news.

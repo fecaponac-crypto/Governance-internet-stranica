@@ -1616,8 +1616,13 @@
     "ai-governance",
     "regulation"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "us-house-democrats-release-10-point-ai-bill-of-rights-to-steer-ai-legi",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/309",
+   "primary_found": true,
    "reason": "Introduction of a US House Democrats AI Bill of Rights, a pending US AI bill.",
    "relevant": true,
    "same_story_as": null
@@ -7171,8 +7176,13 @@
     "regulation",
     "privacy"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "germany-s-federal-data-protection-commissioner-hennemann-calls-for-ris",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/308",
+   "primary_found": true,
    "reason": "IAPP interview with Germany's BfDI on EU digital policy, a regulator perspective on pending digital rules.",
    "relevant": true,
    "same_story_as": null
@@ -12522,7 +12532,8 @@
     "ai-governance",
     "regulation"
    ],
-   "decision": "selected",
+   "decision": "failed",
+   "error": "source not readable: only 0 characters readable",
    "importance": 3,
    "reason": "Commentary on DOJ AI compliance guidance; the DOJ guidance itself is already covered by an existing article, so this adds opinion on a covered development. Rated low but arguably useful for ownership gaps in AI governance.",
    "relevant": true,
@@ -14185,8 +14196,13 @@
     "privacy",
     "regulation"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "robinson-cole-says-california-s-sb-690-narrows-cipa-tracking-suits-but",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/310",
+   "primary_found": false,
    "reason": "California S.B. 690 changes CIPA enforcement for website tracking from 2027, concrete change for tracking compliance.",
    "relevant": true,
    "same_story_as": null
@@ -17125,8 +17141,13 @@
     "regulation",
     "ai-governance"
    ],
-   "decision": "selected",
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "robinson-cole-blog-says-eu-ai-act-article-50-transparency-duties-now-b",
+   "flagged": 1,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/311",
+   "primary_found": false,
    "reason": "Explains the Article 50 AI Act transparency obligation now applying to generative AI users, with practical compliance relevance.",
    "relevant": true,
    "same_story_as": null
@@ -17542,8 +17563,13 @@
    "categories": [
     "security"
    ],
-   "decision": "selected",
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "at-least-22-brands-in-britain-report-cyber-incidents-in-10-days-many-v",
+   "flagged": 0,
    "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/307",
+   "primary_found": true,
    "reason": "Wave of UK brand breaches via shared suppliers exposing personal data; notable for supplier risk governance.",
    "relevant": true,
    "same_story_as": null
@@ -20544,8 +20570,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 453,
-   "usd": 22.8922
+   "calls": 474,
+   "usd": 24.3155
   }
  }
 }
