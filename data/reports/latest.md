@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-19T09:16:53Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-19T12:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (135)
+## New items, last 48 hours (115)
 
 ### High priority sources
 
@@ -22,13 +22,6 @@ Last run: **2026-12-19T09:16:53Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines housing community EUR 1 155 for failing to notify data breach](https://www.edpb.europa.eu/news/polish-dpa-fines-housing-community-eur-1-155-for-failing-to-notify-data-breach_en) |
 | 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines food delivery platform Glovo EUR 1 404 000](https://www.edpb.europa.eu/news/polish-dpa-fines-food-delivery-platform-glovo-eur-1-404-000_en) |
 | 2026-12-17 | European Data Protection Board (EDPB) | [Polish DPA fines Lumus Foundation EUR 5 220 for breach notification and DPO failures](https://www.edpb.europa.eu/news/polish-dpa-fines-lumus-foundation-eur-5-220-for-breach-notification-and-dpo-failures_en) |
-| 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Dean Spielmann in Case C-751/22 P Shopify v EUIPO](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260188en.pdf) |
-| 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Tamara Ćapeta in Case C-529/25 Consulting Finanse J&M Kresa](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260187en.pdf) |
-| 2026-12-17 | Court of Justice of the EU — Press releases | [Opinion of the Advocate General at the Court Stéphanie Laulhé Shaelou in Case C-892/24 Commission v United Kingdom (Extended family members)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260186en.pdf) |
-| 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Joined Cases C-440/24 P Latvia v Aven and C-441/24 P Latvia v Fridman](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260185en.pdf) |
-| 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-291/25 P Ryanair v Commission (Rescue loan to TAP)](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260184en.pdf) |
-| 2026-12-17 | Court of Justice of the EU — Press releases | [Judgment of the Court in Case C-308/25 Isolanti Group](https://curia.europa.eu/site/upload/docs/application/pdf/2026-12/cp260183en.pdf) |
-| 2026-12-17 | Autoriteit Persoonsgegevens (Netherlands) | [AP: veel meer datalekken door cyberaanvallen](https://autoriteitpersoonsgegevens.nl/actueel/ap-veel-meer-datalekken-door-cyberaanvallen) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the draft decision of the competent supervisory authority of Spain (ES SA) regarding the approval of the requirements for accreditation of a certification body pursuant to Article 43(3) GDPR](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-draft-decision-of-the-competent_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 36/2026 on the Spanish DPA draft decision regarding the approval of the requirements for accreditation of a certification body](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-362026-on-the-spanish-dpa-draft-decision-regarding_en) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
@@ -83,17 +76,8 @@ Last run: **2026-12-19T09:16:53Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | AZOP — Croatian Personal Data Protection Agency | [EDPB usvojio mišljenje o primjeni članka 10. GDPR-a i odobrio novi Europski pečat za zaštitu podataka](https://azop.hr/edpb-usvojio-misljenje-o-clanku-10-gdpr-a-i-odobrio-novi-europski-pecat-za-zastitu-podataka/) |
 | 2026-12-17 | Euractiv | [EPP shadow calls other MEPs ‘luddites’, derailing sovereign cloud talks](https://www.rapporteur.com/news/epp-shadow-calls-other-meps-luddites-derailing-sovereign-cloud-talks/) |
 | 2026-12-17 | European Data Protection Supervisor (EDPS) | [EDPS releases guidance on derogations to transfer personal data outside the EU](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-releases-guidance-derogations-transfer-personal-data-outside-eu) |
-| 2026-12-17 | CDO Magazine | [Leadership Moves TD Bank Group Names Jason Cowles Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/td-bank-group-names-jason-cowles-chief-ai-officer) |
 | 2026-12-17 | CNIL (France) | [Ordre du jour de la séance plénière du 17 décembre 2026](https://www.cnil.fr/fr/ordre-du-jour-de-la-seance-pleniere-du-17-decembre-2026) |
-| 2026-12-17 | Tech Policy Press | [EU TikTok Fine Raises Questions About Regulation of Addictive Design](https://techpolicy.press/eu-tiktok-fine-raises-questions-about-regulation-of-addictive-design) |
-| 2026-12-17 | European Parliament — Press releases | [Press release - From online shopping to cloud services: EU and South Korea cut digital barriers](https://www.europarl.europa.eu/news/en/press-room/20261210IPR49337/) |
-| 2026-12-17 | POLITICO Europe — Technology | [EU slaps TikTok with record €1.9 billion fine over addictive design](https://www.politico.eu/article/eu-slaps-e1-9-billion-fine-on-tiktok-over-addictive-design/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 | 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
-| 2026-12-17 | DATAVERSITY | [Data and AI Governance Trends in 2027](https://www.dataversity.net/articles/data-and-ai-governance-trends/) |
-| 2026-12-17 | AEPD — Spanish Data Protection Agency | [La Red Iberoamericana de Protección de Datos incorpora la inteligencia artificial a su denominación y abre una nueva etapa de cooperación internacional](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/ripd-incorpora-inteligencia-artificial-a-su-denominacion-y-abre-nueva-etapa-cooperacion-internacional) |
-| 2026-12-17 | Euractiv | [THE HACK: Who is the EU’s privacy supervisor-to-be?](https://www.rapporteur.com/news/the-hack-who-is-the-eus-privacy-supervisor-to-be/) |
-| 2026-12-17 | Integritetsskyddsmyndigheten — IMY (Sweden) | [IMY föreslår utredning om förbud mot smarta glasögon i vissa delar av samhället](https://www.imy.se/nyheter/imy-foreslar-forbud-mot-smarta-glasogon-i-vissa-delar-av-samhallet/) |
-| 2026-12-17 | Forrester Blogs | [Singapore Redefines Its Cyber Defense Strategy. Now Comes The Hard Part](https://www.forrester.com/blogs/singapore-redefines-its-cyber-defense-strategy-now-comes-the-hard-part/) |
 | 2026-12-17 | Collibra Blog | [Now, bring your Anthropic models to Collibra’s AI](https://www.collibra.com/blog/bring-your-anthropic-models-to-collibra) |
 
 ### Low priority sources
@@ -139,10 +123,6 @@ Last run: **2026-12-19T09:16:53Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | The Record (Recorded Future News) | [Google agrees to $1 billion fine for requiring AI search for children](https://therecord.media/google-ai-overview-ftc) |
 | 2026-12-17 | Precisely Blog | [Ask the experts: your top Precisely AI Studio questions, answered](https://www.precisely.com/blog/engineering/ask-the-experts-your-top-precisely-ai-studio-questions-answered/) |
 | 2026-12-17 | The Record (Recorded Future News) | [Germany commandeers Android malware to alert victims to device infections](https://therecord.media/germany-android-malware-infection) |
-| 2026-12-17 | MIT Technology Review | [Why is the world so worried about China’s control of rare earths?](https://www.technologyreview.com/2026/12/17/1153529/rare-earth-metals-china/) |
-| 2026-12-17 | LfDI Baden-Württemberg (Germany) | [Bericht über die Tätigkeit: LfDI Rede Datenschutz und Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/bericht-ueber-die-taetigkeit-lfdi-rede-datenschutz-und-informationsfreiheit/) |
-| 2026-12-17 | DataGalaxy | [Product Update November](https://www.datagalaxy.com/en/blog/product-update-november/) |
-| 2026-12-17 | Computer Weekly — IT security | [Meta urged to review Instagram memorialisation procedures following Noah Donohoe inquest](https://www.computerweekly.com/news/366655845/Meta-urged-to-review-Instagram-memorialisation-procedures-following-Noah-Donohoe-inquest) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
 | 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
 | 2026-12-16 | AlgorithmWatch | [Zukunft D](https://algorithmwatch.org/de/zukunft-d/) |
@@ -157,8 +137,7 @@ Last run: **2026-12-19T09:16:53Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 58× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **noyb — European Center for Digital Rights** — failed 1× in a row: `ConnectionError: HTTPSConnectionPool(host='noyb.eu', port=443): Max retries exceeded with url: /en/rss (Caused by NewConnectionError("HTTPSConnection(host='noyb.eu', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))`
+- **ISO — News** — failed 59× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
