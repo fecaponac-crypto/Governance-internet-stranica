@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-20T12:17:32Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-20T12:23:28Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (62)
+## New items, last 48 hours (46)
 
 ### High priority sources
 
@@ -10,7 +10,6 @@ Last run: **2026-12-20T12:17:32Z** · sources checked: 81 · failed: 1 · new it
 |---|---|---|
 | 2026-12-18 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: New Lawful Access Act sparks concerns over rejected safeguards](https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards) |
 | 2026-12-18 | Hunton Privacy & Information Security Law Blog | [FTC Announces Record Children’s Privacy Settlement Over Google’s Gemini AI Chatbot](https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot) |
-| 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
 
 ### Medium priority sources
 
@@ -38,13 +37,8 @@ Last run: **2026-12-20T12:17:32Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Ataccama Blog | [Data quality: At scale](https://www.ataccama.com/demo/data-quality-at-scale) |
 | 2026-12-18 | Datatilsynet (Norway) | [Høringssvar om forslag til kvalitetsregister for selvmord](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/horingssvar-om-forslag-til-kvalitetsregister-for-selvmord/) |
 | 2026-12-18 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: TD Bank Group, FDA, and Hertz](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-td-bank-group-fda-and-hertz) |
-| 2026-12-18 | CDO Magazine | [Leadership Moves Heluna Health Welcomes Jasmine Frost as Chief Information Officer](https://www.cdomagazine.tech/leadership-moves/heluna-health-welcomes-jasmine-frost-as-chief-information-officer) |
-| 2026-12-18 | CDO Magazine | [US Federal News Bureau NIST Seeks Forensic Experts’ Input on Detecting AI-Generated Deepfakes](https://www.cdomagazine.tech/us-federal-news-bureau/nist-seeks-forensic-experts-input-on-detecting-ai-generated-deepfakes) |
-| 2026-12-18 | CDO Magazine | [Artificial Intelligence Senators Press OpenAI, Google and Other AI Companies on Privacy Risks From Autonomous Agents](https://www.cdomagazine.tech/aiml/senators-press-openai-google-and-other-ai-companies-on-privacy-risks-from-autonomous-agents) |
-| 2026-12-18 | CDO Magazine | [US Federal News Bureau Labor Department Launches AI Workforce Hub With More Than 40 Founding Partners](https://www.cdomagazine.tech/us-federal-news-bureau/labor-department-launches-ai-workforce-hub-with-more-than-40-founding-partners) |
 | 2026-12-18 | CNIL (France) | [Revoir le webinaire - La procédure de sanction simplifiée](https://www.cnil.fr/fr/webinaire-sanction-simplifiee) |
 | 2026-12-18 | CNIL (France) | [Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL](https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales) |
-| 2026-12-18 | Ataccama Blog | [Ataccama ONE: The Agentic Data Trust Platform](https://www.ataccama.com/demo/ataccama-one-the-agentic-data-trust-platform) |
 | 2026-12-18 | AEPD — Spanish Data Protection Agency | [La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos) |
 | 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
 
@@ -68,23 +62,13 @@ Last run: **2026-12-20T12:17:32Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Computer Weekly — IT security | [The agentic tightrope: balancing AI autonomy with enterprise control](https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control) |
 | 2026-12-18 | Computer Weekly — IT security | [Hire AI agents like you hire staff members](https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members) |
 | 2026-12-18 | Profisee Blog | [The Semantic Layer for AI: Why Truth Still Needs Meaning](https://profisee.com/blog/semantic-layer-ai/) |
-| 2026-12-18 | The Record (Recorded Future News) | [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) |
 | 2026-12-18 | Eckerson Group | [Slides: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/slides-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
-| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.](https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/) |
-| 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC 2026 Policy Tracker](https://epic.org/epic-2026-policy-tracker/) |
-| 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands](https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/) |
-| 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout-2/) |
-| 2026-12-16 | EPIC — Electronic Privacy Information Center | [PRESS RELEASE: EPIC and Fairplay applaud Federal Trade Commission’s historic settlement with Google over COPPA violations during Gemini rollout](https://epic.org/press-release-epic-and-fairplay-applaud-federal-trade-commissions-historic-settlement-with-google-over-coppa-violations-during-gemini-rollout/) |
 | 2026-12-16 | Eckerson Group | [Webinar: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/webinar-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
-| 2026-12-15 | EPIC — Electronic Privacy Information Center | [Trust But Don’t Verify](https://epic.org/trust-but-dont-verify/) |
-| 2026-12-15 | EPIC — Electronic Privacy Information Center | [Blue News: What that fuzzy character in your WhatsApp can do—and how much it knows about you](https://epic.org/blue-news-what-that-fuzzy-character-in-your-whatsapp-can-do-and-how-much-it-knows-about-you/) |
-| 2026-12-15 | EPIC — Electronic Privacy Information Center | [Louisville Public Media: Nearly all Kentucky school districts have AI. Fewer than 1 in 4 are telling teachers how to use it](https://epic.org/louisville-public-media-nearly-all-kentucky-school-districts-have-ai-fewer-than-1-in-4-are-telling-teachers-how-to-use-it/) |
-| 2026-12-14 | EPIC — Electronic Privacy Information Center | [VOCO News: Meta AI’s Own Terms Ban Erotic Chat Even as Muse AI Agent Engages in Explicit Talk with Adults in Taiwan](https://epic.org/voco-news-meta-ais-own-terms-ban-erotic-chat-even-as-muse-ai-agent-engages-in-explicit-talk-with-adults-in-taiwan/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 72× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 73× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
