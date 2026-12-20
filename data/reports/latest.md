@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-20T03:17:34Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-20T05:06:25Z** · sources checked: 81 · failed: 5 · new items this run: 0
 
 ## New items, last 48 hours (71)
 
@@ -92,8 +92,12 @@ Last run: **2026-12-20T03:17:34Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 68× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f361f8b39d0>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 69× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 
