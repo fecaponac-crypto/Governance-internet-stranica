@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-20T00:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-20T03:17:34Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (73)
+## New items, last 48 hours (71)
 
 ### High priority sources
 
@@ -77,10 +77,8 @@ Last run: **2026-12-20T00:17:29Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Computer Weekly — IT security | [The agentic tightrope: balancing AI autonomy with enterprise control](https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control) |
 | 2026-12-18 | Computer Weekly — IT security | [Hire AI agents like you hire staff members](https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members) |
 | 2026-12-18 | Profisee Blog | [The Semantic Layer for AI: Why Truth Still Needs Meaning](https://profisee.com/blog/semantic-layer-ai/) |
-| 2026-12-18 | Data Engineering Weekly | [DEW 2027 Predictions — The Year the Data Architecture Changes](https://www.dataengineeringweekly.com/p/dew-2027-predictions-the-year-the) |
 | 2026-12-18 | The Record (Recorded Future News) | [More than 20 brands hit in 10 days as Britain’s Christmas cyber breach wave spreads](https://therecord.media/british-brands-report-wave-of-christmas-breaches) |
 | 2026-12-18 | Eckerson Group | [Slides: What to Expect in 2027 - AI in Production, People in Charge](https://www.eckerson.com/articles/slides-what-to-expect-in-2027-ai-in-production-people-in-charge?feed=true) |
-| 2026-12-17 | Monte Carlo Blog | [The Danger of AI Governance’s No-Man’s Land](https://montecarlo.ai/blog-the-danger-of-ai-governances-no-mans-land) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [Massachusetts Governor Signs Social Media Bill that Combats Manipulative Design, Makes Schools Phone-Free. Next Should Be Data Privacy.](https://epic.org/massachusetts-governor-signs-social-media-bill-that-combats-manipulative-design-makes-schools-phone-free-next-should-be-data-privacy/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC 2026 Policy Tracker](https://epic.org/epic-2026-policy-tracker/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [EPIC Filed 12 Amicus Briefs in 2026 Pushing Back on DOJ’s Illegal Voter Data Demands](https://epic.org/epic-filed-12-amicus-briefs-in-2026-pushing-back-on-dojs-illegal-voter-data-demands/) |
@@ -95,7 +93,7 @@ Last run: **2026-12-20T00:17:29Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 67× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 68× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
