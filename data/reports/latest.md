@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-20T09:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-20T12:17:32Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (69)
+## New items, last 48 hours (62)
 
 ### High priority sources
 
@@ -10,8 +10,6 @@ Last run: **2026-12-20T09:17:30Z** · sources checked: 81 · failed: 1 · new it
 |---|---|---|
 | 2026-12-18 | IAPP — International Association of Privacy Professionals | [Notes from the IAPP Canada: New Lawful Access Act sparks concerns over rejected safeguards](https://iapp.org/news/a/notes-from-the-iapp-canada-new-lawful-access-act-sparks-concerns-over-rejected-safeguards) |
 | 2026-12-18 | Hunton Privacy & Information Security Law Blog | [FTC Announces Record Children’s Privacy Settlement Over Google’s Gemini AI Chatbot](https://www.hunton.com/privacy-and-cybersecurity-law-blog/ftc-announces-record-childrens-privacy-settlement-over-googles-gemini-ai-chatbot) |
-| 2026-12-18 | European Data Protection Board (EDPB) | [End of year message from EDPB Chair Anu Talus](https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en) |
-| 2026-12-18 | Autoriteit Persoonsgegevens (Netherlands) | [AP wil Europese aanpak van verboden AI-uitkleedapps](https://autoriteitpersoonsgegevens.nl/actueel/ap-wil-europese-aanpak-van-verboden-ai-uitkleedapps) |
 | 2026-12-15 | European Data Protection Board (EDPB) | [Opinion 37/2026 on the draft decision of the Italian DPA regarding the ISDP SCHEME©10003 certification criteria from INVEO SRL](https://www.edpb.europa.eu/documents/opinion-of-the-board-art-64/opinion-372026-on-the-draft-decision-of-the-italian-dpa_en) |
 
 ### Medium priority sources
@@ -48,11 +46,7 @@ Last run: **2026-12-20T09:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | CNIL (France) | [Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL](https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales) |
 | 2026-12-18 | Ataccama Blog | [Ataccama ONE: The Agentic Data Trust Platform](https://www.ataccama.com/demo/ataccama-one-the-agentic-data-trust-platform) |
 | 2026-12-18 | AEPD — Spanish Data Protection Agency | [La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos) |
-| 2026-12-18 | DATAVERSITY | [Before Investing in Better AI Tools, Invest in the Engineers Behind Them](https://www.dataversity.net/articles/before-investing-in-better-ai-tools-invest-in-the-engineers-behind-them/) |
-| 2026-12-18 | Euractiv | [THE HACK: TikTok’s EU fine is industry warning-shot](https://www.rapporteur.com/news/the-hack-tiktoks-eu-fine-is-industry-warning-shot/) |
-| 2026-12-18 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Verksamheter behöver påskynda övergången till kvantsäkra lösningar](https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/) |
 | 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
-| 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
 
 ### Low priority sources
 
@@ -71,7 +65,6 @@ Last run: **2026-12-20T09:17:30Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Insurance: How to Choose Software You Can Trust With Every Number](https://datahub.com/blog/data-lineage-for-insurance/) |
 | 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Financial Services: How to Choose Software You Can Defend to a Regulator](https://datahub.com/blog/data-lineage-for-financial-services/) |
 | 2026-12-18 | Autorité de protection des données (Belgium) | [Sous la loupe: Est-il facile de déchiffrer un Numéro de Registre National haché?](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/sous-la-loupe-est-il-facile-de-dechiffrer-un-numero-de-registre-national-hache) |
-| 2026-12-18 | Autorité de protection des données (Belgium) | [Modification de la loi organique de l’APD et nouveau ROI](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/modification-de-la-loi-organique-de-lapd-et-nouveau-roi) |
 | 2026-12-18 | Computer Weekly — IT security | [The agentic tightrope: balancing AI autonomy with enterprise control](https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control) |
 | 2026-12-18 | Computer Weekly — IT security | [Hire AI agents like you hire staff members](https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members) |
 | 2026-12-18 | Profisee Blog | [The Semantic Layer for AI: Why Truth Still Needs Meaning](https://profisee.com/blog/semantic-layer-ai/) |
@@ -91,7 +84,7 @@ Last run: **2026-12-20T09:17:30Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 71× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 72× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

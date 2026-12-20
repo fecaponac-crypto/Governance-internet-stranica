@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-20T09:17:49Z",
+ "updated": "2026-12-20T12:17:47Z",
  "portal": {
   "published_total": 283,
   "published_this_month": 103,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 657,
-  "runs": 198,
-  "runs_with_failed_sources": 95,
+  "runs": 199,
+  "runs_with_failed_sources": 96,
   "triage_decisions": {
    "drafted": 107,
    "skipped": 512,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 620,
-  "visits": 580,
+  "page_views": 630,
+  "visits": 590,
   "bots_excluded": true,
   "by_day": [
    {
@@ -124,8 +124,8 @@
    },
    {
     "date": "2026-12-20",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -138,14 +138,6 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
@@ -154,11 +146,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 20
    },
    {
@@ -166,7 +154,19 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/opinion/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    }
   ],
@@ -177,7 +177,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 100
+    "page_views": 110
    },
    {
     "countryName": "CN",
@@ -215,7 +215,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 560
+    "page_views": 570
    },
    {
     "refererHost": "datagovernancesignal.com",
