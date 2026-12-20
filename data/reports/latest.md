@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-20T12:23:28Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-20T15:17:26Z** · sources checked: 81 · failed: 6 · new items this run: 0
 
-## New items, last 48 hours (46)
+## New items, last 48 hours (42)
 
 ### High priority sources
 
@@ -35,11 +35,8 @@ Last run: **2026-12-20T12:23:28Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | Ataccama Blog | [Reference data: Hierarchy management](https://www.ataccama.com/demo/reference-data-hierarchy-management) |
 | 2026-12-18 | Ataccama Blog | [Reference data: Data transformation](https://www.ataccama.com/demo/reference-data-transformation) |
 | 2026-12-18 | Ataccama Blog | [Data quality: At scale](https://www.ataccama.com/demo/data-quality-at-scale) |
-| 2026-12-18 | Datatilsynet (Norway) | [Høringssvar om forslag til kvalitetsregister for selvmord](https://www.datatilsynet.no/aktuelt/aktuelle-nyheter-2026/horingssvar-om-forslag-til-kvalitetsregister-for-selvmord/) |
-| 2026-12-18 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: TD Bank Group, FDA, and Hertz](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-td-bank-group-fda-and-hertz) |
 | 2026-12-18 | CNIL (France) | [Revoir le webinaire - La procédure de sanction simplifiée](https://www.cnil.fr/fr/webinaire-sanction-simplifiee) |
 | 2026-12-18 | CNIL (France) | [Actualité du CEPD : avis sur les données d’infractions pénales et approbation des critères de certification « sous-traitant » de la CNIL](https://www.cnil.fr/fr/cepd-avis-donnees-infractions-penales) |
-| 2026-12-18 | AEPD — Spanish Data Protection Agency | [La AEPD comparte con jueces ucranianos su experiencia en la aplicación de la normativa europea de protección de datos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-comparte-con-jueces-ucranianos-experiencia-aplicacion-normativa-europea-protecion-datos) |
 | 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
 
 ### Low priority sources
@@ -58,7 +55,6 @@ Last run: **2026-12-20T12:23:28Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-18 | The Record (Recorded Future News) | [British tax agency was hacked and never told 8.5 million people their data was stolen](https://therecord.media/british-tax-agency-hacked-and-never-told-victims) |
 | 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Insurance: How to Choose Software You Can Trust With Every Number](https://datahub.com/blog/data-lineage-for-insurance/) |
 | 2026-12-18 | DataHub Blog (open source metadata platform) | [Data Lineage for Financial Services: How to Choose Software You Can Defend to a Regulator](https://datahub.com/blog/data-lineage-for-financial-services/) |
-| 2026-12-18 | Autorité de protection des données (Belgium) | [Sous la loupe: Est-il facile de déchiffrer un Numéro de Registre National haché?](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/18/sous-la-loupe-est-il-facile-de-dechiffrer-un-numero-de-registre-national-hache) |
 | 2026-12-18 | Computer Weekly — IT security | [The agentic tightrope: balancing AI autonomy with enterprise control](https://www.computerweekly.com/opinion/The-agentic-tightrope-balancing-AI-autonomy-with-enterprise-control) |
 | 2026-12-18 | Computer Weekly — IT security | [Hire AI agents like you hire staff members](https://www.computerweekly.com/opinion/Hire-AI-agents-like-you-hire-staff-members) |
 | 2026-12-18 | Profisee Blog | [The Semantic Layer for AI: Why Truth Still Needs Meaning](https://profisee.com/blog/semantic-layer-ai/) |
@@ -67,8 +63,12 @@ Last run: **2026-12-20T12:23:28Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 73× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
+- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f7d3a859950>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 74× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 
