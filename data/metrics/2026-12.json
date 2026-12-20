@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-20T06:17:34Z",
+ "updated": "2026-12-20T09:17:49Z",
  "portal": {
   "published_total": 283,
   "published_this_month": 103,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 657,
-  "runs": 197,
-  "runs_with_failed_sources": 94,
+  "runs": 198,
+  "runs_with_failed_sources": 95,
   "triage_decisions": {
    "drafted": 107,
    "skipped": 512,
@@ -138,10 +138,6 @@
     "page_views": 30
    },
    {
-    "requestPath": "/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
@@ -158,15 +154,19 @@
     "page_views": 20
    },
    {
+    "requestPath": "/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    },
    {
     "requestPath": "/news/german-dpas-bar-credit-checks-before-customers-pick-a-payment-method-a/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/opinion/",
     "page_views": 20
    }
   ],
