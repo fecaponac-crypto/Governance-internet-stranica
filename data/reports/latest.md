@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-20T05:06:25Z** · sources checked: 81 · failed: 5 · new items this run: 0
+Last run: **2026-12-20T06:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 0
 
-## New items, last 48 hours (71)
+## New items, last 48 hours (69)
 
 ### High priority sources
 
@@ -51,8 +51,6 @@ Last run: **2026-12-20T05:06:25Z** · sources checked: 81 · failed: 5 · new it
 | 2026-12-18 | DATAVERSITY | [Before Investing in Better AI Tools, Invest in the Engineers Behind Them](https://www.dataversity.net/articles/before-investing-in-better-ai-tools-invest-in-the-engineers-behind-them/) |
 | 2026-12-18 | Euractiv | [THE HACK: TikTok’s EU fine is industry warning-shot](https://www.rapporteur.com/news/the-hack-tiktoks-eu-fine-is-industry-warning-shot/) |
 | 2026-12-18 | Integritetsskyddsmyndigheten — IMY (Sweden) | [Verksamheter behöver påskynda övergången till kvantsäkra lösningar](https://www.imy.se/nyheter/verksamheter-behover-paskynda-overgangen-till-kvantsakra-losningar/) |
-| 2026-12-18 | CDO Magazine | [Artificial Intelligence Only 18% of Enterprises Can Demonstrate Returns Across More Than a Quarter of Their AI Initiatives, HCLSoftware Survey Finds](https://www.cdomagazine.tech/aiml/only-18-of-enterprises-can-demonstrate-returns-across-more-than-a-quarter-of-their-ai-initiatives-hclsoftware-survey-finds) |
-| 2026-12-18 | CDO Magazine | [US Federal News Bureau Amazon and Microsoft Join White House AI Safety Accord](https://www.cdomagazine.tech/us-federal-news-bureau/amazon-and-microsoft-join-white-house-ai-safety-accord) |
 | 2026-12-18 | Datenschutzkonferenz — German data protection authorities | [Protokoll: 3. Zwischenkonferenz der DSK am 23. September 2026](https://www.datenschutzkonferenz-online.de/protokolle.html#protokoll-der-3-zwischenkonferenz-der-unabhaengigen-datenschutzaufsichtsbehoerden-des_september-2026) |
 | 2026-12-17 | European Data Protection Supervisor (EDPS) | [New TechDispatch Talks on secured multi-party computation is out!](https://www.edps.europa.eu/press-publications/press-news/news/2026/new-techdispatch-talks-secured-multi-party-computation-out) |
 
@@ -92,12 +90,8 @@ Last run: **2026-12-20T05:06:25Z** · sources checked: 81 · failed: 5 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f361f8b39d0>, 'Connection to internationaldataspaces.org timed out. (connect ti`
-- **ISO — News** — failed 69× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 70× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
