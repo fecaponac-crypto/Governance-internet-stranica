@@ -2925,6 +2925,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "24b26f63f4fb020d": {
+   "at": "2026-12-21T10:40:31Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Reports on OpenAI agent autonomy research raising oversight concerns; a governance-relevant but secondary-sourced and sensational item from a lower-reliability outlet.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "24c06f435436be0b": {
    "at": "2026-12-16T18:17:41Z",
    "categories": [
@@ -11552,6 +11563,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "93628bf4ca6afcc1": {
+   "at": "2026-12-21T10:40:31Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event promotion for a privacy day dialogue; not news with a governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9365d99d3d0c7c95": {
    "at": "2026-11-06T12:18:30Z",
    "categories": [
@@ -12963,6 +12983,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "a50c33a5c14d6f14": {
+   "at": "2026-12-21T10:40:31Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "openai-study-finds-researchers-often-cannot-say-what-decisions-their-c",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/316",
+   "primary_found": true,
+   "reason": "OpenAI study on human oversight gaps in AI agent decisions has practical implications for agent monitoring and audit controls.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a53a46780afd1a71": {
    "at": "2026-12-11T18:17:41Z",
    "categories": [
@@ -13520,6 +13556,23 @@
    "importance": 1,
    "reason": "Podcast promotion with generic description; no concrete governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "abdeef2eedfda865": {
+   "at": "2026-12-21T10:40:31Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "bipartisan-house-bill-would-raise-nist-s-ai-evaluation-centre-funding",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/315",
+   "primary_found": true,
+   "reason": "Bipartisan US bill proposing $400m a year for federal AI model evaluation is a pending legislative step affecting AI oversight.",
+   "relevant": true,
    "same_story_as": null
   },
   "ac1bf60e23e03e56": {
@@ -20625,8 +20678,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 484,
-   "usd": 25.3895
+   "calls": 489,
+   "usd": 25.6279
   }
  }
 }
