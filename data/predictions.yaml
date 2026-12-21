@@ -131,7 +131,12 @@
     url: https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai
   made: 2026-11-02
   due: 2026-12-02
-  status: open
+  status: void
+  resolved: 2026-12-21
+  evidence:
+    title: 'Autoriteit Persoonsgegevens: AP informeert incassobureaus over verantwoorde inzet AI (announcement; no follow-up published)'
+    url: https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai
+  note: The roundtable was a closed meeting and no public record shows whether it took place, so it cannot be judged.
 - id: 2026-11-02-5
   claim: Under New York's new law, minors will no longer have access to companion chatbots that pose as friends or partners.
   by: Kathy Hochul
@@ -424,7 +429,7 @@
   status: correct
   resolved: 2026-12-14
   evidence:
-    title: "DEV Community (zeniteq): Salesforce made personal-agent access and agent registration generally available on December 8, 2026"
+    title: 'DEV Community (zeniteq): Salesforce made personal-agent access and agent registration generally available on December 8, 2026'
     url: https://dev.to/jimclydegm/salesforce-opens-agent-access-eases-claude-fee-plan-18k1
 - id: 2026-12-07-5
   claim: Salesforce Premium Agentic Security will reach general availability on 21 January 2027.
@@ -458,7 +463,12 @@
     url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
   made: 2026-12-07
   due: 2026-12-14
-  status: open
+  status: partly
+  resolved: 2026-12-21
+  evidence:
+    title: 'Salesforce: Salesforce in Claude is generally available (15 December 2026)'
+    url: https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/
+  note: General availability came on 15 December, one day after the 14 December target.
 - id: 2026-12-07-8
   claim: Amazon's Trainium4 chip will launch in 2027.
   by: Amazon
@@ -546,4 +556,59 @@
     url: https://www.cnil.fr/fr/mise-en-demeure-dgfip
   made: 2026-12-14
   due: 2027-06-30
+  status: open
+- id: 2026-12-21-1
+  claim: Colorado's Attorney General ADMT rules implementing SB 26-189 will take effect on 14 January 2027 as scheduled, without postponement or stay.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Colorado''s ADMT rules turn a legal presumption into a records test'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-21/
+  made: 2026-12-21
+  due: 2027-01-14
+  confidence: 85
+  status: open
+- id: 2026-12-21-2
+  claim: TikTok will lodge an action at the EU General Court challenging the Commission's €1.91bn DSA fine by 15 March 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Colorado''s ADMT rules turn a legal presumption into a records test'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-21/
+  made: 2026-12-21
+  due: 2027-03-15
+  confidence: 80
+  status: open
+- id: 2026-12-21-3
+  claim: The European Parliament's ITRE and LIBE committees will hold their joint vote on the Digital Omnibus by 31 March 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Colorado''s ADMT rules turn a legal presumption into a records test'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-21/
+  made: 2026-12-21
+  due: 2027-03-31
+  confidence: 45
+  status: open
+- id: 2026-12-21-4
+  claim: Sweden's IMY will publish a new legal position on criminal-offence data replacing its revoked one by 30 June 2027.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Colorado''s ADMT rules turn a legal presumption into a records test'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-21/
+  made: 2026-12-21
+  due: 2027-06-30
+  confidence: 55
+  status: open
+- id: 2026-12-21-5
+  claim: The ESAs' Joint DORA Oversight will engage with the 19 designated critical ICT third-party providers throughout 2027 to assess their risk management and governance.
+  by: EBA, EIOPA and ESMA (European Supervisory Authorities)
+  role: EU financial supervisors
+  quote: As in 2026, the ESAs’ Joint DORA Oversight will engage with the CTPPs throughout 2027.
+  source:
+    title: EBA, EIOPA and ESMA designate 19 ICT third-party providers as critical based on their 2026 DORA designation
+    url: https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en
+  made: 2026-12-21
+  due: 2027-12-31
   status: open
