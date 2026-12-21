@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-21T00:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-21T00:24:59Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
 ## New items, last 48 hours (2)
 
@@ -13,8 +13,10 @@ Last run: **2026-12-21T00:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 78× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 79× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 
