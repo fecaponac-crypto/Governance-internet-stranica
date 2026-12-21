@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-21T00:25:11Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-21T03:17:38Z** · candidates 3 · scored 3 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$25.07** of $45 budget (481 calls)
+AI spend this month: **$25.07** of $45 budget (482 calls)
 
 ## This run
 
@@ -10,6 +10,9 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Archived generic thought-leadership essay on data engineering with no concrete governance development.
+- (2) Concerns an EU online harms fine on TikTok, a DSA matter rather than data governance, privacy or AI governance; outside portal scope.
+- (2) Privacy authorities warn about smart glasses recording people; has a privacy angle, though the excerpt is thin and seasonal in tone.
 - (1) Podcast promotion for a TechDispatch episode; event-style promotion.
 - (1) Research dataset announcement without governance angle.
 - (2) State social media law focused on design and phone use rather than data governance; weak angle.
@@ -22,6 +25,3 @@ _No drafts this run._
 - (2) Vendor-style marketing narrative on AI supply chain risk without concrete new facts.
 - (1) Advocacy blog on telecom security; not a governance development for data practitioners.
 - (1) Vendor-style how-to listicle on choosing a data platform to show business value; generic and promotional, not news.
-- (1) Vendor product marketing blog post without launch or acquisition news.
-- (1) Vendor product marketing blog post on reference data.
-- (1) Vendor marketing blog post on data quality without launch news.

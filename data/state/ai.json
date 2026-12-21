@@ -2246,6 +2246,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1e239bb963e6e0fb": {
+   "at": "2026-12-21T03:17:38Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Archived generic thought-leadership essay on data engineering with no concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1e2d59bf1e7f222c": {
    "at": "2026-11-24T11:10:42Z",
    "categories": [
@@ -6241,6 +6252,17 @@
    "importance": 1,
    "reason": "Political commentary on AI governance in Washington without concrete governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "4dfcf21a17d9d8a7": {
+   "at": "2026-12-21T03:17:38Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Privacy authorities warn about smart glasses recording people; has a privacy angle, though the excerpt is thin and seasonal in tone.",
+   "relevant": true,
    "same_story_as": null
   },
   "4e46f0ac52a237fa": {
@@ -16991,6 +17013,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d3550749a7828f06": {
+   "at": "2026-12-21T03:17:38Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Concerns an EU online harms fine on TikTok, a DSA matter rather than data governance, privacy or AI governance; outside portal scope.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d38fceab7d173d4f": {
    "at": "2026-10-29T00:18:36Z",
    "categories": [
@@ -20580,8 +20613,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 481,
-   "usd": 25.0732
+   "calls": 482,
+   "usd": 25.074
   }
  }
 }
