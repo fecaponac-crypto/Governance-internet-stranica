@@ -1,6 +1,6 @@
 ---
 title: "Bipartisan House bill would raise NIST's AI evaluation centre funding from $15m to $400m a year"
-date: 2026-12-21
+date: 2026-12-18
 dek: "Representatives Pat Ryan and Pat Harrigan say the Funding for AI Evaluations Act would let the federal centre that tests frontier models do so independently of developers. It sets no new duties for AI companies."
 whyItMatters: "The bill imposes no obligations, but more federal capacity for model testing could, if enacted, mean more independent evaluation evidence that AI governance teams can cite in pre-deployment and ongoing risk assessments. Teams should not treat external evaluations as a substitute for their own testing: results from controlled tests may not reflect behaviour on an organisation's own data and workflows. Keeping model evaluation records linked to the training or input data and the intended use makes it easier to incorporate such external evidence later."
 categories: [ai-governance, regulation, ai-industry]
@@ -26,8 +26,8 @@ card:
   caption: "Proposed annual funding for NIST's AI evaluation centre, up from $15m"
 ---
 
-US Representatives Pat Ryan (Democrat, New York) and Pat Harrigan (Republican, North Carolina) have introduced the **Funding for AI Evaluations Act**, a bipartisan bill to expand funding for the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI), which sits within NIST.
+US Representatives Pat Ryan (Democrat, New York) and Pat Harrigan (Republican, North Carolina) have introduced the **Funding for AI Evaluations Act**, a bipartisan bill to expand funding for the NIST centre that tests frontier AI models. The sponsors' release calls it the Center for Advancing Innovation and Standards for Super Intelligence (CAISSI); Harrigan and supporters quoted in it also use its earlier name, the Center for AI Standards and Innovation (CAISI).
 
-According to the lawmakers, the bill would lift the centre's budget from $15 million to **$400 million**. CDO Magazine reports that the bill was introduced on 17 December, that the sum would be authorised for fiscal year 2027 and each year after, and that the centre works with developers to test advanced models, find vulnerabilities and develop technical standards.
+According to the lawmakers, the bill would lift the centre's budget from $15 million to **$400 million**. CDO Magazine reports that the bill was introduced on 17 December and announced the next day, that the sum would be authorised for fiscal year 2027 and each year after, and that the centre works with developers to test advanced models, find vulnerabilities and develop technical standards.
 
-The sponsors describe CAISSI as the only government body able to evaluate frontier models. The bill is at the introduced stage and, according to CDO Magazine, creates no new requirements for AI developers.
+The sponsors describe the centre as the only government body able to evaluate frontier models. Encode AI, which backs the bill, puts its current funding from Congress at $10 million. The bill is at the introduced stage and, according to CDO Magazine, creates no new requirements for AI developers.
