@@ -1,28 +1,28 @@
-Data Governance Signal — week 13 Dec – 19 Dec 2026
+Data Governance Signal — week 14 Dec – 20 Dec 2026
 
-Visits:      205  (-2% on the week before: 210)
-Page views:  224  (+7% on the week before: 210)
+Visits:      216  (+3% on the week before: 210)
+Page views:  235  (+12% on the week before: 210)
 
 Most read:
     15  /news/gov-uk-one-login-admin-access-flaw-still-unfixed-18-months-after-red-t/
+    11  /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/
     11  /opinion/
-    10  /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/
+     9  /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/
      8  /
-     8  /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/
 
 Countries:
-    48  US
-    31  SG
-    30  CN
+    52  US
+    39  SG
+    24  CN
     15  HR
     13  DE
 
 Where visitors came from:
-   191  (direct)
+   204  (direct)
     19  datagovernancesignal.com
      7  chatgpt.com
-     3  m.baidu.com
      2  www.aocr.org
+     1  m.baidu.com
 
 Published this week: 38 stories
   - At least 22 brands in Britain report cyber incidents in 10 days, many via shared suppliers
