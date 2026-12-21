@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-21T15:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 10
+Last run: **2026-12-21T18:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 6
 
-## New items, last 48 hours (19)
+## New items, last 48 hours (25)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | IAPP — International Association of Privacy Professionals | [Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks](https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks) |
+| 2026-12-21 | IAPP — International Association of Privacy Professionals | [CalPrivacy launches recruitment for next executive director](https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director) |
 | 2026-12-21 | IAPP — International Association of Privacy Professionals | [Planning for systems to fail: Cyber resiliency in the age of AI](https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai) |
 | 2026-12-21 | Inside Privacy (Covington & Burling) | [Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act](https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/) |
 
@@ -15,6 +17,9 @@ Last run: **2026-12-21T15:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | Future of Privacy Forum | [Year in Review 2026](https://fpf.org/blog/year-in-review-2026/) |
+| 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These 5 Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-5-questions/) |
+| 2026-12-21 | DAMA International | [2026 Annual Report Released: Groundwork for Growth](https://dama.org/2026/12/21/2026-annual-report-groundwork-for-growth/) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence How to Design Agentic AI Workflows That Solve the Right Problems](https://www.cdomagazine.tech/aiml/how-to-design-agentic-ai-workflows-that-solve-the-right-problems) |
 | 2026-12-21 | Future of Privacy Forum | [Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027](https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/) |
 | 2026-12-21 | AEPD — Spanish Data Protection Agency | [La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los) |
@@ -32,6 +37,7 @@ Last run: **2026-12-21T15:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
 | 2026-12-21 | Precisely Blog | [With AI, even Santa has to sort out his data first](https://www.precisely.com/blog/ai-ready-data/with-ai-even-santa-has-to-sort-out-his-data-first/) |
 | 2026-12-21 | AlgorithmWatch | [Zukunft D fragt: Was brauchen Aktive vor Ort?](https://algorithmwatch.org/de/zukunftd-was-brauchen-aktive/) |
 | 2026-12-21 | The Record (Recorded Future News) | [Rail operator Eurostar discloses data breach involving third-party software provider](https://therecord.media/eurostar-cyberattack-europe-trains) |
@@ -41,7 +47,7 @@ Last run: **2026-12-21T15:17:30Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 85× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 86× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
