@@ -1,19 +1,19 @@
 # Drafts report
 
-Last run: **2026-12-21T21:05:59Z** · candidates 5 · scored 5 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-21T21:17:46Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$26.77** of $45 budget (511 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **New York DFS seeks views on consumer-facing AI agents, from audit trails to reuse of prompt data** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/322
+_No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) Practitioner interview on business data acumen and data management operating model; generic but from specialist media with some practical angle.
+- (1) General AI science feature without a data governance angle.
 - (1) Vendor marketing listicle on AI in healthcare with no data governance angle.
 - (1) Vendor marketing blog on consent and preference data with no genuine launch or research.
-- (1) General AI science feature without a data governance angle.
+- (2) Practitioner interview on business data acumen and data management operating model; generic but from specialist media with some practical angle.
 - (2) Explains DCAT-US 3.0 metadata compliance gaps for federal data catalogues; practical but vendor-authored.
 - (1) Association annual report announcement; no governance substance.
 - (1) Hiring news for a regulator's executive director; not a governance development.
