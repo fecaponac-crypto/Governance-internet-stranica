@@ -697,3 +697,25 @@ class KeyExpiryTest(unittest.TestCase):
             self.assertIn("in 1 day", draft.key_expiry_warning(date(2027, 3, 30)))
             self.assertIn("in 7 days", draft.key_expiry_warning(date(2027, 3, 24)))
             self.assertIn("has expired", draft.key_expiry_warning(date(2027, 4, 2)))
+
+
+class SameSourceDuplicateTest(unittest.TestCase):
+    def test_draft_citing_a_recent_storys_document_as_primary_is_covered(self):
+        today = draft.date.today().isoformat()
+        old = {"slug": "nydfs", "title": "New York DFS seeks information on consumer-facing AI agents in financial services",
+               "date": today, "institutions": [], "legislation": [], "case": None,
+               "sources": [draft.source_key("https://www.dfs.ny.gov/industry-guidance/industry-letters/il20261203-RFI")]}
+        new = {"title": "New York DFS seeks views on consumer-facing AI agents, from audit trails to reuse of prompt data",
+               "institutions": [], "legislation": [], "enforcement": None,
+               "sources": [{"is_primary": True, "url": "https://dfs.ny.gov/industry-guidance/industry-letters/il20261203-RFI/?utm_source=x"},
+                           {"is_primary": False, "url": "https://www.forrester.com/blogs/some-post/"}]}
+        self.assertEqual(draft.already_covered(new, [old])["slug"], "nydfs")
+        # The same document with little title overlap is a later development or an analysis: kept.
+        self.assertIsNone(draft.already_covered({**new, "title": "Completely different wording about agents"}, [old]))
+        # Only the primary source counts: sharing a secondary source is not enough.
+        secondary = {**new, "sources": [{"is_primary": False, "url": new["sources"][0]["url"]}]}
+        self.assertIsNone(draft.already_covered(secondary, [old]))
+        # An old story on the same document no longer blocks a new development.
+        self.assertIsNone(draft.already_covered(new, [{**old, "date": "2025-01-01"}]))
+        # An editor's pick is not stopped by a shared source.
+        self.assertIsNone(draft.already_covered(new, [old], editor_pick=True))

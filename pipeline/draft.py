@@ -189,8 +189,20 @@ def existing_articles() -> list[dict]:
         e = meta.get("enforcement") or {}
         out.append({"slug": path.stem, "title": meta["title"], "date": str(meta["date"]),
                     "institutions": meta.get("institutions") or [], "legislation": meta.get("legislation") or [],
-                    "case": case_key(e) if e else None})
+                    "case": case_key(e) if e else None,
+                    "sources": sorted({u for s in meta.get("sources") or [] if (u := source_key(s.get("url")))})})
     return out
+
+
+def source_key(url) -> str | None:
+    """A source URL reduced to host and path, so tracking parameters, a fragment, 'www.' or a trailing
+    slash do not hide that two stories rest on the same document."""
+    if not url:
+        return None
+    from urllib.parse import urlsplit
+    u = urlsplit(str(url).strip())
+    host = u.netloc.lower().removeprefix("www.")
+    return f"{host}{u.path.rstrip('/').lower()}" if host else None
 
 
 SAME_STORY_TITLE = 0.45  # title overlap above which a new draft repeats a story we have (largest unrelated pair: 0.32)
@@ -199,6 +211,14 @@ SAME_STORY_TITLE = 0.45  # title overlap above which a new draft repeats a story
 # the closest unrelated pair on a shared law or institution was 0.19).
 SAME_TOPIC_TITLE = 0.22
 SAME_TOPIC_DAYS = 21
+# A draft whose primary source is a document one of our recent stories already cites repeats that story,
+# however its title is worded (missed on 21 Dec 2026: a Forrester blog led twice to a redraft of the
+# 7 December NYDFS agentic-AI story, both times citing the same DFS industry letter as primary).
+SAME_SOURCE_DAYS = 60
+# ...but only with some title overlap too: a later development (the DWP attack confirmed as AI-enabled) or an
+# analysis of a document we covered (Covington on the Council's Omnibus mandate) can cite the same page and is
+# a new story; those pairs overlapped 0.21-0.27, the NYDFS repeats 0.44.
+SAME_SOURCE_TITLE = 0.35
 
 
 def case_key(e: dict) -> str:
@@ -224,6 +244,7 @@ def already_covered(d: dict, others: list[dict], editor_pick: bool = False) -> d
     mine = title_tokens(d["title"])
     case = already_covered_key(d)
     topics = set(d.get("institutions") or []) | set(d.get("legislation") or [])
+    primaries = {k for s in d.get("sources") or [] if s.get("is_primary") and (k := source_key(s.get("url")))}
     today = date.today()
     for o in others:
         overlap = jaccard(mine, title_tokens(o["title"]))
@@ -231,9 +252,13 @@ def already_covered(d: dict, others: list[dict], editor_pick: bool = False) -> d
             return o
         shared = topics & (set(o.get("institutions") or []) | set(o.get("legislation") or []))
         try:
-            recent = abs((today - date.fromisoformat(str(o.get("date") or today.isoformat())[:10])).days) <= SAME_TOPIC_DAYS
+            age = abs((today - date.fromisoformat(str(o.get("date") or today.isoformat())[:10])).days)
         except ValueError:
-            recent = True
+            age = 0
+        recent = age <= SAME_TOPIC_DAYS
+        if (primaries & set(o.get("sources") or []) and age <= SAME_SOURCE_DAYS and overlap >= SAME_SOURCE_TITLE
+                and not editor_pick):
+            return o
         # Two enforcement actions with different case keys (action, date, authority) are different
         # stories even when the same regulator and similar words ("fines", "EUR") appear in both titles.
         other_case = bool(case and o.get("case") and o.get("case") != case)
@@ -1512,7 +1537,8 @@ def run(args) -> dict:
                     record.update(decision="drafted", draft=slug, pr=pr)
                 drafted_now.append({"slug": slug, "title": d["title"], "case": already_covered_key(d),
                                     "institutions": d.get("institutions") or [], "legislation": d.get("legislation") or [],
-                                    "date": date.today().isoformat()})
+                                    "date": date.today().isoformat(),
+                                    "sources": sorted({k for s in d.get("sources") or [] if (k := source_key(s.get("url")))})})
                 summary["drafted"] += 1
                 mark = ("ℹ️ not fact-checked" if check.get("skipped") else
                         "✅" if not check["flagged"] else f"⚠️ {len(check['flagged'])} claims to check")
