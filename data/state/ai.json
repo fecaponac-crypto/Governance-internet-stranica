@@ -1223,6 +1223,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "10f7e4f30134d3fe": {
+   "at": "2026-12-21T21:05:59Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General AI science feature without a data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "111b66d97ab01eca": {
    "at": "2026-11-09T12:18:30Z",
    "categories": [],
@@ -2267,6 +2276,15 @@
    "primary_found": true,
    "reason": "Legislative text extending CISA 2015 information-sharing protections and proposed 10-year reauthorization affects organisations' cyber data sharing obligations; primary-source legal analysis.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "1df2f13728d9fbd1": {
+   "at": "2026-12-21T21:05:59Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing listicle on AI in healthcare with no data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "1e1b3dea5c7d74b5": {
@@ -3734,6 +3752,15 @@
    "primary_found": true,
    "reason": "EPIC release of FOIA-obtained CISA report confirming critical telecom network vulnerabilities; original source for this story.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "2f999bb4b2b683da": {
+   "at": "2026-12-21T21:05:59Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing blog on consent and preference data with no genuine launch or research.",
+   "relevant": false,
    "same_story_as": null
   },
   "2fdab4abb5f338b9": {
@@ -6841,6 +6868,22 @@
    "importance": 1,
    "reason": "Wildlife crossing map; no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "533b76cf7e3c26c0": {
+   "at": "2026-12-21T21:05:59Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "new-york-dfs-seeks-views-on-consumer-facing-ai-agents-from-audit-trail",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/322",
+   "primary_found": true,
+   "reason": "Analyst guidance on building AI governance councils, referencing NYDFS RFI on consumer-facing agentic AI; practical but partly generic thought leadership.",
+   "relevant": true,
    "same_story_as": null
   },
   "539baa70c0329832": {
@@ -12009,6 +12052,17 @@
    "importance": 1,
    "reason": "Court ceremony for new European prosecutors; no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "9684b5a4f7cc3180": {
+   "at": "2026-12-21T21:05:59Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Practitioner interview on business data acumen and data management operating model; generic but from specialist media with some practical angle.",
+   "relevant": true,
    "same_story_as": null
   },
   "96b56f9e6d82185d": {
@@ -20886,8 +20940,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 508,
-   "usd": 26.6015
+   "calls": 511,
+   "usd": 26.7713
   }
  }
 }
