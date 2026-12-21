@@ -74,6 +74,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "014d33d7b751524a": {
+   "at": "2026-12-21T09:17:42Z",
+   "categories": [
+    "ai-governance",
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Practical framework on operationalising AI governance from a specialist data media outlet; excerpt is thin, so rated as worth knowing rather than a concrete guidance piece.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "016a84ead6e34f50": {
    "at": "2026-11-10T14:57:08Z",
    "categories": [
@@ -20613,8 +20625,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 483,
-   "usd": 25.3888
+   "calls": 484,
+   "usd": 25.3895
   }
  }
 }

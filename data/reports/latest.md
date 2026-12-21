@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-21T06:17:37Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-21T09:17:29Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (3)
+## New items, last 48 hours (4)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | DATAVERSITY | [Operationalizing AI Governance: A Practical Six-Stage Framework](https://www.dataversity.net/articles/operationalizing-ai-governance-a-practical-six-stage-framework/) |
 | 2026-12-21 | Euractiv | [EU’s TikTok penalty points to a wider social media design reset](https://www.rapporteur.com/news/eus-tiktok-penalty-points-to-a-wider-social-media-design-reset/) |
 | 2026-12-20 | POLITICO Europe — Technology | [Santa bringing smart glasses? Privacy authorities have a warning for you.](https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 
@@ -19,8 +20,8 @@ Last run: **2026-12-21T06:17:37Z** · sources checked: 81 · failed: 1 · new it
 
 ## Source problems
 
-- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 81× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **California Privacy Protection Agency (CalPrivacy)** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
+- **ISO — News** — failed 82× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
