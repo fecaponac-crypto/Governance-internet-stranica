@@ -131,7 +131,12 @@
     url: https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai
   made: 2026-11-02
   due: 2026-12-02
-  status: open
+  status: void
+  resolved: 2026-12-21
+  evidence:
+    title: 'Autoriteit Persoonsgegevens: AP informeert incassobureaus over verantwoorde inzet AI (announcement; no follow-up published)'
+    url: https://autoriteitpersoonsgegevens.nl/actueel/ap-informeert-incassobureaus-over-verantwoorde-inzet-ai
+  note: The roundtable was a closed meeting and no public record shows whether it took place, so it cannot be judged.
 - id: 2026-11-02-5
   claim: Under New York's new law, minors will no longer have access to companion chatbots that pose as friends or partners.
   by: Kathy Hochul
@@ -458,7 +463,12 @@
     url: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/?bc=DB
   made: 2026-12-07
   due: 2026-12-14
-  status: open
+  status: partly
+  resolved: 2026-12-21
+  evidence:
+    title: 'Salesforce: Salesforce in Claude is generally available (15 December 2026)'
+    url: https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/
+  note: General availability came on 15 December, one day after the 14 December target.
 - id: 2026-12-07-8
   claim: Amazon's Trainium4 chip will launch in 2027.
   by: Amazon
