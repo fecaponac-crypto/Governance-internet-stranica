@@ -2,7 +2,7 @@
 title: "EDPB approves CNIL-led 'GDPR Processor' certification as a European data protection seal"
 date: 2026-12-21
 dek: "The 76 criteria cover processing from contract to end of service, plus a 26-criterion security baseline. Certificates will last three years, but accredited certification bodies are not yet in place."
-whyItMatters: "Controllers will be able to rely on a processor's certificate to show 'sufficient guarantees' at contracting stage; in the CNIL's consultation, processors complained of having to fill in assessment questionnaires that differ from one client to another. Procurement and privacy teams should compare their vendor due-diligence checklists with the 76 criteria and the 26-point security baseline, which the CNIL says can already be used as a compliance 'recipe'. Processors should note that every candidate must appoint a DPO and that permitted security derogations require enhanced transparency towards the controller."
+whyItMatters: "Controllers will be able to rely on a processor's certificate to show 'sufficient guarantees' at contracting stage; in the CNIL's consultation, processors complained of having to fill in assessment questionnaires that differ from one client to another. Procurement and privacy teams should compare their vendor due-diligence checklists with the 76 criteria and the 26-point security baseline; the CNIL says the whole scheme can already be used as a compliance 'recipe'. Processors should note that every candidate must appoint a DPO and that permitted security derogations require enhanced transparency towards the controller."
 categories: [privacy, regulation, security]
 institutions: [edpb, cnil]
 legislation: [eu-gdpr]
@@ -25,7 +25,7 @@ sources:
     title: "Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun"
     url: "https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd"
     primary: true
-related: []
+related: [edpb-narrows-gdpr-article-10-to-data-about-criminal-proceedings-not-me]
 card:
   figure: "76 criteria"
   caption: "Requirements processors must meet for the EDPB-approved 'GDPR Processor' seal"
