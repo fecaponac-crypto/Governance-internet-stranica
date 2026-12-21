@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-21T03:17:38Z** · candidates 3 · scored 3 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-21T06:17:49Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$25.07** of $45 budget (482 calls)
+AI spend this month: **$25.39** of $45 budget (483 calls)
 
 ## This run
 
@@ -11,8 +11,8 @@ _No drafts this run._
 ## Recently skipped by triage
 
 - (1) Archived generic thought-leadership essay on data engineering with no concrete governance development.
-- (2) Concerns an EU online harms fine on TikTok, a DSA matter rather than data governance, privacy or AI governance; outside portal scope.
 - (2) Privacy authorities warn about smart glasses recording people; has a privacy angle, though the excerpt is thin and seasonal in tone.
+- (2) Concerns an EU online harms fine on TikTok, a DSA matter rather than data governance, privacy or AI governance; outside portal scope.
 - (1) Podcast promotion for a TechDispatch episode; event-style promotion.
 - (1) Research dataset announcement without governance angle.
 - (2) State social media law focused on design and phone use rather than data governance; weak angle.
