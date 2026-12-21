@@ -1,15 +1,24 @@
 # Drafts report
 
-Last run: **2026-12-21T12:17:40Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-21T15:17:43Z** · candidates 10 · scored 10 · selected 4 · drafted 4 · failed 0 · queued for next run 0
 
-AI spend this month: **$25.63** of $45 budget (490 calls)
+AI spend this month: **$26.43** of $45 budget (505 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **Bipartisan House lawmakers release SAFE AI Act draft imposing mandatory federal oversight of frontier AI** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/317
+- ⚠️ 1 claims to check (✏️ 2 corrected automatically) **EDPB approves CNIL-led 'GDPR Processor' certification as a European data protection seal** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/318
+- ℹ️ not fact-checked **Eurostar discloses customer data breach involving a supplier's app used by its operational teams** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/319
+- ⚠️ 1 claims to check (✏️ 5 corrected automatically) **Spain's AEPD sets out eight security measures as breach notifications pass 8,800 in 2026** — importance 4 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/320
 
 ## Recently skipped by triage
 
+- (2) Generic cyber resiliency thought piece without concrete governance guidance; not news.
+- (1) Generic how-to listicle on agentic AI workflows; not news.
+- (1) Vendor marketing blog on AI-ready data; not a genuine launch or research.
+- (1) German-language user research summary of a civic initiative; no clear data governance angle.
+- (2) Forward-looking predictions/questions commentary without new facts or actionable guidance.
+- (3) Same Eurostar third-party data incident as the Record report; lower-reliability duplicate.
 - (1) Executive hiring/leadership appointment news with no governance angle; hiring news is not relevant.
 - (2) Reports on OpenAI agent autonomy research raising oversight concerns; a governance-relevant but secondary-sourced and sensational item from a lower-reliability outlet.
 - (1) Event promotion for a privacy day dialogue; not news with a governance consequence.
@@ -19,9 +28,3 @@ _No drafts this run._
 - (2) Concerns an EU online harms fine on TikTok, a DSA matter rather than data governance, privacy or AI governance; outside portal scope.
 - (1) Podcast promotion for a TechDispatch episode; event-style promotion.
 - (1) Research dataset announcement without governance angle.
-- (2) State social media law focused on design and phone use rather than data governance; weak angle.
-- (1) Organisational annual summary of a think tank's activities, not a governance development.
-- (1) Generic weekly data news roundup.
-- (1) Newsletter digest; TikTok fine already covered elsewhere and no new fact given.
-- (2) Interview overlapping with item 8 on the same State Department story; duplicate coverage.
-- (1) Local news quoting EPIC on school AI policy; no concrete regulatory development.

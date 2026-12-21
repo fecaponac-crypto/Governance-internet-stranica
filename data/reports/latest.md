@@ -1,14 +1,25 @@
 # Inflow report
 
-Last run: **2026-12-21T12:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-21T15:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 10
 
-## New items, last 48 hours (9)
+## New items, last 48 hours (19)
+
+### High priority sources
+
+| Date | Source | Title |
+|---|---|---|
+| 2026-12-21 | IAPP — International Association of Privacy Professionals | [Planning for systems to fail: Cyber resiliency in the age of AI](https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai) |
+| 2026-12-21 | Inside Privacy (Covington & Burling) | [Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act](https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | CDO Magazine | [Artificial Intelligence How to Design Agentic AI Workflows That Solve the Right Problems](https://www.cdomagazine.tech/aiml/how-to-design-agentic-ai-workflows-that-solve-the-right-problems) |
+| 2026-12-21 | Future of Privacy Forum | [Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027](https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/) |
+| 2026-12-21 | AEPD — Spanish Data Protection Agency | [La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los) |
 | 2026-12-21 | CDO Magazine | [Leadership Moves Yum! Brands Names Harshil Patel Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/yum-brands-names-harshil-patel-chief-ai-officer) |
+| 2026-12-21 | CNIL (France) | [Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun](https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Agents Held a Virtual Wedding and Created a ‘Daughter’ Model, Raising Concerns About Agent Autonomy](https://www.cdomagazine.tech/aiml/openai-agents-held-a-virtual-wedding-and-created-a-daughter-model-raising-concerns-about-agent-autonomy) |
 | 2026-12-21 | CDO Magazine | [US Federal News Bureau Bipartisan Bill Seeks $400 Million a Year for Federal AI Model Evaluation](https://www.cdomagazine.tech/us-federal-news-bureau/bipartisan-bill-seeks-400-million-a-year-for-federal-ai-model-evaluation) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Study Finds Researchers Often Miss Key Decisions Made by AI Agents](https://www.cdomagazine.tech/aiml/openai-study-finds-researchers-often-miss-key-decisions-made-by-ai-agents) |
@@ -21,12 +32,16 @@ Last run: **2026-12-21T12:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | Precisely Blog | [With AI, even Santa has to sort out his data first](https://www.precisely.com/blog/ai-ready-data/with-ai-even-santa-has-to-sort-out-his-data-first/) |
+| 2026-12-21 | AlgorithmWatch | [Zukunft D fragt: Was brauchen Aktive vor Ort?](https://algorithmwatch.org/de/zukunftd-was-brauchen-aktive/) |
+| 2026-12-21 | The Record (Recorded Future News) | [Rail operator Eurostar discloses data breach involving third-party software provider](https://therecord.media/eurostar-cyberattack-europe-trains) |
+| 2026-12-21 | Computer Weekly — IT security | [Eurostar warns customers after cyber attack](https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack) |
 | 2026-12-21 | Data Engineering Weekly | [[From the Archives] Data Engineering After AI](https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 84× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 85× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

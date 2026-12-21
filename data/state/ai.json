@@ -2208,6 +2208,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1d460ddfb73f9ec4": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 3,
+   "reason": "Same Eurostar third-party data incident as the Record report; lower-reliability duplicate.",
+   "relevant": false,
+   "same_story_as": "item:4607a28f0db9feb5"
+  },
   "1d74e8f145eb674c": {
    "at": "2026-11-11T12:17:55Z",
    "categories": [
@@ -4754,6 +4765,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "3de915dfe5840250": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "security",
+    "privacy"
+   ],
+   "claims": 15,
+   "decision": "drafted",
+   "draft": "spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/320",
+   "primary_found": false,
+   "reason": "AEPD official recommendations on protecting personal data against intensified cyberattacks, including eight measures for controllers; practical regulator guidance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3dfd33e7b86f7b41": {
    "at": "2026-10-29T21:19:01Z",
    "categories": [
@@ -5380,6 +5408,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "43ecc68a879bd52c": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "bipartisan-house-lawmakers-release-safe-ai-act-draft-imposing-mandator",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/317",
+   "primary_found": true,
+   "reason": "Bipartisan discussion draft of federal AI evaluation oversight regime; a legislative process step on a pending US AI law that would change obligations.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "43f64484642110ba": {
    "at": "2026-12-08T15:17:38Z",
    "categories": [
@@ -5643,6 +5688,22 @@
    "reason": "Same DPC Tinder fine already covered in existing article.",
    "relevant": false,
    "same_story_as": "irish-dpc-fines-tinder-owner-match-group-11-million-over-incomplete-do"
+  },
+  "4607a28f0db9feb5": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "eurostar-discloses-customer-data-breach-involving-a-supplier-s-app-use",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/319",
+   "primary_found": true,
+   "reason": "Eurostar breach via third-party software provider; best source is the Record report but it duplicates the Computer Weekly item, so this is the primary item.",
+   "relevant": true,
+   "same_story_as": null
   },
   "461b8bc82c16192f": {
    "at": "2026-11-02T21:18:27Z",
@@ -7831,6 +7892,17 @@
    "importance": 2,
    "reason": "Funding round for AI agent data-workload platform; a notable market development for data platforms, low-tier reliability source.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "63b6c9db5e5f8e80": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Generic cyber resiliency thought piece without concrete governance guidance; not news.",
+   "relevant": false,
    "same_story_as": null
   },
   "6427d9e86ddfca62": {
@@ -10902,6 +10974,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "8a885ba858af8ea0": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic how-to listicle on agentic AI workflows; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "8a8c1a01fdd389d5": {
    "at": "2026-11-24T11:10:42Z",
    "categories": [],
@@ -11251,6 +11334,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Generic thought-leadership on privacy business value; no concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "906e05938d91ddde": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "German-language user research summary of a civic initiative; no clear data governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -16373,6 +16467,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "cbeead6da0f3eec7": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Forward-looking predictions/questions commentary without new facts or actionable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "cc226689f08bb1f0": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -17477,6 +17583,23 @@
    "importance": 2,
    "reason": "Opinion piece on Pentagon AI reliance and bad data; generic commentary, and the GAO Pentagon responsible AI office story already covers the Pentagon governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "d86b70fa6fdc4a99": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 23,
+   "decision": "drafted",
+   "draft": "edpb-approves-cnil-led-gdpr-processor-certification-as-a-european-data",
+   "flagged": 1,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/318",
+   "primary_found": false,
+   "reason": "EDPB approval of the European GDPR processor certification, a new trust label with practical compliance consequences for processors.",
+   "relevant": true,
    "same_story_as": null
   },
   "d87786d159ac8142": {
@@ -19565,6 +19688,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "f241d0e5df93d716": {
+   "at": "2026-12-21T15:17:43Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing blog on AI-ready data; not a genuine launch or research.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "f25def9a3bd14e95": {
    "at": "2026-11-05T15:18:33Z",
    "categories": [
@@ -20687,8 +20821,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 490,
-   "usd": 25.6286
+   "calls": 505,
+   "usd": 26.4335
   }
  }
 }
