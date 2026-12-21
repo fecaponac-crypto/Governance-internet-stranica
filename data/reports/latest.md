@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-21T18:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 6
+Last run: **2026-12-21T21:05:45Z** · sources checked: 81 · failed: 1 · new items this run: 5
 
-## New items, last 48 hours (25)
+## New items, last 48 hours (30)
 
 ### High priority sources
 
@@ -17,8 +17,12 @@ Last run: **2026-12-21T18:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | CDO Magazine | [Data Management Bridging Machine Speed and Human Speed: Huntington’s Ursula Cottone on Building Business Data Acumen](https://www.cdomagazine.tech/data-management/bridging-machine-speed-and-human-speed-huntingtons-ursula-cottone-on-building-business-data-acumen) |
+| 2026-12-21 | Alation Blog | [December 21, 2026 How AI is Revolutionizing Healthcare: Top Use Cases Transforming the Industry Discover how AI is transforming healthcare with real-world use cases. From diagnostics to patient care, explore the top AI applications reshaping the industry. Read More](https://www.alation.com/blog/ai-healthcare-top-use-cases/) |
+| 2026-12-21 | OneTrust Blog | [Why Your Customer Preference Data Isn't Improving Marketing Performance Consent & Preferences](https://www.onetrust.com/blog/why-your-customer-preference-data-isnt-improving-marketing-performance/) |
 | 2026-12-21 | Future of Privacy Forum | [Year in Review 2026](https://fpf.org/blog/year-in-review-2026/) |
 | 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These 5 Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-5-questions/) |
+| 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These Five Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-five-questions/) |
 | 2026-12-21 | DAMA International | [2026 Annual Report Released: Groundwork for Growth](https://dama.org/2026/12/21/2026-annual-report-groundwork-for-growth/) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence How to Design Agentic AI Workflows That Solve the Right Problems](https://www.cdomagazine.tech/aiml/how-to-design-agentic-ai-workflows-that-solve-the-right-problems) |
 | 2026-12-21 | Future of Privacy Forum | [Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027](https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/) |
@@ -37,6 +41,7 @@ Last run: **2026-12-21T18:17:30Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
 | 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
 | 2026-12-21 | Precisely Blog | [With AI, even Santa has to sort out his data first](https://www.precisely.com/blog/ai-ready-data/with-ai-even-santa-has-to-sort-out-his-data-first/) |
 | 2026-12-21 | AlgorithmWatch | [Zukunft D fragt: Was brauchen Aktive vor Ort?](https://algorithmwatch.org/de/zukunftd-was-brauchen-aktive/) |
@@ -47,7 +52,7 @@ Last run: **2026-12-21T18:17:30Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 86× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 87× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

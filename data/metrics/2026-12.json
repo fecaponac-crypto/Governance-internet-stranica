@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-21T18:18:13Z",
+ "updated": "2026-12-21T21:06:33Z",
  "portal": {
   "published_total": 289,
   "published_this_month": 109,
@@ -12,29 +12,29 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 682,
-  "runs": 213,
-  "runs_with_failed_sources": 110,
+  "items_collected": 687,
+  "runs": 214,
+  "runs_with_failed_sources": 111,
   "triage_decisions": {
-   "skipped": 530,
-   "drafted": 114,
+   "skipped": 534,
+   "drafted": 115,
    "failed": 18,
    "duplicate": 21
   },
-  "ai_spend_usd": 26.6015,
+  "ai_spend_usd": 26.7713,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
   "drafts_published": 109,
-  "drafts_rejected": 4
+  "drafts_rejected": 5
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 690,
-  "visits": 650,
+  "page_views": 700,
+  "visits": 660,
   "bots_excluded": true,
   "by_day": [
    {
@@ -129,8 +129,8 @@
    },
    {
     "date": "2026-12-21",
-    "page_views": 50,
-    "visits": 50
+    "page_views": 60,
+    "visits": 60
    }
   ],
   "top_pages": [
@@ -143,7 +143,23 @@
     "page_views": 30
    },
    {
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    },
    {
@@ -155,30 +171,14 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 20
-   },
-   {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/opinion/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 180
+    "page_views": 190
    },
    {
     "countryName": "SG",
@@ -220,7 +220,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 630
+    "page_views": 640
    },
    {
     "refererHost": "datagovernancesignal.com",
