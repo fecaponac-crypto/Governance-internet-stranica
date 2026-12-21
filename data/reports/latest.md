@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-21T10:40:20Z** · sources checked: 81 · failed: 2 · new items this run: 4
+Last run: **2026-12-21T12:17:30Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
-## New items, last 48 hours (8)
+## New items, last 48 hours (9)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | CDO Magazine | [Leadership Moves Yum! Brands Names Harshil Patel Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/yum-brands-names-harshil-patel-chief-ai-officer) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Agents Held a Virtual Wedding and Created a ‘Daughter’ Model, Raising Concerns About Agent Autonomy](https://www.cdomagazine.tech/aiml/openai-agents-held-a-virtual-wedding-and-created-a-daughter-model-raising-concerns-about-agent-autonomy) |
 | 2026-12-21 | CDO Magazine | [US Federal News Bureau Bipartisan Bill Seeks $400 Million a Year for Federal AI Model Evaluation](https://www.cdomagazine.tech/us-federal-news-bureau/bipartisan-bill-seeks-400-million-a-year-for-federal-ai-model-evaluation) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Study Finds Researchers Often Miss Key Decisions Made by AI Agents](https://www.cdomagazine.tech/aiml/openai-study-finds-researchers-often-miss-key-decisions-made-by-ai-agents) |
@@ -24,8 +25,8 @@ Last run: **2026-12-21T10:40:20Z** · sources checked: 81 · failed: 2 · new it
 
 ## Source problems
 
-- **California Privacy Protection Agency (CalPrivacy)** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://cppa.ca.gov/announcements/`
-- **ISO — News** — failed 83× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
+- **ISO — News** — failed 84× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

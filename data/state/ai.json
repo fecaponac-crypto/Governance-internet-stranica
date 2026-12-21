@@ -8155,6 +8155,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "678d3db0f1bc67be": {
+   "at": "2026-12-21T12:17:40Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive hiring/leadership appointment news with no governance angle; hiring news is not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "67af8d419f3241be": {
    "at": "2026-12-11T12:17:28Z",
    "categories": [
@@ -20678,8 +20687,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 489,
-   "usd": 25.6279
+   "calls": 490,
+   "usd": 25.6286
   }
  }
 }
