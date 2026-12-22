@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-22T03:18:51Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-22T06:17:46Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**670 visits · 720 page views** this month (bots excluded)
+**680 visits · 730 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -27,24 +27,24 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-19 | 20 | 20 |
 | 2026-12-20 | 30 | 30 |
 | 2026-12-21 | 60 | 70 |
-| 2026-12-22 | 10 | 10 |
+| 2026-12-22 | 20 | 20 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
-- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
-- / — 20
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
+- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
+- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 
 ## Countries
 
-- US — 200
+- US — 210
 - SG — 110
 - CN — 70
 - DE — 40
@@ -57,6 +57,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 650
+- (direct) — 660
 - datagovernancesignal.com — 50
 - www.aocr.org — 20

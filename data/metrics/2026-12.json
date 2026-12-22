@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T03:18:51Z",
+ "updated": "2026-12-22T06:17:46Z",
  "portal": {
   "published_total": 289,
   "published_this_month": 109,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 690,
-  "runs": 218,
-  "runs_with_failed_sources": 115,
+  "runs": 219,
+  "runs_with_failed_sources": 116,
   "triage_decisions": {
    "skipped": 536,
    "drafted": 116,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 720,
-  "visits": 670,
+  "page_views": 730,
+  "visits": 680,
   "bots_excluded": true,
   "by_day": [
    {
@@ -134,8 +134,8 @@
    },
    {
     "date": "2026-12-22",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -148,11 +148,11 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
@@ -160,30 +160,30 @@
     "page_views": 20
    },
    {
+    "requestPath": "/news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/",
+    "page_views": 20
+   },
+   {
     "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 20
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 200
+    "page_views": 210
    },
    {
     "countryName": "SG",
@@ -225,7 +225,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 650
+    "page_views": 660
    },
    {
     "refererHost": "datagovernancesignal.com",
