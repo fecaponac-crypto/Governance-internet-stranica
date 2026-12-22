@@ -1,39 +1,39 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T15:21:41Z",
+ "updated": "2026-12-22T18:19:35Z",
  "portal": {
-  "published_total": 291,
-  "published_this_month": 111,
+  "published_total": 295,
+  "published_this_month": 115,
   "published_this_month_by_importance": {
    "2": 15,
-   "4": 27,
-   "3": 69
+   "4": 28,
+   "3": 72
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 707,
-  "runs": 223,
-  "runs_with_failed_sources": 120,
+  "items_collected": 722,
+  "runs": 224,
+  "runs_with_failed_sources": 121,
   "triage_decisions": {
-   "skipped": 546,
-   "drafted": 122,
-   "failed": 19,
+   "skipped": 556,
+   "drafted": 125,
+   "failed": 21,
    "duplicate": 21
   },
-  "ai_spend_usd": 28.4632,
+  "ai_spend_usd": 28.977,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 111,
-  "drafts_rejected": 6
+  "drafts_published": 115,
+  "drafts_rejected": 7
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 800,
+  "page_views": 750,
   "visits": 700,
   "bots_excluded": true,
   "by_day": [

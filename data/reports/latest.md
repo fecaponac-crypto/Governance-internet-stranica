@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-22T15:17:36Z** · sources checked: 81 · failed: 1 · new items this run: 9
+Last run: **2026-12-22T18:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 15
 
-## New items, last 48 hours (50)
+## New items, last 48 hours (65)
 
 ### High priority sources
 
@@ -21,12 +21,14 @@ Last run: **2026-12-22T15:17:36Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | CDO Magazine | [AI Governance James Guidry’s Blueprint for Trustworthy AI: Data Integrity, Architecture and Human Judgment](https://www.cdomagazine.tech/ai-governance/james-guidrys-blueprint-for-trustworthy-ai-data-integrity-architecture-and-human-judgment) |
 | 2026-12-22 | CDO Magazine | [Artificial Intelligence 95% of CEOs Expect AI to Transform Their Businesses, but Only 7% Say It Has Happened, Teneo Survey Finds](https://www.cdomagazine.tech/aiml/95-of-ceos-expect-ai-to-transform-their-businesses-but-only-7-say-it-has-happened-teneo-survey-finds) |
 | 2026-12-22 | CDO Magazine | [US Federal News Bureau Congress Passes AI Chip Export Controls, Raising Questions About Enterprise Infrastructure and Supply Chains](https://www.cdomagazine.tech/us-federal-news-bureau/congress-passes-ai-chip-export-controls-raising-questions-about-enterprise-infrastructure-and-supply-chains) |
 | 2026-12-22 | CDO Magazine | [Leadership Trust Is the Product Now](https://www.cdomagazine.tech/leadership/trust-is-the-product-now) |
 | 2026-12-22 | Privacy World (Squire Patton Boggs) | [Decisions, Decisions: Colorado issues ADMT Act Rules](https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/) |
 | 2026-12-22 | CDO Magazine | [Leadership Moves MetLife Promotes Bala Ravichandran to Chief Data and Analytics Officer for US Business](https://www.cdomagazine.tech/leadership-moves/metlife-promotes-bala-ravichandran-to-chief-data-and-analytics-officer-for-us-business) |
 | 2026-12-22 | US Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |
+| 2026-12-22 | US Federal Trade Commission | [FTC Warns Four Companies About Compliance with Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law) |
 | 2026-12-21 | Forrester Blogs | [Your Next DXP Advantage Comes From Engineering Work, Not Software](https://www.forrester.com/blogs/your-next-dxp-advantage-comes-from-engineering-work-not-software/) |
 | 2026-12-21 | Privacy World (Squire Patton Boggs) | [Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business](https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/) |
 | 2026-12-21 | CDO Magazine | [Data Management Bridging Machine Speed and Human Speed: Huntington’s Ursula Cottone on Building Business Data Acumen](https://www.cdomagazine.tech/data-management/bridging-machine-speed-and-human-speed-huntingtons-ursula-cottone-on-building-business-data-acumen) |
@@ -42,6 +44,7 @@ Last run: **2026-12-22T15:17:36Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-21 | CDO Magazine | [Leadership Moves Yum! Brands Names Harshil Patel Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/yum-brands-names-harshil-patel-chief-ai-officer) |
 | 2026-12-21 | CNIL (France) | [Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun](https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) |
+| 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Exit Report on its first AI regulatory sandbox pilot project](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Agents Held a Virtual Wedding and Created a ‘Daughter’ Model, Raising Concerns About Agent Autonomy](https://www.cdomagazine.tech/aiml/openai-agents-held-a-virtual-wedding-and-created-a-daughter-model-raising-concerns-about-agent-autonomy) |
 | 2026-12-21 | CDO Magazine | [US Federal News Bureau Bipartisan Bill Seeks $400 Million a Year for Federal AI Model Evaluation](https://www.cdomagazine.tech/us-federal-news-bureau/bipartisan-bill-seeks-400-million-a-year-for-federal-ai-model-evaluation) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Study Finds Researchers Often Miss Key Decisions Made by AI Agents](https://www.cdomagazine.tech/aiml/openai-study-finds-researchers-often-miss-key-decisions-made-by-ai-agents) |
@@ -55,12 +58,17 @@ Last run: **2026-12-22T15:17:36Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | The Record (Recorded Future News) | [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach) |
+| 2026-12-22 | The Record (Recorded Future News) | [UK PM tells ministers to move faster on cyber defense as AI risk accelerates](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) |
+| 2026-12-22 | European Banking Authority (EBA) | [EBA E-mail alert 22 December, 2026](https://www.eba.europa.eu/node/20394) |
+| 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Frohe Weihnachten!](https://www.baden-wuerttemberg.datenschutz.de/weihnachten-2026/) |
 | 2026-12-22 | The Record (Recorded Future News) | [AI agents used in hacking campaign targeting US, European defense industries](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) |
 | 2026-12-22 | Autorité de protection des données (Belgium) | [Save the Date ! Les 20 et 21 mai 2027 : DPA/DPO Day](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/22/save-the-date-les-20-et-21-mai-2027-dpadpo-day) |
 | 2026-12-22 | Modern Data 101 | [AI Governance Is Not a New Island](https://moderndata101.substack.com/p/ai-governance-is-not-a-new-island) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Datenschutzkonferenz: Kritik am Bundestagsbeschluss zur Vorratsdatenspeicherung](https://www.baden-wuerttemberg.datenschutz.de/datenschutzkonferenz-kritik-am-bundestagsbeschluss-zur-vorratsdatenspeicherung/) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Auf IT-Sicherheit achten](https://www.baden-wuerttemberg.datenschutz.de/auf-it-sicherheit-achten/) |
 | 2026-12-22 | Computer Weekly — IT security | [Top 10 cyber crime stories of 2026](https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026) |
+| 2026-12-21 | EPIC — Electronic Privacy Information Center | [Governor Kathy Hochul vetoes EPIC-supported ban on surveillance pricing in a loss for New York shoppers](https://epic.org/governor-kathy-hochul-vetoes-epic-supported-ban-on-surveillance-pricing-in-a-loss-for-new-york-shoppers/) |
 | 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
 | 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
 | 2026-12-21 | Precisely Blog | [With AI, even Santa has to sort out his data first](https://www.precisely.com/blog/ai-ready-data/with-ai-even-santa-has-to-sort-out-his-data-first/) |
@@ -68,11 +76,18 @@ Last run: **2026-12-22T15:17:36Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-21 | The Record (Recorded Future News) | [Rail operator Eurostar discloses data breach involving third-party software provider](https://therecord.media/eurostar-cyberattack-europe-trains) |
 | 2026-12-21 | Computer Weekly — IT security | [Eurostar warns customers after cyber attack](https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack) |
 | 2026-12-21 | Data Engineering Weekly | [[From the Archives] Data Engineering After AI](https://www.dataengineeringweekly.com/p/from-the-archives-data-engineering) |
+| 2026-12-18 | EPIC — Electronic Privacy Information Center | [Judge sides with EPIC, denies Philadelphia Police Department’s appeal to withhold gang database policy](https://epic.org/judge-sides-with-epic-denies-philadelphia-police-departments-appeal-to-withhold-gang-database-policy/) |
+| 2026-12-18 | EPIC — Electronic Privacy Information Center | [Shattered: Discord Age Verification: 13 of 14 Vendors Limit Data](https://epic.org/shattered-discord-age-verification-13-of-14-vendors-limit-data/) |
+| 2026-12-18 | EPIC — Electronic Privacy Information Center | [BBC: ‘A swarm of daily horrors’: This AI wristband listened to my private conversations for weeks](https://epic.org/bbc-a-swarm-of-daily-horrors-this-ai-wristband-listened-to-my-private-conversations-for-weeks/) |
+| 2026-12-18 | EPIC — Electronic Privacy Information Center | [Pluribus News: Advocates pitch lawsuits, not mandates, to curb addictive social media](https://epic.org/pluribus-news-advocates-pitch-lawsuits-not-mandates-to-curb-addictive-social-media/) |
+| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Media Daily News: FTC Fines Google $1B Over Gemini Chatbot For Children](https://epic.org/media-daily-news-ftc-fines-google-1b-over-gemini-chatbot-for-children/) |
+| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Start Magazine: American parents win the battle against Google and its AI in schools](https://epic.org/start-magazine-american-parents-win-the-battle-against-google-and-its-ai-in-schools/) |
+| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Route Fifty: What surveillance tech policies could look like in 2027](https://epic.org/route-fifty-what-surveillance-tech-policies-could-look-like-in-2027/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 96× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 97× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

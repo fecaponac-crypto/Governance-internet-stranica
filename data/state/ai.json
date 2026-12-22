@@ -176,6 +176,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "02932daf6784dc50": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Coverage of AI wristband recording bystanders; consent and privacy issue, reported via advocacy re-post.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "02b4f2519fee04a1": {
    "at": "2026-11-19T09:17:49Z",
    "categories": [
@@ -740,6 +752,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0985b1a915524218": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "EBA consultation on streamlining prior permission for own funds changes; prudential rules, not data governance focused.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "09d182c8d0ce8e45": {
    "at": "2026-12-10T18:17:41Z",
    "categories": [
@@ -765,6 +788,17 @@
    "primary_found": true,
    "reason": "EDPB-published fine for unlawful health data processing and access request failure; practical enforcement precedent.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "09daf30719a0f221": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Seasonal greeting; no news content.",
+   "relevant": false,
    "same_story_as": null
   },
   "0ab7d7b15551c6c5": {
@@ -3486,6 +3520,19 @@
    "relevant": false,
    "same_story_as": null
   },
+  "291d8d5141a9deb5": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 356 characters readable",
+   "importance": 3,
+   "reason": "EDPS exit report on first AI regulatory sandbox pilot with findings on bias, risk management and human oversight; practical regulator output.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "2969b0807146033c": {
    "at": "2026-11-09T19:51:22Z",
    "categories": [],
@@ -4198,6 +4245,19 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Digital identity card data protection gaps analysis from IAPP; practical privacy angle but modest impact and title-only judgement.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "351f7c13bef4cd05": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 410 characters readable",
+   "importance": 4,
+   "reason": "FTC fine of Google $1B over Gemini for children; major enforcement affecting AI in child accounts.",
    "relevant": true,
    "same_story_as": null
   },
@@ -4951,6 +5011,22 @@
    "importance": 2,
    "reason": "Vendor product feature announcement for observability in a catalog; minor product update, not a significant launch.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "3e9c6ee4d1003fd5": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "uk-labour-party-confirms-member-and-supporter-data-was-accessed-in-cyb",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/330",
+   "primary_found": false,
+   "reason": "Labour Party confirms compromise of member and supporter personal data in a cyber incident; notable breach with privacy consequences.",
+   "relevant": true,
    "same_story_as": null
   },
   "3ebbad4565a58781": {
@@ -8067,6 +8143,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "638ff49281c878f9": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership profile on AI governance blueprint; no concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "63b6c9db5e5f8e80": {
    "at": "2026-12-21T15:17:43Z",
    "categories": [
@@ -8407,6 +8494,17 @@
    "importance": 1,
    "reason": "Executive hiring/leadership appointment news with no governance angle; hiring news is not relevant.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "67a8b414dea44d2b": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Governor veto of surveillance pricing ban; advocacy-sourced, limited practitioner consequence.",
+   "relevant": true,
    "same_story_as": null
   },
   "67af8d419f3241be": {
@@ -9707,6 +9805,22 @@
    "importance": 2,
    "reason": "Reports that AI cryptographic discovery poses no immediate threat; limited governance relevance and overlaps with index 5.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "776aedaaed2b1d76": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 11,
+   "decision": "drafted",
+   "draft": "ftc-warns-four-child-directed-apps-and-sites-over-coppa-persistent-ide",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/332",
+   "primary_found": false,
+   "reason": "FTC warning letters to four operators on COPPA persistent identifier practices; regulator enforcement signal with practical implications.",
+   "relevant": true,
    "same_story_as": null
   },
   "778df958173a08d8": {
@@ -11977,6 +12091,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "93d997aedf3de88b": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Advocacy research on age verification vendors' data limits; some relevance to data minimisation practice.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "93fbaf4d045f4012": {
    "at": "2026-11-03T17:06:07Z",
    "categories": [
@@ -12849,6 +12975,17 @@
    "importance": 1,
    "reason": "Vendor thought-leadership citing a survey; generic marketing content.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "9e3f9c068b385c2e": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Court ruling ordering disclosure of police gang database policy; advocacy-sourced, limited governance consequence.",
+   "relevant": true,
    "same_story_as": null
   },
   "9ecd46e15c3c5f61": {
@@ -15775,6 +15912,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c07b11c586bf072a": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Forward-looking commentary on surveillance policy; no concrete development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "c099fe1c45510eb1": {
    "at": "2026-12-10T18:17:41Z",
    "categories": [
@@ -17488,6 +17636,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "d30190421d627e44": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Advocacy bill pitch on social media litigation; not a binding development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "d3259b6b36cb0265": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -18472,6 +18631,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "dfc21351ab94020f": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "uk-prime-minister-tells-new-cabinet-committee-on-ai-that-cyber-defence",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/331",
+   "primary_found": true,
+   "reason": "UK PM orders faster cyber response to AI-driven threats via new cabinet committee; policy direction relevant to security governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e03fa814f3981d4f": {
    "at": "2026-12-03T15:18:07Z",
    "categories": [
@@ -19091,6 +19267,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Headline suggests general commentary on clinical trial privacy practice without a concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "e6b4c4e14a4a2093": {
+   "at": "2026-12-22T18:17:43Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Secondary re-coverage of the FTC intervention on Google AI in schools; same development as index 12 coverage.",
    "relevant": false,
    "same_story_as": null
   },
@@ -21198,8 +21385,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 540,
-   "usd": 28.4632
+   "calls": 551,
+   "usd": 28.977
   }
  }
 }
