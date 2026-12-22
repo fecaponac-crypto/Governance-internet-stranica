@@ -1344,6 +1344,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "12bdfef15c167fda": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Trends and practical steps in children's privacy from a professional body; useful but largely trend commentary with limited excerpt detail.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "12c9bcf07c13b533": {
    "at": "2026-11-11T21:17:32Z",
    "categories": [
@@ -2475,6 +2486,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1f6a3a0fe6860ae0": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Export controls on AI chips are trade policy rather than how organisations govern their data.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1f75b65e339b157f": {
    "at": "2026-12-04T12:17:41Z",
    "categories": [
@@ -3011,6 +3033,23 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/292",
    "primary_found": false,
    "reason": "Record FTC children's privacy settlement with a binding order on default enablement of Gemini for children; major enforcement with broad impact.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "24c3ff9bc457a4b1": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 21,
+   "decision": "drafted",
+   "draft": "colorado-finalises-admt-act-rules-effective-14-january-2027-with-three",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/327",
+   "primary_found": true,
+   "reason": "Colorado ADMT Act rules with a January 2027 effective date change obligations for automated decision-making, a concrete compliance development.",
    "relevant": true,
    "same_story_as": null
   },
@@ -4932,6 +4971,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "3ef76253055cebe2": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "regulation",
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "academic-says-four-latin-american-cybersecurity-laws-share-a-template",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/326",
+   "primary_found": true,
+   "reason": "Comparative overview of new Latin American cybersecurity laws affects compliance planning for organisations operating there, though no excerpt detail is given.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3efde079763e6d6e": {
    "at": "2026-11-16T06:17:36Z",
    "categories": [
@@ -6758,6 +6814,17 @@
    "primary_found": true,
    "reason": "CNIL fine of Fnac Darty for third-party trackers without consent; enforcement with practical consent implications. Duplicates existing draft on Fnac entities EUR 7 million.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "51357fccfc2f1fba": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic leadership thought-leadership with no data governance angle.",
+   "relevant": false,
    "same_story_as": null
   },
   "515bb244bbdede58": {
@@ -10573,6 +10640,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor explainer on CIRCIA; generic content, though the regulatory topic is noted, no new development reported.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "8236067b4efd64d8": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Survey on CEO AI expectations is general business commentary without a clear governance angle.",
    "relevant": false,
    "same_story_as": null
   },
@@ -15757,6 +15835,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "c13c539a86230e3a": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "security",
+    "ai-industry"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "hunt-io-says-ai-agents-ran-much-of-a-hacking-campaign-against-130-us-a",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/328",
+   "primary_found": true,
+   "reason": "Report of AI agents used in hacking campaigns against defence industries; relevant to security posture and AI agent risk.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "c13d57d8b0bdbf53": {
    "at": "2026-11-18T09:18:25Z",
    "categories": [
@@ -18951,6 +19046,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e67f85da862316b1": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "israel-publishes-draft-amendment-15-to-move-privacy-law-from-consent-t",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/325",
+   "primary_found": false,
+   "reason": "Israel's privacy law amendment aligning with GDPR is a regulatory change with practical implications for organisations processing personal data.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e6a8703fca62c303": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -20454,6 +20566,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "fa16a5e008cc0b45": {
+   "at": "2026-12-22T15:17:50Z",
+   "categories": [
+    "privacy",
+    "security"
+   ],
+   "claims": 18,
+   "decision": "drafted",
+   "draft": "ftc-pennsylvania-and-utah-sue-roblox-and-its-ceo-over-child-safety-cla",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/329",
+   "primary_found": false,
+   "reason": "FTC and states sue Roblox including children's privacy violations; a notable enforcement action with data protection implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "fa183821b0cc6baa": {
    "at": "2026-12-16T15:17:39Z",
    "categories": [
@@ -21069,8 +21198,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 522,
-   "usd": 27.2242
+   "calls": 540,
+   "usd": 28.4632
   }
  }
 }

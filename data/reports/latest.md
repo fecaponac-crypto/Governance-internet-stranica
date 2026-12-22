@@ -1,13 +1,16 @@
 # Inflow report
 
-Last run: **2026-12-22T12:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 5
+Last run: **2026-12-22T15:17:36Z** · sources checked: 81 · failed: 1 · new items this run: 9
 
-## New items, last 48 hours (41)
+## New items, last 48 hours (50)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | IAPP — International Association of Privacy Professionals | [Israel's Amendment 15: Completing the GDPR-aligned privacy reform](https://iapp.org/news/a/israels-amendment-15-completing-the-gdpr-aligned-privacy-reform) |
+| 2026-12-22 | IAPP — International Association of Privacy Professionals | [Four new Latin American cybersecurity laws: A shared template, divergent approaches](https://iapp.org/news/a/four-new-latin-american-cybersecurity-laws-a-shared-template-divergent-approaches) |
+| 2026-12-22 | IAPP — International Association of Privacy Professionals | [2026 trends in children's privacy and practical steps to prepare for the year ahead](https://iapp.org/news/a/2026-trends-in-childrens-privacy-and-practical-steps-to-prepare-for-the-year-ahead) |
 | 2026-12-22 | Garante per la protezione dei dati personali (Italy) | [Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10339132) |
 | 2026-12-21 | IAPP — International Association of Privacy Professionals | [Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks](https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks) |
 | 2026-12-21 | IAPP — International Association of Privacy Professionals | [CalPrivacy launches recruitment for next executive director](https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director) |
@@ -18,7 +21,12 @@ Last run: **2026-12-22T12:17:29Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | CDO Magazine | [Artificial Intelligence 95% of CEOs Expect AI to Transform Their Businesses, but Only 7% Say It Has Happened, Teneo Survey Finds](https://www.cdomagazine.tech/aiml/95-of-ceos-expect-ai-to-transform-their-businesses-but-only-7-say-it-has-happened-teneo-survey-finds) |
+| 2026-12-22 | CDO Magazine | [US Federal News Bureau Congress Passes AI Chip Export Controls, Raising Questions About Enterprise Infrastructure and Supply Chains](https://www.cdomagazine.tech/us-federal-news-bureau/congress-passes-ai-chip-export-controls-raising-questions-about-enterprise-infrastructure-and-supply-chains) |
+| 2026-12-22 | CDO Magazine | [Leadership Trust Is the Product Now](https://www.cdomagazine.tech/leadership/trust-is-the-product-now) |
+| 2026-12-22 | Privacy World (Squire Patton Boggs) | [Decisions, Decisions: Colorado issues ADMT Act Rules](https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/) |
 | 2026-12-22 | CDO Magazine | [Leadership Moves MetLife Promotes Bala Ravichandran to Chief Data and Analytics Officer for US Business](https://www.cdomagazine.tech/leadership-moves/metlife-promotes-bala-ravichandran-to-chief-data-and-analytics-officer-for-us-business) |
+| 2026-12-22 | US Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |
 | 2026-12-21 | Forrester Blogs | [Your Next DXP Advantage Comes From Engineering Work, Not Software](https://www.forrester.com/blogs/your-next-dxp-advantage-comes-from-engineering-work-not-software/) |
 | 2026-12-21 | Privacy World (Squire Patton Boggs) | [Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business](https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/) |
 | 2026-12-21 | CDO Magazine | [Data Management Bridging Machine Speed and Human Speed: Huntington’s Ursula Cottone on Building Business Data Acumen](https://www.cdomagazine.tech/data-management/bridging-machine-speed-and-human-speed-huntingtons-ursula-cottone-on-building-business-data-acumen) |
@@ -47,6 +55,7 @@ Last run: **2026-12-22T12:17:29Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | The Record (Recorded Future News) | [AI agents used in hacking campaign targeting US, European defense industries](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) |
 | 2026-12-22 | Autorité de protection des données (Belgium) | [Save the Date ! Les 20 et 21 mai 2027 : DPA/DPO Day](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/22/save-the-date-les-20-et-21-mai-2027-dpadpo-day) |
 | 2026-12-22 | Modern Data 101 | [AI Governance Is Not a New Island](https://moderndata101.substack.com/p/ai-governance-is-not-a-new-island) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Datenschutzkonferenz: Kritik am Bundestagsbeschluss zur Vorratsdatenspeicherung](https://www.baden-wuerttemberg.datenschutz.de/datenschutzkonferenz-kritik-am-bundestagsbeschluss-zur-vorratsdatenspeicherung/) |
@@ -63,7 +72,7 @@ Last run: **2026-12-22T12:17:29Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 95× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 96× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
