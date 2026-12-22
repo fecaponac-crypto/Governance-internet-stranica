@@ -8741,6 +8741,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "6ce7277b3da3af5c": {
+   "at": "2026-12-22T10:19:51Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "italy-s-garante-welcomes-microsoft-option-letting-employers-cap-staff",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/324",
+   "primary_found": false,
+   "reason": "Italian DPA (Garante) decision on Microsoft retention of metadata in corporate email; a regulator decision with practical implications for employee monitoring and metadata retention, though excerpt is minimal.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "6d2a4c80a61e10ec": {
    "at": "2026-10-27T15:18:25Z",
    "categories": [],
@@ -20997,8 +21013,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 518,
-   "usd": 27.1228
+   "calls": 521,
+   "usd": 27.2233
   }
  }
 }

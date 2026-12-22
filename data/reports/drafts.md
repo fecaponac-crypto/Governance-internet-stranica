@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-22T09:18:49Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-22T10:19:51Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$27.12** of $45 budget (518 calls)
+AI spend this month: **$27.22** of $45 budget (521 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **Italy's Garante welcomes Microsoft option letting employers cap staff email metadata retention** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/324
 
 ## Recently skipped by triage
 

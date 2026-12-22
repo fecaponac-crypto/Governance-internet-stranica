@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T09:18:54Z",
+ "updated": "2026-12-22T10:20:21Z",
  "portal": {
   "published_total": 290,
   "published_this_month": 110,
@@ -12,18 +12,18 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 692,
-  "runs": 220,
-  "runs_with_failed_sources": 117,
+  "items_collected": 693,
+  "runs": 221,
+  "runs_with_failed_sources": 118,
   "triage_decisions": {
    "skipped": 538,
-   "drafted": 116,
+   "drafted": 117,
    "failed": 18,
    "duplicate": 21
   },
-  "ai_spend_usd": 27.1228,
+  "ai_spend_usd": 27.2233,
   "sources_active": 81,
-  "sources_failing_now": 4
+  "sources_failing_now": 5
  },
  "editor": {
   "drafts_published": 110,
@@ -156,7 +156,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
    {
@@ -168,7 +168,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 20
    },
    {
