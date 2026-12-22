@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-22T06:17:43Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-22T09:18:49Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$27.12** of $45 budget (517 calls)
+AI spend this month: **$27.12** of $45 budget (518 calls)
 
 ## This run
 
@@ -10,6 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Generic German holiday IT-security tips listicle; how-to content without a concrete governance development.
+- (1) Year-end roundup of cyber crime stories; recap with no new development, and general security news rather than governance-specific.
 - (2) Collibra blog on bidirectional governance with Databricks Unity Catalog is largely vendor marketing, though it touches on catalogue sync for AI agents; low importance.
 - (1) Forrester blog on DXP engineering and agent orchestration is generic thought-leadership with no concrete governance development.
 - (1) General AI science feature without a data governance angle.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (1) Thought-leadership opinion piece on AI-assisted cyberattacks without concrete governance guidance.
 - (3) Same Eurostar third-party data incident as the Record report; lower-reliability duplicate.
 - (2) Generic cyber resiliency thought piece without concrete governance guidance; not news.
-- (1) Generic how-to listicle on agentic AI workflows; not news.
-- (1) German-language user research summary of a civic initiative; no clear data governance angle.

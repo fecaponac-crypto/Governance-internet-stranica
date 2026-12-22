@@ -10385,6 +10385,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "80c1b2d4b427a054": {
+   "at": "2026-12-22T09:18:49Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic German holiday IT-security tips listicle; how-to content without a concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "80d37029fa8b0620": {
    "at": "2026-10-27T15:18:25Z",
    "categories": [],
@@ -18542,6 +18551,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e2719e2bab345b52": {
+   "at": "2026-12-22T09:18:49Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Year-end roundup of cyber crime stories; recap with no new development, and general security news rather than governance-specific.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e2731c1f7634fc56": {
    "at": "2026-11-18T14:08:30Z",
    "categories": [
@@ -20979,8 +20997,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 517,
-   "usd": 27.1221
+   "calls": 518,
+   "usd": 27.1228
   }
  }
 }

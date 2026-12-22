@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-22T06:17:33Z** · sources checked: 81 · failed: 4 · new items this run: 0
+Last run: **2026-12-22T09:17:48Z** · sources checked: 81 · failed: 4 · new items this run: 2
 
-## New items, last 48 hours (33)
+## New items, last 48 hours (35)
 
 ### High priority sources
 
@@ -44,6 +44,8 @@ Last run: **2026-12-22T06:17:33Z** · sources checked: 81 · failed: 4 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Auf IT-Sicherheit achten](https://www.baden-wuerttemberg.datenschutz.de/auf-it-sicherheit-achten/) |
+| 2026-12-22 | Computer Weekly — IT security | [Top 10 cyber crime stories of 2026](https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026) |
 | 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
 | 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
 | 2026-12-21 | Precisely Blog | [With AI, even Santa has to sort out his data first](https://www.precisely.com/blog/ai-ready-data/with-ai-even-santa-has-to-sort-out-his-data-first/) |
@@ -54,11 +56,11 @@ Last run: **2026-12-22T06:17:33Z** · sources checked: 81 · failed: 4 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 3× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 4× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 92× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 3× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f9c00d20050>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 93× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 4× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
 
 ## Check manually (weekly)
 

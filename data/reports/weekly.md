@@ -17,6 +17,13 @@ Countries:
      9  AE
      9  GB
 
+Where visitors came from:
+   207  (direct)
+     3  datagovernancesignal.com
+     3  chatgpt.com
+     2  www.aocr.org
+     1  m.baidu.com
+
 Published this week: 43 stories
   - At least 22 brands in Britain report cyber incidents in 10 days, many via shared suppliers
   - Bipartisan House bill would raise NIST's AI evaluation centre funding from $15m to $400m a year
