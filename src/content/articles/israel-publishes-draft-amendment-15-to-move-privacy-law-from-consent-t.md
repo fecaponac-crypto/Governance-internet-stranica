@@ -22,7 +22,7 @@ sources:
 related: []
 card:
   figure: "Amendment 15"
-  caption: "Israeli draft that would bring GDPR-style legal bases and rights into the Privacy Protection Law"
+  caption: "Draft would bring GDPR-style legal bases and rights into Israeli privacy law"
 ---
 
 Israel's Ministry of Justice published a **draft memorandum of Amendment No. 15** to the Protection of Privacy Law on 30 November 2026, together with a regulatory impact assessment and a comparative law study. It follows Amendment 13, which took effect in 2025 and gave the Privacy Protection Authority administrative fining powers. One stated aim is to preserve Israel's EU adequacy status.
