@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-21T21:17:33Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-22T00:17:23Z** · sources checked: 81 · failed: 1 · new items this run: 3
 
-## New items, last 48 hours (30)
+## New items, last 48 hours (33)
 
 ### High priority sources
 
@@ -17,6 +17,8 @@ Last run: **2026-12-21T21:17:33Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-21 | Forrester Blogs | [Your Next DXP Advantage Comes From Engineering Work, Not Software](https://www.forrester.com/blogs/your-next-dxp-advantage-comes-from-engineering-work-not-software/) |
+| 2026-12-21 | Privacy World (Squire Patton Boggs) | [Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business](https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/) |
 | 2026-12-21 | CDO Magazine | [Data Management Bridging Machine Speed and Human Speed: Huntington’s Ursula Cottone on Building Business Data Acumen](https://www.cdomagazine.tech/data-management/bridging-machine-speed-and-human-speed-huntingtons-ursula-cottone-on-building-business-data-acumen) |
 | 2026-12-21 | Alation Blog | [December 21, 2026 How AI is Revolutionizing Healthcare: Top Use Cases Transforming the Industry Discover how AI is transforming healthcare with real-world use cases. From diagnostics to patient care, explore the top AI applications reshaping the industry. Read More](https://www.alation.com/blog/ai-healthcare-top-use-cases/) |
 | 2026-12-21 | OneTrust Blog | [Why Your Customer Preference Data Isn't Improving Marketing Performance Consent & Preferences](https://www.onetrust.com/blog/why-your-customer-preference-data-isnt-improving-marketing-performance/) |
@@ -35,6 +37,7 @@ Last run: **2026-12-21T21:17:33Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-21 | AEPD — Spanish Data Protection Agency | [La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-y-colegio-abogados-valencia) |
 | 2026-12-21 | DATAVERSITY | [Operationalizing AI Governance: A Practical Six-Stage Framework](https://www.dataversity.net/articles/operationalizing-ai-governance-a-practical-six-stage-framework/) |
 | 2026-12-21 | Euractiv | [EU’s TikTok penalty points to a wider social media design reset](https://www.rapporteur.com/news/eus-tiktok-penalty-points-to-a-wider-social-media-design-reset/) |
+| 2026-12-21 | Collibra Blog | [Closing the loop: Bidirectional governance between Collibra and Databricks Unity Catalog](https://www.collibra.com/blog/closing-the-loop-bidirectional-governance-between-collibra-and-databricks-unity-catalog-jan-2027) |
 | 2026-12-20 | POLITICO Europe — Technology | [Santa bringing smart glasses? Privacy authorities have a warning for you.](https://www.politico.eu/article/santa-bringing-smart-glasses-privacy-authorities-have-a-warning-for-you/?utm_source=RSS_Feed&utm_medium=RSS&utm_campaign=RSS_Syndication) |
 
 ### Low priority sources
@@ -52,7 +55,7 @@ Last run: **2026-12-21T21:17:33Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 88× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 89× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

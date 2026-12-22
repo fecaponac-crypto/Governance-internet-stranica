@@ -246,6 +246,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "03a4096a61ca45c5": {
+   "at": "2026-12-22T00:17:32Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Collibra blog on bidirectional governance with Databricks Unity Catalog is largely vendor marketing, though it touches on catalogue sync for AI agents; low importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "03a93889677d9f99": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [],
@@ -15046,6 +15057,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ba0661ba3c8b48d5": {
+   "at": "2026-12-22T00:17:32Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Forrester blog on DXP engineering and agent orchestration is generic thought-leadership with no concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ba204796ad3a83b4": {
    "at": "2026-11-18T15:17:36Z",
    "categories": [
@@ -16600,6 +16622,23 @@
    "importance": 1,
    "reason": "Executive appointments roundup; hiring/people news without a governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "cc318f5919d2faa8": {
+   "at": "2026-12-22T00:17:32Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 20,
+   "decision": "drafted",
+   "draft": "australia-s-oaic-registers-children-s-online-privacy-code-with-obligat",
+   "flagged": 0,
+   "importance": 4,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/323",
+   "primary_found": true,
+   "reason": "Final registration of Australia's Children's Online Privacy Code is a binding new privacy code with concrete obligations for organisations; law-firm analysis but reports a regulatory development with practical consequences.",
+   "relevant": true,
    "same_story_as": null
   },
   "cc7832c56b0e7f5b": {
@@ -20940,8 +20979,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 511,
-   "usd": 26.7713
+   "calls": 517,
+   "usd": 27.1221
   }
  }
 }
