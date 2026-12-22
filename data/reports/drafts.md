@@ -1,15 +1,19 @@
 # Drafts report
 
-Last run: **2026-12-22T10:19:51Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-22T12:17:41Z** · candidates 5 · scored 5 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$27.22** of $45 budget (521 calls)
+AI spend this month: **$27.22** of $45 budget (522 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Italy's Garante welcomes Microsoft option letting employers cap staff email metadata retention** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/324
+- ❌ [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) — source not readable: only 530 characters readable
 
 ## Recently skipped by triage
 
+- (1) Event save-the-date promotion, not news.
+- (1) Executive appointment/hiring news without governance substance.
+- (1) Generic opinion piece without concrete guidance.
+- (2) German DPA conference resolutions on scoring, credit checks and hospital systems guidance; regulator guidance with some practical value, though the data retention criticism is a political item.
 - (1) Generic German holiday IT-security tips listicle; how-to content without a concrete governance development.
 - (1) Year-end roundup of cyber crime stories; recap with no new development, and general security news rather than governance-specific.
 - (2) Collibra blog on bidirectional governance with Databricks Unity Catalog is largely vendor marketing, though it touches on catalogue sync for AI agents; low importance.
@@ -21,7 +25,3 @@ AI spend this month: **$27.22** of $45 budget (521 calls)
 - (2) Explains DCAT-US 3.0 metadata compliance gaps for federal data catalogues; practical but vendor-authored.
 - (1) Association annual report announcement; no governance substance.
 - (1) Hiring news for a regulator's executive director; not a governance development.
-- (1) Organisational year-in-review summary from an advocacy body; no new regulatory development.
-- (1) Thought-leadership opinion piece on AI-assisted cyberattacks without concrete governance guidance.
-- (3) Same Eurostar third-party data incident as the Record report; lower-reliability duplicate.
-- (2) Generic cyber resiliency thought piece without concrete governance guidance; not news.

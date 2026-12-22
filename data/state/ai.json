@@ -2239,6 +2239,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1d41cb991792fb42": {
+   "at": "2026-12-22T12:17:41Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion piece without concrete guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1d460ddfb73f9ec4": {
    "at": "2026-12-21T15:17:43Z",
    "categories": [
@@ -6099,6 +6110,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "4ab8a59a8e2f938f": {
+   "at": "2026-12-22T12:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 530 characters readable",
+   "importance": 3,
+   "reason": "EDPS opinion on a Commission proposal for a Frontex recast, touching personal data processing by border agency; regulator opinion on pending legislation.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "4ac1d568744ee6e6": {
    "at": "2026-12-16T21:06:54Z",
    "categories": [],
@@ -8884,6 +8907,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor-flavoured piece on database performance for AI agents; funding mention is minor and no governance angle is clear from the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "6e93c7dadd00e6a3": {
+   "at": "2026-12-22T12:17:41Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment/hiring news without governance substance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -14555,6 +14589,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b4edbf245a40cb51": {
+   "at": "2026-12-22T12:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "German DPA conference resolutions on scoring, credit checks and hospital systems guidance; regulator guidance with some practical value, though the data retention criticism is a political item.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b4f90f36c89667ee": {
    "at": "2026-12-10T09:17:44Z",
    "categories": [
@@ -15754,6 +15799,17 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "Executive interview on data trust; generic opinion without concrete actionable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "c1c5ad3f71f4640b": {
+   "at": "2026-12-22T12:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event save-the-date promotion, not news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -21013,8 +21069,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 521,
-   "usd": 27.2233
+   "calls": 522,
+   "usd": 27.2242
   }
  }
 }

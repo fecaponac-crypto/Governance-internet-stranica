@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-22T10:18:51Z** · sources checked: 81 · failed: 5 · new items this run: 1
+Last run: **2026-12-22T12:17:29Z** · sources checked: 81 · failed: 1 · new items this run: 5
 
-## New items, last 48 hours (36)
+## New items, last 48 hours (41)
 
 ### High priority sources
 
@@ -18,6 +18,7 @@ Last run: **2026-12-22T10:18:51Z** · sources checked: 81 · failed: 5 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | CDO Magazine | [Leadership Moves MetLife Promotes Bala Ravichandran to Chief Data and Analytics Officer for US Business](https://www.cdomagazine.tech/leadership-moves/metlife-promotes-bala-ravichandran-to-chief-data-and-analytics-officer-for-us-business) |
 | 2026-12-21 | Forrester Blogs | [Your Next DXP Advantage Comes From Engineering Work, Not Software](https://www.forrester.com/blogs/your-next-dxp-advantage-comes-from-engineering-work-not-software/) |
 | 2026-12-21 | Privacy World (Squire Patton Boggs) | [Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business](https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/) |
 | 2026-12-21 | CDO Magazine | [Data Management Bridging Machine Speed and Human Speed: Huntington’s Ursula Cottone on Building Business Data Acumen](https://www.cdomagazine.tech/data-management/bridging-machine-speed-and-human-speed-huntingtons-ursula-cottone-on-building-business-data-acumen) |
@@ -32,6 +33,7 @@ Last run: **2026-12-22T10:18:51Z** · sources checked: 81 · failed: 5 · new it
 | 2026-12-21 | AEPD — Spanish Data Protection Agency | [La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los) |
 | 2026-12-21 | CDO Magazine | [Leadership Moves Yum! Brands Names Harshil Patel Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/yum-brands-names-harshil-patel-chief-ai-officer) |
 | 2026-12-21 | CNIL (France) | [Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun](https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd) |
+| 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Agents Held a Virtual Wedding and Created a ‘Daughter’ Model, Raising Concerns About Agent Autonomy](https://www.cdomagazine.tech/aiml/openai-agents-held-a-virtual-wedding-and-created-a-daughter-model-raising-concerns-about-agent-autonomy) |
 | 2026-12-21 | CDO Magazine | [US Federal News Bureau Bipartisan Bill Seeks $400 Million a Year for Federal AI Model Evaluation](https://www.cdomagazine.tech/us-federal-news-bureau/bipartisan-bill-seeks-400-million-a-year-for-federal-ai-model-evaluation) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Study Finds Researchers Often Miss Key Decisions Made by AI Agents](https://www.cdomagazine.tech/aiml/openai-study-finds-researchers-often-miss-key-decisions-made-by-ai-agents) |
@@ -45,6 +47,9 @@ Last run: **2026-12-22T10:18:51Z** · sources checked: 81 · failed: 5 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | Autorité de protection des données (Belgium) | [Save the Date ! Les 20 et 21 mai 2027 : DPA/DPO Day](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/22/save-the-date-les-20-et-21-mai-2027-dpadpo-day) |
+| 2026-12-22 | Modern Data 101 | [AI Governance Is Not a New Island](https://moderndata101.substack.com/p/ai-governance-is-not-a-new-island) |
+| 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Datenschutzkonferenz: Kritik am Bundestagsbeschluss zur Vorratsdatenspeicherung](https://www.baden-wuerttemberg.datenschutz.de/datenschutzkonferenz-kritik-am-bundestagsbeschluss-zur-vorratsdatenspeicherung/) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Auf IT-Sicherheit achten](https://www.baden-wuerttemberg.datenschutz.de/auf-it-sicherheit-achten/) |
 | 2026-12-22 | Computer Weekly — IT security | [Top 10 cyber crime stories of 2026](https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026) |
 | 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
@@ -57,12 +62,8 @@ Last run: **2026-12-22T10:18:51Z** · sources checked: 81 · failed: 5 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 5× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **International Data Spaces Association** — failed 2× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f0a70d3ee90>, 'Connection to internationaldataspaces.org timed out. (connect ti`
-- **ISO — News** — failed 94× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 5× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **ISO — News** — failed 95× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
