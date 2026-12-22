@@ -2,7 +2,7 @@
 title: "FTC, Pennsylvania and Utah sue Roblox and its CEO over child safety claims and COPPA violations"
 date: 2026-12-22
 dek: "The complaint alleges Roblox let children sign up without parental notice or consent, misrepresented its chat filters and made parental controls and account deletion hard to use."
-whyItMatters: "The FTC is treating a self-declared checkbox as no substitute for parental notice and verifiable consent, so services likely to attract under-13s should check how consent is actually captured and evidenced at sign-up. The case also targets the gap between public safety claims and what controls do in practice, which makes accurate documentation of filter coverage, default settings and the reach of parental controls a compliance issue. The complaint names the CEO as a defendant alongside the company, alleging both promoted the service as safe for children."
+whyItMatters: "The complaint treats a self-declared checkbox as no substitute for parental notice and verifiable consent, so services likely to attract under-13s should check how consent is actually captured and evidenced at sign-up. The case also targets the gap between public safety claims and what controls do in practice, which makes accurate documentation of filter coverage, default settings and the reach of parental controls a compliance issue. The complaint names the CEO as a defendant alongside the company, alleging both promoted the service as safe for children."
 categories: [privacy, regulation]
 institutions: [ftc]
 whoShouldCare: ["DPO", "Legal & compliance", "Product and trust & safety leads", "Data stewards"]
@@ -21,7 +21,10 @@ sources:
     title: "FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation and Deceiving Users about Safety"
     url: "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety"
     primary: true
-related: []
+  - name: "Investing.com"
+    title: "FTC sues Roblox, CEO over claims parents were misled about child safety"
+    url: "https://www.investing.com/news/technology-news/ftc-sues-roblox-ceo-over-claims-parents-were-misled-about-child-safety-5099310"
+related: [google-to-pay-record-1bn-to-settle-ftc-charges-over-gemini-chatbot-def, house-of-lords-committee-questions-google-meta-and-roblox-on-online-sa]
 card:
   figure: "COPPA"
   caption: "FTC and two states allege Roblox skipped parental notice and verifiable consent"
@@ -31,4 +34,4 @@ The US Federal Trade Commission, joined by the Pennsylvania attorney general and
 
 According to the complaint, Roblox asks only for a birth date, username and password, relying on a checkbox affirming parental consent rather than notifying parents or obtaining verifiable consent for under-13s. It also alleges that text chat is not filtered everywhere, voice chat is not filtered, and that **until November 2024 users of any age could chat with any other user by default**.
 
-The Commission voted 2-0 to file. The court will decide the case; the allegations have not been ruled on.
+The Commission voted 2-0 to file. Roblox called the claims flawed and said it is certified by an FTC-approved children's privacy programme. The court will decide the case; the allegations have not been ruled on.
