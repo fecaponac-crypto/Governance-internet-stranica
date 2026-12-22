@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-22T18:17:31Z** · sources checked: 81 · failed: 1 · new items this run: 15
+Last run: **2026-12-22T19:22:44Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (65)
+## New items, last 48 hours (67)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | Inside Privacy (Covington & Burling) | [U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence](https://www.insideprivacy.com/cybersecurity-2/u-s-government-cybersecurity-agencies-urge-accelerated-transition-to-post-quantum-cryptography-amid-advances-in-artificial-intelligence/) |
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [Israel's Amendment 15: Completing the GDPR-aligned privacy reform](https://iapp.org/news/a/israels-amendment-15-completing-the-gdpr-aligned-privacy-reform) |
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [Four new Latin American cybersecurity laws: A shared template, divergent approaches](https://iapp.org/news/a/four-new-latin-american-cybersecurity-laws-a-shared-template-divergent-approaches) |
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [2026 trends in children's privacy and practical steps to prepare for the year ahead](https://iapp.org/news/a/2026-trends-in-childrens-privacy-and-practical-steps-to-prepare-for-the-year-ahead) |
@@ -21,6 +22,7 @@ Last run: **2026-12-22T18:17:31Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | Alation Blog | [December 21, 2026 What Is Verification-First Data Governance? Agents produce work faster than anyone can read it. What happens to governance when it stops approving and starts… Read More](https://www.alation.com/blog/what-is-verification-first-data-governance/) |
 | 2026-12-22 | CDO Magazine | [AI Governance James Guidry’s Blueprint for Trustworthy AI: Data Integrity, Architecture and Human Judgment](https://www.cdomagazine.tech/ai-governance/james-guidrys-blueprint-for-trustworthy-ai-data-integrity-architecture-and-human-judgment) |
 | 2026-12-22 | CDO Magazine | [Artificial Intelligence 95% of CEOs Expect AI to Transform Their Businesses, but Only 7% Say It Has Happened, Teneo Survey Finds](https://www.cdomagazine.tech/aiml/95-of-ceos-expect-ai-to-transform-their-businesses-but-only-7-say-it-has-happened-teneo-survey-finds) |
 | 2026-12-22 | CDO Magazine | [US Federal News Bureau Congress Passes AI Chip Export Controls, Raising Questions About Enterprise Infrastructure and Supply Chains](https://www.cdomagazine.tech/us-federal-news-bureau/congress-passes-ai-chip-export-controls-raising-questions-about-enterprise-infrastructure-and-supply-chains) |
@@ -87,7 +89,7 @@ Last run: **2026-12-22T18:17:31Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 97× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 98× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

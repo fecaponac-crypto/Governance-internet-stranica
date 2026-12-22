@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-22T18:19:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-22T19:23:59Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**700 visits · 750 page views** this month (bots excluded)
+**710 visits · 770 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -27,12 +27,12 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-19 | 20 | 20 |
 | 2026-12-20 | 30 | 30 |
 | 2026-12-21 | 60 | 70 |
-| 2026-12-22 | 40 | 40 |
+| 2026-12-22 | 50 | 60 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- / — 30
+- / — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
@@ -45,18 +45,18 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 ## Countries
 
 - US — 210
-- SG — 110
+- SG — 120
 - CN — 90
 - DE — 40
-- FR — 30
 - JP — 30
 - ES — 30
+- HR — 30
+- FR — 30
 - NL — 20
 - AE — 20
-- BR — 20
 
 ## Referrers
 
-- (direct) — 680
-- datagovernancesignal.com — 50
+- (direct) — 690
+- datagovernancesignal.com — 60
 - www.aocr.org — 20

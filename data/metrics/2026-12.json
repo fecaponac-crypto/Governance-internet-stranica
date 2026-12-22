@@ -1,40 +1,40 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T18:19:35Z",
+ "updated": "2026-12-22T19:23:59Z",
  "portal": {
-  "published_total": 295,
-  "published_this_month": 115,
+  "published_total": 298,
+  "published_this_month": 118,
   "published_this_month_by_importance": {
-   "2": 15,
-   "4": 28,
-   "3": 72
+   "3": 73,
+   "2": 16,
+   "4": 29
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 722,
-  "runs": 224,
-  "runs_with_failed_sources": 121,
+  "items_collected": 724,
+  "runs": 225,
+  "runs_with_failed_sources": 122,
   "triage_decisions": {
-   "skipped": 556,
-   "drafted": 125,
+   "skipped": 557,
+   "drafted": 126,
    "failed": 21,
    "duplicate": 21
   },
-  "ai_spend_usd": 28.977,
+  "ai_spend_usd": 29.2844,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 115,
+  "drafts_published": 118,
   "drafts_rejected": 7
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 750,
-  "visits": 700,
+  "page_views": 770,
+  "visits": 710,
   "bots_excluded": true,
   "by_day": [
    {
@@ -134,8 +134,8 @@
    },
    {
     "date": "2026-12-22",
-    "page_views": 40,
-    "visits": 40
+    "page_views": 60,
+    "visits": 50
    }
   ],
   "top_pages": [
@@ -145,7 +145,7 @@
    },
    {
     "requestPath": "/",
-    "page_views": 30
+    "page_views": 40
    },
    {
     "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
@@ -187,7 +187,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 110
+    "page_views": 120
    },
    {
     "countryName": "CN",
@@ -198,15 +198,19 @@
     "page_views": 40
    },
    {
-    "countryName": "FR",
-    "page_views": 30
-   },
-   {
     "countryName": "JP",
     "page_views": 30
    },
    {
     "countryName": "ES",
+    "page_views": 30
+   },
+   {
+    "countryName": "HR",
+    "page_views": 30
+   },
+   {
+    "countryName": "FR",
     "page_views": 30
    },
    {
@@ -216,20 +220,16 @@
    {
     "countryName": "AE",
     "page_views": 20
-   },
-   {
-    "countryName": "BR",
-    "page_views": 20
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 680
+    "page_views": 690
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 50
+    "page_views": 60
    },
    {
     "refererHost": "www.aocr.org",
