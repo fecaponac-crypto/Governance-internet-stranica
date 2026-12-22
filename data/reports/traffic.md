@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-22T19:23:59Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-22T21:18:24Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **710 visits · 770 page views** this month (bots excluded)
 
@@ -36,9 +36,9 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
-- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
 - /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
+- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 

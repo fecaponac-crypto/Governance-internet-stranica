@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-22T19:22:44Z** · sources checked: 81 · failed: 1 · new items this run: 2
+Last run: **2026-12-22T21:17:35Z** · sources checked: 81 · failed: 1 · new items this run: 3
 
-## New items, last 48 hours (67)
+## New items, last 48 hours (70)
 
 ### High priority sources
 
@@ -60,6 +60,7 @@ Last run: **2026-12-22T19:22:44Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-22 | dbt Labs Blog | [dbt Charts: Analytics built for AI agents](https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents) |
 | 2026-12-22 | The Record (Recorded Future News) | [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach) |
 | 2026-12-22 | The Record (Recorded Future News) | [UK PM tells ministers to move faster on cyber defense as AI risk accelerates](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) |
 | 2026-12-22 | European Banking Authority (EBA) | [EBA E-mail alert 22 December, 2026](https://www.eba.europa.eu/node/20394) |
@@ -69,7 +70,9 @@ Last run: **2026-12-22T19:22:44Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-22 | Modern Data 101 | [AI Governance Is Not a New Island](https://moderndata101.substack.com/p/ai-governance-is-not-a-new-island) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Datenschutzkonferenz: Kritik am Bundestagsbeschluss zur Vorratsdatenspeicherung](https://www.baden-wuerttemberg.datenschutz.de/datenschutzkonferenz-kritik-am-bundestagsbeschluss-zur-vorratsdatenspeicherung/) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Auf IT-Sicherheit achten](https://www.baden-wuerttemberg.datenschutz.de/auf-it-sicherheit-achten/) |
+| 2026-12-22 | Profisee Blog | [The AI Adoption Gap: What 92 Data Hero Summit Attendees Told Us](https://profisee.com/blog/ai-adoption-gap/) |
 | 2026-12-22 | Computer Weekly — IT security | [Top 10 cyber crime stories of 2026](https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026) |
+| 2026-12-21 | European Insurance and Occupational Pensions Authority (EIOPA) | [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en) |
 | 2026-12-21 | EPIC — Electronic Privacy Information Center | [Governor Kathy Hochul vetoes EPIC-supported ban on surveillance pricing in a loss for New York shoppers](https://epic.org/governor-kathy-hochul-vetoes-epic-supported-ban-on-surveillance-pricing-in-a-loss-for-new-york-shoppers/) |
 | 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
 | 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
@@ -89,7 +92,7 @@ Last run: **2026-12-22T19:22:44Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 98× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 99× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

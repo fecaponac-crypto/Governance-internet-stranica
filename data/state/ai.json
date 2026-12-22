@@ -9418,6 +9418,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "71c041beb2f4c969": {
+   "at": "2026-12-22T21:17:49Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing for dbt Charts without a genuine launch framing or governance-specific news; reads as vendor blog content.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "71ccf06bd393c1ec": {
    "at": "2026-11-05T17:26:42Z",
    "categories": [],
@@ -10036,6 +10047,18 @@
    "reason": "Same Character.AI chat logs bankruptcy story already covered.",
    "relevant": false,
    "same_story_as": "us-justice-department-seeks-privacy-ombudsman-over-possible-sale-of-ch"
+  },
+  "7a0867e5346336f3": {
+   "at": "2026-12-22T21:17:49Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "duplicate",
+   "importance": 3,
+   "of": "eu-supervisors-designate-19-ict-providers-as-critical-under-dora-swapp",
+   "reason": "First Board of Appeal decision on a joint ESA DORA critical ICT third-party designation; notable for practitioners managing DORA third-party risk and oversight of critical providers.",
+   "relevant": true,
+   "same_story_as": null
   },
   "7a0bd294151fe4c3": {
    "at": "2026-12-03T18:17:47Z",
@@ -11048,6 +11071,17 @@
    "primary_found": true,
    "reason": "New York regulator seeking information on consumer-facing AI agents is regulator action on AI governance, relevant to the NY AG ASSET unit coverage but a distinct inquiry.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "863cab1c622fe322": {
+   "at": "2026-12-22T21:17:49Z",
+   "categories": [
+    "mdm"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor marketing/event-recap blog promoting Profisee; generic thought leadership without concrete practitioner guidance.",
+   "relevant": false,
    "same_story_as": null
   },
   "86442379dbc43468": {
@@ -21413,8 +21447,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 557,
-   "usd": 29.2844
+   "calls": 560,
+   "usd": 29.4689
   }
  }
 }

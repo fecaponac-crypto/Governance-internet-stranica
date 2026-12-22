@@ -1,32 +1,32 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T19:23:59Z",
+ "updated": "2026-12-22T21:18:24Z",
  "portal": {
-  "published_total": 298,
-  "published_this_month": 118,
+  "published_total": 299,
+  "published_this_month": 119,
   "published_this_month_by_importance": {
-   "3": 73,
    "2": 16,
-   "4": 29
+   "4": 30,
+   "3": 73
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 724,
-  "runs": 225,
-  "runs_with_failed_sources": 122,
+  "items_collected": 727,
+  "runs": 226,
+  "runs_with_failed_sources": 123,
   "triage_decisions": {
-   "skipped": 557,
+   "skipped": 559,
    "drafted": 126,
    "failed": 21,
-   "duplicate": 21
+   "duplicate": 22
   },
-  "ai_spend_usd": 29.2844,
+  "ai_spend_usd": 29.4689,
   "sources_active": 81,
   "sources_failing_now": 1
  },
  "editor": {
-  "drafts_published": 118,
+  "drafts_published": 119,
   "drafts_rejected": 7
  },
  "newsletter": {
@@ -160,7 +160,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
    {
@@ -168,7 +168,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 20
    },
    {
