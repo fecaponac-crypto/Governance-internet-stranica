@@ -36,7 +36,7 @@
   jurisdiction: Colorado, US
   kind: Act
   stage: Adopted
-  stageNote: "Takes effect on 1 January 2027 and applies to decisions made from that date; the Department of Law adopted implementing rules on 19 November 2026, effective 14 January 2027."
+  stageNote: "Takes effect on 1 January 2027 and applies to decisions made from that date; implementing rules take effect on 14 January 2027, with no enforcement for the first three months."
   summary: "Replaced the Colorado AI Act; sets duties for developers and deployers of automated decision-making technology used in consequential decisions."
 - id: california-ai-transparency-laws
   name: California AI transparency laws (SB 53 and AB 2013)
