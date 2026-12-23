@@ -18804,6 +18804,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e0e99258dc020152": {
+   "at": "2026-12-23T12:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive hiring/appointment news with no data governance substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e10de946084425f9": {
    "at": "2026-11-19T06:17:40Z",
    "categories": [
@@ -20853,6 +20862,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "f9e5c21ec7c6a9d6": {
+   "at": "2026-12-23T12:17:39Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Year-end roundup of generic IT leadership columns; opinion without concrete actionable guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fa16a5e008cc0b45": {
    "at": "2026-12-22T15:17:50Z",
    "categories": [
@@ -21485,8 +21503,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 563,
-   "usd": 29.471
+   "calls": 564,
+   "usd": 29.4717
   }
  }
 }

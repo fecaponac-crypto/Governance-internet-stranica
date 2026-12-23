@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T10:08:35Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-23T12:17:25Z** · sources checked: 81 · failed: 3 · new items this run: 2
 
-## New items, last 48 hours (70)
+## New items, last 48 hours (68)
 
 ### High priority sources
 
@@ -22,6 +22,7 @@ Last run: **2026-12-23T10:08:35Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | CDO Magazine | [Leadership Moves Sirion Appoints Deshawn Jackson Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/sirion-appoints-deshawn-jackson-chief-information-security-officer) |
 | 2026-12-23 | DATAVERSITY | [The AI-Powered Data Catalog: What Changed and What Did Not](https://www.dataversity.net/articles/the-ai-powered-data-catalog-what-changed-and-what-did-not/) |
 | 2026-12-22 | Alation Blog | [December 21, 2026 What Is Verification-First Data Governance? Agents produce work faster than anyone can read it. What happens to governance when it stops approving and starts… Read More](https://www.alation.com/blog/what-is-verification-first-data-governance/) |
 | 2026-12-22 | CDO Magazine | [AI Governance James Guidry’s Blueprint for Trustworthy AI: Data Integrity, Architecture and Human Judgment](https://www.cdomagazine.tech/ai-governance/james-guidrys-blueprint-for-trustworthy-ai-data-integrity-architecture-and-human-judgment) |
@@ -48,16 +49,13 @@ Last run: **2026-12-23T10:08:35Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-21 | CNIL (France) | [Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun](https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Exit Report on its first AI regulatory sandbox pilot project](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project) |
-| 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Agents Held a Virtual Wedding and Created a ‘Daughter’ Model, Raising Concerns About Agent Autonomy](https://www.cdomagazine.tech/aiml/openai-agents-held-a-virtual-wedding-and-created-a-daughter-model-raising-concerns-about-agent-autonomy) |
-| 2026-12-21 | CDO Magazine | [US Federal News Bureau Bipartisan Bill Seeks $400 Million a Year for Federal AI Model Evaluation](https://www.cdomagazine.tech/us-federal-news-bureau/bipartisan-bill-seeks-400-million-a-year-for-federal-ai-model-evaluation) |
-| 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Study Finds Researchers Often Miss Key Decisions Made by AI Agents](https://www.cdomagazine.tech/aiml/openai-study-finds-researchers-often-miss-key-decisions-made-by-ai-agents) |
-| 2026-12-21 | AEPD — Spanish Data Protection Agency | [La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-y-colegio-abogados-valencia) |
 | 2026-12-21 | Collibra Blog | [Closing the loop: Bidirectional governance between Collibra and Databricks Unity Catalog](https://www.collibra.com/blog/closing-the-loop-bidirectional-governance-between-collibra-and-databricks-unity-catalog-jan-2027) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | InformationWeek | [The 10 most-read IT leadership columns of 2026](https://www.informationweek.com/it-leadership/the-10-most-read-it-leadership-columns-of-2026) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [LfDI-Newsletter 03/2026: Weihnachten, Stuttgarter Impulse, Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/lfdi-newsletter-03-2026-weihnachten-stuttgarter-impulse-informationsfreiheit/) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
 | 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
@@ -92,8 +90,9 @@ Last run: **2026-12-23T10:08:35Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 105× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 106× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **LfDI Baden-Württemberg (Germany)** — failed 1× in a row: `HTTPError: 500 Server Error: Internal Server Error for url: https://www.baden-wuerttemberg.datenschutz.de/feed/`
+- **POLITICO Europe — Technology** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
