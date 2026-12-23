@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-22T21:17:49Z** · candidates 3 · scored 3 · selected 1 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-23T00:17:43Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$29.47** of $45 budget (560 calls)
 
 ## This run
 
-- ↩️ Not drafted, already covered: [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en) repeats `eu-supervisors-designate-19-ict-providers-as-critical-under-dora-swapp`
+_No drafts this run._
 
 ## Recently skipped by triage
 

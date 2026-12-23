@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-22T21:18:24Z",
+ "updated": "2026-12-23T00:17:45Z",
  "portal": {
   "published_total": 299,
   "published_this_month": 119,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 727,
-  "runs": 226,
-  "runs_with_failed_sources": 123,
+  "runs": 227,
+  "runs_with_failed_sources": 124,
   "triage_decisions": {
    "skipped": 559,
    "drafted": 126,
@@ -160,7 +160,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 20
    },
    {
@@ -168,7 +168,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    },
    {
