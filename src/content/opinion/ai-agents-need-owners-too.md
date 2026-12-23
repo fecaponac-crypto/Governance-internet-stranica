@@ -78,7 +78,7 @@ Accountability cannot be delegated to an algorithm.
 
 An agent is only as reliable as the information, rules, permissions and processes around it.
 
-Take a customer service agent at a telecommunications company. It reads customer master data, the product catalogue, contracts, billing records and service history. If customer data is incomplete, product definitions are inconsistent or billing rules are out of date, the agent will produce answers that are technically plausible and commercially wrong. No model, however capable, can compensate for poor enterprise information.
+Take an agent that answers questions from the public. It relies on records, definitions and business rules held in several systems. If the records are incomplete, the definitions are inconsistent or the rules are out of date, the agent will produce answers that are technically plausible and commercially wrong. No model, however capable, can compensate for poor enterprise information.
 
 That is why AI agent governance should not become another isolated discipline. It should build on what organisations already have: data ownership and stewardship, data quality management, metadata and business glossaries, access governance, process ownership, risk and compliance, and operational monitoring.
 
