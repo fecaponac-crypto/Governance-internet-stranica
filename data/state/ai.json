@@ -2652,6 +2652,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "205cc8f5393c5745": {
+   "at": "2026-12-23T19:02:43Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Product access programme announcement from a single vendor with no excerpt; marketing-style launch news without a clear data governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "205ff8cba934a35d": {
    "at": "2026-11-30T06:17:36Z",
    "categories": [
@@ -18848,6 +18859,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "de81e2b1b1f1dc43": {
+   "at": "2026-12-23T19:02:43Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vague headline about White House urging agencies to enforce existing laws against AI harms; no excerpt and no clear overlap with existing articles, so insufficient detail to rate as a distinct governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "decf42c69ac71ab0": {
    "at": "2026-10-29T18:18:27Z",
    "categories": [
@@ -21673,8 +21695,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 573,
-   "usd": 29.8898
+   "calls": 574,
+   "usd": 29.8906
   }
  }
 }

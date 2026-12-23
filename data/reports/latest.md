@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T18:17:27Z** · sources checked: 81 · failed: 2 · new items this run: 10
+Last run: **2026-12-23T19:01:45Z** · sources checked: 81 · failed: 3 · new items this run: 2
 
-## New items, last 48 hours (71)
+## New items, last 48 hours (67)
 
 ### High priority sources
 
@@ -13,13 +13,13 @@ Last run: **2026-12-23T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [Four new Latin American cybersecurity laws: A shared template, divergent approaches](https://iapp.org/news/a/four-new-latin-american-cybersecurity-laws-a-shared-template-divergent-approaches) |
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [2026 trends in children's privacy and practical steps to prepare for the year ahead](https://iapp.org/news/a/2026-trends-in-childrens-privacy-and-practical-steps-to-prepare-for-the-year-ahead) |
 | 2026-12-22 | Garante per la protezione dei dati personali (Italy) | [Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10339132) |
-| 2026-12-21 | IAPP — International Association of Privacy Professionals | [Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks](https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks) |
-| 2026-12-21 | IAPP — International Association of Privacy Professionals | [CalPrivacy launches recruitment for next executive director](https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | CDO Magazine | [US Federal News Bureau White House Urges Agencies to Enforce Existing Laws Against AI-Related Harms](https://www.cdomagazine.tech/us-federal-news-bureau/white-house-urges-agencies-to-enforce-existing-laws-against-ai-related-harms) |
+| 2026-12-23 | CDO Magazine | [Artificial Intelligence OpenAI Opens Frontier AI Model to Select Enterprises Through New Voyager Program](https://www.cdomagazine.tech/aiml/openai-opens-frontier-ai-model-to-select-enterprises-through-new-voyager-program) |
 | 2026-12-23 | Alation Blog | [December 23, 2026 Data Mesh Architecture and the Data Catalog Who should own your data? Data mesh says: the domains. Learn more. Read More](https://www.alation.com/blog/data-mesh-architecture/) |
 | 2026-12-23 | OneTrust Blog | [US Children’s Data Laws and Consent: What Businesses Need to Know in 2026 Consent & Preferences](https://www.onetrust.com/blog/us-childrens-data-laws-and-consent-what-businesses-need-to-know-in-2026/) |
 | 2026-12-23 | Privacy World (Squire Patton Boggs) | [Privacy World Week in Review](https://www.privacyworld.blog/2026/12/privacy-world-week-in-review-96/) |
@@ -43,10 +43,7 @@ Last run: **2026-12-23T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-21 | CDO Magazine | [Data Management Bridging Machine Speed and Human Speed: Huntington’s Ursula Cottone on Building Business Data Acumen](https://www.cdomagazine.tech/data-management/bridging-machine-speed-and-human-speed-huntingtons-ursula-cottone-on-building-business-data-acumen) |
 | 2026-12-21 | Alation Blog | [December 21, 2026 How AI is Revolutionizing Healthcare: Top Use Cases Transforming the Industry Discover how AI is transforming healthcare with real-world use cases. From diagnostics to patient care, explore the top AI applications reshaping the industry. Read More](https://www.alation.com/blog/ai-healthcare-top-use-cases/) |
 | 2026-12-21 | OneTrust Blog | [Why Your Customer Preference Data Isn't Improving Marketing Performance Consent & Preferences](https://www.onetrust.com/blog/why-your-customer-preference-data-isnt-improving-marketing-performance/) |
-| 2026-12-21 | Future of Privacy Forum | [Year in Review 2026](https://fpf.org/blog/year-in-review-2026/) |
-| 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These 5 Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-5-questions/) |
 | 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These Five Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-five-questions/) |
-| 2026-12-21 | DAMA International | [2026 Annual Report Released: Groundwork for Growth](https://dama.org/2026/12/21/2026-annual-report-groundwork-for-growth/) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Exit Report on its first AI regulatory sandbox pilot project](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project) |
 | 2026-12-21 | Collibra Blog | [Closing the loop: Bidirectional governance between Collibra and Databricks Unity Catalog](https://www.collibra.com/blog/closing-the-loop-bidirectional-governance-between-collibra-and-databricks-unity-catalog-jan-2027) |
@@ -81,7 +78,6 @@ Last run: **2026-12-23T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-21 | European Insurance and Occupational Pensions Authority (EIOPA) | [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en) |
 | 2026-12-21 | EPIC — Electronic Privacy Information Center | [Governor Kathy Hochul vetoes EPIC-supported ban on surveillance pricing in a loss for New York shoppers](https://epic.org/governor-kathy-hochul-vetoes-epic-supported-ban-on-surveillance-pricing-in-a-loss-for-new-york-shoppers/) |
 | 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
-| 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [Judge sides with EPIC, denies Philadelphia Police Department’s appeal to withhold gang database policy](https://epic.org/judge-sides-with-epic-denies-philadelphia-police-departments-appeal-to-withhold-gang-database-policy/) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [Shattered: Discord Age Verification: 13 of 14 Vendors Limit Data](https://epic.org/shattered-discord-age-verification-13-of-14-vendors-limit-data/) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [BBC: ‘A swarm of daily horrors’: This AI wristband listened to my private conversations for weeks](https://epic.org/bbc-a-swarm-of-daily-horrors-this-ai-wristband-listened-to-my-private-conversations-for-weeks/) |
@@ -93,8 +89,9 @@ Last run: **2026-12-23T18:17:27Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 108× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 4× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **Integritetsskyddsmyndigheten — IMY (Sweden)** — failed 1× in a row: `ConnectionError: HTTPSConnectionPool(host='www.imy.se', port=443): Max retries exceeded with url: /nyheter/rss/ (Caused by NewConnectionError("HTTPSConnection(host='www.imy.se', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))`
+- **ISO — News** — failed 109× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 5× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
