@@ -1,7 +1,7 @@
 Data Governance Signal — week 16 Dec – 22 Dec 2026
 
-Visits:      260  (+53% on the week before: 170)
-Page views:  290  (+45% on the week before: 200)
+Visits:      259  (+52% on the week before: 170)
+Page views:  270  (+35% on the week before: 200)
 
 Most read:
     15  /news/gov-uk-one-login-admin-access-flaw-still-unfixed-18-months-after-red-t/

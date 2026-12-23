@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-23T19:02:43Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-23T21:17:47Z** · candidates 3 · scored 3 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$29.89** of $45 budget (574 calls)
+AI spend this month: **$29.89** of $45 budget (575 calls)
 
 ## This run
 
@@ -10,8 +10,11 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (1) Vague headline about White House urging agencies to enforce existing laws against AI harms; no excerpt and no clear overlap with existing articles, so insufficient detail to rate as a distinct governance development.
+- (1) Generic opinion piece on AI pilots and CDO rules with no concrete news or actionable specifics beyond thought leadership.
+- (1) Opinion column advocating more data collection; no regulatory or governance development reported.
+- (2) General availability of AWS Glue business context sync with Atlan is a practical catalogue/glossary development, though a vendor-platform feature announcement of modest significance.
 - (1) Product access programme announcement from a single vendor with no excerpt; marketing-style launch news without a clear data governance consequence.
+- (1) Vague headline about White House urging agencies to enforce existing laws against AI harms; no excerpt and no clear overlap with existing articles, so insufficient detail to rate as a distinct governance development.
 - (1) Vendor buyer's guide listicle; how-to content from a vendor.
 - (1) Promotional blog teaser with no concrete news.
 - (1) Vendor generic guidance on children's data laws; marketing content without new development.
@@ -22,6 +25,3 @@ _No drafts this run._
 - (1) Vendor buyer's guide listicle; how-to content from a vendor.
 - (2) Law-firm update on quantum developments; mostly background on post-quantum migration and not a concrete new governance obligation or regulator action.
 - (1) Interview about digital transformation at the State Department; generic thought leadership without a concrete governance consequence.
-- (1) Generic holiday consumer tips on personal data; not a new enforcement, guidance or decision.
-- (1) Executive hiring/appointment news with no data governance substance.
-- (1) Year-end roundup of generic IT leadership columns; opinion without concrete actionable guidance.
