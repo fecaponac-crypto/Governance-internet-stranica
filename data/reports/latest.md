@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T09:17:34Z** · sources checked: 81 · failed: 1 · new items this run: 2
+Last run: **2026-12-23T10:08:35Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (69)
+## New items, last 48 hours (70)
 
 ### High priority sources
 
@@ -58,6 +58,7 @@ Last run: **2026-12-23T09:17:34Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | LfDI Baden-Württemberg (Germany) | [LfDI-Newsletter 03/2026: Weihnachten, Stuttgarter Impulse, Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/lfdi-newsletter-03-2026-weihnachten-stuttgarter-impulse-informationsfreiheit/) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
 | 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
 | 2026-12-22 | dbt Labs Blog | [dbt Charts: Analytics built for AI agents](https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents) |
@@ -91,7 +92,8 @@ Last run: **2026-12-23T09:17:34Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 104× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 105× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

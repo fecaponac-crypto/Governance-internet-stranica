@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-23T09:17:50Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-23T10:08:48Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$29.47** of $45 budget (562 calls)
+AI spend this month: **$29.47** of $45 budget (563 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Newsletter digest mixing several topics with event save-the-date and podcast promotion; no single concrete development the excerpt identifies, so it is not a news item for the portal.
 - (1) Event save-the-date announcement, not news with a governance consequence.
 - (1) Generic thought-leadership teaser with no concrete facts or guidance in the excerpt; cannot judge substance beyond title.
 - (1) Generic career essay from an archive; no governance angle.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (2) Advocacy research on age verification vendors' data limits; some relevance to data minimisation practice.
 - (2) Court ruling ordering disclosure of police gang database policy; advocacy-sourced, limited governance consequence.
 - (1) Forward-looking commentary on surveillance policy; no concrete development.
-- (1) Advocacy bill pitch on social media litigation; not a binding development.
