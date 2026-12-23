@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-23T06:17:53Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-23T09:17:54Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**820 visits · 880 page views** this month (bots excluded)
+**830 visits · 890 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -28,24 +28,24 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-20 | 30 | 30 |
 | 2026-12-21 | 60 | 70 |
 | 2026-12-22 | 50 | 60 |
-| 2026-12-23 | 110 | 110 |
+| 2026-12-23 | 120 | 120 |
 
 ## Top pages
 
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- / — 50
+- / — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
+- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
 - /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 
 ## Countries
 
-- US — 250
+- US — 260
 - SG — 130
 - CN — 90
 - DE — 40
@@ -58,6 +58,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 800
+- (direct) — 810
 - datagovernancesignal.com — 60
 - www.aocr.org — 20

@@ -9988,6 +9988,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "793c6059edcbaf15": {
+   "at": "2026-12-23T09:17:50Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event save-the-date announcement, not news with a governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7968b43f44c2e8e1": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -12279,6 +12288,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog promoting its own data sharing product; marketing, not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "95cd1ea5a93d746d": {
+   "at": "2026-12-23T09:17:50Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic thought-leadership teaser with no concrete facts or guidance in the excerpt; cannot judge substance beyond title.",
    "relevant": false,
    "same_story_as": null
   },
@@ -21456,8 +21476,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 561,
-   "usd": 29.4696
+   "calls": 562,
+   "usd": 29.4703
   }
  }
 }

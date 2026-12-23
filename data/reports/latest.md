@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T06:17:33Z** · sources checked: 81 · failed: 1 · new items this run: 1
+Last run: **2026-12-23T09:17:34Z** · sources checked: 81 · failed: 1 · new items this run: 2
 
-## New items, last 48 hours (68)
+## New items, last 48 hours (69)
 
 ### High priority sources
 
@@ -22,6 +22,7 @@ Last run: **2026-12-23T06:17:33Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | DATAVERSITY | [The AI-Powered Data Catalog: What Changed and What Did Not](https://www.dataversity.net/articles/the-ai-powered-data-catalog-what-changed-and-what-did-not/) |
 | 2026-12-22 | Alation Blog | [December 21, 2026 What Is Verification-First Data Governance? Agents produce work faster than anyone can read it. What happens to governance when it stops approving and starts… Read More](https://www.alation.com/blog/what-is-verification-first-data-governance/) |
 | 2026-12-22 | CDO Magazine | [AI Governance James Guidry’s Blueprint for Trustworthy AI: Data Integrity, Architecture and Human Judgment](https://www.cdomagazine.tech/ai-governance/james-guidrys-blueprint-for-trustworthy-ai-data-integrity-architecture-and-human-judgment) |
 | 2026-12-22 | CDO Magazine | [Artificial Intelligence 95% of CEOs Expect AI to Transform Their Businesses, but Only 7% Say It Has Happened, Teneo Survey Finds](https://www.cdomagazine.tech/aiml/95-of-ceos-expect-ai-to-transform-their-businesses-but-only-7-say-it-has-happened-teneo-survey-finds) |
@@ -51,13 +52,13 @@ Last run: **2026-12-23T06:17:33Z** · sources checked: 81 · failed: 1 · new it
 | 2026-12-21 | CDO Magazine | [US Federal News Bureau Bipartisan Bill Seeks $400 Million a Year for Federal AI Model Evaluation](https://www.cdomagazine.tech/us-federal-news-bureau/bipartisan-bill-seeks-400-million-a-year-for-federal-ai-model-evaluation) |
 | 2026-12-21 | CDO Magazine | [Artificial Intelligence OpenAI Study Finds Researchers Often Miss Key Decisions Made by AI Agents](https://www.cdomagazine.tech/aiml/openai-study-finds-researchers-often-miss-key-decisions-made-by-ai-agents) |
 | 2026-12-21 | AEPD — Spanish Data Protection Agency | [La Agencia Española de Protección de Datos y el Colegio de Abogados de Valencia celebran los ‘Diálogos del Día de la Privacidad 2027’](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/agencia-espanola-de-proteccion-de-datos-y-colegio-abogados-valencia) |
-| 2026-12-21 | DATAVERSITY | [Operationalizing AI Governance: A Practical Six-Stage Framework](https://www.dataversity.net/articles/operationalizing-ai-governance-a-practical-six-stage-framework/) |
 | 2026-12-21 | Collibra Blog | [Closing the loop: Bidirectional governance between Collibra and Databricks Unity Catalog](https://www.collibra.com/blog/closing-the-loop-bidirectional-governance-between-collibra-and-databricks-unity-catalog-jan-2027) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
 | 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
 | 2026-12-22 | dbt Labs Blog | [dbt Charts: Analytics built for AI agents](https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents) |
 | 2026-12-22 | The Record (Recorded Future News) | [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach) |
@@ -90,7 +91,7 @@ Last run: **2026-12-23T06:17:33Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 103× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 104× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 
