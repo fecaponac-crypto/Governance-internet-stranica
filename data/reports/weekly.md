@@ -1,21 +1,21 @@
 Data Governance Signal — week 16 Dec – 22 Dec 2026
 
-Visits:      260  (+53% on the week before: 170)
-Page views:  290  (+45% on the week before: 200)
+Visits:      259  (+52% on the week before: 170)
+Page views:  270  (+35% on the week before: 200)
 
 Most read:
-    20  /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/
-    20  /
-    20  /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/
-    20  /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/
-    20  /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/
+    15  /news/gov-uk-one-login-admin-access-flaw-still-unfixed-18-months-after-red-t/
+    13  /
+    12  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
+    11  /review/2026-12/
+    11  /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/
 
 Countries:
-    70  US
-    40  SG
-    30  CN
-    20  DE
-    20  ES
+    71  US
+    39  SG
+    38  CN
+    11  GB
+     9  AE
 
 Where visitors came from:
    253  (direct)
