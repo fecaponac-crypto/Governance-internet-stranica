@@ -1,4 +1,3 @@
-{"run": "2026-11-05T17:26:30Z", "seconds": 12, "sources": 81, "failed": 1, "fetched": 7949, "too_old": 6888, "known": 1044, "filtered": 10, "new": 7, "baseline": 0}
 {"run": "2026-11-05T18:18:20Z", "seconds": 14, "sources": 81, "failed": 1, "fetched": 7948, "too_old": 6884, "known": 1050, "filtered": 8, "new": 6, "baseline": 0}
 {"run": "2026-11-05T21:18:20Z", "seconds": 17, "sources": 81, "failed": 1, "fetched": 7948, "too_old": 6885, "known": 1056, "filtered": 6, "new": 1, "baseline": 0}
 {"run": "2026-11-05T23:39:54Z", "seconds": 14, "sources": 81, "failed": 1, "fetched": 7948, "too_old": 6890, "known": 1052, "filtered": 3, "new": 3, "baseline": 0}
@@ -498,3 +497,4 @@
 {"run": "2026-12-23T09:17:34Z", "seconds": 15, "sources": 81, "failed": 1, "fetched": 6590, "too_old": 5473, "known": 1114, "filtered": 1, "new": 2, "baseline": 0}
 {"run": "2026-12-23T10:08:35Z", "seconds": 12, "sources": 81, "failed": 2, "fetched": 6559, "too_old": 5473, "known": 1084, "filtered": 1, "new": 1, "baseline": 0}
 {"run": "2026-12-23T12:17:25Z", "seconds": 13, "sources": 81, "failed": 3, "fetched": 6549, "too_old": 5471, "known": 1060, "filtered": 16, "new": 2, "baseline": 0}
+{"run": "2026-12-23T15:17:32Z", "seconds": 13, "sources": 81, "failed": 2, "fetched": 6562, "too_old": 5477, "known": 1072, "filtered": 9, "new": 4, "baseline": 0}
