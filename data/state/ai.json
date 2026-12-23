@@ -7133,6 +7133,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "542c8dbcda5a29de": {
+   "at": "2026-12-23T15:17:46Z",
+   "categories": [
+    "strategy",
+    "data-quality"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "elijah-fernandez-urges-data-leaders-to-prove-deletion-not-just-publish",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/334",
+   "primary_found": true,
+   "reason": "Practical metrics for measuring data retention and deletion are usable guidance for governance teams, though the excerpt is missing and the piece is from a general CDO outlet.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "546f5d8ec61c4b94": {
    "at": "2026-11-10T14:57:08Z",
    "categories": [
@@ -14684,6 +14701,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b34785031d5de851": {
+   "at": "2026-12-23T15:17:46Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Law-firm update on quantum developments; mostly background on post-quantum migration and not a concrete new governance obligation or regulator action.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b361cec730a116ee": {
    "at": "2026-12-07T15:17:48Z",
    "categories": [
@@ -17247,6 +17275,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "ce4e50b0e958a314": {
+   "at": "2026-12-23T15:17:46Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview about digital transformation at the State Department; generic thought leadership without a concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ce7b43548dfe3253": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -18380,6 +18419,17 @@
    "primary_found": true,
    "reason": "Wave of UK brand breaches via shared suppliers exposing personal data; notable for supplier risk governance.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "da77cc5db922d0ed": {
+   "at": "2026-12-23T15:17:46Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic holiday consumer tips on personal data; not a new enforcement, guidance or decision.",
+   "relevant": false,
    "same_story_as": null
   },
   "daa5a36998e1881b": {
@@ -21503,8 +21553,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 564,
-   "usd": 29.4717
+   "calls": 568,
+   "usd": 29.6687
   }
  }
 }

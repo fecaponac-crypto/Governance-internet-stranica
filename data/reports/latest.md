@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T12:17:25Z** · sources checked: 81 · failed: 3 · new items this run: 2
+Last run: **2026-12-23T15:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 4
 
-## New items, last 48 hours (68)
+## New items, last 48 hours (61)
 
 ### High priority sources
 
@@ -15,13 +15,15 @@ Last run: **2026-12-23T12:17:25Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-22 | Garante per la protezione dei dati personali (Italy) | [Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10339132) |
 | 2026-12-21 | IAPP — International Association of Privacy Professionals | [Thought for the week: What comes next? Six questions every CEO should be asking in response to AI-assisted cyberattacks](https://iapp.org/news/a/thought-for-the-week-what-comes-next-six-questions-every-ceo-should-be-asking-in-response-to-ai-assisted-cyberattacks) |
 | 2026-12-21 | IAPP — International Association of Privacy Professionals | [CalPrivacy launches recruitment for next executive director](https://iapp.org/news/a/calprivacy-launches-recruitment-for-next-executive-director) |
-| 2026-12-21 | IAPP — International Association of Privacy Professionals | [Planning for systems to fail: Cyber resiliency in the age of AI](https://iapp.org/news/a/planning-for-systems-to-fail-cyber-resiliency-in-the-age-of-ai) |
-| 2026-12-21 | Inside Privacy (Covington & Burling) | [Bipartisan House Lawmakers Release Discussion Draft of the SAFE AI Act](https://www.insideprivacy.com/artificial-intelligence/bipartisan-house-lawmakers-release-discussion-draft-of-the-safe-ai-act/) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | CDO Magazine | [Digital Transformation Building for What Comes Next: Amy Ritualo and Adita Karkera on Collaboration, Infrastructure, and Talent at the State Department](https://www.cdomagazine.tech/digital-transformation/building-for-what-comes-next-amy-ritualo-and-adita-karkera-on-collaboration-infrastructure-and-talent-at-the-state-department) |
+| 2026-12-23 | CDO Magazine | [Data Management 5 Metrics to Measure Data Retention and Deletion](https://www.cdomagazine.tech/data-management/5-metrics-to-measure-data-retention-and-deletion) |
+| 2026-12-23 | Privacy Matters (DLA Piper) | [Quantum update: Faster hardware, AI-accelerated science and reaffirmed guidance](https://privacymatters.dlapiper.com/2026/12/quantum-update-faster-hardware-ai-accelerated-science-and-reaffirmed-guidance/) |
+| 2026-12-23 | AZOP — Croatian Personal Data Protection Agency | [Sretni i sigurni blagdani: zaštitite svoje osobne podatke!](https://azop.hr/stitite-svoje-osobne-podatke-i-tijekom-blagdana/) |
 | 2026-12-23 | CDO Magazine | [Leadership Moves Sirion Appoints Deshawn Jackson Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/sirion-appoints-deshawn-jackson-chief-information-security-officer) |
 | 2026-12-23 | DATAVERSITY | [The AI-Powered Data Catalog: What Changed and What Did Not](https://www.dataversity.net/articles/the-ai-powered-data-catalog-what-changed-and-what-did-not/) |
 | 2026-12-22 | Alation Blog | [December 21, 2026 What Is Verification-First Data Governance? Agents produce work faster than anyone can read it. What happens to governance when it stops approving and starts… Read More](https://www.alation.com/blog/what-is-verification-first-data-governance/) |
@@ -42,11 +44,6 @@ Last run: **2026-12-23T12:17:25Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These 5 Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-5-questions/) |
 | 2026-12-21 | Forrester Blogs | [Building An AI Governance Council? Start With These Five Questions](https://www.forrester.com/blogs/building-an-ai-governance-council-start-with-these-five-questions/) |
 | 2026-12-21 | DAMA International | [2026 Annual Report Released: Groundwork for Growth](https://dama.org/2026/12/21/2026-annual-report-groundwork-for-growth/) |
-| 2026-12-21 | CDO Magazine | [Artificial Intelligence How to Design Agentic AI Workflows That Solve the Right Problems](https://www.cdomagazine.tech/aiml/how-to-design-agentic-ai-workflows-that-solve-the-right-problems) |
-| 2026-12-21 | Future of Privacy Forum | [Five Big Questions (and Zero Predictions) for the U.S. Privacy, AI, and Youth Online Safety Landscape in 2027](https://fpf.org/blog/five-big-questions-and-zero-predictions-for-the-u-s-privacy-ai-and-youth-online-safety-landscape-in-2027/) |
-| 2026-12-21 | AEPD — Spanish Data Protection Agency | [La AEPD publica recomendaciones y recursos para proteger los datos personales ante la intensificación de los ciberataques](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-aepd-publica-recomendaciones-y-recursos-para-proteger-los) |
-| 2026-12-21 | CDO Magazine | [Leadership Moves Yum! Brands Names Harshil Patel Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/yum-brands-names-harshil-patel-chief-ai-officer) |
-| 2026-12-21 | CNIL (France) | [Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun](https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Exit Report on its first AI regulatory sandbox pilot project](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project) |
 | 2026-12-21 | Collibra Blog | [Closing the loop: Bidirectional governance between Collibra and Databricks Unity Catalog](https://www.collibra.com/blog/closing-the-loop-bidirectional-governance-between-collibra-and-databricks-unity-catalog-jan-2027) |
@@ -75,10 +72,6 @@ Last run: **2026-12-23T12:17:25Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-21 | EPIC — Electronic Privacy Information Center | [Governor Kathy Hochul vetoes EPIC-supported ban on surveillance pricing in a loss for New York shoppers](https://epic.org/governor-kathy-hochul-vetoes-epic-supported-ban-on-surveillance-pricing-in-a-loss-for-new-york-shoppers/) |
 | 2026-12-21 | MIT Technology Review | [Why biologists sense an AI reckoning ahead](https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/) |
 | 2026-12-21 | Precisely Blog | [DCAT-US 3.0 after the deadline: what federal agencies do next](https://www.precisely.com/blog/cat-data-governance/dcat-us-3-0-after-the-deadline-what-federal-agencies-do-next/) |
-| 2026-12-21 | Precisely Blog | [With AI, even Santa has to sort out his data first](https://www.precisely.com/blog/ai-ready-data/with-ai-even-santa-has-to-sort-out-his-data-first/) |
-| 2026-12-21 | AlgorithmWatch | [Zukunft D fragt: Was brauchen Aktive vor Ort?](https://algorithmwatch.org/de/zukunftd-was-brauchen-aktive/) |
-| 2026-12-21 | The Record (Recorded Future News) | [Rail operator Eurostar discloses data breach involving third-party software provider](https://therecord.media/eurostar-cyberattack-europe-trains) |
-| 2026-12-21 | Computer Weekly — IT security | [Eurostar warns customers after cyber attack](https://www.computerweekly.com/news/366656132/Eurostar-warns-customers-after-cyber-attack) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [Judge sides with EPIC, denies Philadelphia Police Department’s appeal to withhold gang database policy](https://epic.org/judge-sides-with-epic-denies-philadelphia-police-departments-appeal-to-withhold-gang-database-policy/) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [Shattered: Discord Age Verification: 13 of 14 Vendors Limit Data](https://epic.org/shattered-discord-age-verification-13-of-14-vendors-limit-data/) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [BBC: ‘A swarm of daily horrors’: This AI wristband listened to my private conversations for weeks](https://epic.org/bbc-a-swarm-of-daily-horrors-this-ai-wristband-listened-to-my-private-conversations-for-weeks/) |
@@ -90,9 +83,8 @@ Last run: **2026-12-23T12:17:25Z** · sources checked: 81 · failed: 3 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 106× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **LfDI Baden-Württemberg (Germany)** — failed 1× in a row: `HTTPError: 500 Server Error: Internal Server Error for url: https://www.baden-wuerttemberg.datenschutz.de/feed/`
-- **POLITICO Europe — Technology** — failed 2× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 107× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 3× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
