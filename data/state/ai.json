@@ -18471,6 +18471,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "dbb62d127e85d29e": {
+   "at": "2026-12-23T06:17:49Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic career essay from an archive; no governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "dbd6f9f8a9270750": {
    "at": "2026-12-03T02:24:48Z",
    "categories": [
@@ -21447,8 +21456,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 560,
-   "usd": 29.4689
+   "calls": 561,
+   "usd": 29.4696
   }
  }
 }

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T03:17:32Z** · sources checked: 81 · failed: 1 · new items this run: 0
+Last run: **2026-12-23T06:17:33Z** · sources checked: 81 · failed: 1 · new items this run: 1
 
-## New items, last 48 hours (67)
+## New items, last 48 hours (68)
 
 ### High priority sources
 
@@ -58,6 +58,7 @@ Last run: **2026-12-23T03:17:32Z** · sources checked: 81 · failed: 1 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
 | 2026-12-22 | dbt Labs Blog | [dbt Charts: Analytics built for AI agents](https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents) |
 | 2026-12-22 | The Record (Recorded Future News) | [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach) |
 | 2026-12-22 | The Record (Recorded Future News) | [UK PM tells ministers to move faster on cyber defense as AI risk accelerates](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) |
@@ -89,7 +90,7 @@ Last run: **2026-12-23T03:17:32Z** · sources checked: 81 · failed: 1 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 102× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **ISO — News** — failed 103× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
 
 ## Check manually (weekly)
 

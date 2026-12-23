@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-23T03:17:46Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-23T06:17:49Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$29.47** of $45 budget (560 calls)
+AI spend this month: **$29.47** of $45 budget (561 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Generic career essay from an archive; no governance angle.
 - (1) Vendor product marketing for dbt Charts without a genuine launch framing or governance-specific news; reads as vendor blog content.
 - (1) Vendor marketing/event-recap blog promoting Profisee; generic thought leadership without concrete practitioner guidance.
 - (1) Vendor blog post with generic thought-leadership on verification-first governance; no concrete news or practitioner guidance beyond vendor marketing.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (1) Advocacy bill pitch on social media litigation; not a binding development.
 - (2) Secondary re-coverage of the FTC intervention on Google AI in schools; same development as index 12 coverage.
 - (2) Trends and practical steps in children's privacy from a professional body; useful but largely trend commentary with limited excerpt detail.
-- (1) Export controls on AI chips are trade policy rather than how organisations govern their data.
