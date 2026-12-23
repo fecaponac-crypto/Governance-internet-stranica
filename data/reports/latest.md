@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T15:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 4
+Last run: **2026-12-23T18:17:27Z** · sources checked: 81 · failed: 2 · new items this run: 10
 
-## New items, last 48 hours (61)
+## New items, last 48 hours (71)
 
 ### High priority sources
 
@@ -20,6 +20,9 @@ Last run: **2026-12-23T15:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | Alation Blog | [December 23, 2026 Data Mesh Architecture and the Data Catalog Who should own your data? Data mesh says: the domains. Learn more. Read More](https://www.alation.com/blog/data-mesh-architecture/) |
+| 2026-12-23 | OneTrust Blog | [US Children’s Data Laws and Consent: What Businesses Need to Know in 2026 Consent & Preferences](https://www.onetrust.com/blog/us-childrens-data-laws-and-consent-what-businesses-need-to-know-in-2026/) |
+| 2026-12-23 | Privacy World (Squire Patton Boggs) | [Privacy World Week in Review](https://www.privacyworld.blog/2026/12/privacy-world-week-in-review-96/) |
 | 2026-12-23 | CDO Magazine | [Digital Transformation Building for What Comes Next: Amy Ritualo and Adita Karkera on Collaboration, Infrastructure, and Talent at the State Department](https://www.cdomagazine.tech/digital-transformation/building-for-what-comes-next-amy-ritualo-and-adita-karkera-on-collaboration-infrastructure-and-talent-at-the-state-department) |
 | 2026-12-23 | CDO Magazine | [Data Management 5 Metrics to Measure Data Retention and Deletion](https://www.cdomagazine.tech/data-management/5-metrics-to-measure-data-retention-and-deletion) |
 | 2026-12-23 | Privacy Matters (DLA Piper) | [Quantum update: Faster hardware, AI-accelerated science and reaffirmed guidance](https://privacymatters.dlapiper.com/2026/12/quantum-update-faster-hardware-ai-accelerated-science-and-reaffirmed-guidance/) |
@@ -52,6 +55,13 @@ Last run: **2026-12-23T15:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | Autorité de protection des données (Belgium) | [Découvrez les dernières activités de l’APD dans notre newsletter de décembre](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/23/decouvrez-les-dernieres-activites-de-lapd-dans-notre-newsletter-de-decembre) |
+| 2026-12-23 | Autorité de protection des données (Belgium) | [L'APD adapte sa procédure de plainte à la nouvelle loi organique](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/23/lapd-adapte-sa-procedure-de-plainte-a-la-nouvelle-loi-organique) |
+| 2026-12-23 | DataHub Blog (open source metadata platform) | [Data Lineage for Retail: How to Choose Software You Can Trust for Self-Serve and AI](https://datahub.com/blog/data-lineage-for-retail-ecommerce/) |
+| 2026-12-23 | DataHub Blog (open source metadata platform) | [Data Lineage for Telecom: How to Choose Software You Can Trust at Scale](https://datahub.com/blog/data-lineage-for-telecom/) |
+| 2026-12-23 | DataHub Blog (open source metadata platform) | [Data Lineage for Healthcare: How to Choose Software You Can Trust With PHI](https://datahub.com/blog/data-lineage-for-healthcare/) |
+| 2026-12-23 | AWS Big Data Blog | [Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context](https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/) |
+| 2026-12-23 | InformationWeek | [10 CIOs share their AI and security New Year's resolutions](https://www.informationweek.com/it-leadership/10-cios-share-their-ai-and-security-new-year-s-resolutions) |
 | 2026-12-23 | InformationWeek | [The 10 most-read IT leadership columns of 2026](https://www.informationweek.com/it-leadership/the-10-most-read-it-leadership-columns-of-2026) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [LfDI-Newsletter 03/2026: Weihnachten, Stuttgarter Impulse, Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/lfdi-newsletter-03-2026-weihnachten-stuttgarter-impulse-informationsfreiheit/) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
@@ -83,8 +93,8 @@ Last run: **2026-12-23T15:17:32Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 107× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 3× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 108× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 4× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

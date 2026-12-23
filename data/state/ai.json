@@ -1268,6 +1268,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "10d6d291364aeeed": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "aws-adds-lineage-to-glue-data-catalog-tracing-source-tables-through-jo",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/336",
+   "primary_found": false,
+   "reason": "AWS launches data lineage in Glue Data Catalog linking training data to models; a genuine product launch with governance relevance for AI.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "10f7e4f30134d3fe": {
    "at": "2026-12-21T21:05:59Z",
    "categories": [],
@@ -3085,6 +3101,17 @@
    "primary_found": true,
    "reason": "Colorado ADMT Act rules with a January 2027 effective date change obligations for automated decision-making, a concrete compliance development.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "24c81094d397e267": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor buyer's guide listicle; how-to content from a vendor.",
+   "relevant": false,
    "same_story_as": null
   },
   "24d5705315e06601": {
@@ -5493,6 +5520,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Competition award announcement.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "42730341c3934cbc": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Promotional blog teaser with no concrete news.",
    "relevant": false,
    "same_story_as": null
   },
@@ -8944,6 +8982,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "6cbba980200d1a7c": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor generic guidance on children's data laws; marketing content without new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "6cd7b23f44f36bd2": {
    "at": "2026-12-13T15:17:42Z",
    "categories": [
@@ -9589,6 +9638,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "73dd8254b60e67a1": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "General CIO opinion piece without concrete guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "73de4db9c110b6a8": {
    "at": "2026-10-30T18:02:32Z",
    "categories": [
@@ -9707,6 +9767,17 @@
    "importance": 3,
    "reason": "Signals that further privacy rule cuts in the pending Digital Omnibus are not ruled out, a pending EU legislative development.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "762849ba78fcacf2": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor buyer's guide listicle; how-to content from a vendor.",
+   "relevant": false,
    "same_story_as": null
   },
   "764e0a3e7bee0ea8": {
@@ -10526,6 +10597,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7eb2be45e25c8a4b": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Newsletter roundup of regulator activities; no single concrete development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7ec0a1f043c605c3": {
    "at": "2026-12-08T09:17:37Z",
    "categories": [
@@ -10648,6 +10730,22 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/27",
    "primary_found": true,
    "reason": "California SB 53 and TDTA on AI transparency is a concrete AI regulation affecting governance.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "801f18545d72a0c7": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "belgium-s-data-protection-authority-launches-temporary-online-complain",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/335",
+   "primary_found": false,
+   "reason": "Belgian DPA adapting its complaint procedure to a new organic law; changes how complaints against organisations are handled.",
    "relevant": true,
    "same_story_as": null
   },
@@ -13791,6 +13889,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Survey coverage via a trade outlet; no clear concrete governance consequence in the excerpt, and secondary reporting of a Gartner survey.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "a78d01503bea7aab": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Law-firm weekly digest of multiple posts; not a single news item.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17032,6 +17141,17 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Vendor blog marketing on MDM; no launch, acquisition or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "cbc5edbac661f17f": {
+   "at": "2026-12-23T18:17:40Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor buyer's guide listicle; how-to content from a vendor.",
    "relevant": false,
    "same_story_as": null
   },
@@ -21553,8 +21673,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 568,
-   "usd": 29.6687
+   "calls": 573,
+   "usd": 29.8898
   }
  }
 }

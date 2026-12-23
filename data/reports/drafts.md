@@ -1,27 +1,28 @@
 # Drafts report
 
-Last run: **2026-12-23T15:17:46Z** · candidates 4 · scored 4 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-23T18:17:40Z** · candidates 10 · scored 10 · selected 2 · drafted 2 · failed 0 · queued for next run 0
 
-AI spend this month: **$29.67** of $45 budget (568 calls)
+AI spend this month: **$29.89** of $45 budget (573 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Elijah Fernandez urges data leaders to prove deletion, not just publish retention schedules** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/334
+- ℹ️ not fact-checked **Belgium's data protection authority launches temporary online complaint form under its new organic law** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/335
+- ℹ️ not fact-checked **AWS adds lineage to Glue Data Catalog, tracing source tables through jobs to SageMaker AI models** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/336
 
 ## Recently skipped by triage
 
-- (1) Interview about digital transformation at the State Department; generic thought leadership without a concrete governance consequence.
+- (1) Newsletter roundup of regulator activities; no single concrete development.
+- (1) Promotional blog teaser with no concrete news.
+- (1) Vendor generic guidance on children's data laws; marketing content without new development.
+- (1) Vendor buyer's guide listicle; how-to content from a vendor.
+- (1) Law-firm weekly digest of multiple posts; not a single news item.
+- (1) Vendor buyer's guide listicle; how-to content from a vendor.
+- (1) Vendor buyer's guide listicle; how-to content from a vendor.
+- (1) General CIO opinion piece without concrete guidance.
 - (2) Law-firm update on quantum developments; mostly background on post-quantum migration and not a concrete new governance obligation or regulator action.
+- (1) Interview about digital transformation at the State Department; generic thought leadership without a concrete governance consequence.
 - (1) Generic holiday consumer tips on personal data; not a new enforcement, guidance or decision.
 - (1) Executive hiring/appointment news with no data governance substance.
 - (1) Year-end roundup of generic IT leadership columns; opinion without concrete actionable guidance.
 - (1) Newsletter digest mixing several topics with event save-the-date and podcast promotion; no single concrete development the excerpt identifies, so it is not a news item for the portal.
 - (1) Event save-the-date announcement, not news with a governance consequence.
-- (1) Generic thought-leadership teaser with no concrete facts or guidance in the excerpt; cannot judge substance beyond title.
-- (1) Generic career essay from an archive; no governance angle.
-- (1) Vendor product marketing for dbt Charts without a genuine launch framing or governance-specific news; reads as vendor blog content.
-- (1) Vendor marketing/event-recap blog promoting Profisee; generic thought leadership without concrete practitioner guidance.
-- (1) Vendor blog post with generic thought-leadership on verification-first governance; no concrete news or practitioner guidance beyond vendor marketing.
-- (2) Coverage of AI wristband recording bystanders; consent and privacy issue, reported via advocacy re-post.
-- (2) EBA consultation on streamlining prior permission for own funds changes; prudential rules, not data governance focused.
-- (1) Seasonal greeting; no news content.
