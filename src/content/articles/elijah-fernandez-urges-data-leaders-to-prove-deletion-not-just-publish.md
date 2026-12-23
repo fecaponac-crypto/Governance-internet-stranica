@@ -1,8 +1,8 @@
 ---
-title: "Elijah Fernandez urges data leaders to prove deletion, not just publish retention schedules"
+title: "Five measures that show whether expired data is really being deleted"
 date: 2026-12-23
-dek: "Writing in CDO Magazine, the healthcare IT practitioner argues that an unenforced retention schedule is not a control and that deletion should be reported to leadership like uptime."
-whyItMatters: "Retention periods disclosed under laws such as California's privacy rules or the GDPR's storage-limitation principle become statements an organisation must be able to evidence. Data governance teams can run the oldest-record comparison across major stores as a quick baseline, and extend data inventories to cover extracts, analytics copies, caches and vendor systems. Adding deletion confirmation to system retirement and vendor exit checklists closes a gap the author says commonly goes unmeasured."
+dek: "Writing in CDO Magazine, Elijah Fernandez argues that an unenforced retention schedule is not a control, and sets out five numbers to report to leadership."
+whyItMatters: "California's privacy law requires covered businesses to disclose how long they intend to keep each category of personal information, and the GDPR sets a storage-limitation principle. Once a period is published, an organisation needs to be able to show it is followed. Data governance teams can run the oldest-record comparison across major stores as a quick baseline, and extend data inventories to cover extracts, analytics copies, caches and vendor systems. Adding deletion confirmation to system retirement and vendor exit checklists closes a gap the author says commonly goes unmeasured."
 categories: [privacy, strategy, data-quality]
 institutions: []
 whoShouldCare: ["CDO", "DPO", "Data stewards", "Records managers"]
@@ -10,7 +10,7 @@ importance: 2
 format: "How-to"
 byline:
   name: "Elijah Fernandez"
-  role: "a healthcare IT practitioner at Cerevity, writing for CDO Magazine"
+  role: "co-founder and CTO of Cerevity, writing for CDO Magazine"
 type: "Guidance"
 region: "Global"
 status:
@@ -26,12 +26,18 @@ sources:
     primary: true
 related: []
 card:
-  figure: "Oldest-record test"
-  caption: "Compare each store's oldest record with what the retention schedule allows"
+  figure: "5 measures"
+  caption: "Coverage, overdue records, deletion lag, verified deletions, holds and exceptions"
 ---
 
-Elijah Fernandez of Cerevity, writing for CDO Magazine, argues that most organisations can produce a retention schedule but few can show evidence that expired data was actually deleted. He cites the FTC's 2024 action against Blackbaud, in which the agency's complaint alleged the company kept data far longer than necessary and the proposed order required a **data retention schedule** explaining why personal data is held and when it will be deleted.
+Most organisations can produce a retention schedule, but far fewer can show that expired data was deleted on time, writes Elijah Fernandez of Cerevity in CDO Magazine. He points to the FTC's 2024 settlement with Blackbaud: the agency alleged the company kept data far longer than necessary, and its order required a **data retention schedule** explaining why personal data is kept and when it will be deleted.
 
-In his view, deletion is only complete when **every known copy confirms it**, verified from outside the deleting system, since copies persist in extracts, sandboxes, vendor replicas, caches and backups. He recommends an "oldest-record test" comparing each store's oldest record with the schedule, a named owner per domain, and monthly reporting.
+He proposes five measures for leadership:
 
-He also suggests each retention category should name the decision it serves, its owner and the trigger that starts the clock.
+- **Coverage:** the share of data stores, including copies, vendor systems and backups, with a retention rule and a named owner.
+- **Overdue records:** how many records are past their retention date, by system and by how late they are.
+- **Deletion lag:** the time from a record becoming eligible to confirmed deletion in every known copy, reported as median and worst case.
+- **Verified deletions:** the share confirmed by an independent check, such as re-querying deleted identifiers downstream.
+- **Holds and exceptions:** the number and age of legal holds and business exceptions, each with an owner and an end date.
+
+To start, he suggests an **oldest-record test**: compare the oldest record in each major store with what the schedule allows. He also warns against periods that are too short. Cerevity replaced a 30-day deletion rule with a 90-day floor because its own review needed that long.
