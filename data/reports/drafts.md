@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-24T03:17:47Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-24T06:17:41Z** · candidates 1 · scored 1 · selected 1 · drafted 0 · failed 1 · queued for next run 0
 
-AI spend this month: **$30.19** of $45 budget (580 calls)
+AI spend this month: **$30.19** of $45 budget (581 calls)
 
 ## This run
 
-_No drafts this run._
+- ❌ [EXCLUSIVE: Cloud sovereignty triggers divisions inside Europe’s right](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/) — source not readable: HTTP 403
 
 ## Recently skipped by triage
 

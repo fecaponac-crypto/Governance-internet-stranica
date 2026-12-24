@@ -13687,6 +13687,18 @@
    "relevant": true,
    "same_story_as": null
   },
+  "a432b930db33e6af": {
+   "at": "2026-12-24T06:17:41Z",
+   "categories": [
+    "regulation"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Political divisions over the EU cloud sovereignty tier, which would affect where organisations can host data; a pending EU policy debate with governance implications, reported as an exclusive from a mid-reliability outlet.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "a47fbe05948e7343": {
    "at": "2026-11-12T11:18:33Z",
    "categories": [
@@ -21761,8 +21773,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 580,
-   "usd": 30.1861
+   "calls": 581,
+   "usd": 30.1868
   }
  }
 }
