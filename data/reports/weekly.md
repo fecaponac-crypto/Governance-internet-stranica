@@ -4,23 +4,25 @@ Visits:      306  (+104% on the week before: 150)
 Page views:  316  (+66% on the week before: 190)
 
 Most read:
-    40  /review/2026-12/
-    40  /
-    20  /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/
-    20  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
-    20  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
+    22  /
+    16  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
+    15  /news/gov-uk-one-login-admin-access-flaw-still-unfixed-18-months-after-red-t/
+    12  /review/2026-12/
+    11  /news/eu-supervisors-designate-19-ict-providers-as-critical-under-dora-swapp/
 
 Countries:
-   140  US
-    50  SG
-    40  CN
-    20  NL
-    20  VN
+    96  US
+    43  SG
+    41  CN
+    15  GB
+    12  NL
 
 Where visitors came from:
-   380  (direct)
-    20  datagovernancesignal.com
-    20  www.aocr.org
+   301  (direct)
+    10  datagovernancesignal.com
+     2  m.baidu.com
+     2  www.aocr.org
+     1  chatgpt.com
 
 Published this week: 40 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement
