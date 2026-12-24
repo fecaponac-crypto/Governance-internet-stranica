@@ -9,9 +9,6 @@ whoShouldCare: ["CISO", "DPO", "Third-party risk managers", "Healthcare IT leads
 importance: 3
 type: "Announcement"
 region: "US"
-status:
-  stage: "Announced"
-  detail: "Phased restoration under way; investigation continues"
 sources:
   - name: "WSYX ABC 6"
     title: "Central Ohio medical practices hit by nationwide AdvancedMD outage"
