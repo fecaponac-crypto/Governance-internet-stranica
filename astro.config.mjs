@@ -37,6 +37,8 @@ export default defineConfig({
   trailingSlash: 'always',
   // Removed duplicates: the old address sends readers to the story we kept.
   redirects: {
+    '/news/hackers-take-at-least-40-us-state-unemployment-systems-offline-in-atta/':
+      '/news/kansas-says-an-ai-agent-took-personal-data-from-its-unemployment-system/',
     '/news/us-court-blocks-dhs-and-doj-from-sending-likely-noncitizen-voter-lists-to/':
       '/news/us-court-halts-dhs-and-doj-transmission-of-likely-noncitizen-voter-lis/',
   },
