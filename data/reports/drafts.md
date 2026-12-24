@@ -1,12 +1,13 @@
 # Drafts report
 
-Last run: **2026-12-24T18:17:51Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-24T18:47:30Z** · candidates 2 · scored 2 · selected 2 · drafted 2 · failed 0 · queued for next run 0
 
-AI spend this month: **$31.03** of $45 budget (596 calls)
+AI spend this month: **$31.31** of $45 budget (601 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Open Rights Group report says ICO sat on board that approved flawed HMRC child benefit data matching** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/342
+- ℹ️ not fact-checked **OpenAI resumes experimental EIM-1 model after finding an employee removed its safety monitoring** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/343
+- ℹ️ not fact-checked **Library of Congress contractor terminated for uploading sensitive material to prohibited AI platform** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/344
 
 ## Recently skipped by triage
 

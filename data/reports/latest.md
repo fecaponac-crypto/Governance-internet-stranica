@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-24T18:17:36Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-24T18:47:16Z** · sources checked: 81 · failed: 2 · new items this run: 2
 
-## New items, last 48 hours (45)
+## New items, last 48 hours (47)
 
 ### High priority sources
 
@@ -15,6 +15,8 @@ Last run: **2026-12-24T18:17:36Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-24 | CDO Magazine | [Artificial Intelligence OpenAI Resumes Experimental AI Model After Investigation Finds Security-Control Gaps](https://www.cdomagazine.tech/aiml/openai-resumes-experimental-ai-model-after-investigation-finds-security-control-gaps) |
+| 2026-12-24 | CDO Magazine | [US Federal News Bureau Library of Congress Contractor Terminated After Uploading Sensitive Data to Prohibited AI Platform](https://www.cdomagazine.tech/us-federal-news-bureau/library-of-congress-contractor-terminated-after-uploading-sensitive-data-to-prohibited-ai-platform) |
 | 2026-12-24 | Euractiv | [Dutch court bans Meta smart glasses over privacy concerns](https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) |
 | 2026-12-24 | DATAVERSITY | [When Data Quality Passes but the Report Still Fails](https://www.dataversity.net/articles/when-data-quality-passes-but-the-report-still-fails/) |
 | 2026-12-24 | Euractiv | [EXCLUSIVE: Cloud sovereignty triggers divisions inside Europe’s right](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/) |
@@ -67,8 +69,8 @@ Last run: **2026-12-24T18:17:36Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 119× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 15× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 120× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 16× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
