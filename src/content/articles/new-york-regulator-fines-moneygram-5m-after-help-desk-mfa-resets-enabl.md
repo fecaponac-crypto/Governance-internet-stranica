@@ -32,7 +32,7 @@ sources:
   - name: "The Record (Recorded Future News)"
     title: "MoneyGram agrees to $5 million settlement after 2024 cyberattack"
     url: "https://therecord.media/moneygram-new-york-state-5-million-settlement"
-related: []
+related: [nydfs-settles-with-rocket-mortgage-and-mr-cooper-for-6-75m-over-mfa-ga]
 card:
   figure: "$5m"
   caption: "NYDFS penalty on MoneyGram over help desk MFA resets and vendor risk failings"
@@ -42,4 +42,4 @@ New York's Department of Financial Services (DFS) has settled with MoneyGram Pay
 
 DFS found that attackers impersonated employees and persuaded staff at MoneyGram's outsourced IT help desk to reset passwords and MFA credentials, including for administrator accounts. The reset procedure checked only knowledge factors, such as a manager's name, email address and phone number, which **rendered MFA ineffective**. The attackers then exfiltrated New York consumers' data, including Social Security numbers, ID document copies and bank account numbers.
 
-DFS also found that MoneyGram did not assess the 'High' risk help desk vendor between September 2020 and October 2022, and that its risk assessment policy relied on business owners to nominate assets. DFS credited the company's cooperation and remediation.
+DFS also found that MoneyGram did not assess the 'High' risk help desk vendor between September 2020 and October 2022, and that, before May 2024, its risk assessment policy relied on business owners rather than security staff to identify assets for assessment. DFS credited the company's cooperation and remediation.
