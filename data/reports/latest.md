@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-24T06:17:28Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-24T09:17:34Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (65)
+## New items, last 48 hours (66)
 
 ### High priority sources
 
@@ -18,6 +18,7 @@ Last run: **2026-12-24T06:17:28Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-24 | DATAVERSITY | [When Data Quality Passes but the Report Still Fails](https://www.dataversity.net/articles/when-data-quality-passes-but-the-report-still-fails/) |
 | 2026-12-24 | Euractiv | [EXCLUSIVE: Cloud sovereignty triggers divisions inside Europe’s right](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/) |
 | 2026-12-23 | CDO Magazine | [Digital Transformation From AI Pilots to Enterprise Value: Three Rules for CDOs](https://www.cdomagazine.tech/digital-transformation/from-ai-pilots-to-enterprise-value-three-rules-for-cdos) |
 | 2026-12-23 | CDO Magazine | [US Federal News Bureau White House Urges Agencies to Enforce Existing Laws Against AI-Related Harms](https://www.cdomagazine.tech/us-federal-news-bureau/white-house-urges-agencies-to-enforce-existing-laws-against-ai-related-harms) |
@@ -87,8 +88,8 @@ Last run: **2026-12-24T06:17:28Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 114× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 10× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 115× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 11× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

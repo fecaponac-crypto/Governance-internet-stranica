@@ -6081,6 +6081,17 @@
    "relevant": false,
    "same_story_as": "us-supreme-court-rules-any-newsletter-or-other-subscriber-can-be-a-con"
   },
+  "47e9a6de3dd0f722": {
+   "at": "2026-12-24T09:17:52Z",
+   "categories": [
+    "data-quality"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Excerpt is only a title and teaser with no concrete guidance; generic opinion piece on data quality, stays at low relevance and not actionable from the excerpt alone.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "480220536a0bdbc9": {
    "at": "2026-12-08T21:17:35Z",
    "categories": [
@@ -21773,8 +21784,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 581,
-   "usd": 30.1868
+   "calls": 582,
+   "usd": 30.1875
   }
  }
 }
