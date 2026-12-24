@@ -18,11 +18,9 @@ Countries:
     12  NL
 
 Where visitors came from:
-   301  (direct)
-    10  datagovernancesignal.com
-     2  m.baidu.com
-     2  www.aocr.org
-     1  chatgpt.com
+   380  (direct)
+    20  datagovernancesignal.com
+    20  www.aocr.org
 
 Published this week: 40 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement

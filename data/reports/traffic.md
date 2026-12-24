@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-24T01:30:08Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-24T03:17:49Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**870 visits · 930 page views** this month (bots excluded)
+**890 visits · 950 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -29,7 +29,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-21 | 60 | 70 |
 | 2026-12-22 | 50 | 60 |
 | 2026-12-23 | 150 | 150 |
-| 2026-12-24 | 10 | 10 |
+| 2026-12-24 | 30 | 30 |
 
 ## Top pages
 
@@ -37,16 +37,16 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 60
 - /review/2026-12/ — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
-- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
 - /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
+- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 
 ## Countries
 
-- US — 280
+- US — 300
 - SG — 130
 - CN — 100
 - DE — 40
@@ -59,6 +59,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 850
+- (direct) — 870
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
