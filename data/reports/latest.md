@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-24T09:17:34Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-24T10:27:17Z** · sources checked: 81 · failed: 2 · new items this run: 2
 
-## New items, last 48 hours (66)
+## New items, last 48 hours (65)
 
 ### High priority sources
 
@@ -12,7 +12,6 @@ Last run: **2026-12-24T09:17:34Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [Israel's Amendment 15: Completing the GDPR-aligned privacy reform](https://iapp.org/news/a/israels-amendment-15-completing-the-gdpr-aligned-privacy-reform) |
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [Four new Latin American cybersecurity laws: A shared template, divergent approaches](https://iapp.org/news/a/four-new-latin-american-cybersecurity-laws-a-shared-template-divergent-approaches) |
 | 2026-12-22 | IAPP — International Association of Privacy Professionals | [2026 trends in children's privacy and practical steps to prepare for the year ahead](https://iapp.org/news/a/2026-trends-in-childrens-privacy-and-practical-steps-to-prepare-for-the-year-ahead) |
-| 2026-12-22 | Garante per la protezione dei dati personali (Italy) | [Email aziendali e conservazione dei metadati. Positiva la decisione di Microsoft](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10339132) |
 
 ### Medium priority sources
 
@@ -48,6 +47,7 @@ Last run: **2026-12-24T09:17:34Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-24 | Computer Weekly — IT security | [Top 10 cyber security stories of 2026](https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026) |
 | 2026-12-23 | AWS Big Data Blog | [Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context](https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/) |
 | 2026-12-23 | The Record (Recorded Future News) | [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement) |
 | 2026-12-23 | Center for Data Innovation | [The Future of AI Is More Data, Not Less](https://datainnovation.org/2026/12/the-future-of-ai-is-more-data-not-less/) |
@@ -72,9 +72,7 @@ Last run: **2026-12-24T09:17:34Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-22 | Autorité de protection des données (Belgium) | [Save the Date ! Les 20 et 21 mai 2027 : DPA/DPO Day](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/22/save-the-date-les-20-et-21-mai-2027-dpadpo-day) |
 | 2026-12-22 | Modern Data 101 | [AI Governance Is Not a New Island](https://moderndata101.substack.com/p/ai-governance-is-not-a-new-island) |
 | 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Datenschutzkonferenz: Kritik am Bundestagsbeschluss zur Vorratsdatenspeicherung](https://www.baden-wuerttemberg.datenschutz.de/datenschutzkonferenz-kritik-am-bundestagsbeschluss-zur-vorratsdatenspeicherung/) |
-| 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Auf IT-Sicherheit achten](https://www.baden-wuerttemberg.datenschutz.de/auf-it-sicherheit-achten/) |
 | 2026-12-22 | Profisee Blog | [The AI Adoption Gap: What 92 Data Hero Summit Attendees Told Us](https://profisee.com/blog/ai-adoption-gap/) |
-| 2026-12-22 | Computer Weekly — IT security | [Top 10 cyber crime stories of 2026](https://www.computerweekly.com/news/366655726/Top-10-cyber-crime-stories-of-2026) |
 | 2026-12-21 | European Insurance and Occupational Pensions Authority (EIOPA) | [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en) |
 | 2026-12-21 | EPIC — Electronic Privacy Information Center | [Governor Kathy Hochul vetoes EPIC-supported ban on surveillance pricing in a loss for New York shoppers](https://epic.org/governor-kathy-hochul-vetoes-epic-supported-ban-on-surveillance-pricing-in-a-loss-for-new-york-shoppers/) |
 | 2026-12-18 | EPIC — Electronic Privacy Information Center | [Judge sides with EPIC, denies Philadelphia Police Department’s appeal to withhold gang database policy](https://epic.org/judge-sides-with-epic-denies-philadelphia-police-departments-appeal-to-withhold-gang-database-policy/) |
@@ -84,12 +82,13 @@ Last run: **2026-12-24T09:17:34Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [Media Daily News: FTC Fines Google $1B Over Gemini Chatbot For Children](https://epic.org/media-daily-news-ftc-fines-google-1b-over-gemini-chatbot-for-children/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [Start Magazine: American parents win the battle against Google and its AI in schools](https://epic.org/start-magazine-american-parents-win-the-battle-against-google-and-its-ai-in-schools/) |
 | 2026-12-17 | EPIC — Electronic Privacy Information Center | [Route Fifty: What surveillance tech policies could look like in 2027](https://epic.org/route-fifty-what-surveillance-tech-policies-could-look-like-in-2027/) |
+| 2026-12-15 | Center for Security and Emerging Technology (CSET) | [The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips](https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 115× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 11× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 116× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 12× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

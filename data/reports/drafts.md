@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-24T09:17:52Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-24T10:27:32Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$30.19** of $45 budget (582 calls)
+AI spend this month: **$30.19** of $45 budget (583 calls)
 
 ## This run
 
@@ -10,6 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.
+- (1) Secondary mention of a WSJ article on Chinese military chip demand; export-control story without a concrete data governance angle.
 - (1) Excerpt is only a title and teaser with no concrete guidance; generic opinion piece on data quality, stays at low relevance and not actionable from the excerpt alone.
 - (1) Opinion column advocating more data collection; no regulatory or governance development reported.
 - (2) General availability of AWS Glue business context sync with Atlan is a practical catalogue/glossary development, though a vendor-platform feature announcement of modest significance.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (1) Vendor buyer's guide listicle; how-to content from a vendor.
 - (1) Newsletter roundup of regulator activities; no single concrete development.
 - (1) Law-firm weekly digest of multiple posts; not a single news item.
-- (1) Vendor buyer's guide listicle; how-to content from a vendor.
-- (2) Law-firm update on quantum developments; mostly background on post-quantum migration and not a concrete new governance obligation or regulator action.

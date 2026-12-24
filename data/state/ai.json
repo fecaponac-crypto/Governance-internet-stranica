@@ -2817,6 +2817,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "21c49061e277a855": {
+   "at": "2026-12-24T10:27:32Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Secondary mention of a WSJ article on Chinese military chip demand; export-control story without a concrete data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "21ca0ec5e4bcd909": {
    "at": "2026-11-17T15:18:29Z",
    "categories": [
@@ -14435,6 +14446,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ad76143246820ec3": {
+   "at": "2026-12-24T10:27:32Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ad87044f7833c01c": {
    "at": "2026-12-03T00:17:39Z",
    "categories": [
@@ -21784,8 +21806,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 582,
-   "usd": 30.1875
+   "calls": 583,
+   "usd": 30.1883
   }
  }
 }
