@@ -4554,6 +4554,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "37a0d084a528b78b": {
+   "at": "2026-12-24T18:17:51Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "open-rights-group-report-says-ico-sat-on-board-that-approved-flawed-hm",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/342",
+   "primary_found": false,
+   "reason": "Reports on ICO failure to halt government data sharing behind child benefit wrongful stripping for 15,000 families; relevant enforcement/oversight angle on data sharing governance, though reliability is low and excerpt is partial.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "37d921da8e224afa": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -21911,8 +21928,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 592,
-   "usd": 30.7729
+   "calls": 596,
+   "usd": 31.0337
   }
  }
 }

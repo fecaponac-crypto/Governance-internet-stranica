@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-24T15:17:36Z** · sources checked: 81 · failed: 2 · new items this run: 8
+Last run: **2026-12-24T18:17:36Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (68)
+## New items, last 48 hours (45)
 
 ### High priority sources
 
@@ -10,9 +10,6 @@ Last run: **2026-12-24T15:17:36Z** · sources checked: 81 · failed: 2 · new it
 |---|---|---|
 | 2026-12-24 | Inside Privacy (Covington & Burling) | [CalPrivacy Publishes Risk Assessment Compliance Checklist](https://www.insideprivacy.com/ccpa/calprivacy-publishes-risk-assessment-compliance-checklist/) |
 | 2026-12-22 | Inside Privacy (Covington & Burling) | [U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence](https://www.insideprivacy.com/cybersecurity-2/u-s-government-cybersecurity-agencies-urge-accelerated-transition-to-post-quantum-cryptography-amid-advances-in-artificial-intelligence/) |
-| 2026-12-22 | IAPP — International Association of Privacy Professionals | [Israel's Amendment 15: Completing the GDPR-aligned privacy reform](https://iapp.org/news/a/israels-amendment-15-completing-the-gdpr-aligned-privacy-reform) |
-| 2026-12-22 | IAPP — International Association of Privacy Professionals | [Four new Latin American cybersecurity laws: A shared template, divergent approaches](https://iapp.org/news/a/four-new-latin-american-cybersecurity-laws-a-shared-template-divergent-approaches) |
-| 2026-12-22 | IAPP — International Association of Privacy Professionals | [2026 trends in children's privacy and practical steps to prepare for the year ahead](https://iapp.org/news/a/2026-trends-in-childrens-privacy-and-practical-steps-to-prepare-for-the-year-ahead) |
 
 ### Medium priority sources
 
@@ -34,14 +31,6 @@ Last run: **2026-12-24T15:17:36Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | CDO Magazine | [Leadership Moves Sirion Appoints Deshawn Jackson Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/sirion-appoints-deshawn-jackson-chief-information-security-officer) |
 | 2026-12-23 | DATAVERSITY | [The AI-Powered Data Catalog: What Changed and What Did Not](https://www.dataversity.net/articles/the-ai-powered-data-catalog-what-changed-and-what-did-not/) |
 | 2026-12-22 | Alation Blog | [December 21, 2026 What Is Verification-First Data Governance? Agents produce work faster than anyone can read it. What happens to governance when it stops approving and starts… Read More](https://www.alation.com/blog/what-is-verification-first-data-governance/) |
-| 2026-12-22 | CDO Magazine | [AI Governance James Guidry’s Blueprint for Trustworthy AI: Data Integrity, Architecture and Human Judgment](https://www.cdomagazine.tech/ai-governance/james-guidrys-blueprint-for-trustworthy-ai-data-integrity-architecture-and-human-judgment) |
-| 2026-12-22 | CDO Magazine | [Artificial Intelligence 95% of CEOs Expect AI to Transform Their Businesses, but Only 7% Say It Has Happened, Teneo Survey Finds](https://www.cdomagazine.tech/aiml/95-of-ceos-expect-ai-to-transform-their-businesses-but-only-7-say-it-has-happened-teneo-survey-finds) |
-| 2026-12-22 | CDO Magazine | [US Federal News Bureau Congress Passes AI Chip Export Controls, Raising Questions About Enterprise Infrastructure and Supply Chains](https://www.cdomagazine.tech/us-federal-news-bureau/congress-passes-ai-chip-export-controls-raising-questions-about-enterprise-infrastructure-and-supply-chains) |
-| 2026-12-22 | CDO Magazine | [Leadership Trust Is the Product Now](https://www.cdomagazine.tech/leadership/trust-is-the-product-now) |
-| 2026-12-22 | Privacy World (Squire Patton Boggs) | [Decisions, Decisions: Colorado issues ADMT Act Rules](https://www.privacyworld.blog/2026/12/decisions-decisions-colorado-issues-admt-act-rules/) |
-| 2026-12-22 | US Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |
-| 2026-12-22 | US Federal Trade Commission | [FTC Warns Four Companies About Compliance with Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law) |
-| 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Exit Report on its first AI regulatory sandbox pilot project](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project) |
 
 ### Low priority sources
 
@@ -53,6 +42,7 @@ Last run: **2026-12-24T15:17:36Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [From Badge Swipes to Personal Devices: Rethinking Workplace Monitoring](https://www.dataprivacyandsecurityinsider.com/2026/12/from-badge-swipes-to-personal-devices-rethinking-workplace-monitoring/) |
 | 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Aerospace, National Research + Defense Firms Targeted by AI Assisted Attackers](https://www.dataprivacyandsecurityinsider.com/2026/12/aerospace-national-research-defense-firms-targeted-by-ai-assisted-attackers/) |
 | 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #521 – Security Incident Downs EHR Vendor](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-521-security-incident-downs-ehr-vendor/) |
+| 2026-12-24 | Computer Weekly — IT security | [ICO failed to halt child benefit fiasco despite known failures](https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures) |
 | 2026-12-24 | Computer Weekly — IT security | [Top 10 cyber security stories of 2026](https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026) |
 | 2026-12-23 | AWS Big Data Blog | [Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context](https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/) |
 | 2026-12-23 | The Record (Recorded Future News) | [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement) |
@@ -70,28 +60,15 @@ Last run: **2026-12-24T15:17:36Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
 | 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
 | 2026-12-22 | dbt Labs Blog | [dbt Charts: Analytics built for AI agents](https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents) |
-| 2026-12-22 | The Record (Recorded Future News) | [UK Labour Party confirms member data ‘accessed’ in cyber incident](https://therecord.media/uk-labor-party-data-breach) |
-| 2026-12-22 | The Record (Recorded Future News) | [UK PM tells ministers to move faster on cyber defense as AI risk accelerates](https://therecord.media/uk-prime-minister-urges-faster-ai-cyberdefense-development) |
-| 2026-12-22 | European Banking Authority (EBA) | [EBA E-mail alert 22 December, 2026](https://www.eba.europa.eu/node/20394) |
-| 2026-12-22 | LfDI Baden-Württemberg (Germany) | [Frohe Weihnachten!](https://www.baden-wuerttemberg.datenschutz.de/weihnachten-2026/) |
-| 2026-12-22 | The Record (Recorded Future News) | [AI agents used in hacking campaign targeting US, European defense industries](https://therecord.media/ai-agents-in-hacking-campaign-targeting-defense-companies) |
 | 2026-12-22 | Profisee Blog | [The AI Adoption Gap: What 92 Data Hero Summit Attendees Told Us](https://profisee.com/blog/ai-adoption-gap/) |
 | 2026-12-21 | European Insurance and Occupational Pensions Authority (EIOPA) | [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en) |
-| 2026-12-21 | EPIC — Electronic Privacy Information Center | [Governor Kathy Hochul vetoes EPIC-supported ban on surveillance pricing in a loss for New York shoppers](https://epic.org/governor-kathy-hochul-vetoes-epic-supported-ban-on-surveillance-pricing-in-a-loss-for-new-york-shoppers/) |
-| 2026-12-18 | EPIC — Electronic Privacy Information Center | [Judge sides with EPIC, denies Philadelphia Police Department’s appeal to withhold gang database policy](https://epic.org/judge-sides-with-epic-denies-philadelphia-police-departments-appeal-to-withhold-gang-database-policy/) |
-| 2026-12-18 | EPIC — Electronic Privacy Information Center | [Shattered: Discord Age Verification: 13 of 14 Vendors Limit Data](https://epic.org/shattered-discord-age-verification-13-of-14-vendors-limit-data/) |
-| 2026-12-18 | EPIC — Electronic Privacy Information Center | [BBC: ‘A swarm of daily horrors’: This AI wristband listened to my private conversations for weeks](https://epic.org/bbc-a-swarm-of-daily-horrors-this-ai-wristband-listened-to-my-private-conversations-for-weeks/) |
-| 2026-12-18 | EPIC — Electronic Privacy Information Center | [Pluribus News: Advocates pitch lawsuits, not mandates, to curb addictive social media](https://epic.org/pluribus-news-advocates-pitch-lawsuits-not-mandates-to-curb-addictive-social-media/) |
-| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Media Daily News: FTC Fines Google $1B Over Gemini Chatbot For Children](https://epic.org/media-daily-news-ftc-fines-google-1b-over-gemini-chatbot-for-children/) |
-| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Start Magazine: American parents win the battle against Google and its AI in schools](https://epic.org/start-magazine-american-parents-win-the-battle-against-google-and-its-ai-in-schools/) |
-| 2026-12-17 | EPIC — Electronic Privacy Information Center | [Route Fifty: What surveillance tech policies could look like in 2027](https://epic.org/route-fifty-what-surveillance-tech-policies-could-look-like-in-2027/) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips](https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 118× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 14× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 119× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 15× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

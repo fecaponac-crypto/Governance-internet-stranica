@@ -1,22 +1,19 @@
 # Drafts report
 
-Last run: **2026-12-24T15:17:50Z** · candidates 8 · scored 8 · selected 4 · drafted 3 · failed 1 · queued for next run 0
+Last run: **2026-12-24T18:17:51Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$30.77** of $45 budget (592 calls)
+AI spend this month: **$31.03** of $45 budget (596 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **CalPrivacy publishes checklist of key CCPA risk assessment requirements ahead of 2027 deadline** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/339
-- ℹ️ not fact-checked **Hackers take at least 40 US state unemployment systems offline in attacks believed to be AI-assisted** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/340
-- ℹ️ not fact-checked **Security incident forces EHR vendor AdvanceMD to shut platform used by more than 65,000 providers** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/341
-- ❌ [Dutch court bans Meta smart glasses over privacy concerns](https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) — source not readable: HTTP 403
+- ℹ️ not fact-checked **Open Rights Group report says ICO sat on board that approved flawed HMRC child benefit data matching** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/342
 
 ## Recently skipped by triage
 
 - (1) Generic payment fraud advice piece without a governance-specific development.
-- (2) Year-in-review of privacy enforcement trends including FedEx settlement; retrospective with limited new facts.
-- (2) Explains new Connecticut and Maine employee monitoring disclosure rules; useful but largely a legal summary of existing laws.
 - (2) Hunt.io research on AI-assisted attacks on aerospace and defence suppliers; security threat research with limited governance angle.
+- (2) Explains new Connecticut and Maine employee monitoring disclosure rules; useful but largely a legal summary of existing laws.
+- (2) Year-in-review of privacy enforcement trends including FedEx settlement; retrospective with limited new facts.
 - (1) Secondary mention of a WSJ article on Chinese military chip demand; export-control story without a concrete data governance angle.
 - (1) Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.
 - (1) Excerpt is only a title and teaser with no concrete guidance; generic opinion piece on data quality, stays at low relevance and not actionable from the excerpt alone.
