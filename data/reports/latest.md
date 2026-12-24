@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-23T21:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 3
+Last run: **2026-12-24T00:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 2
 
-## New items, last 48 hours (65)
+## New items, last 48 hours (64)
 
 ### High priority sources
 
@@ -39,16 +39,15 @@ Last run: **2026-12-23T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-22 | CDO Magazine | [Leadership Moves MetLife Promotes Bala Ravichandran to Chief Data and Analytics Officer for US Business](https://www.cdomagazine.tech/leadership-moves/metlife-promotes-bala-ravichandran-to-chief-data-and-analytics-officer-for-us-business) |
 | 2026-12-22 | US Federal Trade Commission | [FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s Privacy](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety) |
 | 2026-12-22 | US Federal Trade Commission | [FTC Warns Four Companies About Compliance with Children’s Privacy Law](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law) |
-| 2026-12-21 | Forrester Blogs | [Your Next DXP Advantage Comes From Engineering Work, Not Software](https://www.forrester.com/blogs/your-next-dxp-advantage-comes-from-engineering-work-not-software/) |
-| 2026-12-21 | Privacy World (Squire Patton Boggs) | [Australia’s Children’s Online Privacy Code is (officially) here: What has changed and what it means for your business](https://www.privacyworld.blog/2026/12/australias-childrens-online-privacy-code-is-officially-here-what-has-changed-and-what-it-means-for-your-business/) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Opinion on proposed recast of the Frontex Regulation](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-opinion-proposed-recast-frontex-regulation) |
 | 2026-12-21 | European Data Protection Supervisor (EDPS) | [EDPS publishes Exit Report on its first AI regulatory sandbox pilot project](https://www.edps.europa.eu/press-publications/press-news/news/2026/edps-publishes-exit-report-its-first-ai-regulatory-sandbox-pilot-project) |
-| 2026-12-21 | Collibra Blog | [Closing the loop: Bidirectional governance between Collibra and Databricks Unity Catalog](https://www.collibra.com/blog/closing-the-loop-bidirectional-governance-between-collibra-and-databricks-unity-catalog-jan-2027) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-23 | AWS Big Data Blog | [Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context](https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/) |
+| 2026-12-23 | The Record (Recorded Future News) | [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement) |
 | 2026-12-23 | Center for Data Innovation | [The Future of AI Is More Data, Not Less](https://datainnovation.org/2026/12/the-future-of-ai-is-more-data-not-less/) |
 | 2026-12-23 | AWS Big Data Blog | [Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan](https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/) |
 | 2026-12-23 | Autorité de protection des données (Belgium) | [Découvrez les dernières activités de l’APD dans notre newsletter de décembre](https://www.autoriteprotectiondonnees.be/citoyen/actualites/2026/12/23/decouvrez-les-dernieres-activites-de-lapd-dans-notre-newsletter-de-decembre) |
@@ -87,8 +86,8 @@ Last run: **2026-12-23T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 110× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 6× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 111× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 7× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
