@@ -17,16 +17,16 @@ sources:
     title: "Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context"
     url: "https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/"
     primary: true
-related: [sap-makes-reltio-master-data-management-generally-available-in-busines, salesforce-to-require-every-ai-agent-to-register-and-identify-itself-o]
+related: [aws-adds-lineage-to-glue-data-catalog-tracing-source-tables-through-jo, sap-makes-reltio-master-data-management-generally-available-in-busines, salesforce-to-require-every-ai-agent-to-register-and-identify-itself-o]
 card:
   figure: "201 → 1"
-  caption: "AWS demo answer before and after adding one business definition, per the company"
+  caption: "AWS demo answer before and after adding a business glossary, per the company"
 ---
 
 AWS has announced that Amazon Redshift can now publish metadata automatically to the AWS Glue Data Catalog. This covers databases, schemas, tables, views and materialised views across provisioned clusters and Serverless namespaces. An administrator turns on auto-discovery once per account and Region. After that, objects are republished whenever they are created, changed or dropped, without crawlers.
 
 AWS Context uses this metadata, together with glossary terms and descriptions added by data stewards, to build a context graph. Agents query it through MCP tools. AWS says queries run under existing Redshift privileges, so row-level security and masking still apply, and each answer includes the SQL that ran. Ontologies in AWS Context are **still in preview**.
 
-In an AWS test on the BIRD text-to-SQL benchmark, adding **one business definition changed an answer from 201 to the correct 1**, according to the company.
+In an AWS test on the BIRD text-to-SQL benchmark, the answer to one question **changed from 201 to the correct 1** after a business glossary was added. AWS attributes the error to a column labelled as a percentage that actually stores fractions, which nothing in the schema explains.
 
 *Editor's note: This article relies solely on the vendor's own announcement on the AWS Big Data Blog.*
