@@ -1902,6 +1902,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "17769f9f883acd13": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "security-incident-forces-ehr-vendor-advancemd-to-shut-platform-used-by",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/341",
+   "primary_found": false,
+   "reason": "Security incident forcing shutdown of an EHR platform serving many providers, with patient data implications.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "17b2194abb06c3a8": {
    "at": "2026-12-03T12:17:42Z",
    "categories": [],
@@ -4448,6 +4464,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "375ba95cadcfac63": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "privacy",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/339",
+   "primary_found": true,
+   "reason": "CalPrivacy risk assessment checklist under CCPA regulations gives practitioners concrete compliance guidance on a new requirement.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "3762282ee8df1177": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -6963,6 +6996,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "51016f587935e4e1": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic payment fraud advice piece without a governance-specific development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "51357fccfc2f1fba": {
    "at": "2026-12-22T15:17:50Z",
    "categories": [
@@ -8778,6 +8822,17 @@
    "importance": 1,
    "reason": "Award announcement for AEPD; excluded category.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "68c1205bf63042b5": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Hunt.io research on AI-assisted attacks on aerospace and defence suppliers; security threat research with limited governance angle.",
+   "relevant": true,
    "same_story_as": null
   },
   "68cf3da7a3f2482f": {
@@ -12053,6 +12108,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "915cb9d26344ed48": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "hackers-take-at-least-40-us-state-unemployment-systems-offline-in-atta",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/340",
+   "primary_found": false,
+   "reason": "Coordinated attacks on at least 40 state unemployment systems is a notable security incident with public-sector data impact, though the excerpt is thin.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "9163ef3e85643d85": {
    "at": "2026-11-24T15:17:40Z",
    "categories": [
@@ -15046,6 +15117,17 @@
    "relevant": false,
    "same_story_as": "item:be0bd4405bc9979d"
   },
+  "b455d938cf91da7c": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Explains new Connecticut and Maine employee monitoring disclosure rules; useful but largely a legal summary of existing laws.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b45f0516d93724d8": {
    "at": "2026-12-05T00:17:35Z",
    "categories": [
@@ -15611,6 +15693,18 @@
    "importance": 1,
    "reason": "Executive appointment news, hiring-type item.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "b990f352724f411a": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "failed",
+   "error": "source not readable: HTTP 403",
+   "importance": 3,
+   "reason": "Dutch court banning Meta smart glasses sale over privacy is a notable court decision with market impact, though the excerpt is brief.",
+   "relevant": true,
    "same_story_as": null
   },
   "b9aa04c1561d89fb": {
@@ -17241,6 +17335,17 @@
    "importance": 1,
    "reason": "Vendor blog promoting an integration; marketing rather than a genuine launch or research.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "cb597925b1cbe103": {
+   "at": "2026-12-24T15:17:50Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Year-in-review of privacy enforcement trends including FedEx settlement; retrospective with limited new facts.",
+   "relevant": true,
    "same_story_as": null
   },
   "cb5e2114b9c12ea5": {
@@ -21806,8 +21911,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 583,
-   "usd": 30.1883
+   "calls": 592,
+   "usd": 30.7729
   }
  }
 }
