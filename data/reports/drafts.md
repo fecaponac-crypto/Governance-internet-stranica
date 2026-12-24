@@ -1,13 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-24T18:47:30Z** · candidates 2 · scored 2 · selected 2 · drafted 2 · failed 0 · queued for next run 0
+Last run: **2026-12-24T21:17:48Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$31.31** of $45 budget (601 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **OpenAI resumes experimental EIM-1 model after finding an employee removed its safety monitoring** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/343
-- ℹ️ not fact-checked **Library of Congress contractor terminated for uploading sensitive material to prohibited AI platform** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/344
+_No drafts this run._
 
 ## Recently skipped by triage
 

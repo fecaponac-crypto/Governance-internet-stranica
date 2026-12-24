@@ -1,15 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-24T18:47:16Z** · sources checked: 81 · failed: 2 · new items this run: 2
+Last run: **2026-12-24T21:17:34Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (47)
+## New items, last 48 hours (45)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-24 | Inside Privacy (Covington & Burling) | [CalPrivacy Publishes Risk Assessment Compliance Checklist](https://www.insideprivacy.com/ccpa/calprivacy-publishes-risk-assessment-compliance-checklist/) |
-| 2026-12-22 | Inside Privacy (Covington & Burling) | [U.S. Government Cybersecurity Agencies Urge Accelerated Transition to Post-Quantum Cryptography Amid Advances in Artificial Intelligence](https://www.insideprivacy.com/cybersecurity-2/u-s-government-cybersecurity-agencies-urge-accelerated-transition-to-post-quantum-cryptography-amid-advances-in-artificial-intelligence/) |
 
 ### Medium priority sources
 
@@ -32,7 +31,6 @@ Last run: **2026-12-24T18:47:16Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | AZOP — Croatian Personal Data Protection Agency | [Sretni i sigurni blagdani: zaštitite svoje osobne podatke!](https://azop.hr/stitite-svoje-osobne-podatke-i-tijekom-blagdana/) |
 | 2026-12-23 | CDO Magazine | [Leadership Moves Sirion Appoints Deshawn Jackson Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/sirion-appoints-deshawn-jackson-chief-information-security-officer) |
 | 2026-12-23 | DATAVERSITY | [The AI-Powered Data Catalog: What Changed and What Did Not](https://www.dataversity.net/articles/the-ai-powered-data-catalog-what-changed-and-what-did-not/) |
-| 2026-12-22 | Alation Blog | [December 21, 2026 What Is Verification-First Data Governance? Agents produce work faster than anyone can read it. What happens to governance when it stops approving and starts… Read More](https://www.alation.com/blog/what-is-verification-first-data-governance/) |
 
 ### Low priority sources
 
@@ -69,8 +67,8 @@ Last run: **2026-12-24T18:47:16Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 120× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 16× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 121× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 17× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
