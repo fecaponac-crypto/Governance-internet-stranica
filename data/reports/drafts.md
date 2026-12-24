@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2026-12-24T10:27:32Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-24T12:17:40Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$30.19** of $45 budget (583 calls)
 
@@ -10,8 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (1) Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.
 - (1) Secondary mention of a WSJ article on Chinese military chip demand; export-control story without a concrete data governance angle.
+- (1) Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.
 - (1) Excerpt is only a title and teaser with no concrete guidance; generic opinion piece on data quality, stays at low relevance and not actionable from the excerpt alone.
 - (1) Opinion column advocating more data collection; no regulatory or governance development reported.
 - (2) General availability of AWS Glue business context sync with Atlan is a practical catalogue/glossary development, though a vendor-platform feature announcement of modest significance.
