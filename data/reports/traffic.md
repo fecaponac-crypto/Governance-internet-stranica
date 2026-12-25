@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-25T03:17:47Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-25T06:17:46Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**920 visits · 980 page views** this month (bots excluded)
+**930 visits · 990 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -30,6 +30,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-22 | 50 | 60 |
 | 2026-12-23 | 150 | 150 |
 | 2026-12-24 | 60 | 60 |
+| 2026-12-25 | 10 | 10 |
 
 ## Top pages
 
@@ -38,16 +39,16 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 40
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
+- /news/ — 20
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 
 ## Countries
 
 - US — 310
-- SG — 130
+- SG — 140
 - CN — 100
 - DE — 40
 - JP — 30
@@ -59,6 +60,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 900
+- (direct) — 910
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
