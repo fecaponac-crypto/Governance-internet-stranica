@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-24T21:17:34Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-25T00:17:27Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
-## New items, last 48 hours (45)
+## New items, last 48 hours (42)
 
 ### High priority sources
 
@@ -59,16 +59,14 @@ Last run: **2026-12-24T21:17:34Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [LfDI-Newsletter 03/2026: Weihnachten, Stuttgarter Impulse, Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/lfdi-newsletter-03-2026-weihnachten-stuttgarter-impulse-informationsfreiheit/) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
 | 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
-| 2026-12-22 | dbt Labs Blog | [dbt Charts: Analytics built for AI agents](https://www.getdbt.com/blog/dbt-charts-analytics-built-for-ai-agents) |
-| 2026-12-22 | Profisee Blog | [The AI Adoption Gap: What 92 Data Hero Summit Attendees Told Us](https://profisee.com/blog/ai-adoption-gap/) |
-| 2026-12-21 | European Insurance and Occupational Pensions Authority (EIOPA) | [Joint Board of Appeal dismisses InterXion HeadQuarters B.V.’s appeal against the ESAs on DORA designation](https://www.eiopa.europa.eu/joint-board-appeal-dismisses-interxion-headquarters-bvs-appeal-against-esas-dora-designation-2026-12-22_en) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips](https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 121× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 17× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 122× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Modern Data 101** — failed 1× in a row: `HTTPError: 502 Server Error: Bad Gateway for url: https://datagovernancesignal.com/feeds/modern-data-101`
+- **POLITICO Europe — Technology** — failed 18× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
