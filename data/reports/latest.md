@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-25T18:44:58Z** · sources checked: 81 · failed: 6 · new items this run: 0
+Last run: **2026-12-25T21:17:35Z** · sources checked: 81 · failed: 2 · new items this run: 2
 
-## New items, last 48 hours (31)
+## New items, last 48 hours (28)
 
 ### High priority sources
 
@@ -14,14 +14,13 @@ Last run: **2026-12-25T18:44:58Z** · sources checked: 81 · failed: 6 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-25 | CDO Magazine | [Artificial Intelligence Sam Altman Proposes Federal AI Agency to Set Capability Limits](https://www.cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits) |
+| 2026-12-25 | CDO Magazine | [US Federal News Bureau War Department’s 2026 Cyber Strategy Puts AI and Commercial Cyber Capabilities at the Center](https://www.cdomagazine.tech/us-federal-news-bureau/war-departments-2026-cyber-strategy-puts-ai-and-commercial-cyber-capabilities-at-the-center) |
 | 2026-12-24 | CDO Magazine | [Artificial Intelligence OpenAI Resumes Experimental AI Model After Investigation Finds Security-Control Gaps](https://www.cdomagazine.tech/aiml/openai-resumes-experimental-ai-model-after-investigation-finds-security-control-gaps) |
 | 2026-12-24 | CDO Magazine | [US Federal News Bureau Library of Congress Contractor Terminated After Uploading Sensitive Data to Prohibited AI Platform](https://www.cdomagazine.tech/us-federal-news-bureau/library-of-congress-contractor-terminated-after-uploading-sensitive-data-to-prohibited-ai-platform) |
 | 2026-12-24 | Euractiv | [Dutch court bans Meta smart glasses over privacy concerns](https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) |
 | 2026-12-24 | DATAVERSITY | [When Data Quality Passes but the Report Still Fails](https://www.dataversity.net/articles/when-data-quality-passes-but-the-report-still-fails/) |
 | 2026-12-24 | Euractiv | [EXCLUSIVE: Cloud sovereignty triggers divisions inside Europe’s right](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/) |
-| 2026-12-23 | CDO Magazine | [Digital Transformation From AI Pilots to Enterprise Value: Three Rules for CDOs](https://www.cdomagazine.tech/digital-transformation/from-ai-pilots-to-enterprise-value-three-rules-for-cdos) |
-| 2026-12-23 | CDO Magazine | [US Federal News Bureau White House Urges Agencies to Enforce Existing Laws Against AI-Related Harms](https://www.cdomagazine.tech/us-federal-news-bureau/white-house-urges-agencies-to-enforce-existing-laws-against-ai-related-harms) |
-| 2026-12-23 | CDO Magazine | [Artificial Intelligence OpenAI Opens Frontier AI Model to Select Enterprises Through New Voyager Program](https://www.cdomagazine.tech/aiml/openai-opens-frontier-ai-model-to-select-enterprises-through-new-voyager-program) |
 
 ### Low priority sources
 
@@ -38,8 +37,6 @@ Last run: **2026-12-25T18:44:58Z** · sources checked: 81 · failed: 6 · new it
 | 2026-12-23 | AWS Big Data Blog | [Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context](https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/) |
 | 2026-12-23 | The Record (Recorded Future News) | [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [Feeding the Hacking Industry](https://epic.org/feeding-the-hacking-industry/) |
-| 2026-12-23 | Center for Data Innovation | [The Future of AI Is More Data, Not Less](https://datainnovation.org/2026/12/the-future-of-ai-is-more-data-not-less/) |
-| 2026-12-23 | AWS Big Data Blog | [Keep business context and reference links in sync across the AWS Glue Data Catalog and Atlan](https://aws.amazon.com/blogs/big-data/keep-business-context-and-reference-links-in-sync-across-the-aws-glue-data-catalog-and-atlan/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [FTC Settles with Rocket Money Over Deceptive Claims and Difficult Subscription Cancelation Processes Following EPIC’s Call to Regulate the Company](https://epic.org/ftc-settles-with-rocket-money-over-deceptive-claims-and-difficult-subscription-cancelation-processes-following-epics-call-to-regulate-the-company/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [ODNI Releases FISA Section 702 Opinions and Procedures, Months After the Statutory Deadline](https://epic.org/odni-releases-fisa-section-702-opinions-and-procedures-months-after-the-statutory-deadline/) |
 | 2026-12-22 | EPIC — Electronic Privacy Information Center | [South Florida Reporter: Why Your Holiday Catalog No Longer Shows Any Prices](https://epic.org/south-florida-reporter-why-your-holiday-catalog-no-longer-shows-any-prices/) |
@@ -52,14 +49,10 @@ Last run: **2026-12-25T18:44:58Z** · sources checked: 81 · failed: 6 · new it
 
 ## Source problems
 
-- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
-- **Center for Data Innovation** — failed 1× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.datainnovation.org/feed/`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7f00046dd810>, 'Connection to internationaldataspaces.org timed out. (connect ti`
-- **ISO — News** — failed 131× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
-- **POLITICO Europe — Technology** — failed 27× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 132× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 28× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

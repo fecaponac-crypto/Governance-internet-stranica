@@ -6230,6 +6230,23 @@
    "relevant": true,
    "same_story_as": null
   },
+  "491efd94305f6e8b": {
+   "at": "2026-12-25T21:17:48Z",
+   "categories": [
+    "ai-governance",
+    "regulation"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/348",
+   "primary_found": false,
+   "reason": "Sam Altman proposing a federal AI agency to set capability limits is a notable AI governance policy proposal, though only a title is available and it is a proposal rather than a legislative step.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "494b2ca83142c229": {
    "at": "2026-11-18T18:17:57Z",
    "categories": [
@@ -14597,6 +14614,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ad0b2b8d6b974ee9": {
+   "at": "2026-12-25T21:17:48Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Defence cyber strategy coverage from a secondary outlet with no clear data governance consequence in the title alone; mostly a general security policy item.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ad2d44a303e6a69e": {
    "at": "2026-12-11T15:17:36Z",
    "categories": [
@@ -22080,8 +22108,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 612,
-   "usd": 32.3586
+   "calls": 616,
+   "usd": 32.5954
   }
  }
 }
