@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-25T01:22:18Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-25T03:17:47Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **920 visits · 980 page views** this month (bots excluded)
 
@@ -40,9 +40,9 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
-- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
+- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
+- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
 
 ## Countries
 
