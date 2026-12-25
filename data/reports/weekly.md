@@ -1,7 +1,7 @@
 Data Governance Signal — week 18 Dec – 24 Dec 2026
 
-Visits:      420  (+147% on the week before: 170)
-Page views:  440  (+110% on the week before: 210)
+Visits:      285  (+68% on the week before: 170)
+Page views:  295  (+40% on the week before: 210)
 
 Most read:
     23  /
@@ -11,11 +11,11 @@ Most read:
      8  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
 
 Countries:
-    98  US
-    42  SG
-    41  CN
-    11  NL
-    10  AE
+   170  US
+    50  SG
+    40  CN
+    20  NL
+    20  ID
 
 Where visitors came from:
    281  (direct)
