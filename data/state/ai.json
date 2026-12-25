@@ -10506,6 +10506,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "7c2f18191bd19e09": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Commentary-style EPIC piece on telecom surveillance hacking industry; a policy-relevant report but no concrete new governance development.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "7c589889d44ad8c5": {
    "at": "2026-11-05T12:18:37Z",
    "categories": [
@@ -12000,6 +12011,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "8f8df9383e9cd942": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ftc-and-five-states-agree-27-5m-settlement-with-rocket-money-over-savi",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/345",
+   "primary_found": true,
+   "reason": "FTC and state AG settlement over deceptive claims and subscription cancellation practices; enforcement with privacy-adjacent consumer angle.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "8fb5f0767c9091e4": {
    "at": "2026-11-18T21:17:47Z",
    "categories": [
@@ -12739,6 +12766,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "9699249dd01edcb0": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Same Amazon Bee story as the best-sourced item; duplicate coverage.",
+   "relevant": false,
+   "same_story_as": "amazon-bee-wearable"
+  },
   "96b56f9e6d82185d": {
    "at": "2026-12-07T21:17:38Z",
    "categories": [
@@ -12843,6 +12881,19 @@
    "importance": 1,
    "reason": "Offshore wind dataset release has no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "97c5eddcb711009b": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "privacy",
+    "ai-industry"
+   ],
+   "decision": "failed",
+   "error": "source not readable: only 396 characters readable",
+   "importance": 3,
+   "reason": "Amazon Bee wearable recording bystanders and collecting sensitive personal data; concrete privacy governance concern about always-listening devices.",
+   "relevant": true,
    "same_story_as": null
   },
   "97d2e895b9b0bc60": {
@@ -15218,6 +15269,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b49182a36d4b751e": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Dynamic pricing coverage quoting EPIC; general consumer news without a concrete governance development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b4a4ecd888916d2a": {
    "at": "2026-10-28T18:18:33Z",
    "categories": [
@@ -15876,6 +15938,23 @@
    "importance": 1,
    "reason": "Election of a regulator to a body's committee; organisational news without concrete governance consequence.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "ba8dd3661bdba8d2": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "us-surveillance-appeals-court-rules-filtering-of-fisa-section-702-sear",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/346",
+   "primary_found": true,
+   "reason": "ODNI release of FISA Section 702 opinions affects how cross-border data access is governed; notable for practitioners on US surveillance rules.",
+   "relevant": true,
    "same_story_as": null
   },
   "baa1624aa596617a": {
@@ -17515,6 +17594,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "ccc18053fd5f25fe": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Secondary coverage of the same Amazon Bee story.",
+   "relevant": false,
+   "same_story_as": "amazon-bee-wearable"
+  },
   "ccc788a835788dd5": {
    "at": "2026-12-09T18:17:41Z",
    "categories": [
@@ -18426,6 +18516,23 @@
    "importance": 1,
    "reason": "Hiring/leadership appointment news without a governance angle beyond title; not a substantive governance development.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "d6750e75a5546d74": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "canada-s-lawful-access-act-would-let-cabinet-order-six-months-of-metad",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/347",
+   "primary_found": false,
+   "reason": "Canada Lawful Access Act enabling six-month metadata storage orders; a legislative development with data retention implications.",
+   "relevant": true,
    "same_story_as": null
   },
   "d691a4340c76e68f": {
@@ -21520,6 +21627,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "fb94a4f26969a85b": {
+   "at": "2026-12-25T10:39:26Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Consumer-press roundup quoting EPIC; no new development beyond general personalised pricing concern.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fb94d11dba609310": {
    "at": "2026-11-20T18:17:39Z",
    "categories": [
@@ -21962,8 +22080,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 601,
-   "usd": 31.3134
+   "calls": 612,
+   "usd": 32.3586
   }
  }
 }
