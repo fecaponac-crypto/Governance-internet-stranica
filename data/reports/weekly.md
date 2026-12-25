@@ -11,11 +11,11 @@ Most read:
      8  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
 
 Countries:
-   170  US
-    50  SG
-    40  CN
-    20  NL
-    20  ID
+    98  US
+    42  SG
+    41  CN
+    11  NL
+    10  AE
 
 Where visitors came from:
    281  (direct)
