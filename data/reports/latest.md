@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-25T06:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-25T09:17:48Z** · sources checked: 81 · failed: 5 · new items this run: 0
 
-## New items, last 48 hours (42)
+## New items, last 48 hours (39)
 
 ### High priority sources
 
@@ -30,7 +30,6 @@ Last run: **2026-12-25T06:17:31Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | Privacy Matters (DLA Piper) | [Quantum update: Faster hardware, AI-accelerated science and reaffirmed guidance](https://privacymatters.dlapiper.com/2026/12/quantum-update-faster-hardware-ai-accelerated-science-and-reaffirmed-guidance/) |
 | 2026-12-23 | AZOP — Croatian Personal Data Protection Agency | [Sretni i sigurni blagdani: zaštitite svoje osobne podatke!](https://azop.hr/stitite-svoje-osobne-podatke-i-tijekom-blagdana/) |
 | 2026-12-23 | CDO Magazine | [Leadership Moves Sirion Appoints Deshawn Jackson Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/sirion-appoints-deshawn-jackson-chief-information-security-officer) |
-| 2026-12-23 | DATAVERSITY | [The AI-Powered Data Catalog: What Changed and What Did Not](https://www.dataversity.net/articles/the-ai-powered-data-catalog-what-changed-and-what-did-not/) |
 
 ### Low priority sources
 
@@ -57,15 +56,16 @@ Last run: **2026-12-25T06:17:31Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | InformationWeek | [10 CIOs share their AI and security New Year's resolutions](https://www.informationweek.com/it-leadership/10-cios-share-their-ai-and-security-new-year-s-resolutions) |
 | 2026-12-23 | InformationWeek | [The 10 most-read IT leadership columns of 2026](https://www.informationweek.com/it-leadership/the-10-most-read-it-leadership-columns-of-2026) |
 | 2026-12-23 | LfDI Baden-Württemberg (Germany) | [LfDI-Newsletter 03/2026: Weihnachten, Stuttgarter Impulse, Informationsfreiheit](https://www.baden-wuerttemberg.datenschutz.de/lfdi-newsletter-03-2026-weihnachten-stuttgarter-impulse-informationsfreiheit/) |
-| 2026-12-23 | LfDI Baden-Württemberg (Germany) | [Save the Date: IFG-Days am 11. und 12. Mai 2027 in Heidelberg](https://www.baden-wuerttemberg.datenschutz.de/save-the-date-ifg-days-am-11-und-12-mai-2027-in-heidelberg/) |
-| 2026-12-23 | Data Engineering Weekly | [[From the Archives] Thinking Like a Data Engineer](https://www.dataengineeringweekly.com/p/from-the-archives-thinking-like-a) |
 | 2026-12-15 | Center for Security and Emerging Technology (CSET) | [The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips](https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/) |
 
 ## Source problems
 
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 125× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 21× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7fd71d0f2fd0>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 126× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **POLITICO Europe — Technology** — failed 22× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
