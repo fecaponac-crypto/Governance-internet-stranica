@@ -16,6 +16,9 @@ sources:
   - name: "Computer Weekly"
     title: "ICO failed to halt child benefit fiasco despite known failures"
     url: "https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures"
+  - name: "The Detail"
+    title: "'Disastrous' anti-fraud scheme that wrongly cut child benefits to resume"
+    url: "https://thedetail.tv/articles/disastrous-anti-fraud-scheme-that-wrongly-cut-child-benefits-to-resume"
 related: [uk-information-commission-reprimands-hmrc-over-unpatched-server-flaw-t]
 card:
   figure: "46%"
@@ -24,7 +27,7 @@ card:
 
 Representatives of the UK's data protection regulator attended the Digital Economy Act (DEA) Debt and Fraud Information Sharing Review Board, which approved an HMRC anti-fraud data-matching programme in November 2023, Computer Weekly reports, citing Cabinet Office minutes. HMRC used Home Office Advanced Passenger Information to flag parents it believed were claiming child benefit from abroad.
 
-When HMRC presented pilot results in April 2025, they showed a **46% error rate**, yet the board recommended wider rollout. The scheme suspended benefit for **23,794 claimants**, of whom some 13,700 later had claims restored. Two ICO representatives attended a November 2025 board meeting at which HMRC reported "issues" affecting claimants.
+When HMRC presented pilot results in April 2025, they showed a **46% error rate**, yet the board recommended wider rollout. The scheme suspended benefit for **23,794 claimants**, of whom some 13,700 later had claims restored. HMRC told MPs in January 2026 that 71% of suspensions were wrong, then revised that to around 60%. It plans to resume the scheme with checks against its own payroll (PAYE) records, The Detail reports. Two ICO representatives attended a November 2025 board meeting at which HMRC reported "issues" affecting claimants.
 
 The Open Rights Group, in an alternative ICO annual report, said the regulator ignored "obvious warning signs" and called for Parliament rather than ministers to appoint its board. The ICO said it welcomed scrutiny and cited more than £17m in fines issued over the past year.
 
