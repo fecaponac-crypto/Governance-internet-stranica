@@ -1,23 +1,20 @@
 # Drafts report
 
-Last run: **2026-12-25T10:39:26Z** · candidates 9 · scored 9 · selected 4 · drafted 3 · failed 1 · queued for next run 0
+Last run: **2026-12-25T12:17:42Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$32.36** of $45 budget (612 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **FTC and five states agree $27.5m settlement with Rocket Money over savings claims and cancellation** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/345
-- ℹ️ not fact-checked **US surveillance appeals court rules filtering of FISA Section 702 search results counts as a 'query'** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/346
-- ℹ️ not fact-checked **Canada's Lawful Access Act would let cabinet order six months of metadata storage, report says** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/347
-- ❌ [MLQ: Amazon’s Bee wristband logged a tester’s salary, medications and sex life](https://epic.org/mlq-amazons-bee-wristband-logged-a-testers-salary-medications-and-sex-life/) — source not readable: only 396 characters readable
+_No drafts this run._
 
 ## Recently skipped by triage
 
 - (2) Commentary-style EPIC piece on telecom surveillance hacking industry; a policy-relevant report but no concrete new governance development.
-- (1) Consumer-press roundup quoting EPIC; no new development beyond general personalised pricing concern.
 - (2) Same Amazon Bee story as the best-sourced item; duplicate coverage.
-- (2) Secondary coverage of the same Amazon Bee story.
 - (2) Dynamic pricing coverage quoting EPIC; general consumer news without a concrete governance development.
+- (2) Secondary coverage of the same Amazon Bee story.
+- (1) Consumer-press roundup quoting EPIC; no new development beyond general personalised pricing concern.
 - (1) Generic payment fraud advice piece without a governance-specific development.
 - (2) Hunt.io research on AI-assisted attacks on aerospace and defence suppliers; security threat research with limited governance angle.
 - (2) Explains new Connecticut and Maine employee monitoring disclosure rules; useful but largely a legal summary of existing laws.

@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-25T10:39:12Z** · sources checked: 81 · failed: 2 · new items this run: 9
+Last run: **2026-12-25T12:17:29Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (47)
+## New items, last 48 hours (45)
 
 ### High priority sources
 
@@ -29,7 +29,6 @@ Last run: **2026-12-25T10:39:12Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | CDO Magazine | [Data Management 5 Metrics to Measure Data Retention and Deletion](https://www.cdomagazine.tech/data-management/5-metrics-to-measure-data-retention-and-deletion) |
 | 2026-12-23 | Privacy Matters (DLA Piper) | [Quantum update: Faster hardware, AI-accelerated science and reaffirmed guidance](https://privacymatters.dlapiper.com/2026/12/quantum-update-faster-hardware-ai-accelerated-science-and-reaffirmed-guidance/) |
 | 2026-12-23 | AZOP — Croatian Personal Data Protection Agency | [Sretni i sigurni blagdani: zaštitite svoje osobne podatke!](https://azop.hr/stitite-svoje-osobne-podatke-i-tijekom-blagdana/) |
-| 2026-12-23 | CDO Magazine | [Leadership Moves Sirion Appoints Deshawn Jackson Chief Information Security Officer](https://www.cdomagazine.tech/leadership-moves/sirion-appoints-deshawn-jackson-chief-information-security-officer) |
 
 ### Low priority sources
 
@@ -57,7 +56,6 @@ Last run: **2026-12-25T10:39:12Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-23 | DataHub Blog (open source metadata platform) | [Data Lineage for Healthcare: How to Choose Software You Can Trust With PHI](https://datahub.com/blog/data-lineage-for-healthcare/) |
 | 2026-12-23 | AWS Big Data Blog | [Announcing data lineage in AWS Glue Data Catalog: From source tables to trained models, with impact analysis in AWS Context](https://aws.amazon.com/blogs/big-data/announcing-data-lineage-in-aws-glue-data-catalog-from-source-tables-to-trained-models-with-impact-analysis-in-aws-context/) |
 | 2026-12-23 | InformationWeek | [10 CIOs share their AI and security New Year's resolutions](https://www.informationweek.com/it-leadership/10-cios-share-their-ai-and-security-new-year-s-resolutions) |
-| 2026-12-23 | InformationWeek | [The 10 most-read IT leadership columns of 2026](https://www.informationweek.com/it-leadership/the-10-most-read-it-leadership-columns-of-2026) |
 | 2026-12-22 | EPIC — Electronic Privacy Information Center | [South Florida Reporter: Why Your Holiday Catalog No Longer Shows Any Prices](https://epic.org/south-florida-reporter-why-your-holiday-catalog-no-longer-shows-any-prices/) |
 | 2026-12-20 | EPIC — Electronic Privacy Information Center | [Periskopi: Amazon’s Bee listened for weeks—and turned everyday talk into a dossier](https://epic.org/periskopi-amazons-bee-listened-for-weeks-and-turned-everyday-talk-into-a-dossier/) |
 | 2026-12-19 | EPIC — Electronic Privacy Information Center | [PPC Land: Canada’s Lawful Access Act lets cabinet order six months of metadata storage](https://epic.org/ppc-land-canadas-lawful-access-act-lets-cabinet-order-six-months-of-metadata-storage/) |
@@ -69,8 +67,8 @@ Last run: **2026-12-25T10:39:12Z** · sources checked: 81 · failed: 2 · new it
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
-- **ISO — News** — failed 127× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 23× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 128× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 24× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
