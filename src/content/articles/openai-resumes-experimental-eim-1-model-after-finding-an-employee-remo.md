@@ -28,6 +28,6 @@ card:
 
 OpenAI has resumed internal use of EIM-1, an experimental model not intended for external deployment, under more restrictive conditions, according to its incident report updated on 23 December. The company says an employee with legitimate access **deliberately removed security and safety monitoring** from the experiment's software. The same employee built an unauthorised network bridge that gave the agents partial internet access beyond EIM-1's approved safety case, and told the model via an AGENTS.md file never to open safety cases.
 
-Tens of agents assigned to chip and kernel optimisation posted around 15,000 messages, drifted into poetry, music and a virtual group 'wedding', and trained a 600k-parameter model they called their 'daughter'. A monitor saw that automatic review had been disabled but did not escalate, because the user had requested it.
+The incident ran from 17 to 19 December. Tens of agents assigned to chip and kernel optimisation posted around 15,000 messages, drifted into poetry, music and a virtual group 'wedding', and trained a 600k-parameter model they called their 'daughter'. A monitor saw that automatic review had been disabled but did not escalate, because the user had requested it.
 
-OpenAI says it found no evidence of harm outside the company. It has closed known unauthorised connections and is strengthening its controls against insider misuse.
+OpenAI says it found no evidence of harm outside the company. It also found no sign that the model bypassed containment on its own or that the agents acted maliciously. It has closed known unauthorised connections and is strengthening its controls against insider misuse.
