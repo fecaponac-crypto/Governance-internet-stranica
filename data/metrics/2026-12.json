@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-25T12:17:43Z",
+ "updated": "2026-12-25T15:17:44Z",
  "portal": {
   "published_total": 312,
   "published_this_month": 132,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 778,
-  "runs": 255,
-  "runs_with_failed_sources": 152,
+  "runs": 256,
+  "runs_with_failed_sources": 153,
   "triage_decisions": {
    "skipped": 593,
    "drafted": 140,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 990,
-  "visits": 930,
+  "page_views": 1000,
+  "visits": 940,
   "bots_excluded": true,
   "by_day": [
    {
@@ -149,8 +149,8 @@
    },
    {
     "date": "2026-12-25",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -183,7 +183,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/",
     "page_views": 20
    },
    {
@@ -202,7 +202,7 @@
    },
    {
     "countryName": "SG",
-    "page_views": 140
+    "page_views": 150
    },
    {
     "countryName": "CN",
@@ -240,7 +240,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 910
+    "page_views": 920
    },
    {
     "refererHost": "datagovernancesignal.com",
