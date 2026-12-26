@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-26T09:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-26T10:05:07Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (26)
+## New items, last 48 hours (25)
 
 ### High priority sources
 
@@ -19,7 +19,6 @@ Last run: **2026-12-26T09:17:32Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-24 | CDO Magazine | [Artificial Intelligence OpenAI Resumes Experimental AI Model After Investigation Finds Security-Control Gaps](https://www.cdomagazine.tech/aiml/openai-resumes-experimental-ai-model-after-investigation-finds-security-control-gaps) |
 | 2026-12-24 | CDO Magazine | [US Federal News Bureau Library of Congress Contractor Terminated After Uploading Sensitive Data to Prohibited AI Platform](https://www.cdomagazine.tech/us-federal-news-bureau/library-of-congress-contractor-terminated-after-uploading-sensitive-data-to-prohibited-ai-platform) |
 | 2026-12-24 | Euractiv | [Dutch court bans Meta smart glasses over privacy concerns](https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) |
-| 2026-12-24 | DATAVERSITY | [When Data Quality Passes but the Report Still Fails](https://www.dataversity.net/articles/when-data-quality-passes-but-the-report-still-fails/) |
 | 2026-12-16 | AEPD — Spanish Data Protection Agency | [Grabar el evento escolar no es lo mismo que publicarlo](https://www.aepd.es/prensa-y-comunicacion/blog/grabar-evento-escolar-no-es-lo-mismo-que-publicarlo) |
 
 ### Low priority sources
@@ -49,8 +48,8 @@ Last run: **2026-12-26T09:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 137× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 33× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 138× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 34× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
