@@ -1,14 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-26T15:17:24Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-26T17:42:01Z** · sources checked: 81 · failed: 4 · new items this run: 0
 
-## New items, last 48 hours (23)
-
-### High priority sources
-
-| Date | Source | Title |
-|---|---|---|
-| 2026-12-24 | Inside Privacy (Covington & Burling) | [CalPrivacy Publishes Risk Assessment Compliance Checklist](https://www.insideprivacy.com/ccpa/calprivacy-publishes-risk-assessment-compliance-checklist/) |
+## New items, last 48 hours (15)
 
 ### Medium priority sources
 
@@ -18,19 +12,12 @@ Last run: **2026-12-26T15:17:24Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-25 | CDO Magazine | [US Federal News Bureau War Department’s 2026 Cyber Strategy Puts AI and Commercial Cyber Capabilities at the Center](https://www.cdomagazine.tech/us-federal-news-bureau/war-departments-2026-cyber-strategy-puts-ai-and-commercial-cyber-capabilities-at-the-center) |
 | 2026-12-24 | CDO Magazine | [Artificial Intelligence OpenAI Resumes Experimental AI Model After Investigation Finds Security-Control Gaps](https://www.cdomagazine.tech/aiml/openai-resumes-experimental-ai-model-after-investigation-finds-security-control-gaps) |
 | 2026-12-24 | CDO Magazine | [US Federal News Bureau Library of Congress Contractor Terminated After Uploading Sensitive Data to Prohibited AI Platform](https://www.cdomagazine.tech/us-federal-news-bureau/library-of-congress-contractor-terminated-after-uploading-sensitive-data-to-prohibited-ai-platform) |
-| 2026-12-24 | Euractiv | [Dutch court bans Meta smart glasses over privacy concerns](https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) |
 | 2026-12-16 | AEPD — Spanish Data Protection Agency | [Grabar el evento escolar no es lo mismo que publicarlo](https://www.aepd.es/prensa-y-comunicacion/blog/grabar-evento-escolar-no-es-lo-mismo-que-publicarlo) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
-| 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [State Unemployment Systems Targeted by Hackers](https://www.dataprivacyandsecurityinsider.com/2026/12/state-unemployment-systems-targeted-by-hackers/) |
-| 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Season’s Greetings and Suspicious Wires: Preventing Payment Fraud During the Holiday Rush](https://www.dataprivacyandsecurityinsider.com/2026/12/seasons-greetings-and-suspicious-wires-preventing-payment-fraud-during-the-holiday-rush/) |
-| 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [From Cookie Banners to AI Defaults: What Shaped Privacy in 2026](https://www.dataprivacyandsecurityinsider.com/2026/12/from-cookie-banners-to-ai-defaults-what-shaped-privacy-in-2026/) |
-| 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [From Badge Swipes to Personal Devices: Rethinking Workplace Monitoring](https://www.dataprivacyandsecurityinsider.com/2026/12/from-badge-swipes-to-personal-devices-rethinking-workplace-monitoring/) |
-| 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Aerospace, National Research + Defense Firms Targeted by AI Assisted Attackers](https://www.dataprivacyandsecurityinsider.com/2026/12/aerospace-national-research-defense-firms-targeted-by-ai-assisted-attackers/) |
-| 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #521 – Security Incident Downs EHR Vendor](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-521-security-incident-downs-ehr-vendor/) |
 | 2026-12-24 | Computer Weekly — IT security | [ICO failed to halt child benefit fiasco despite known failures](https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [Feeding the Hacking Industry](https://epic.org/feeding-the-hacking-industry/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [FTC Settles with Rocket Money Over Deceptive Claims and Difficult Subscription Cancelation Processes Following EPIC’s Call to Regulate the Company](https://epic.org/ftc-settles-with-rocket-money-over-deceptive-claims-and-difficult-subscription-cancelation-processes-following-epics-call-to-regulate-the-company/) |
@@ -44,10 +31,12 @@ Last run: **2026-12-26T15:17:24Z** · sources checked: 81 · failed: 2 · new it
 
 ## Source problems
 
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 140× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 36× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 141× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **POLITICO Europe — Technology** — failed 37× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

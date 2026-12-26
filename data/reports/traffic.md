@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-26T15:17:38Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-26T17:42:17Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**950 visits · 1010 page views** this month (bots excluded)
+**960 visits · 1020 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -31,7 +31,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-23 | 150 | 150 |
 | 2026-12-24 | 60 | 60 |
 | 2026-12-25 | 20 | 20 |
-| 2026-12-26 | 10 | 10 |
+| 2026-12-26 | 20 | 20 |
 
 ## Top pages
 
@@ -41,16 +41,16 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /review/2026-12/ — 40
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
-- /news/ — 20
+- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/ — 20
-- /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
 
 ## Countries
 
 - US — 310
 - SG — 150
-- CN — 100
+- CN — 110
 - JP — 40
 - DE — 40
 - PE — 30
@@ -61,6 +61,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 930
+- (direct) — 940
 - datagovernancesignal.com — 60
 - www.aocr.org — 20

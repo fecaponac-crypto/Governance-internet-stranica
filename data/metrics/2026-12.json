@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-26T15:17:38Z",
+ "updated": "2026-12-26T17:42:17Z",
  "portal": {
-  "published_total": 312,
-  "published_this_month": 132,
+  "published_total": 313,
+  "published_this_month": 133,
   "published_this_month_by_importance": {
+   "3": 85,
    "2": 17,
-   "4": 31,
-   "3": 84
+   "4": 31
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 781,
-  "runs": 267,
-  "runs_with_failed_sources": 164,
+  "runs": 268,
+  "runs_with_failed_sources": 165,
   "triage_decisions": {
    "skipped": 595,
    "drafted": 141,
@@ -23,18 +23,18 @@
   },
   "ai_spend_usd": 32.5961,
   "sources_active": 81,
-  "sources_failing_now": 2
+  "sources_failing_now": 4
  },
  "editor": {
-  "drafts_published": 132,
+  "drafts_published": 133,
   "drafts_rejected": 8
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1010,
-  "visits": 950,
+  "page_views": 1020,
+  "visits": 960,
   "bots_excluded": true,
   "by_day": [
    {
@@ -154,8 +154,8 @@
    },
    {
     "date": "2026-12-26",
-    "page_views": 10,
-    "visits": 10
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -184,7 +184,7 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/",
+    "requestPath": "/news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/",
     "page_views": 20
    },
    {
@@ -192,11 +192,11 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/",
+    "requestPath": "/news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/",
     "page_views": 20
    }
   ],
@@ -211,7 +211,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 100
+    "page_views": 110
    },
    {
     "countryName": "JP",
@@ -245,7 +245,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 930
+    "page_views": 940
    },
    {
     "refererHost": "datagovernancesignal.com",
