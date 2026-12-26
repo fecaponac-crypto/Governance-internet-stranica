@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-25T21:17:48Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-26T00:17:40Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$32.60** of $45 budget (616 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Sam Altman proposes federal US agency to set capability limits for the most advanced AI systems** — importance 2 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/348
+_No drafts this run._
 
 ## Recently skipped by triage
 
