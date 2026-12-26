@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-26T18:17:30Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-26T21:17:30Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (15)
+## New items, last 48 hours (12)
 
 ### Medium priority sources
 
@@ -10,15 +10,12 @@ Last run: **2026-12-26T18:17:30Z** · sources checked: 81 · failed: 2 · new it
 |---|---|---|
 | 2026-12-25 | CDO Magazine | [Artificial Intelligence Sam Altman Proposes Federal AI Agency to Set Capability Limits](https://www.cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits) |
 | 2026-12-25 | CDO Magazine | [US Federal News Bureau War Department’s 2026 Cyber Strategy Puts AI and Commercial Cyber Capabilities at the Center](https://www.cdomagazine.tech/us-federal-news-bureau/war-departments-2026-cyber-strategy-puts-ai-and-commercial-cyber-capabilities-at-the-center) |
-| 2026-12-24 | CDO Magazine | [Artificial Intelligence OpenAI Resumes Experimental AI Model After Investigation Finds Security-Control Gaps](https://www.cdomagazine.tech/aiml/openai-resumes-experimental-ai-model-after-investigation-finds-security-control-gaps) |
-| 2026-12-24 | CDO Magazine | [US Federal News Bureau Library of Congress Contractor Terminated After Uploading Sensitive Data to Prohibited AI Platform](https://www.cdomagazine.tech/us-federal-news-bureau/library-of-congress-contractor-terminated-after-uploading-sensitive-data-to-prohibited-ai-platform) |
 | 2026-12-16 | AEPD — Spanish Data Protection Agency | [Grabar el evento escolar no es lo mismo que publicarlo](https://www.aepd.es/prensa-y-comunicacion/blog/grabar-evento-escolar-no-es-lo-mismo-que-publicarlo) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
-| 2026-12-24 | Computer Weekly — IT security | [ICO failed to halt child benefit fiasco despite known failures](https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [Feeding the Hacking Industry](https://epic.org/feeding-the-hacking-industry/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [FTC Settles with Rocket Money Over Deceptive Claims and Difficult Subscription Cancelation Processes Following EPIC’s Call to Regulate the Company](https://epic.org/ftc-settles-with-rocket-money-over-deceptive-claims-and-difficult-subscription-cancelation-processes-following-epics-call-to-regulate-the-company/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [ODNI Releases FISA Section 702 Opinions and Procedures, Months After the Statutory Deadline](https://epic.org/odni-releases-fisa-section-702-opinions-and-procedures-months-after-the-statutory-deadline/) |
@@ -33,8 +30,8 @@ Last run: **2026-12-26T18:17:30Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 142× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 38× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 143× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 39× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
