@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-26T00:17:27Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-26T01:13:30Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (28)
+## New items, last 48 hours (27)
 
 ### High priority sources
 
@@ -21,6 +21,7 @@ Last run: **2026-12-26T00:17:27Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-24 | Euractiv | [Dutch court bans Meta smart glasses over privacy concerns](https://www.rapporteur.com/news/dutch-court-bans-meta-smart-glasses-over-privacy-concerns/) |
 | 2026-12-24 | DATAVERSITY | [When Data Quality Passes but the Report Still Fails](https://www.dataversity.net/articles/when-data-quality-passes-but-the-report-still-fails/) |
 | 2026-12-24 | Euractiv | [EXCLUSIVE: Cloud sovereignty triggers divisions inside Europe’s right](https://www.rapporteur.com/news/exclusive-cloud-sovereignty-triggers-divisions-inside-europes-right/) |
+| 2026-12-16 | AEPD — Spanish Data Protection Agency | [Grabar el evento escolar no es lo mismo que publicarlo](https://www.aepd.es/prensa-y-comunicacion/blog/grabar-evento-escolar-no-es-lo-mismo-que-publicarlo) |
 
 ### Low priority sources
 
@@ -34,8 +35,6 @@ Last run: **2026-12-26T00:17:27Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #521 – Security Incident Downs EHR Vendor](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-521-security-incident-downs-ehr-vendor/) |
 | 2026-12-24 | Computer Weekly — IT security | [ICO failed to halt child benefit fiasco despite known failures](https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures) |
 | 2026-12-24 | Computer Weekly — IT security | [Top 10 cyber security stories of 2026](https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026) |
-| 2026-12-23 | AWS Big Data Blog | [Announcing Amazon Redshift Metadata Discovery: help AI agents find and query your data with AWS Context](https://aws.amazon.com/blogs/big-data/announcing-amazon-redshift-metadata-discovery-help-ai-agents-find-and-query-your-data-with-aws-context/) |
-| 2026-12-23 | The Record (Recorded Future News) | [MoneyGram agrees to $5 million settlement after 2024 cyberattack](https://therecord.media/moneygram-new-york-state-5-million-settlement) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [Feeding the Hacking Industry](https://epic.org/feeding-the-hacking-industry/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [FTC Settles with Rocket Money Over Deceptive Claims and Difficult Subscription Cancelation Processes Following EPIC’s Call to Regulate the Company](https://epic.org/ftc-settles-with-rocket-money-over-deceptive-claims-and-difficult-subscription-cancelation-processes-following-epics-call-to-regulate-the-company/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [ODNI Releases FISA Section 702 Opinions and Procedures, Months After the Statutory Deadline](https://epic.org/odni-releases-fisa-section-702-opinions-and-procedures-months-after-the-statutory-deadline/) |
@@ -51,8 +50,8 @@ Last run: **2026-12-26T00:17:27Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 133× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 29× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 134× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 30× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

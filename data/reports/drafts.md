@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-26T00:17:40Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-26T01:13:44Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$32.60** of $45 budget (616 calls)
+AI spend this month: **$32.60** of $45 budget (617 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (2) AEPD guidance on recording versus publishing school events under data protection rules; practical privacy guidance for schools and organisations, though a low-stakes consumer-facing explainer.
 - (1) Defence cyber strategy coverage from a secondary outlet with no clear data governance consequence in the title alone; mostly a general security policy item.
 - (2) Commentary-style EPIC piece on telecom surveillance hacking industry; a policy-relevant report but no concrete new governance development.
 - (2) Same Amazon Bee story as the best-sourced item; duplicate coverage.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (1) Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.
 - (1) Excerpt is only a title and teaser with no concrete guidance; generic opinion piece on data quality, stays at low relevance and not actionable from the excerpt alone.
 - (1) Opinion column advocating more data collection; no regulatory or governance development reported.
-- (2) General availability of AWS Glue business context sync with Atlan is a practical catalogue/glossary development, though a vendor-platform feature announcement of modest significance.
