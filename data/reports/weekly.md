@@ -18,10 +18,8 @@ Countries:
     11  AE
 
 Where visitors came from:
-   296  (direct)
-    10  datagovernancesignal.com
-     2  m.baidu.com
-     1  www.perplexity.ai
+   390  (direct)
+    20  datagovernancesignal.com
 
 Published this week: 44 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement

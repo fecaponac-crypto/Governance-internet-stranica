@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-26T10:05:07Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-26T12:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (25)
+## New items, last 48 hours (23)
 
 ### High priority sources
 
@@ -32,7 +32,6 @@ Last run: **2026-12-26T10:05:07Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Aerospace, National Research + Defense Firms Targeted by AI Assisted Attackers](https://www.dataprivacyandsecurityinsider.com/2026/12/aerospace-national-research-defense-firms-targeted-by-ai-assisted-attackers/) |
 | 2026-12-24 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #521 – Security Incident Downs EHR Vendor](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-521-security-incident-downs-ehr-vendor/) |
 | 2026-12-24 | Computer Weekly — IT security | [ICO failed to halt child benefit fiasco despite known failures](https://www.computerweekly.com/news/366656119/ICO-failed-to-halt-child-benefit-fiasco-despite-known-failures) |
-| 2026-12-24 | Computer Weekly — IT security | [Top 10 cyber security stories of 2026](https://www.computerweekly.com/news/366655858/Top-10-cyber-security-stories-of-2026) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [Feeding the Hacking Industry](https://epic.org/feeding-the-hacking-industry/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [FTC Settles with Rocket Money Over Deceptive Claims and Difficult Subscription Cancelation Processes Following EPIC’s Call to Regulate the Company](https://epic.org/ftc-settles-with-rocket-money-over-deceptive-claims-and-difficult-subscription-cancelation-processes-following-epics-call-to-regulate-the-company/) |
 | 2026-12-23 | EPIC — Electronic Privacy Information Center | [ODNI Releases FISA Section 702 Opinions and Procedures, Months After the Statutory Deadline](https://epic.org/odni-releases-fisa-section-702-opinions-and-procedures-months-after-the-statutory-deadline/) |
@@ -42,14 +41,13 @@ Last run: **2026-12-26T10:05:07Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-19 | EPIC — Electronic Privacy Information Center | [MLQ: Amazon’s Bee wristband logged a tester’s salary, medications and sex life](https://epic.org/mlq-amazons-bee-wristband-logged-a-testers-salary-medications-and-sex-life/) |
 | 2026-12-19 | EPIC — Electronic Privacy Information Center | [Futurism: Amazon’s Always-Listening New Smart Watch Is Assembling Ludicrously Detailed Profiles of Users’ Salaries, Sex Lives, and More](https://epic.org/futurism-amazons-always-listening-new-smart-watch-is-assembling-ludicrously-detailed-profiles-of-users-salaries-sex-lives-and-more/) |
 | 2026-12-19 | EPIC — Electronic Privacy Information Center | [The New York Times: Scan Here for Prices: Holiday Catalogs Keep Shoppers Guessing About Costs](https://epic.org/hoodline-sacramento-californias-ab-1709-faces-three-federal-lawsuits-over-youth-social-media-features/) |
-| 2026-12-15 | Center for Security and Emerging Technology (CSET) | [The Chinese Military Has Developed an Insatiable Appetite for Nvidia Chips](https://cset.georgetown.edu/article/the-chinese-military-has-developed-an-insatiable-appetite-for-nvidia-chips/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 138× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 34× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 139× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 35× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

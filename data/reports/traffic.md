@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-26T10:05:21Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-26T12:17:47Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**940 visits · 1000 page views** this month (bots excluded)
+**950 visits · 1010 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -31,6 +31,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-23 | 150 | 150 |
 | 2026-12-24 | 60 | 60 |
 | 2026-12-25 | 20 | 20 |
+| 2026-12-26 | 10 | 10 |
 
 ## Top pages
 
@@ -38,20 +39,20 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 40
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
 - /news/ — 20
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 - /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/ — 20
 - /news/colorado-adopts-admt-rules-setting-presumption-of-material-influence-a/ — 20
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 20
 
 ## Countries
 
 - US — 310
 - SG — 150
 - CN — 100
+- JP — 40
 - DE — 40
-- JP — 30
 - PE — 30
 - ES — 30
 - NL — 30
@@ -60,6 +61,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 920
+- (direct) — 930
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
