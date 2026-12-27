@@ -20347,6 +20347,15 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e9fc9f0bd5d29b7d": {
+   "at": "2026-12-27T19:49:56Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Opinion piece on encryption and AI; no concrete governance development, and the linked NCSC story is not in the existing articles as a separate item here.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "ea118193ffb10794": {
    "at": "2026-12-14T15:17:36Z",
    "categories": [
@@ -22148,8 +22157,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 621,
-   "usd": 32.7586
+   "calls": 622,
+   "usd": 32.7593
   }
  }
 }
