@@ -1,6 +1,6 @@
 # Inflow report
 
-Last run: **2026-12-27T12:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-27T13:23:43Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
 ## New items, last 48 hours (4)
 
@@ -17,8 +17,8 @@ Last run: **2026-12-27T12:17:32Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 150× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 46× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 151× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 47× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

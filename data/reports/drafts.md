@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-27T12:17:46Z** · candidates 1 · scored 1 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-27T13:23:57Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$32.76** of $45 budget (620 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Max Schrems updates 40c3 audience on GDPR elements of the Digital Omnibus as noyb publishes sources** — importance 2 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/349
+_No drafts this run._
 
 ## Recently skipped by triage
 

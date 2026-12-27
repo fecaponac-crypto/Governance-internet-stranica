@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-27T12:18:28Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-27T13:23:59Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **970 visits · 1030 page views** this month (bots excluded)
 
@@ -44,7 +44,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
-- /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/ — 20
+- /news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/ — 20
 
 ## Countries
 
