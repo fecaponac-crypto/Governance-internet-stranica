@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-27T15:17:40Z",
+ "updated": "2026-12-27T18:17:55Z",
  "portal": {
   "published_total": 313,
   "published_this_month": 133,
   "published_this_month_by_importance": {
+   "3": 85,
    "2": 17,
-   "4": 31,
-   "3": 85
+   "4": 31
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 783,
-  "runs": 279,
-  "runs_with_failed_sources": 176,
+  "runs": 280,
+  "runs_with_failed_sources": 177,
   "triage_decisions": {
    "skipped": 596,
    "drafted": 142,
@@ -23,7 +23,7 @@
   },
   "ai_spend_usd": 32.7586,
   "sources_active": 81,
-  "sources_failing_now": 2
+  "sources_failing_now": 5
  },
  "editor": {
   "drafts_published": 133,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1030,
-  "visits": 970,
+  "page_views": 1040,
+  "visits": 980,
   "bots_excluded": true,
   "by_day": [
    {
@@ -156,6 +156,11 @@
     "date": "2026-12-26",
     "page_views": 30,
     "visits": 30
+   },
+   {
+    "date": "2026-12-27",
+    "page_views": 10,
+    "visits": 10
    }
   ],
   "top_pages": [
@@ -211,7 +216,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 120
+    "page_views": 130
    },
    {
     "countryName": "JP",
@@ -245,7 +250,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 950
+    "page_views": 960
    },
    {
     "refererHost": "datagovernancesignal.com",

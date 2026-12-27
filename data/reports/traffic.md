@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-27T15:17:40Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-27T18:17:55Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**970 visits · 1030 page views** this month (bots excluded)
+**980 visits · 1040 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -32,6 +32,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-24 | 60 | 60 |
 | 2026-12-25 | 20 | 20 |
 | 2026-12-26 | 30 | 30 |
+| 2026-12-27 | 10 | 10 |
 
 ## Top pages
 
@@ -50,7 +51,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 - US — 310
 - SG — 150
-- CN — 120
+- CN — 130
 - JP — 40
 - DE — 40
 - PE — 30
@@ -61,6 +62,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 950
+- (direct) — 960
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
