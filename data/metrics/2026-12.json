@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-27T05:50:21Z",
+ "updated": "2026-12-27T06:17:46Z",
  "portal": {
   "published_total": 313,
   "published_this_month": 133,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 781,
-  "runs": 274,
-  "runs_with_failed_sources": 171,
+  "runs": 275,
+  "runs_with_failed_sources": 172,
   "triage_decisions": {
    "skipped": 595,
    "drafted": 141,
@@ -196,7 +196,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/",
+    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
     "page_views": 20
    }
   ],
