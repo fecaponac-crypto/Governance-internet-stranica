@@ -15319,6 +15319,23 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b4957b4ebbaf0b16": {
+   "at": "2026-12-27T12:17:46Z",
+   "categories": [
+    "regulation",
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "max-schrems-updates-40c3-audience-on-gdpr-elements-of-the-digital-omni",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/349",
+   "primary_found": true,
+   "reason": "noyb update on GDPR elements of the Digital Omnibus, a pending major EU file; mainly a conference resource page with limited new facts, so rated notable rather than important.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "b4a4ecd888916d2a": {
    "at": "2026-10-28T18:18:33Z",
    "categories": [
@@ -22119,8 +22136,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 617,
-   "usd": 32.5961
+   "calls": 620,
+   "usd": 32.7579
   }
  }
 }
