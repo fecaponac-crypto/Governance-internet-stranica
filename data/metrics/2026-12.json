@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-27T13:23:59Z",
+ "updated": "2026-12-27T15:17:40Z",
  "portal": {
   "published_total": 313,
   "published_this_month": 133,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 782,
-  "runs": 278,
-  "runs_with_failed_sources": 175,
+  "items_collected": 783,
+  "runs": 279,
+  "runs_with_failed_sources": 176,
   "triage_decisions": {
-   "skipped": 595,
+   "skipped": 596,
    "drafted": 142,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 32.7579,
+  "ai_spend_usd": 32.7586,
   "sources_active": 81,
   "sources_failing_now": 2
  },
@@ -196,7 +196,7 @@
     "page_views": 20
    },
    {
-    "requestPath": "/news/irish-dpc-secures-commitments-from-several-tech-firms-not-to-train-ai/",
+    "requestPath": "/news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/",
     "page_views": 20
    }
   ],

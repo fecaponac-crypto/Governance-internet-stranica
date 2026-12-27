@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-27T13:23:43Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-27T15:17:24Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (4)
+## New items, last 48 hours (5)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-27 | Tech Policy Press | [What to Expect From AI and Cybersecurity in 2027](https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027) |
 | 2026-12-27 | noyb — European Center for Digital Rights | [40c3 - Sources and Materials](https://noyb.eu/en/40c3-sources-and-materials) |
 | 2026-12-25 | CDO Magazine | [Artificial Intelligence Sam Altman Proposes Federal AI Agency to Set Capability Limits](https://www.cdomagazine.tech/aiml/sam-altman-proposes-federal-ai-agency-to-set-capability-limits) |
 | 2026-12-25 | CDO Magazine | [US Federal News Bureau War Department’s 2026 Cyber Strategy Puts AI and Commercial Cyber Capabilities at the Center](https://www.cdomagazine.tech/us-federal-news-bureau/war-departments-2026-cyber-strategy-puts-ai-and-commercial-cyber-capabilities-at-the-center) |
@@ -17,8 +18,8 @@ Last run: **2026-12-27T13:23:43Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 151× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 47× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 152× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 48× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

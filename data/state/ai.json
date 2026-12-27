@@ -3741,6 +3741,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "2cf32273d0fc9f7b": {
+   "at": "2026-12-27T15:17:37Z",
+   "categories": [
+    "ai-governance",
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Forward-looking generic opinion on AI and cybersecurity with no concrete governance development or excerpt to act on.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "2cfeb177251efcf4": {
    "at": "2026-11-06T12:18:30Z",
    "categories": [
@@ -22136,8 +22148,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 620,
-   "usd": 32.7579
+   "calls": 621,
+   "usd": 32.7586
   }
  }
 }
