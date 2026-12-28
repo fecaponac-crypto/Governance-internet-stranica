@@ -1,15 +1,17 @@
 # Drafts report
 
-Last run: **2026-12-28T12:17:45Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-28T15:17:49Z** · candidates 3 · scored 3 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$33.03** of $45 budget (625 calls)
+AI spend this month: **$33.31** of $45 budget (629 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **AI developers reportedly work with White House on industry incident-reporting framework for frontier AI** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/351
 
 ## Recently skipped by triage
 
+- (1) Executive interview/thought-leadership on human judgment in AI; generic opinion with no concrete governance consequence.
+- (1) Headline about federal procurement and contractors using AI for proposals; no clear data governance angle and title gives too little substance.
 - (1) Hiring/appointment news at a company with no governance angle; excluded by rules.
 - (1) Excerpt is only a title and boilerplate with no concrete facts; generic thought-leadership on governance-as-code, cannot verify practical guidance.
 - (1) Opinion piece on encryption and AI; no concrete governance development, and the linked NCSC story is not in the existing articles as a separate item here.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (1) Consumer-press roundup quoting EPIC; no new development beyond general personalised pricing concern.
 - (1) Generic payment fraud advice piece without a governance-specific development.
 - (2) Hunt.io research on AI-assisted attacks on aerospace and defence suppliers; security threat research with limited governance angle.
-- (2) Explains new Connecticut and Maine employee monitoring disclosure rules; useful but largely a legal summary of existing laws.
-- (2) Year-in-review of privacy enforcement trends including FedEx settlement; retrospective with limited new facts.

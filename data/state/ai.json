@@ -140,6 +140,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "020dc6e8781c25f8": {
+   "at": "2026-12-28T15:17:49Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive interview/thought-leadership on human judgment in AI; generic opinion with no concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "020feb91bbacfe71": {
    "at": "2026-11-14T15:17:37Z",
    "categories": [
@@ -12620,6 +12631,22 @@
    "relevant": true,
    "same_story_as": null
   },
+  "950b1f993ecd6fdb": {
+   "at": "2026-12-28T15:17:49Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "ai-developers-reportedly-work-with-white-house-on-industry-incident-re",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/351",
+   "primary_found": true,
+   "reason": "Reports AI developers and White House working toward an industry AI incident-reporting framework, which bears on how AI incidents are documented and governed; but it is thin on detail and possibly overlaps with the existing White House cyber incident liability item, so kept at moderate importance.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "950f75a4a795fef6": {
    "at": "2026-12-09T11:29:58Z",
    "categories": [
@@ -19733,6 +19760,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "e383df93b2adf618": {
+   "at": "2026-12-28T15:17:49Z",
+   "categories": [
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Headline about federal procurement and contractors using AI for proposals; no clear data governance angle and title gives too little substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "e39a2f42a5da657c": {
    "at": "2026-11-12T09:17:32Z",
    "categories": [
@@ -22177,8 +22215,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 625,
-   "usd": 33.0263
+   "calls": 629,
+   "usd": 33.3121
   }
  }
 }

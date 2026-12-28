@@ -1,14 +1,14 @@
 Data Governance Signal — week 21 Dec – 27 Dec 2026
 
-Visits:      303  (+32% on the week before: 230)
-Page views:  313  (+16% on the week before: 270)
+Visits:      0  (-100% on the week before: 230)
+Page views:  0  (-100% on the week before: 270)
 
 Most read:
-    28  /
+    40  /review/2026-12/
+    40  /
+    30  /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/
+    20  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
     20  /news/
-    16  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
-    12  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
-    11  /review/2026-12/
 
 Countries:
     97  US
@@ -16,13 +16,6 @@ Countries:
     36  SG
     13  AE
     12  NL
-
-Where visitors came from:
-   299  (direct)
-    10  datagovernancesignal.com
-     1  m.baidu.com
-     1  go.bsky.app
-     1  chatgpt.com
 
 Published this week: 30 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement

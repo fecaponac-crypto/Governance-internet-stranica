@@ -1,13 +1,16 @@
 # Inflow report
 
-Last run: **2026-12-28T12:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-28T15:17:34Z** · sources checked: 81 · failed: 2 · new items this run: 3
 
-## New items, last 48 hours (5)
+## New items, last 48 hours (8)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-28 | CDO Magazine | [Artificial Intelligence AI Is Not a Destination: Regeneron’s Janice Griffiths-Hemans on Where Human Judgment Still Belongs](https://www.cdomagazine.tech/aiml/ai-is-not-a-destination-regenerons-janice-griffiths-hemans-on-where-human-judgment-still-belongs) |
+| 2026-12-28 | CDO Magazine | [Artificial Intelligence Federal Agencies Turn to Live Presentations as Contractors Use AI to Write Proposals](https://www.cdomagazine.tech/aiml/federal-agencies-turn-to-live-presentations-as-contractors-use-ai-to-write-proposals) |
+| 2026-12-28 | CDO Magazine | [US Federal News Bureau AI Developers and White House Work Toward Industry Incident-Reporting Framework](https://www.cdomagazine.tech/us-federal-news-bureau/ai-developers-and-white-house-work-toward-industry-incident-reporting-framework) |
 | 2026-12-28 | CDO Magazine | [Leadership Moves Branch Appoints Josh Cutler as Its First Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/branch-appoints-josh-cutler-as-its-first-chief-ai-officer) |
 | 2026-12-28 | DATAVERSITY | [From Data Governance to Governance-as-Code: Building Verifiable Controls for Enterprise AI](https://www.dataversity.net/articles/from-data-governance-to-governance-as-code-building-verifiable-controls-for-enterprise-ai/) |
 | 2026-12-27 | Tech Policy Press | [What to Expect From AI and Cybersecurity in 2027](https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027) |
@@ -23,8 +26,8 @@ Last run: **2026-12-28T12:17:31Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 162× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 58× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 163× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 59× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
