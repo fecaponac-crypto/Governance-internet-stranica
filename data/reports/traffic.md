@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-28T00:17:44Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-28T01:10:36Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**980 visits · 1040 page views** this month (bots excluded)
+**1000 visits · 1060 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -33,6 +33,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-25 | 20 | 20 |
 | 2026-12-26 | 30 | 30 |
 | 2026-12-27 | 10 | 10 |
+| 2026-12-28 | 20 | 20 |
 
 ## Top pages
 
@@ -40,11 +41,11 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 40
+- /news/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
-- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
 - /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/ — 20
 
 ## Countries
@@ -53,15 +54,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - SG — 150
 - CN — 130
 - JP — 40
+- PE — 40
 - DE — 40
-- PE — 30
+- AE — 30
 - ES — 30
 - NL — 30
 - VN — 30
-- FR — 30
 
 ## Referrers
 
-- (direct) — 960
+- (direct) — 980
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
