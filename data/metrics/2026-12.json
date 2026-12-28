@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-28T21:17:42Z",
+ "updated": "2026-12-28T22:31:49Z",
  "portal": {
   "published_total": 314,
   "published_this_month": 134,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 790,
-  "runs": 292,
-  "runs_with_failed_sources": 189,
+  "runs": 293,
+  "runs_with_failed_sources": 190,
   "triage_decisions": {
    "skipped": 602,
    "drafted": 143,
