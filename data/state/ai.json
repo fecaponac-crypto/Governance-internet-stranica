@@ -9757,6 +9757,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "730fc5679babf34e": {
+   "at": "2026-12-28T12:17:45Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Hiring/appointment news at a company with no governance angle; excluded by rules.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "7324c5ffd8843f51": {
    "at": "2026-12-10T15:17:34Z",
    "categories": [
@@ -22168,8 +22177,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 624,
-   "usd": 33.0256
+   "calls": 625,
+   "usd": 33.0263
   }
  }
 }

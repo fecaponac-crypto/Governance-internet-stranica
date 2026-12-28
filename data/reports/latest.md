@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-28T11:36:49Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-28T12:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (4)
+## New items, last 48 hours (5)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-28 | CDO Magazine | [Leadership Moves Branch Appoints Josh Cutler as Its First Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/branch-appoints-josh-cutler-as-its-first-chief-ai-officer) |
 | 2026-12-28 | DATAVERSITY | [From Data Governance to Governance-as-Code: Building Verifiable Controls for Enterprise AI](https://www.dataversity.net/articles/from-data-governance-to-governance-as-code-building-verifiable-controls-for-enterprise-ai/) |
 | 2026-12-27 | Tech Policy Press | [What to Expect From AI and Cybersecurity in 2027](https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027) |
 | 2026-12-27 | noyb — European Center for Digital Rights | [40c3 - Sources and Materials](https://noyb.eu/en/40c3-sources-and-materials) |
@@ -22,8 +23,8 @@ Last run: **2026-12-28T11:36:49Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 161× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 57× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 162× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 58× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
