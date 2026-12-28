@@ -1,271 +1,41 @@
 {
  "month": "2026-12",
- "updated": "2026-12-28T15:18:40Z",
+ "updated": "2026-12-28T18:17:40Z",
  "portal": {
-  "published_total": 313,
-  "published_this_month": 133,
+  "published_total": 314,
+  "published_this_month": 134,
   "published_this_month_by_importance": {
    "2": 17,
    "4": 31,
-   "3": 85
+   "3": 86
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 789,
-  "runs": 290,
-  "runs_with_failed_sources": 187,
+  "items_collected": 790,
+  "runs": 291,
+  "runs_with_failed_sources": 188,
   "triage_decisions": {
-   "skipped": 601,
+   "skipped": 602,
    "drafted": 143,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 33.3121,
+  "ai_spend_usd": 33.3128,
   "sources_active": 81,
   "sources_failing_now": 2
  },
  "editor": {
-  "drafts_published": 133,
+  "drafts_published": 134,
   "drafts_rejected": 9
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1060,
-  "visits": 1000,
-  "bots_excluded": true,
-  "by_day": [
-   {
-    "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-03",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-04",
-    "page_views": 60,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-05",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-06",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 70
-   },
-   {
-    "date": "2026-12-08",
-    "page_views": 50,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-09",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-10",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-12",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-13",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-14",
-    "page_views": 80,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-15",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-16",
-    "page_views": 20,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-17",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-18",
-    "page_views": 50,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-19",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-20",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-21",
-    "page_views": 70,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-22",
-    "page_views": 60,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-23",
-    "page_views": 150,
-    "visits": 150
-   },
-   {
-    "date": "2026-12-24",
-    "page_views": 60,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-25",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-26",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-27",
-    "page_views": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-28",
-    "page_views": 20,
-    "visits": 20
-   }
-  ],
-  "top_pages": [
-   {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 60
-   },
-   {
-    "requestPath": "/",
-    "page_views": 60
-   },
-   {
-    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
-    "page_views": 40
-   },
-   {
-    "requestPath": "/review/2026-12/",
-    "page_views": 40
-   },
-   {
-    "requestPath": "/news/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 20
-   },
-   {
-    "requestPath": "/news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/",
-    "page_views": 20
-   }
-  ],
-  "countries": [
-   {
-    "countryName": "US",
-    "page_views": 310
-   },
-   {
-    "countryName": "SG",
-    "page_views": 150
-   },
-   {
-    "countryName": "CN",
-    "page_views": 130
-   },
-   {
-    "countryName": "JP",
-    "page_views": 40
-   },
-   {
-    "countryName": "PE",
-    "page_views": 40
-   },
-   {
-    "countryName": "DE",
-    "page_views": 40
-   },
-   {
-    "countryName": "AE",
-    "page_views": 30
-   },
-   {
-    "countryName": "ES",
-    "page_views": 30
-   },
-   {
-    "countryName": "NL",
-    "page_views": 30
-   },
-   {
-    "countryName": "VN",
-    "page_views": 30
-   }
-  ],
-  "referrers": [
-   {
-    "refererHost": "(direct)",
-    "page_views": 980
-   },
-   {
-    "refererHost": "datagovernancesignal.com",
-    "page_views": 60
-   },
-   {
-    "refererHost": "www.aocr.org",
-    "page_views": 20
-   }
-  ]
+  "page_views": 0,
+  "visits": 0,
+  "note": "no Web Analytics data for the site yet"
  },
  "feedback": null
 }

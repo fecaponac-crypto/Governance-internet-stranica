@@ -1,7 +1,7 @@
 Data Governance Signal — week 21 Dec – 27 Dec 2026
 
-Visits:      0  (-100% on the week before: 230)
-Page views:  0  (-100% on the week before: 270)
+Visits:      303  (+32% on the week before: 230)
+Page views:  313  (+16% on the week before: 270)
 
 Most read:
     40  /review/2026-12/
@@ -11,11 +11,18 @@ Most read:
     20  /news/
 
 Countries:
-    97  US
-    41  CN
-    36  SG
-    13  AE
-    12  NL
+   150  US
+    60  CN
+    40  SG
+    20  NL
+    20  VN
+
+Where visitors came from:
+   299  (direct)
+    10  datagovernancesignal.com
+     1  m.baidu.com
+     1  go.bsky.app
+     1  chatgpt.com
 
 Published this week: 30 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement
