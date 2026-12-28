@@ -1,7 +1,7 @@
 Data Governance Signal — week 21 Dec – 27 Dec 2026
 
-Visits:      303  (+44% on the week before: 210)
-Page views:  313  (+30% on the week before: 240)
+Visits:      303  (+32% on the week before: 230)
+Page views:  313  (+16% on the week before: 270)
 
 Most read:
     28  /
