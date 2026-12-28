@@ -393,7 +393,11 @@
   made: 2026-12-07
   due: 2026-12-31
   confidence: 65
-  status: open
+  status: correct
+  resolved: 2026-12-24
+  evidence:
+    title: 'Rechtbank Amsterdam, ECLI:NL:RBAMS:2026:12601, judgment of 24 December 2026'
+    url: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601
 - id: 2026-12-07-2
   claim: CalPrivacy or the California Attorney General will announce at least one further CCPA enforcement action that includes failure to honour opt-out preference signals by 31 January 2027.
   by: Data Governance Signal
@@ -611,4 +615,70 @@
     url: https://www.eiopa.europa.eu/eba-eiopa-and-esma-designate-19-ict-third-party-providers-critical-based-their-2026-dora-designation-2026-12-16_en
   made: 2026-12-21
   due: 2027-12-31
+  status: open
+- id: 2026-12-28-1
+  claim: At least one US state other than Kansas, Missouri and Maryland publicly declares a state of emergency or disaster emergency citing AI-driven cyber incidents.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Old records in live systems: the week AI-driven attacks made retention a security control'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-28/
+  made: 2026-12-28
+  due: 2027-01-31
+  confidence: 45
+  status: open
+- id: 2026-12-28-2
+  claim: AdvancedMD publicly announces that its platform has been fully restored.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Old records in live systems: the week AI-driven attacks made retention a security control'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-28/
+  made: 2026-12-28
+  due: 2027-01-31
+  confidence: 55
+  status: open
+- id: 2026-12-28-3
+  claim: The CNIL publishes a list of accredited certification bodies for the 'GDPR Processor' European data protection seal.
+  by: Data Governance Signal
+  ours: true
+  source:
+    title: 'The Monday Signal: Old records in live systems: the week AI-driven attacks made retention a security control'
+    url: https://datagovernancesignal.com/monday-signal/2026-12-28/
+  made: 2026-12-28
+  due: 2027-03-02
+  confidence: 30
+  status: open
+- id: 2026-12-28-4
+  claim: The CNIL will publish the list of accredited certification bodies for the GDPR Processor certification on its website soon.
+  by: CNIL
+  role: French data protection authority
+  quote: La liste des organismes certificateurs agréés sera bientôt disponible sur le site de la CNIL.
+  source:
+    title: Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun
+    url: https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd
+  made: 2026-12-28
+  due: 2027-06-30
+  status: open
+- id: 2026-12-28-5
+  claim: The CNIL will hold a presentation webinar on the GDPR Processor certification on 2 March 2027.
+  by: CNIL
+  role: French data protection authority
+  quote: un webinaire de présentation prévu le 2 mars 2027 (inscriptions à venir)
+  source:
+    title: Approbation de la certification européenne « Sous-traitant RGPD », le futur label de confiance fondé sur un référentiel commun
+    url: https://www.cnil.fr/fr/approbation-certification-sous-traitant-rgpd
+  made: 2026-12-28
+  due: 2027-03-02
+  status: open
+- id: 2026-12-28-6
+  claim: Missouri's cyber state of emergency under Executive Order 26-23 will expire on 31 March 2027.
+  by: Office of Missouri Governor Mike Kehoe
+  role: State governor's office
+  quote: Executive Order 26-23 takes effect immediately and will expire March 31, 2027.
+  source:
+    title: Governor Kehoe Signs Executive Order Declaring a State of Emergency to Further Defend Missourians Against Cyber Attacks
+    url: https://governor.mo.gov/press-releases/archive/governor-kehoe-signs-executive-order-declaring-state-emergency-further
+  made: 2026-12-28
+  due: 2027-03-31
   status: open
