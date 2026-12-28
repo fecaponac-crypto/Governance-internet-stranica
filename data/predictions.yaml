@@ -393,7 +393,11 @@
   made: 2026-12-07
   due: 2026-12-31
   confidence: 65
-  status: open
+  status: correct
+  resolved: 2026-12-24
+  evidence:
+    title: 'Rechtbank Amsterdam, ECLI:NL:RBAMS:2026:12601, judgment of 24 December 2026'
+    url: https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12601
 - id: 2026-12-07-2
   claim: CalPrivacy or the California Attorney General will announce at least one further CCPA enforcement action that includes failure to honour opt-out preference signals by 31 January 2027.
   by: Data Governance Signal
