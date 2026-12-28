@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-28T01:10:20Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-28T03:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (4)
+## New items, last 48 hours (3)
 
 ### Medium priority sources
 
@@ -10,7 +10,6 @@ Last run: **2026-12-28T01:10:20Z** · sources checked: 81 · failed: 2 · new it
 |---|---|---|
 | 2026-12-27 | Tech Policy Press | [What to Expect From AI and Cybersecurity in 2027](https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027) |
 | 2026-12-27 | noyb — European Center for Digital Rights | [40c3 - Sources and Materials](https://noyb.eu/en/40c3-sources-and-materials) |
-| 2026-12-16 | AEPD — Spanish Data Protection Agency | [Grabar el evento escolar no es lo mismo que publicarlo](https://www.aepd.es/prensa-y-comunicacion/blog/grabar-evento-escolar-no-es-lo-mismo-que-publicarlo) |
 
 ### Low priority sources
 
@@ -22,8 +21,8 @@ Last run: **2026-12-28T01:10:20Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 157× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 53× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 158× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 54× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
