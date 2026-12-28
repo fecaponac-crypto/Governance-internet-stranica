@@ -1,28 +1,28 @@
-Data Governance Signal — week 20 Dec – 26 Dec 2026
+Data Governance Signal — week 21 Dec – 27 Dec 2026
 
-Visits:      312  (+42% on the week before: 220)
-Page views:  322  (+24% on the week before: 260)
+Visits:      303  (+32% on the week before: 230)
+Page views:  313  (+16% on the week before: 270)
 
 Most read:
     28  /
+    20  /news/
     16  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
-    16  /news/
-    15  /review/2026-12/
     12  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
+    11  /review/2026-12/
 
 Countries:
-   102  US
-    46  SG
-    39  CN
-    13  NL
-    12  AE
+    97  US
+    41  CN
+    36  SG
+    13  AE
+    12  NL
 
 Where visitors came from:
-   308  (direct)
+   299  (direct)
     10  datagovernancesignal.com
-     2  m.baidu.com
+     1  m.baidu.com
+     1  go.bsky.app
      1  chatgpt.com
-     1  www.perplexity.ai
 
 Published this week: 30 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement
