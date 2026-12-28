@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-28T06:17:37Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-28T09:18:36Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$33.02** of $45 budget (623 calls)
+AI spend this month: **$33.03** of $45 budget (624 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Excerpt is only a title and boilerplate with no concrete facts; generic thought-leadership on governance-as-code, cannot verify practical guidance.
 - (1) Opinion piece on encryption and AI; no concrete governance development, and the linked NCSC story is not in the existing articles as a separate item here.
 - (1) Forward-looking generic opinion on AI and cybersecurity with no concrete governance development or excerpt to act on.
 - (2) AEPD guidance on recording versus publishing school events under data protection rules; practical privacy guidance for schools and organisations, though a low-stakes consumer-facing explainer.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (2) Explains new Connecticut and Maine employee monitoring disclosure rules; useful but largely a legal summary of existing laws.
 - (2) Year-in-review of privacy enforcement trends including FedEx settlement; retrospective with limited new facts.
 - (1) Secondary mention of a WSJ article on Chinese military chip demand; export-control story without a concrete data governance angle.
-- (1) Year-end roundup of cyber security stories; recaps rather than new development, and generic news summary with no specific governance consequence.

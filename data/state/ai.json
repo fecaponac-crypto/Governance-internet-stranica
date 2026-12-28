@@ -15046,6 +15046,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "b1d4e11ec4bf7668": {
+   "at": "2026-12-28T09:18:36Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Excerpt is only a title and boilerplate with no concrete facts; generic thought-leadership on governance-as-code, cannot verify practical guidance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "b1e13078289432af": {
    "at": "2026-11-17T15:18:29Z",
    "categories": [
@@ -22157,8 +22168,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 623,
-   "usd": 33.0249
+   "calls": 624,
+   "usd": 33.0256
   }
  }
 }
