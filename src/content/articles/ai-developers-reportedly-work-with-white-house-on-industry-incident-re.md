@@ -1,7 +1,7 @@
 ---
-title: "AI developers reportedly work with White House on industry incident-reporting framework for frontier AI"
-date: 2026-12-28
-dek: "The Frontier Model Forum is coordinating the effort, according to The Information, as Accord signatories face board-oversight milestones by 31 January 2027. Thresholds and scope remain undecided."
+title: "Eight AI developers commit to minimum internal safety controls by 31 January 2027 under White House Accord"
+date: 2026-12-23
+dek: "The Frontier Model Forum sets out the timetable, including outside assessors by 31 December. The Information separately reports that a shared incident-reporting framework is being prepared for early 2027."
 whyItMatters: "Enterprises currently learn about serious model incidents mainly through each provider's own disclosure policy and contract terms, so a common taxonomy could eventually feed third-party AI risk assessments. Until its scope and customer-facing disclosure are known, AI governance and procurement teams should keep defining in vendor contracts what counts as a material AI incident, notification timelines and the technical detail required. It is also worth assigning who internally reviews provider disclosures and coordinates the response."
 categories: [ai-governance, ai-industry, security]
 institutions: []
@@ -10,14 +10,18 @@ importance: 3
 type: "Announcement"
 region: "US"
 status:
-  stage: "Unconfirmed"
-  detail: "Media report; thresholds, scope and disclosure rules still under discussion"
+  stage: "Announced"
+  detail: "voluntary commitments; the incident-reporting framework is a media report"
 deadlines:
   - date: 2026-12-31
-    what: "Accord signatories to set up internal assurance teams and engage external evaluators, per CDO Magazine"
+    what: "Accord signatories to have internal assurance teams and independent external assessors in place"
   - date: 2027-01-31
-    what: "Independent board committee of each Accord signatory to meet and review implementation progress"
+    what: "Accord signatories to have minimum internal standards in place and a board committee review held"
 sources:
+  - name: "Frontier Model Forum"
+    title: "Progress Update: FMF Technical Committee Advances Implementation of White House Accord Commitments"
+    url: "https://www.frontiermodelforum.org/updates/progress-update-fmf-technical-committee-advances-implementation-of-white-house-accord-commitments/"
+    primary: true
   - name: "Frontier Model Forum"
     title: "Frontier Model Forum establishes technical committee to advance White House voluntary commitments"
     url: "https://www.frontiermodelforum.org/updates/frontier-model-forum-establishes-technical-committee-to-advance-white-house-voluntary-commitments/"
@@ -27,14 +31,19 @@ sources:
     url: "https://www.cdomagazine.tech/us-federal-news-bureau/ai-developers-and-white-house-work-toward-industry-incident-reporting-framework"
 related: [white-house-ai-task-force-urges-liability-limits-for-firms-that-volunt, us-senators-propose-frontier-model-visibility-act-with-72-hour-risk-no]
 card:
-  figure: "Early 2027"
-  caption: "Reported target for an industry framework on reporting serious AI incidents"
+  figure: "31 Jan 2027"
+  caption: "Deadline for eight AI developers to have minimum internal safety standards in place"
 ---
 
-Leading AI developers are working with the Trump administration on a shared framework for classifying and reporting serious incidents involving advanced AI, which could arrive in **early 2027**, according to a 24 December report by The Information cited by CDO Magazine. The work is reportedly coordinated through the Frontier Model Forum (FMF), whose reporting thresholds, scope and disclosure rules are still under discussion. The framework would not be a government regulation, and the FMF has no regulatory powers.
+Eight AI developers will have **minimum internal safety standards in place by 31 January 2027**, the Frontier Model Forum (FMF) said in a progress update on 23 December 2026. The eight are the signatories of the voluntary White House Accord on Super Intelligence: Amazon, Anthropic, Google, Meta, Microsoft, NVIDIA, OpenAI and SpaceXSI. Amazon and Microsoft are the latest to sign.
 
-The effort sits alongside the FMF's new committee to implement the voluntary White House Accord on Super Intelligence, with participation from Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI. Its working groups will draft common definitions and practices for four layers: internal controls, internal assurance, external assessments and independent board oversight.
+The Accord has four layers: internal controls, internal assurance, external assessments and independent board oversight. According to the FMF, the signatories have confirmed these dates:
 
-According to the FMF, an independent board committee at each signatory will meet by **31 January 2027** to review progress.
+- **By 31 December 2026:** internal assurance teams designated, and independent external firms engaged to assess whether controls work as intended.
+- **By 31 January 2027:** minimum internal standards in place, and an independent board committee at each company has met to review progress.
 
-*Editor's note: The incident-reporting framework rests on a secondary report citing The Information; the primary source is the Frontier Model Forum's own announcement, which does not mention incident reporting.*
+The FMF plans to publish best practices on internal controls, assurance and external assessments in January. It is an industry body with no regulatory powers.
+
+Separately, The Information reported on 24 December that the FMF is coordinating a **framework for classifying and reporting serious AI incidents**, which could arrive in early 2027, according to CDO Magazine. Its thresholds, scope and disclosure rules are still under discussion.
+
+*Editor's note: The FMF's update does not mention the incident-reporting framework. We have not seen The Information's report and rely on CDO Magazine's summary of it.*
