@@ -4,18 +4,18 @@ Visits:      303  (+32% on the week before: 230)
 Page views:  313  (+16% on the week before: 270)
 
 Most read:
-    40  /review/2026-12/
-    40  /
-    30  /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/
-    20  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
+    28  /
     20  /news/
+    16  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
+    12  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
+    11  /review/2026-12/
 
 Countries:
-   150  US
-    60  CN
-    40  SG
-    20  NL
-    20  VN
+    97  US
+    41  CN
+    36  SG
+    13  AE
+    12  NL
 
 Where visitors came from:
    299  (direct)
