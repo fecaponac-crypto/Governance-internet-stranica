@@ -140,6 +140,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "01dee99e9f1f2b53": {
+   "at": "2026-12-29T17:18:16Z",
+   "categories": [
+    "security",
+    "ai-industry"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Google adding Gemini safeguards against AI-assisted cryptography attacks; a product safeguard with some security relevance, but little governance detail in the title.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "020dc6e8781c25f8": {
    "at": "2026-12-28T15:17:49Z",
    "categories": [
@@ -185,6 +197,17 @@
    "primary_found": false,
    "reason": "Italian DPA fine of EUR 70,000 for unauthorised publication of personal data is a concrete enforcement action.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "0282b68ca4cbbd02": {
+   "at": "2026-12-29T17:18:16Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Collibra vendor marketing/blog listicle on governing AI agents; not a genuine launch or research finding.",
+   "relevant": false,
    "same_story_as": null
   },
   "02932daf6784dc50": {
@@ -1130,6 +1153,18 @@
    "importance": 1,
    "reason": "Vendor blog explainer definition; no news and not concrete practitioner guidance.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "0e5a8910d43ca2dd": {
+   "at": "2026-12-29T17:18:16Z",
+   "categories": [
+    "security",
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Survey on AI taking greater decision authority in security incidents; has an AI governance angle but excerpt is empty and it is survey/vendor research with limited detail.",
+   "relevant": true,
    "same_story_as": null
   },
   "0e628a6a58f48e21": {
@@ -8270,6 +8305,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Ceremony for new European Chief Prosecutor; no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "604f21850ce45948": {
+   "at": "2026-12-29T17:18:16Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Export-control chip bill is not about data governance, privacy or AI governance practice.",
    "relevant": false,
    "same_story_as": null
   },
@@ -22368,8 +22412,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 645,
-   "usd": 34.0491
+   "calls": 646,
+   "usd": 34.05
   }
  }
 }
