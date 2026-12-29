@@ -1,13 +1,15 @@
 # Inflow report
 
-Last run: **2026-12-29T12:17:26Z** · sources checked: 81 · failed: 2 · new items this run: 5
+Last run: **2026-12-29T15:17:32Z** · sources checked: 81 · failed: 2 · new items this run: 5
 
-## New items, last 48 hours (16)
+## New items, last 48 hours (19)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-29 | CDO Magazine | [Data Analytics Why AI-Generated Numbers Need Business Validation](https://www.cdomagazine.tech/data-analytics/why-ai-generated-numbers-need-business-validation) |
+| 2026-12-29 | Euractiv | [Manila extends pork import ban in fresh blow to European producers](https://www.rapporteur.com/news/manila-extends-pork-import-ban-in-fresh-blow-to-european-producers/) |
 | 2026-12-29 | CDO Magazine | [Leadership Moves Zoetis Welcomes Asheesh Chhabra Chief Data and AI Officer](https://www.cdomagazine.tech/leadership-moves/zoetis-welcomes-asheesh-chhabra-chief-data-and-ai-officer) |
 | 2026-12-29 | CDO Magazine | [Leadership From Hackathons to 1866 Studio: Ursula Cottone on Moving Huntington’s Data Innovation Toward Production](https://www.cdomagazine.tech/leadership/from-hackathons-to-1866-studio-ursula-cottone-on-moving-huntingtons-data-innovation-toward-production) |
 | 2026-12-29 | AEPD — Spanish Data Protection Agency | [La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones) |
@@ -16,13 +18,14 @@ Last run: **2026-12-29T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-28 | CDO Magazine | [US Federal News Bureau AI Developers and White House Work Toward Industry Incident-Reporting Framework](https://www.cdomagazine.tech/us-federal-news-bureau/ai-developers-and-white-house-work-toward-industry-incident-reporting-framework) |
 | 2026-12-28 | CDO Magazine | [Leadership Moves Branch Appoints Josh Cutler as Its First Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/branch-appoints-josh-cutler-as-its-first-chief-ai-officer) |
 | 2026-12-28 | DATAVERSITY | [From Data Governance to Governance-as-Code: Building Verifiable Controls for Enterprise AI](https://www.dataversity.net/articles/from-data-governance-to-governance-as-code-building-verifiable-controls-for-enterprise-ai/) |
-| 2026-12-27 | Tech Policy Press | [What to Expect From AI and Cybersecurity in 2027](https://techpolicy.press/what-to-expect-from-ai-and-cybersecurity-in-2027) |
-| 2026-12-27 | noyb — European Center for Digital Rights | [40c3 - Sources and Materials](https://noyb.eu/en/40c3-sources-and-materials) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-29 | The Record (Recorded Future News) | [Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud) |
+| 2026-12-29 | The Record (Recorded Future News) | [Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach) |
+| 2026-12-29 | The Record (Recorded Future News) | [Russia arrests cybersecurity executive suspected of spying for Ukraine](https://therecord.media/russia-ukraine-cyber-arrest-fsb) |
 | 2026-12-29 | MIT Technology Review | [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) |
 | 2026-12-29 | Profisee Blog | [The Top Ten Trends in Data and Analytics for 2026](https://profisee.com/blog/data-analytics-trends/) |
 | 2026-12-29 | Computer Weekly — IT security | [Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates](https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates) |
@@ -34,8 +37,8 @@ Last run: **2026-12-29T12:17:26Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 172× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 68× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 173× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 69× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

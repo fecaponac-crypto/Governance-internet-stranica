@@ -4,18 +4,18 @@ Visits:      299  (+25% on the week before: 240)
 Page views:  307  (+18% on the week before: 260)
 
 Most read:
-    25  /
-    22  /news/
-    15  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
-    14  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
-     8  /news/italy-s-garante-welcomes-microsoft-option-letting-employers-cap-staff/
+    40  /
+    30  /news/
+    20  /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/
+    20  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
+    20  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
 
 Countries:
-   110  US
-    70  CN
-    50  SG
-    30  PE
-    20  NL
+    92  US
+    44  CN
+    35  SG
+    13  AE
+    11  GB
 
 Where visitors came from:
    295  (direct)
