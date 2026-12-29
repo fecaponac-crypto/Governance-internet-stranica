@@ -394,6 +394,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "055006fe90db4eeb": {
+   "at": "2026-12-29T21:17:50Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog marketing for a governance framework with no concrete news; generic thought-leadership.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "057c4024a09e83a0": {
    "at": "2026-12-07T09:17:34Z",
    "categories": [
@@ -10036,6 +10047,23 @@
    "importance": 1,
    "reason": "Delivery logistics policy with no data governance angle.",
    "relevant": false,
+   "same_story_as": null
+  },
+  "748fd4c2486bd800": {
+   "at": "2026-12-29T21:17:50Z",
+   "categories": [
+    "privacy",
+    "ai-governance"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "sony-tells-playstation-users-their-personal-data-may-be-used-to-train",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/355",
+   "primary_found": true,
+   "reason": "Concrete privacy policy change allowing personal data use for AI training, with user notification; practical consequence for consent and data governance.",
+   "relevant": true,
    "same_story_as": null
   },
   "7536bd626e7b48c8": {
@@ -22412,8 +22440,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 646,
-   "usd": 34.05
+   "calls": 649,
+   "usd": 34.2041
   }
  }
 }

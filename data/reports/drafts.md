@@ -1,15 +1,16 @@
 # Drafts report
 
-Last run: **2026-12-29T18:17:49Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-29T21:17:50Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$34.05** of $45 budget (646 calls)
+AI spend this month: **$34.20** of $45 budget (649 calls)
 
 ## This run
 
-_No drafts this run._
+- ℹ️ not fact-checked **Sony tells PlayStation users their personal data may be used to train AI, months after policy change** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/355
 
 ## Recently skipped by triage
 
+- (1) Vendor blog marketing for a governance framework with no concrete news; generic thought-leadership.
 - (2) Google adding Gemini safeguards against AI-assisted cryptography attacks; a product safeguard with some security relevance, but little governance detail in the title.
 - (1) Collibra vendor marketing/blog listicle on governing AI agents; not a genuine launch or research finding.
 - (2) Survey on AI taking greater decision authority in security incidents; has an AI governance angle but excerpt is empty and it is survey/vendor research with limited detail.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (1) Generic year-end roundup of European IT stories with no specific governance development or concrete consequence for data governance.
 - (1) Vendor blog year-end trends listicle with no concrete news event; generic thought-leadership from a vendor.
 - (1) Vendor how-to on monitoring an Airflow metadata database in CloudWatch; operational tutorial with no governance angle and not news.
-- (1) Executive interview/thought-leadership on human judgment in AI; generic opinion with no concrete governance consequence.

@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-29T18:17:51Z",
+ "updated": "2026-12-29T21:18:21Z",
  "portal": {
   "published_total": 318,
   "published_this_month": 138,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 806,
-  "runs": 302,
-  "runs_with_failed_sources": 199,
+  "items_collected": 808,
+  "runs": 303,
+  "runs_with_failed_sources": 200,
   "triage_decisions": {
-   "skipped": 615,
-   "drafted": 146,
+   "skipped": 616,
+   "drafted": 147,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 34.05,
+  "ai_spend_usd": 34.2041,
   "sources_active": 81,
   "sources_failing_now": 2
  },
@@ -173,50 +173,104 @@
     "visits": 30
    }
   ],
-  "top_pages": [],
+  "top_pages": [
+   {
+    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
+    "page_views": 60
+   },
+   {
+    "requestPath": "/",
+    "page_views": 60
+   },
+   {
+    "requestPath": "/news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/",
+    "page_views": 40
+   },
+   {
+    "requestPath": "/review/2026-12/",
+    "page_views": 40
+   },
+   {
+    "requestPath": "/news/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/updates",
+    "page_views": 20
+   }
+  ],
   "countries": [
    {
-    "countryName": "VN",
-    "page_views": 100
-   },
-   {
-    "countryName": "CN",
-    "page_views": 100
-   },
-   {
-    "countryName": "FR",
-    "page_views": 100
-   },
-   {
-    "countryName": "HR",
-    "page_views": 100
-   },
-   {
-    "countryName": "DE",
-    "page_views": 100
-   },
-   {
-    "countryName": "BR",
-    "page_views": 100
-   },
-   {
-    "countryName": "PE",
-    "page_views": 100
-   },
-   {
-    "countryName": "HK",
-    "page_views": 100
-   },
-   {
-    "countryName": "JP",
-    "page_views": 100
+    "countryName": "US",
+    "page_views": 310
    },
    {
     "countryName": "SG",
-    "page_views": 100
+    "page_views": 160
+   },
+   {
+    "countryName": "CN",
+    "page_views": 150
+   },
+   {
+    "countryName": "JP",
+    "page_views": 40
+   },
+   {
+    "countryName": "PE",
+    "page_views": 40
+   },
+   {
+    "countryName": "DE",
+    "page_views": 40
+   },
+   {
+    "countryName": "BR",
+    "page_views": 30
+   },
+   {
+    "countryName": "NL",
+    "page_views": 30
+   },
+   {
+    "countryName": "AE",
+    "page_views": 30
+   },
+   {
+    "countryName": "ES",
+    "page_views": 30
    }
   ],
-  "referrers": []
+  "referrers": [
+   {
+    "refererHost": "(direct)",
+    "page_views": 1030
+   },
+   {
+    "refererHost": "datagovernancesignal.com",
+    "page_views": 60
+   },
+   {
+    "refererHost": "www.aocr.org",
+    "page_views": 20
+   }
+  ]
  },
  "feedback": null
 }

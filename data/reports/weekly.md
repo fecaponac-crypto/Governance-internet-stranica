@@ -1,7 +1,7 @@
 Data Governance Signal — week 22 Dec – 28 Dec 2026
 
-Visits:      360  (+50% on the week before: 240)
-Page views:  370  (+42% on the week before: 260)
+Visits:      299  (+25% on the week before: 240)
+Page views:  307  (+18% on the week before: 260)
 
 Most read:
     25  /
@@ -11,15 +11,18 @@ Most read:
      8  /news/italy-s-garante-welcomes-microsoft-option-letting-employers-cap-staff/
 
 Countries:
-   110  US
-    70  CN
-    50  SG
-    30  PE
-    20  NL
+    92  US
+    44  CN
+    35  SG
+    13  AE
+    11  GB
 
 Where visitors came from:
-   360  (direct)
-    10  datagovernancesignal.com
+   295  (direct)
+     8  datagovernancesignal.com
+     1  m.baidu.com
+     1  go.bsky.app
+     1  chatgpt.com
 
 Published this week: 25 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement
