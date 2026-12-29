@@ -2371,6 +2371,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "1dbc411e962a9f9a": {
+   "at": "2026-12-29T07:12:41Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog year-end trends listicle with no concrete news event; generic thought-leadership from a vendor.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1de770be6617c1e0": {
    "at": "2026-12-11T21:17:45Z",
    "categories": [
@@ -22226,8 +22237,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 630,
-   "usd": 33.3128
+   "calls": 631,
+   "usd": 33.3135
   }
  }
 }

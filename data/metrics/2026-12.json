@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-29T06:17:36Z",
+ "updated": "2026-12-29T07:12:44Z",
  "portal": {
   "published_total": 314,
   "published_this_month": 134,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 790,
-  "runs": 296,
-  "runs_with_failed_sources": 193,
+  "items_collected": 791,
+  "runs": 297,
+  "runs_with_failed_sources": 194,
   "triage_decisions": {
-   "skipped": 602,
+   "skipped": 603,
    "drafted": 143,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 33.3128,
+  "ai_spend_usd": 33.3135,
   "sources_active": 81,
   "sources_failing_now": 2
  },
@@ -38,39 +38,139 @@
   "bots_excluded": true,
   "by_day": [
    {
+    "date": "2026-12-01",
+    "page_views": 40,
+    "visits": 40
+   },
+   {
+    "date": "2026-12-03",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-04",
+    "page_views": 60,
+    "visits": 60
+   },
+   {
     "date": "2026-12-05",
-    "page_views": 200,
-    "visits": 200
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-06",
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-07",
-    "page_views": 200,
-    "visits": 200
+    "page_views": 70,
+    "visits": 70
+   },
+   {
+    "date": "2026-12-08",
+    "page_views": 50,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-09",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-10",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-12",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-13",
+    "page_views": 20,
+    "visits": 20
    },
    {
     "date": "2026-12-14",
-    "page_views": 100,
-    "visits": 0
+    "page_views": 80,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-15",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-16",
+    "page_views": 20,
+    "visits": 10
    },
    {
     "date": "2026-12-17",
-    "page_views": 100,
-    "visits": 100
+    "page_views": 40,
+    "visits": 40
    },
    {
     "date": "2026-12-18",
-    "page_views": 100,
-    "visits": 100
+    "page_views": 50,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-19",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-20",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-21",
+    "page_views": 70,
+    "visits": 60
    },
    {
     "date": "2026-12-22",
-    "page_views": 100,
-    "visits": 100
+    "page_views": 60,
+    "visits": 50
    },
    {
     "date": "2026-12-23",
-    "page_views": 200,
-    "visits": 200
+    "page_views": 150,
+    "visits": 150
+   },
+   {
+    "date": "2026-12-24",
+    "page_views": 60,
+    "visits": 60
+   },
+   {
+    "date": "2026-12-25",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-26",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-27",
+    "page_views": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-28",
+    "page_views": 40,
+    "visits": 40
+   },
+   {
+    "date": "2026-12-29",
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
