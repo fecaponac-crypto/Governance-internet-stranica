@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-29T21:17:50Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-29T23:42:00Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$34.20** of $45 budget (649 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Sony tells PlayStation users their personal data may be used to train AI, months after policy change** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/355
+_No drafts this run._
 
 ## Recently skipped by triage
 

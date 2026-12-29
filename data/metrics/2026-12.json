@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-29T21:18:21Z",
+ "updated": "2026-12-29T23:42:02Z",
  "portal": {
-  "published_total": 318,
-  "published_this_month": 138,
+  "published_total": 319,
+  "published_this_month": 139,
   "published_this_month_by_importance": {
    "2": 17,
    "4": 33,
-   "3": 88
+   "3": 89
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 808,
-  "runs": 303,
-  "runs_with_failed_sources": 200,
+  "runs": 304,
+  "runs_with_failed_sources": 201,
   "triage_decisions": {
    "skipped": 616,
    "drafted": 147,
@@ -26,15 +26,15 @@
   "sources_failing_now": 2
  },
  "editor": {
-  "drafts_published": 137,
+  "drafts_published": 138,
   "drafts_rejected": 9
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1110,
-  "visits": 1050,
+  "page_views": 1120,
+  "visits": 1060,
   "bots_excluded": true,
   "by_day": [
    {
@@ -169,17 +169,17 @@
    },
    {
     "date": "2026-12-29",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 40,
+    "visits": 40
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
-    "page_views": 60
+    "requestPath": "/",
+    "page_views": 70
    },
    {
-    "requestPath": "/",
+    "requestPath": "/news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/",
     "page_views": 60
    },
    {
@@ -221,12 +221,12 @@
     "page_views": 310
    },
    {
-    "countryName": "SG",
+    "countryName": "CN",
     "page_views": 160
    },
    {
-    "countryName": "CN",
-    "page_views": 150
+    "countryName": "SG",
+    "page_views": 160
    },
    {
     "countryName": "JP",
@@ -260,7 +260,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 1030
+    "page_views": 1040
    },
    {
     "refererHost": "datagovernancesignal.com",
