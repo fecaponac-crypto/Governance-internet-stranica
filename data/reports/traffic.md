@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-29T00:17:56Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-29T03:18:49Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**1020 visits · 1080 page views** this month (bots excluded)
+**1040 visits · 1100 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -34,6 +34,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-26 | 30 | 30 |
 | 2026-12-27 | 10 | 10 |
 | 2026-12-28 | 40 | 40 |
+| 2026-12-29 | 20 | 20 |
 
 ## Top pages
 
@@ -42,11 +43,11 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 40
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/ — 30
-- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
+- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
 
 ## Countries
 
@@ -56,13 +57,13 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - JP — 40
 - PE — 40
 - DE — 40
+- BR — 30
+- NL — 30
 - AE — 30
 - ES — 30
-- NL — 30
-- VN — 30
 
 ## Referrers
 
-- (direct) — 1000
+- (direct) — 1020
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
