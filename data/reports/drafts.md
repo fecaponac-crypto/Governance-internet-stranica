@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2026-12-29T17:18:16Z** · candidates 4 · scored 4 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-29T18:17:49Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$34.05** of $45 budget (646 calls)
 
@@ -10,10 +10,10 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (2) Survey on AI taking greater decision authority in security incidents; has an AI governance angle but excerpt is empty and it is survey/vendor research with limited detail.
 - (2) Google adding Gemini safeguards against AI-assisted cryptography attacks; a product safeguard with some security relevance, but little governance detail in the title.
-- (1) Export-control chip bill is not about data governance, privacy or AI governance practice.
 - (1) Collibra vendor marketing/blog listicle on governing AI agents; not a genuine launch or research finding.
+- (2) Survey on AI taking greater decision authority in security incidents; has an AI governance angle but excerpt is empty and it is survey/vendor research with limited detail.
+- (1) Export-control chip bill is not about data governance, privacy or AI governance practice.
 - (1) Espionage arrest story without a data governance angle.
 - (1) Trade news on pork import ban with no data governance angle.
 - (1) Generic opinion on AI-generated numbers without concrete governance guidance or specialist-source detail; excerpt empty.

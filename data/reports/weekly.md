@@ -1,28 +1,25 @@
 Data Governance Signal — week 22 Dec – 28 Dec 2026
 
-Visits:      360  (+80% on the week before: 200)
-Page views:  370  (+85% on the week before: 200)
+Visits:      360  (+50% on the week before: 240)
+Page views:  370  (+42% on the week before: 260)
 
 Most read:
-    40  /
-    30  /news/
-    20  /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/
-    20  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
-    20  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
+    25  /
+    22  /news/
+    15  /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/
+    14  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
+     8  /news/italy-s-garante-welcomes-microsoft-option-letting-employers-cap-staff/
 
 Countries:
-    92  US
-    44  CN
-    35  SG
-    13  AE
-    11  GB
+   110  US
+    70  CN
+    50  SG
+    30  PE
+    20  NL
 
 Where visitors came from:
-   295  (direct)
-     8  datagovernancesignal.com
-     1  m.baidu.com
-     1  go.bsky.app
-     1  chatgpt.com
+   360  (direct)
+    10  datagovernancesignal.com
 
 Published this week: 25 stories
   - Academic says four Latin American cybersecurity laws share a template but diverge on reporting and enforcement
