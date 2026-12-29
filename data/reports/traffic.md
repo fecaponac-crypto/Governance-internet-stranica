@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-28T22:31:49Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-29T00:17:56Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**1010 visits · 1070 page views** this month (bots excluded)
+**1020 visits · 1080 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -33,7 +33,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-25 | 20 | 20 |
 | 2026-12-26 | 30 | 30 |
 | 2026-12-27 | 10 | 10 |
-| 2026-12-28 | 30 | 30 |
+| 2026-12-28 | 40 | 40 |
 
 ## Top pages
 
@@ -41,17 +41,17 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 40
-- /news/ — 30
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 20
-- /news/fpf-report-counts-23-us-states-with-comprehensive-privacy-laws-after-f/ — 20
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
+- /news/ — 30
+- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
 
 ## Countries
 
 - US — 310
-- SG — 150
+- SG — 160
 - CN — 140
 - JP — 40
 - PE — 40
@@ -63,6 +63,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 990
+- (direct) — 1000
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
