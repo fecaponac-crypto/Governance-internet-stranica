@@ -11,11 +11,11 @@ Most read:
      8  /news/italy-s-garante-welcomes-microsoft-option-letting-employers-cap-staff/
 
 Countries:
-    92  US
-    44  CN
-    35  SG
-    13  AE
-    11  GB
+   110  US
+    70  CN
+    50  SG
+    30  PE
+    20  NL
 
 Where visitors came from:
    295  (direct)

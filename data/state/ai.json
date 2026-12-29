@@ -5275,6 +5275,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "3f9db6f34beb4010": {
+   "at": "2026-12-29T12:17:39Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor product marketing around Cisco secure AI infrastructure; not a genuine launch with governance substance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "3fa6d42c9228487d": {
    "at": "2026-10-27T00:18:07Z",
    "categories": [],
@@ -5392,6 +5403,17 @@
    "importance": 2,
    "reason": "OpenAI proposal for a federal agency to oversee advanced AI is a policy proposal from an industry player; worth knowing but not a binding development.",
    "relevant": true,
+   "same_story_as": null
+  },
+  "4094ee39849ff7e0": {
+   "at": "2026-12-29T12:17:39Z",
+   "categories": [
+    "strategy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Leadership profile with no concrete governance development; not relevant.",
+   "relevant": false,
    "same_story_as": null
   },
   "40c60187814de0d8": {
@@ -7398,6 +7420,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "54db0f10a233c757": {
+   "at": "2026-12-29T12:17:39Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Generic cybersecurity predictions piece; thought-leadership without a concrete governance consequence.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "54efbe9a48637083": {
    "at": "2026-10-27T18:18:03Z",
    "categories": [],
@@ -8039,6 +8072,22 @@
    "error": "source not readable: only 0 characters readable",
    "importance": 3,
    "reason": "Parliament and Council agreed the digital euro legal framework, which includes privacy and data-handling obligations; a significant legislative step with governance implications, though not a core data-governance file.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "5e02ed57b58c5dd1": {
+   "at": "2026-12-29T12:17:39Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 19,
+   "decision": "drafted",
+   "draft": "spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court",
+   "flagged": 1,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/352",
+   "primary_found": false,
+   "reason": "AEPD regulator statement on camera smart glasses following Dutch court rulings; practical privacy implications, though rulings are provisional and limited to the Netherlands.",
    "relevant": true,
    "same_story_as": null
   },
@@ -19401,6 +19450,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "df331d40f3f49147": {
+   "at": "2026-12-29T12:17:39Z",
+   "categories": [
+    "market"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive appointment news; hiring/leadership moves are not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "df7327b7a46764d9": {
    "at": "2026-11-12T15:18:06Z",
    "categories": [
@@ -22246,8 +22306,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 632,
-   "usd": 33.3142
+   "calls": 638,
+   "usd": 33.638
   }
  }
 }

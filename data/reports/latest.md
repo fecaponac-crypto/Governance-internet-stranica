@@ -1,13 +1,16 @@
 # Inflow report
 
-Last run: **2026-12-29T09:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-29T12:17:26Z** · sources checked: 81 · failed: 2 · new items this run: 5
 
-## New items, last 48 hours (11)
+## New items, last 48 hours (16)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-29 | CDO Magazine | [Leadership Moves Zoetis Welcomes Asheesh Chhabra Chief Data and AI Officer](https://www.cdomagazine.tech/leadership-moves/zoetis-welcomes-asheesh-chhabra-chief-data-and-ai-officer) |
+| 2026-12-29 | CDO Magazine | [Leadership From Hackathons to 1866 Studio: Ursula Cottone on Moving Huntington’s Data Innovation Toward Production](https://www.cdomagazine.tech/leadership/from-hackathons-to-1866-studio-ursula-cottone-on-moving-huntingtons-data-innovation-toward-production) |
+| 2026-12-29 | AEPD — Spanish Data Protection Agency | [La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones) |
 | 2026-12-28 | CDO Magazine | [Artificial Intelligence AI Is Not a Destination: Regeneron’s Janice Griffiths-Hemans on Where Human Judgment Still Belongs](https://www.cdomagazine.tech/aiml/ai-is-not-a-destination-regenerons-janice-griffiths-hemans-on-where-human-judgment-still-belongs) |
 | 2026-12-28 | CDO Magazine | [Artificial Intelligence Federal Agencies Turn to Live Presentations as Contractors Use AI to Write Proposals](https://www.cdomagazine.tech/aiml/federal-agencies-turn-to-live-presentations-as-contractors-use-ai-to-write-proposals) |
 | 2026-12-28 | CDO Magazine | [US Federal News Bureau AI Developers and White House Work Toward Industry Incident-Reporting Framework](https://www.cdomagazine.tech/us-federal-news-bureau/ai-developers-and-white-house-work-toward-industry-incident-reporting-framework) |
@@ -20,7 +23,9 @@ Last run: **2026-12-29T09:17:33Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-29 | MIT Technology Review | [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) |
 | 2026-12-29 | Profisee Blog | [The Top Ten Trends in Data and Analytics for 2026](https://profisee.com/blog/data-analytics-trends/) |
+| 2026-12-29 | Computer Weekly — IT security | [Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates](https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates) |
 | 2026-12-29 | Computer Weekly — IT security | [Top 10 European IT stories of 2026](https://www.computerweekly.com/news/366655785/Top-10-European-IT-stories-of-2026) |
 | 2026-12-28 | AWS Big Data Blog | [Monitor Amazon MWAA database health using Amazon CloudWatch](https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/) |
 | 2026-12-27 | Computer Weekly — IT security | [AI is brilliant at spotting patterns. That's why I trust the locks that have none](https://www.computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none) |
@@ -29,8 +34,8 @@ Last run: **2026-12-29T09:17:33Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 171× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 67× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 172× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 68× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

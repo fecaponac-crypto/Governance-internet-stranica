@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-29T09:17:51Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-29T12:18:57Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**1040 visits · 1100 page views** this month (bots excluded)
+**1050 visits · 1110 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -34,7 +34,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-26 | 30 | 30 |
 | 2026-12-27 | 10 | 10 |
 | 2026-12-28 | 40 | 40 |
-| 2026-12-29 | 20 | 20 |
+| 2026-12-29 | 30 | 30 |
 
 ## Top pages
 
@@ -42,18 +42,18 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - / — 60
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /review/2026-12/ — 40
-- /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
 - /news/ — 30
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
-- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
+- /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
+- /news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/ — 20
+- /updates — 20
 
 ## Countries
 
 - US — 310
 - SG — 160
-- CN — 140
+- CN — 150
 - JP — 40
 - PE — 40
 - DE — 40
@@ -64,6 +64,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 1020
+- (direct) — 1030
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
