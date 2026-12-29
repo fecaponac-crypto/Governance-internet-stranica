@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-29T07:12:29Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-29T09:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (10)
+## New items, last 48 hours (11)
 
 ### Medium priority sources
 
@@ -21,6 +21,7 @@ Last run: **2026-12-29T07:12:29Z** · sources checked: 81 · failed: 2 · new it
 | Date | Source | Title |
 |---|---|---|
 | 2026-12-29 | Profisee Blog | [The Top Ten Trends in Data and Analytics for 2026](https://profisee.com/blog/data-analytics-trends/) |
+| 2026-12-29 | Computer Weekly — IT security | [Top 10 European IT stories of 2026](https://www.computerweekly.com/news/366655785/Top-10-European-IT-stories-of-2026) |
 | 2026-12-28 | AWS Big Data Blog | [Monitor Amazon MWAA database health using Amazon CloudWatch](https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/) |
 | 2026-12-27 | Computer Weekly — IT security | [AI is brilliant at spotting patterns. That's why I trust the locks that have none](https://www.computerweekly.com/opinion/AI-is-brilliant-at-spotting-patterns-Thats-why-I-trust-the-locks-that-have-none) |
 
@@ -28,8 +29,8 @@ Last run: **2026-12-29T07:12:29Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 170× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 66× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 171× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 67× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

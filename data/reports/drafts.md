@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-29T07:12:41Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-29T09:17:47Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$33.31** of $45 budget (631 calls)
+AI spend this month: **$33.31** of $45 budget (632 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Generic year-end roundup of European IT stories with no specific governance development or concrete consequence for data governance.
 - (1) Vendor blog year-end trends listicle with no concrete news event; generic thought-leadership from a vendor.
 - (1) Vendor how-to on monitoring an Airflow metadata database in CloudWatch; operational tutorial with no governance angle and not news.
 - (1) Executive interview/thought-leadership on human judgment in AI; generic opinion with no concrete governance consequence.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (2) Same Amazon Bee story as the best-sourced item; duplicate coverage.
 - (2) Dynamic pricing coverage quoting EPIC; general consumer news without a concrete governance development.
 - (2) Secondary coverage of the same Amazon Bee story.
-- (1) Consumer-press roundup quoting EPIC; no new development beyond general personalised pricing concern.

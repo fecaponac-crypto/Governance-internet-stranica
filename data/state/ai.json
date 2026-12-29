@@ -13597,6 +13597,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "9f356035fc6df8b1": {
+   "at": "2026-12-29T09:17:47Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic year-end roundup of European IT stories with no specific governance development or concrete consequence for data governance.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "9f3ad90ae3c933ae": {
    "at": "2026-12-02T18:17:41Z",
    "categories": [
@@ -22237,8 +22246,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 631,
-   "usd": 33.3135
+   "calls": 632,
+   "usd": 33.3142
   }
  }
 }
