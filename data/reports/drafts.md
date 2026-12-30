@@ -1,15 +1,16 @@
 # Drafts report
 
-Last run: **2026-12-30T12:17:53Z** · candidates 3 · scored 3 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-30T15:17:43Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$34.31** of $45 budget (653 calls)
+AI spend this month: **$34.45** of $45 budget (656 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Meta drops challenge to Garante's €25m GDPR fine over 2022 Italian election data campaign** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/356
+- ℹ️ not fact-checked **Group-IB says AI agents logged access to 37 systems across Uzbekistan in a 16-hour campaign** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/357
 
 ## Recently skipped by triage
 
+- (1) Vendor blog post with how-to framing and marketing tone; not a genuine launch, acquisition or research finding.
 - (1) Executive hiring and leadership moves news with no data governance angle.
 - (1) Event-linked leadership perspective piece with no concrete governance development or practical guidance.
 - (1) Generic opinion-style headline with no concrete news or actionable guidance visible in the excerpt; title-only judgement gives no new development.
@@ -24,4 +25,3 @@ AI spend this month: **$34.31** of $45 budget (653 calls)
 - (1) Vendor product marketing around Cisco secure AI infrastructure; not a genuine launch with governance substance.
 - (1) Leadership profile with no concrete governance development; not relevant.
 - (2) Generic cybersecurity predictions piece; thought-leadership without a concrete governance consequence.
-- (1) Executive appointment news; hiring/leadership moves are not relevant.

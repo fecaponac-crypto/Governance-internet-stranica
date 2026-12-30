@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-30T12:17:37Z** · sources checked: 81 · failed: 2 · new items this run: 3
+Last run: **2026-12-30T15:17:29Z** · sources checked: 81 · failed: 2 · new items this run: 2
 
-## New items, last 48 hours (26)
+## New items, last 48 hours (28)
 
 ### High priority sources
 
@@ -14,6 +14,7 @@ Last run: **2026-12-30T12:17:37Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-30 | Alation Blog | [December 30, 2026 How to Grade Metadata for AI Readiness and Govern Critical Data Elements Across a Global Supply Chain Can AI agents trust your data? Learn how to grade metadata for AI readiness. Read More](https://www.alation.com/blog/grade-metadata-ai-readiness/) |
 | 2026-12-30 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Yum! Brands, MetLife, and Zoetis](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-yum-brands-metlife-and-zoetis) |
 | 2026-12-30 | CDO Magazine | [Digital Transformation Let the Operating Model Set the Pace: James Guidry’s AI Leadership Perspective at InPwr](https://www.cdomagazine.tech/digital-transformation/let-the-operating-model-set-the-pace-james-guidrys-ai-leadership-perspective-at-inpwr) |
 | 2026-12-30 | DATAVERSITY | [Should Enterprises Be Allowing Their AI Agents to Act Without Human Intervention?](https://www.dataversity.net/articles/should-enterprises-be-allowing-their-ai-agents-to-act-without-human-intervention/) |
@@ -35,6 +36,7 @@ Last run: **2026-12-30T12:17:37Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-30 | The Record (Recorded Future News) | [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) |
 | 2026-12-29 | The Record (Recorded Future News) | [Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai) |
 | 2026-12-29 | The Record (Recorded Future News) | [Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud) |
 | 2026-12-29 | The Record (Recorded Future News) | [Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach) |
@@ -49,8 +51,8 @@ Last run: **2026-12-30T12:17:37Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 183× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 79× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 184× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 80× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

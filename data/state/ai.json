@@ -2274,6 +2274,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "1ae24c211f2cb7d4": {
+   "at": "2026-12-30T15:17:43Z",
+   "categories": [
+    "metadata"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Vendor blog post with how-to framing and marketing tone; not a genuine launch, acquisition or research finding.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "1aefdc0ecafe952a": {
    "at": "2026-12-04T09:17:36Z",
    "categories": [],
@@ -10054,6 +10065,23 @@
    "decision": "skipped",
    "importance": 2,
    "reason": "German DSK conference minutes; procedural and low-visibility.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "74686739578c15d9": {
+   "at": "2026-12-30T15:17:43Z",
+   "categories": [
+    "security",
+    "ai-industry"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "group-ib-says-ai-agents-logged-access-to-37-systems-across-uzbekistan",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/357",
+   "primary_found": true,
+   "reason": "Reported research on autonomous AI used in a hacking campaign against national infrastructure; notable for security and governance of AI agents, though reported via a secondary research claim.",
    "relevant": true,
    "same_story_as": null
   },
@@ -22485,8 +22513,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 653,
-   "usd": 34.3113
+   "calls": 656,
+   "usd": 34.4504
   }
  }
 }
