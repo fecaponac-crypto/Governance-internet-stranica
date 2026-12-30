@@ -1,12 +1,12 @@
 # Drafts report
 
-Last run: **2026-12-30T18:51:35Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-30T21:18:49Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$34.55** of $45 budget (659 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Italy's Garante reports more than 2,800 data breach notifications since 1 November, above all of 2025** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/358
+_No drafts this run._
 
 ## Recently skipped by triage
 
