@@ -374,6 +374,15 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0539e29b055091d3": {
+   "at": "2026-12-30T12:17:53Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Executive hiring and leadership moves news with no data governance angle.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "054874c02f6e9f43": {
    "at": "2026-12-17T09:55:44Z",
    "categories": [],
@@ -5023,6 +5032,15 @@
    "decision": "skipped",
    "importance": 1,
    "reason": "Executive appointment news with no governance angle; hiring/leadership moves are not relevant.",
+   "relevant": false,
+   "same_story_as": null
+  },
+  "3cd8749a3d49ee28": {
+   "at": "2026-12-30T12:17:53Z",
+   "categories": [],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Event-linked leadership perspective piece with no concrete governance development or practical guidance.",
    "relevant": false,
    "same_story_as": null
   },
@@ -17754,6 +17772,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "cacb9005b6488e4d": {
+   "at": "2026-12-30T12:17:53Z",
+   "categories": [
+    "privacy"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "meta-drops-challenge-to-garante-s-25m-gdpr-fine-over-2022-italian-elec",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/356",
+   "primary_found": false,
+   "reason": "Italian Garante fines Meta EUR 25 million and Meta drops its litigation against the authority. This is a new enforcement decision, distinct from the existing EUR 805m Meta fine story.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "cb37eb16fceaf647": {
    "at": "2026-12-04T14:55:01Z",
    "categories": [
@@ -22451,8 +22485,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 650,
-   "usd": 34.2048
+   "calls": 653,
+   "usd": 34.3113
   }
  }
 }

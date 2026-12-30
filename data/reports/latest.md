@@ -1,13 +1,21 @@
 # Inflow report
 
-Last run: **2026-12-30T09:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-30T12:17:37Z** · sources checked: 81 · failed: 2 · new items this run: 3
 
-## New items, last 48 hours (25)
+## New items, last 48 hours (26)
+
+### High priority sources
+
+| Date | Source | Title |
+|---|---|---|
+| 2026-12-30 | Garante per la protezione dei dati personali (Italy) | [Meta, sanzione di 25 milioni di euro. Il Gruppo rinuncia al contenzioso col Garante Privacy](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10343332) |
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-30 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Yum! Brands, MetLife, and Zoetis](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-yum-brands-metlife-and-zoetis) |
+| 2026-12-30 | CDO Magazine | [Digital Transformation Let the Operating Model Set the Pace: James Guidry’s AI Leadership Perspective at InPwr](https://www.cdomagazine.tech/digital-transformation/let-the-operating-model-set-the-pace-james-guidrys-ai-leadership-perspective-at-inpwr) |
 | 2026-12-30 | DATAVERSITY | [Should Enterprises Be Allowing Their AI Agents to Act Without Human Intervention?](https://www.dataversity.net/articles/should-enterprises-be-allowing-their-ai-agents-to-act-without-human-intervention/) |
 | 2026-12-29 | Alation Blog | [December 29, 2026 AI Governance Best Practices: A Framework for Data Leaders [2027] Retrofitting AI governance leads to costly errors. Discover the framework mature enterprises use to outperform peers. Read More](https://www.alation.com/blog/ai-governance-best-practices-framework-data-leaders/) |
 | 2026-12-29 | CDO Magazine | [Artificial Intelligence Anomali Survey Finds AI Taking Greater Decision Authority in High-Impact Security Incidents](https://www.cdomagazine.tech/aiml/anomali-survey-finds-ai-taking-greater-decision-authority-in-high-impact-security-incidents) |
@@ -22,8 +30,6 @@ Last run: **2026-12-30T09:17:31Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-28 | CDO Magazine | [Artificial Intelligence AI Is Not a Destination: Regeneron’s Janice Griffiths-Hemans on Where Human Judgment Still Belongs](https://www.cdomagazine.tech/aiml/ai-is-not-a-destination-regenerons-janice-griffiths-hemans-on-where-human-judgment-still-belongs) |
 | 2026-12-28 | CDO Magazine | [Artificial Intelligence Federal Agencies Turn to Live Presentations as Contractors Use AI to Write Proposals](https://www.cdomagazine.tech/aiml/federal-agencies-turn-to-live-presentations-as-contractors-use-ai-to-write-proposals) |
 | 2026-12-28 | CDO Magazine | [US Federal News Bureau AI Developers and White House Work Toward Industry Incident-Reporting Framework](https://www.cdomagazine.tech/us-federal-news-bureau/ai-developers-and-white-house-work-toward-industry-incident-reporting-framework) |
-| 2026-12-28 | CDO Magazine | [Leadership Moves Branch Appoints Josh Cutler as Its First Chief AI Officer](https://www.cdomagazine.tech/leadership-moves/branch-appoints-josh-cutler-as-its-first-chief-ai-officer) |
-| 2026-12-28 | DATAVERSITY | [From Data Governance to Governance-as-Code: Building Verifiable Controls for Enterprise AI](https://www.dataversity.net/articles/from-data-governance-to-governance-as-code-building-verifiable-controls-for-enterprise-ai/) |
 
 ### Low priority sources
 
@@ -43,8 +49,8 @@ Last run: **2026-12-30T09:17:31Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 182× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 78× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 183× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 79× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
