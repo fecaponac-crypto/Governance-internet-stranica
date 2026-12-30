@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-30T03:17:37Z",
+ "updated": "2026-12-30T06:17:48Z",
  "portal": {
   "published_total": 319,
   "published_this_month": 139,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 808,
-  "runs": 306,
-  "runs_with_failed_sources": 203,
+  "runs": 307,
+  "runs_with_failed_sources": 204,
   "triage_decisions": {
    "skipped": 616,
    "drafted": 147,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1170,
-  "visits": 1110,
+  "page_views": 1180,
+  "visits": 1120,
   "bots_excluded": true,
   "by_day": [
    {
@@ -174,8 +174,8 @@
    },
    {
     "date": "2026-12-30",
-    "page_views": 50,
-    "visits": 50
+    "page_views": 60,
+    "visits": 60
    }
   ],
   "top_pages": [
@@ -189,7 +189,7 @@
    },
    {
     "requestPath": "/news/",
-    "page_views": 40
+    "page_views": 50
    },
    {
     "requestPath": "/review/2026-12/",
@@ -226,11 +226,11 @@
     "page_views": 310
    },
    {
-    "countryName": "SG",
+    "countryName": "CN",
     "page_views": 160
    },
    {
-    "countryName": "CN",
+    "countryName": "SG",
     "page_views": 160
    },
    {
@@ -246,11 +246,11 @@
     "page_views": 40
    },
    {
-    "countryName": "FR",
+    "countryName": "PE",
     "page_views": 40
    },
    {
-    "countryName": "PE",
+    "countryName": "FR",
     "page_views": 40
    },
    {
@@ -258,14 +258,14 @@
     "page_views": 30
    },
    {
-    "countryName": "ES",
+    "countryName": "AE",
     "page_views": 30
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 1090
+    "page_views": 1100
    },
    {
     "refererHost": "datagovernancesignal.com",

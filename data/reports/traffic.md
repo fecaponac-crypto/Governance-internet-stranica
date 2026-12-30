@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-30T03:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-30T06:17:48Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**1110 visits · 1170 page views** this month (bots excluded)
+**1120 visits · 1180 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -35,13 +35,13 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-27 | 10 | 10 |
 | 2026-12-28 | 40 | 40 |
 | 2026-12-29 | 40 | 40 |
-| 2026-12-30 | 50 | 50 |
+| 2026-12-30 | 60 | 60 |
 
 ## Top pages
 
 - / — 70
 - /news/dutch-ap-s-seventh-ai-risk-report-says-ai-is-outpacing-society-and-urg/ — 60
-- /news/ — 40
+- /news/ — 50
 - /review/2026-12/ — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
@@ -53,18 +53,18 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 ## Countries
 
 - US — 310
-- SG — 160
 - CN — 160
+- SG — 160
 - JP — 50
 - DE — 40
 - NL — 40
-- FR — 40
 - PE — 40
+- FR — 40
 - BR — 30
-- ES — 30
+- AE — 30
 
 ## Referrers
 
-- (direct) — 1090
+- (direct) — 1100
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
