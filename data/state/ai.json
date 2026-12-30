@@ -7266,6 +7266,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "523af92ef1541298": {
+   "at": "2026-12-30T09:17:45Z",
+   "categories": [
+    "ai-governance"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic opinion-style headline with no concrete news or actionable guidance visible in the excerpt; title-only judgement gives no new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "5249f3eeda35fad2": {
    "at": "2026-11-12T18:18:26Z",
    "categories": [
@@ -22440,8 +22451,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 649,
-   "usd": 34.2041
+   "calls": 650,
+   "usd": 34.2048
   }
  }
 }

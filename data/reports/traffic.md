@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-30T06:35:15Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-30T09:17:48Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**1120 visits · 1180 page views** this month (bots excluded)
+**1130 visits · 1190 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -35,7 +35,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-27 | 10 | 10 |
 | 2026-12-28 | 40 | 40 |
 | 2026-12-29 | 40 | 40 |
-| 2026-12-30 | 60 | 60 |
+| 2026-12-30 | 70 | 70 |
 
 ## Top pages
 
@@ -47,8 +47,8 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
+- /news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/ — 20
 - /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 
 ## Countries
 
@@ -58,13 +58,13 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - JP — 50
 - DE — 40
 - NL — 40
-- PE — 40
 - FR — 40
+- PE — 40
+- ES — 30
 - BR — 30
-- AE — 30
 
 ## Referrers
 
-- (direct) — 1100
+- (direct) — 1110
 - datagovernancesignal.com — 60
 - www.aocr.org — 20

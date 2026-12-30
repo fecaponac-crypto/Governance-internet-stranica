@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-30T06:35:00Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-30T09:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (24)
+## New items, last 48 hours (25)
 
 ### Medium priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-30 | DATAVERSITY | [Should Enterprises Be Allowing Their AI Agents to Act Without Human Intervention?](https://www.dataversity.net/articles/should-enterprises-be-allowing-their-ai-agents-to-act-without-human-intervention/) |
 | 2026-12-29 | Alation Blog | [December 29, 2026 AI Governance Best Practices: A Framework for Data Leaders [2027] Retrofitting AI governance leads to costly errors. Discover the framework mature enterprises use to outperform peers. Read More](https://www.alation.com/blog/ai-governance-best-practices-framework-data-leaders/) |
 | 2026-12-29 | CDO Magazine | [Artificial Intelligence Anomali Survey Finds AI Taking Greater Decision Authority in High-Impact Security Incidents](https://www.cdomagazine.tech/aiml/anomali-survey-finds-ai-taking-greater-decision-authority-in-high-impact-security-incidents) |
 | 2026-12-29 | CDO Magazine | [Artificial Intelligence Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks on Cryptography](https://www.cdomagazine.tech/aiml/google-adds-gemini-safeguards-to-prevent-ai-assisted-attacks-on-cryptography) |
@@ -42,8 +43,8 @@ Last run: **2026-12-30T06:35:00Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 181× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 77× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 182× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 78× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

@@ -8,7 +8,7 @@ Most read:
     18  /news/
     15  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
      7  /news/fdic-seeks-comment-on-overhauling-bank-it-examinations-for-agentic-si/
-     6  /news/fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots/
+     6  /news/italy-s-garante-welcomes-microsoft-option-letting-employers-cap-staff/
 
 Countries:
     82  US
