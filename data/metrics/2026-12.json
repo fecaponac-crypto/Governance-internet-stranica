@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-30T06:17:48Z",
+ "updated": "2026-12-30T06:35:15Z",
  "portal": {
   "published_total": 319,
   "published_this_month": 139,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 808,
-  "runs": 307,
-  "runs_with_failed_sources": 204,
+  "runs": 308,
+  "runs_with_failed_sources": 205,
   "triage_decisions": {
    "skipped": 616,
    "drafted": 147,
@@ -200,6 +200,10 @@
     "page_views": 40
    },
    {
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
+   },
+   {
     "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
     "page_views": 30
    },
@@ -208,11 +212,7 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
