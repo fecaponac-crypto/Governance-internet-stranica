@@ -1,15 +1,16 @@
 # Drafts report
 
-Last run: **2026-12-30T15:17:43Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-30T18:51:35Z** · candidates 2 · scored 2 · selected 1 · drafted 1 · failed 0 · queued for next run 0
 
-AI spend this month: **$34.45** of $45 budget (656 calls)
+AI spend this month: **$34.55** of $45 budget (659 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Group-IB says AI agents logged access to 37 systems across Uzbekistan in a 16-hour campaign** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/357
+- ℹ️ not fact-checked **Italy's Garante reports more than 2,800 data breach notifications since 1 November, above all of 2025** — importance 3 · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/358
 
 ## Recently skipped by triage
 
+- (2) AWS technical guidance on querying Atlan-registered metadata via Glue catalog federation; practical catalogue interoperability but largely vendor how-to content.
 - (1) Vendor blog post with how-to framing and marketing tone; not a genuine launch, acquisition or research finding.
 - (1) Executive hiring and leadership moves news with no data governance angle.
 - (1) Event-linked leadership perspective piece with no concrete governance development or practical guidance.
@@ -24,4 +25,3 @@ AI spend this month: **$34.45** of $45 budget (656 calls)
 - (1) Generic opinion on AI-generated numbers without concrete governance guidance or specialist-source detail; excerpt empty.
 - (1) Vendor product marketing around Cisco secure AI infrastructure; not a genuine launch with governance substance.
 - (1) Leadership profile with no concrete governance development; not relevant.
-- (2) Generic cybersecurity predictions piece; thought-leadership without a concrete governance consequence.

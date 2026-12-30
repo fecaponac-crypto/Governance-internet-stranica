@@ -1240,6 +1240,22 @@
    "relevant": false,
    "same_story_as": null
   },
+  "0ebc40d41d2e9c63": {
+   "at": "2026-12-30T18:51:35Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "italy-s-garante-reports-more-than-2-800-data-breach-notifications-sinc",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/358",
+   "primary_found": false,
+   "reason": "Italian DPA reports a sharp rise in personal data breach notifications (over 2,800 since 1 November), a concrete breach trend practitioners should note.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "0ef0f9593e76f7a7": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -20462,6 +20478,18 @@
    "relevant": false,
    "same_story_as": null
   },
+  "e773dbb0dc7f3063": {
+   "at": "2026-12-30T18:51:35Z",
+   "categories": [
+    "metadata",
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "AWS technical guidance on querying Atlan-registered metadata via Glue catalog federation; practical catalogue interoperability but largely vendor how-to content.",
+   "relevant": true,
+   "same_story_as": null
+  },
   "e7a846bd42d73cd1": {
    "at": "2026-12-11T10:55:53Z",
    "categories": [
@@ -22513,8 +22541,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 656,
-   "usd": 34.4504
+   "calls": 659,
+   "usd": 34.5514
   }
  }
 }

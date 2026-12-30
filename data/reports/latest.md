@@ -1,13 +1,14 @@
 # Inflow report
 
-Last run: **2026-12-30T15:17:29Z** · sources checked: 81 · failed: 2 · new items this run: 2
+Last run: **2026-12-30T18:51:21Z** · sources checked: 81 · failed: 2 · new items this run: 2
 
-## New items, last 48 hours (28)
+## New items, last 48 hours (26)
 
 ### High priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-30 | Garante per la protezione dei dati personali (Italy) | [Impennata di data breach negli ultimi due mesi in Italia. Oltre 2.800 casi segnalati al Garante dal 1° novembre ad oggi](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10343681) |
 | 2026-12-30 | Garante per la protezione dei dati personali (Italy) | [Meta, sanzione di 25 milioni di euro. Il Gruppo rinuncia al contenzioso col Garante Privacy](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10343332) |
 
 ### Medium priority sources
@@ -28,14 +29,12 @@ Last run: **2026-12-30T15:17:29Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-29 | CDO Magazine | [Leadership From Hackathons to 1866 Studio: Ursula Cottone on Moving Huntington’s Data Innovation Toward Production](https://www.cdomagazine.tech/leadership/from-hackathons-to-1866-studio-ursula-cottone-on-moving-huntingtons-data-innovation-toward-production) |
 | 2026-12-29 | AEPD — Spanish Data Protection Agency | [La AEPD informa sobre las gafas inteligentes con cámara tras las resoluciones judiciales de Países Bajos](https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/aepd-informa-sobre-las-gafas-inteligentes-con-camara-resoluciones) |
 | 2026-12-29 | Collibra Blog | [Top 10 critical cross-industry requirements for governing AI agents in 2027](https://www.collibra.com/blog/top-10-critical-requirements-for-governing-ai-agents-across-industries-in-2027) |
-| 2026-12-28 | CDO Magazine | [Artificial Intelligence AI Is Not a Destination: Regeneron’s Janice Griffiths-Hemans on Where Human Judgment Still Belongs](https://www.cdomagazine.tech/aiml/ai-is-not-a-destination-regenerons-janice-griffiths-hemans-on-where-human-judgment-still-belongs) |
-| 2026-12-28 | CDO Magazine | [Artificial Intelligence Federal Agencies Turn to Live Presentations as Contractors Use AI to Write Proposals](https://www.cdomagazine.tech/aiml/federal-agencies-turn-to-live-presentations-as-contractors-use-ai-to-write-proposals) |
-| 2026-12-28 | CDO Magazine | [US Federal News Bureau AI Developers and White House Work Toward Industry Incident-Reporting Framework](https://www.cdomagazine.tech/us-federal-news-bureau/ai-developers-and-white-house-work-toward-industry-incident-reporting-framework) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-30 | AWS Big Data Blog | [Query Atlan metadata using catalog federation in AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/) |
 | 2026-12-30 | The Record (Recorded Future News) | [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) |
 | 2026-12-29 | The Record (Recorded Future News) | [Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai) |
 | 2026-12-29 | The Record (Recorded Future News) | [Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud) |
@@ -45,14 +44,13 @@ Last run: **2026-12-30T15:17:29Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-29 | Profisee Blog | [The Top Ten Trends in Data and Analytics for 2026](https://profisee.com/blog/data-analytics-trends/) |
 | 2026-12-29 | Computer Weekly — IT security | [Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates](https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates) |
 | 2026-12-29 | Computer Weekly — IT security | [Top 10 European IT stories of 2026](https://www.computerweekly.com/news/366655785/Top-10-European-IT-stories-of-2026) |
-| 2026-12-28 | AWS Big Data Blog | [Monitor Amazon MWAA database health using Amazon CloudWatch](https://aws.amazon.com/blogs/big-data/monitor-amazon-mwaa-database-health-using-amazon-cloudwatch/) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 184× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 80× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 185× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 81× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
