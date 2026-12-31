@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-31T15:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-31T17:15:00Z** · sources checked: 81 · failed: 2 · new items this run: 4
 
-## New items, last 48 hours (26)
+## New items, last 48 hours (25)
 
 ### High priority sources
 
@@ -28,29 +28,28 @@ Last run: **2026-12-31T15:17:31Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-29 | CDO Magazine | [Artificial Intelligence Anomali Survey Finds AI Taking Greater Decision Authority in High-Impact Security Incidents](https://www.cdomagazine.tech/aiml/anomali-survey-finds-ai-taking-greater-decision-authority-in-high-impact-security-incidents) |
 | 2026-12-29 | CDO Magazine | [Artificial Intelligence Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks on Cryptography](https://www.cdomagazine.tech/aiml/google-adds-gemini-safeguards-to-prevent-ai-assisted-attacks-on-cryptography) |
 | 2026-12-29 | CDO Magazine | [US Federal News Bureau Trump to Let AI Chip Export-Control Bill Become Law Without His Signature](https://www.cdomagazine.tech/us-federal-news-bureau/trump-to-let-ai-chip-export-control-bill-become-law-without-his-signature) |
-| 2026-12-29 | CDO Magazine | [Data Analytics Why AI-Generated Numbers Need Business Validation](https://www.cdomagazine.tech/data-analytics/why-ai-generated-numbers-need-business-validation) |
-| 2026-12-29 | Euractiv | [Manila extends pork import ban in fresh blow to European producers](https://www.rapporteur.com/news/manila-extends-pork-import-ban-in-fresh-blow-to-european-producers/) |
 | 2026-12-29 | Collibra Blog | [Top 10 critical cross-industry requirements for governing AI agents in 2027](https://www.collibra.com/blog/top-10-critical-requirements-for-governing-ai-agents-across-industries-in-2027) |
 
 ### Low priority sources
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [AI Assisted Attacks Will Continue in 2027](https://www.dataprivacyandsecurityinsider.com/2026/12/ai-assisted-attacks-will-continue-in-2027/) |
+| 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Before the First Keystroke: What Wiretap Litigation Means for 2027](https://www.dataprivacyandsecurityinsider.com/2026/12/before-the-first-keystroke-what-wiretap-litigation-means-for-2027/) |
+| 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [AI and PCI Compliance: What Businesses Should Review in 2027](https://www.dataprivacyandsecurityinsider.com/2026/12/ai-and-pci-compliance-what-businesses-should-review-in-2027/) |
+| 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #522 – Google Gemini + Carbon Code Stolen by Hackers](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-522-google-gemini-carbon-code-stolen-by-hackers/) |
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 investigations, surveillance, privacy and encryption stories of 2026](https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026) |
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 data sovereignty stories of 2026](https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026) |
 | 2026-12-30 | AWS Big Data Blog | [Query Atlan metadata using catalog federation in AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/) |
 | 2026-12-30 | The Record (Recorded Future News) | [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) |
 | 2026-12-29 | The Record (Recorded Future News) | [Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai) |
-| 2026-12-29 | The Record (Recorded Future News) | [Citrix says breach exposed customers’ device management credentials](https://therecord.media/citrix-cyberattack-breach-cloud) |
-| 2026-12-29 | The Record (Recorded Future News) | [Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach) |
-| 2026-12-29 | The Record (Recorded Future News) | [Russia arrests cybersecurity executive suspected of spying for Ukraine](https://therecord.media/russia-ukraine-cyber-arrest-fsb) |
 
 ## Source problems
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 194× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 90× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 195× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 91× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

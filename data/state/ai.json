@@ -5492,6 +5492,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "406cea616ff342e4": {
+   "at": "2026-12-31T17:15:13Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic PCI DSS explainer and how-to on assessments; not news.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "40737e5320b53cac": {
    "at": "2026-11-25T15:17:34Z",
    "categories": [
@@ -7224,6 +7235,17 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/58",
    "primary_found": true,
    "reason": "CNIL fine of Fnac Darty for third-party trackers without consent; enforcement with practical consent implications. Duplicates existing draft on Fnac entities EUR 7 million.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "50f5b39e7ec9919f": {
+   "at": "2026-12-31T17:15:13Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 2,
+   "reason": "Law-firm analysis of wiretap/website tracking litigation with practical implications for privacy teams; mostly commentary but offers usable framing on consent and third-party data flows.",
    "relevant": true,
    "same_story_as": null
   },
@@ -10401,6 +10423,22 @@
    "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/68",
    "primary_found": false,
    "reason": "AEPD and Greek DPA joint guidance on secure processing environments for reuse of sensitive health data; practical regulator guidance with concrete governance impact.",
+   "relevant": true,
+   "same_story_as": null
+  },
+  "77beda7300297530": {
+   "at": "2026-12-31T17:15:13Z",
+   "categories": [
+    "security"
+   ],
+   "claims": 0,
+   "decision": "drafted",
+   "draft": "google-says-attacker-used-employee-credential-to-copy-code-of-two-gemi",
+   "flagged": 0,
+   "importance": 3,
+   "pr": "https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/359",
+   "primary_found": true,
+   "reason": "Reports a Google disclosed breach stealing proprietary AI model code via compromised credential, a concrete security incident affecting data and access governance.",
    "relevant": true,
    "same_story_as": null
   },
@@ -22299,6 +22337,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "fd0d3d451ed8000f": {
+   "at": "2026-12-31T17:15:13Z",
+   "categories": [
+    "security"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Forward-looking blog prediction about AI-assisted attacks; generic commentary without a concrete new development.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "fd1bf9f5f6bbd467": {
    "at": "2026-11-08T15:18:32Z",
    "categories": [
@@ -22620,8 +22669,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 662,
-   "usd": 34.5537
+   "calls": 665,
+   "usd": 34.6555
   }
  }
 }

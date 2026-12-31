@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T15:17:51Z",
+ "updated": "2026-12-31T17:15:42Z",
  "portal": {
   "published_total": 322,
   "published_this_month": 142,
@@ -12,16 +12,16 @@
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 823,
-  "runs": 321,
-  "runs_with_failed_sources": 218,
+  "items_collected": 827,
+  "runs": 322,
+  "runs_with_failed_sources": 219,
   "triage_decisions": {
-   "skipped": 628,
-   "drafted": 150,
+   "skipped": 631,
+   "drafted": 151,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 34.5537,
+  "ai_spend_usd": 34.6555,
   "sources_active": 81,
   "sources_failing_now": 2
  },
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1230,
-  "visits": 1170,
+  "page_views": 1100,
+  "visits": 1000,
   "bots_excluded": true,
   "by_day": [
    {
@@ -209,19 +209,19 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 30
-   },
-   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 30
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
-    "page_views": 20
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    }
   ],

@@ -1,7 +1,7 @@
 Data Governance Signal — week 24 Dec – 30 Dec 2026
 
-Visits:      262  (-34% on the week before: 400)
-Page views:  262  (-38% on the week before: 420)
+Visits:      270  (-32% on the week before: 400)
+Page views:  270  (-36% on the week before: 420)
 
 Countries:
     60  CN
@@ -11,10 +11,7 @@ Countries:
     20  MY
 
 Where visitors came from:
-   258  (direct)
-     2  chatgpt.com
-     1  go.bsky.app
-     1  www.perplexity.ai
+   270  (direct)
 
 Published this week: 20 stories
   - AdvancedMD outage leaves US medical practices without patient records for days
