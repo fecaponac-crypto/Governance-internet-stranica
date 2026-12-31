@@ -18,10 +18,7 @@ Countries:
     12  CO
 
 Where visitors came from:
-   258  (direct)
-     2  chatgpt.com
-     1  go.bsky.app
-     1  www.perplexity.ai
+   270  (direct)
 
 Published this week: 20 stories
   - AdvancedMD outage leaves US medical practices without patient records for days

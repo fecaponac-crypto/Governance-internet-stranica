@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T17:40:48Z",
+ "updated": "2026-12-31T18:17:46Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 143,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 827,
-  "runs": 323,
-  "runs_with_failed_sources": 220,
+  "runs": 324,
+  "runs_with_failed_sources": 221,
   "triage_decisions": {
    "skipped": 631,
    "drafted": 151,
@@ -209,19 +209,19 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 30
-   },
-   {
     "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
     "page_views": 30
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
-    "page_views": 20
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 20
+   },
+   {
+    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
     "page_views": 20
    }
   ],
@@ -231,11 +231,11 @@
     "page_views": 330
    },
    {
-    "countryName": "SG",
+    "countryName": "CN",
     "page_views": 160
    },
    {
-    "countryName": "CN",
+    "countryName": "SG",
     "page_views": 160
    },
    {
@@ -243,11 +243,11 @@
     "page_views": 50
    },
    {
-    "countryName": "AE",
+    "countryName": "DE",
     "page_views": 40
    },
    {
-    "countryName": "DE",
+    "countryName": "AE",
     "page_views": 40
    },
    {
