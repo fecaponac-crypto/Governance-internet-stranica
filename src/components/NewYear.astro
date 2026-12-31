@@ -1,0 +1,90 @@
+---
+// New Year greeting, shown once per visitor until `UNTIL`, then never again.
+// The browser checks the time, so no rebuild is needed to switch it off.
+// Safe to delete, with its line in Base.astro, once the date has passed.
+const UNTIL = '2027-01-01T23:00:00Z';
+---
+
+<dialog id="new-year" class="ny" aria-labelledby="ny-title" data-until={UNTIL} data-pagefind-ignore="all">
+  <button type="button" class="ny-close" aria-label="Close greeting">&times;</button>
+  <p class="ny-year" aria-hidden="true">2027</p>
+  <h2 id="ny-title">Happy New Year!</h2>
+  <p>Thank you for reading Data Governance Signal. We wish you a year of trusted data, clear ownership and good decisions.</p>
+</dialog>
+
+<script is:inline>
+  (function () {
+    var KEY = 'dgs-new-year-2027';
+    var d = document.getElementById('new-year');
+    if (!d || !d.showModal || Date.now() >= Date.parse(d.dataset.until)) return;
+    try {
+      if (localStorage.getItem(KEY)) return;
+    } catch (e) {}
+    // Saved on the click itself: the close event comes later and a fast page change can beat it.
+    function remember() {
+      try {
+        localStorage.setItem(KEY, '1');
+      } catch (e) {}
+    }
+    d.addEventListener('close', remember); // Esc key
+    d.addEventListener('click', function (e) {
+      if (e.target === d || e.target.closest('.ny-close')) {
+        remember();
+        d.close();
+      }
+    });
+    d.showModal();
+  })();
+</script>
+
+<style>
+  .ny {
+    width: min(460px, calc(100vw - 32px));
+    padding: 2.75rem 2rem 2.25rem;
+    border: 1px solid var(--rule);
+    border-top: 4px solid var(--signal);
+    border-radius: 6px;
+    background: var(--paper);
+    color: var(--ink);
+    text-align: center;
+  }
+  .ny::backdrop {
+    background: rgb(10 14 24 / 0.65);
+  }
+  .ny-year {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: clamp(4rem, 20vw, 6rem);
+    font-weight: 600;
+    line-height: 1;
+    letter-spacing: -0.03em;
+    color: var(--signal);
+  }
+  .ny h2 {
+    margin: 0.75rem 0 0.5rem;
+    font-family: var(--serif);
+    font-size: 1.75rem;
+  }
+  .ny p:last-child {
+    margin: 0;
+    color: var(--ink-2);
+  }
+  .ny-close {
+    position: absolute;
+    top: 0.5rem;
+    right: 0.5rem;
+    width: 44px;
+    height: 44px;
+    border: 0;
+    border-radius: 6px;
+    background: none;
+    color: var(--ink-2);
+    font-size: 1.75rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .ny-close:hover {
+    color: var(--ink);
+    background: var(--paper-2);
+  }
+</style>
