@@ -36,6 +36,9 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          # The branch tip, not the commit the run was queued on: a run that waited behind
+          # another one would otherwise start from old state and conflict when it commits.
+          ref: ${{ github.ref_name }}
           fetch-depth: 0
 
       - uses: actions/setup-python@v5
