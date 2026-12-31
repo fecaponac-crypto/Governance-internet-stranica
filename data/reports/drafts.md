@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-31T21:17:47Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-31T23:39:17Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$34.66** of $45 budget (666 calls)
+AI spend this month: **$34.66** of $45 budget (667 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) Vendor product marketing for a cybersecurity model launch with no data governance angle; vendor blog promotion rather than a genuine governance-relevant launch.
 - (1) Generic trend predictions roundup with no concrete governance development or news event.
 - (1) Generic PCI DSS explainer and how-to on assessments; not news.
 - (2) Law-firm analysis of wiretap/website tracking litigation with practical implications for privacy teams; mostly commentary but offers usable framing on consent and third-party data flows.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (2) AWS technical guidance on querying Atlan-registered metadata via Glue catalog federation; practical catalogue interoperability but largely vendor how-to content.
 - (1) Vendor blog post with how-to framing and marketing tone; not a genuine launch, acquisition or research finding.
 - (1) Executive hiring and leadership moves news with no data governance angle.
-- (1) Event-linked leadership perspective piece with no concrete governance development or practical guidance.

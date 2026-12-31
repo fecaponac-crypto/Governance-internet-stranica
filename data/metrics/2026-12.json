@@ -1,29 +1,29 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T21:17:51Z",
+ "updated": "2026-12-31T23:39:21Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 143,
   "published_this_month_by_importance": {
+   "2": 17,
    "3": 92,
-   "4": 34,
-   "2": 17
+   "4": 34
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 828,
-  "runs": 325,
-  "runs_with_failed_sources": 222,
+  "items_collected": 829,
+  "runs": 326,
+  "runs_with_failed_sources": 223,
   "triage_decisions": {
-   "skipped": 632,
+   "skipped": 633,
    "drafted": 151,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 34.6562,
+  "ai_spend_usd": 34.6569,
   "sources_active": 81,
-  "sources_failing_now": 2
+  "sources_failing_now": 3
  },
  "editor": {
   "drafts_published": 142,
@@ -209,19 +209,19 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 30
-   },
-   {
     "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 30
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    }
   ],
@@ -270,15 +270,15 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 900
+    "page_views": 1150
    },
    {
     "refererHost": "datagovernancesignal.com",
-    "page_views": 100
+    "page_views": 60
    },
    {
     "refererHost": "www.aocr.org",
-    "page_views": 100
+    "page_views": 20
    }
   ]
  },

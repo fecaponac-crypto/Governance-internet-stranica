@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-31T21:17:51Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-31T23:39:21Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **1170 visits · 1230 page views** this month (bots excluded)
 
@@ -46,10 +46,10 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /review/2026-12/ — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
-- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
 - /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
+- /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
-- /news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/ — 20
 
 ## Countries
 
@@ -66,6 +66,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 900
-- datagovernancesignal.com — 100
-- www.aocr.org — 100
+- (direct) — 1150
+- datagovernancesignal.com — 60
+- www.aocr.org — 20

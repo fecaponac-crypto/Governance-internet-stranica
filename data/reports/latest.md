@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-31T21:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-31T23:39:03Z** · sources checked: 81 · failed: 3 · new items this run: 1
 
-## New items, last 48 hours (22)
+## New items, last 48 hours (21)
 
 ### High priority sources
 
@@ -15,6 +15,7 @@ Last run: **2026-12-31T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-31 | Microsoft Security Blog (incl. Purview) | [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/) |
 | 2026-12-31 | CDO Magazine | [Artificial Intelligence How To Improve AI Agent Accuracy in Data Analytics](https://www.cdomagazine.tech/aiml/how-to-improve-ai-agent-accuracy-in-data-analytics) |
 | 2026-12-31 | CDO Magazine | [Data Privacy & Ethics Defensible Data Access Takes More Than a BI Tool: CT.gov’s Gopichand Mannava on Evidence, Authority and Training](https://www.cdomagazine.tech/data-privacy/defensible-data-access-takes-more-than-a-bi-tool-ct-govs-gopichand-mannava-on-evidence-authority-and-training) |
 | 2026-12-31 | CDO Magazine | [Artificial Intelligence Unframe Survey Finds 61% of Enterprises Struggle to Move AI Pilots Into Production](https://www.cdomagazine.tech/aiml/unframe-survey-finds-61-of-enterprises-struggle-to-move-ai-pilots-into-production) |
@@ -24,7 +25,6 @@ Last run: **2026-12-31T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-30 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Yum! Brands, MetLife, and Zoetis](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-yum-brands-metlife-and-zoetis) |
 | 2026-12-30 | CDO Magazine | [Digital Transformation Let the Operating Model Set the Pace: James Guidry’s AI Leadership Perspective at InPwr](https://www.cdomagazine.tech/digital-transformation/let-the-operating-model-set-the-pace-james-guidrys-ai-leadership-perspective-at-inpwr) |
 | 2026-12-30 | DATAVERSITY | [Should Enterprises Be Allowing Their AI Agents to Act Without Human Intervention?](https://www.dataversity.net/articles/should-enterprises-be-allowing-their-ai-agents-to-act-without-human-intervention/) |
-| 2026-12-29 | Alation Blog | [December 29, 2026 AI Governance Best Practices: A Framework for Data Leaders [2027] Retrofitting AI governance leads to costly errors. Discover the framework mature enterprises use to outperform peers. Read More](https://www.alation.com/blog/ai-governance-best-practices-framework-data-leaders/) |
 
 ### Low priority sources
 
@@ -39,14 +39,14 @@ Last run: **2026-12-31T21:17:33Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 data sovereignty stories of 2026](https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026) |
 | 2026-12-30 | AWS Big Data Blog | [Query Atlan metadata using catalog federation in AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/) |
 | 2026-12-30 | The Record (Recorded Future News) | [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) |
-| 2026-12-29 | The Record (Recorded Future News) | [Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai) |
 
 ## Source problems
 
+- **Court of Justice of the EU — Press releases** — failed 1× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 198× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 94× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 199× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 95× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
