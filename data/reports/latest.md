@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-31T06:27:48Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-31T09:17:42Z** · sources checked: 81 · failed: 6 · new items this run: 5
 
-## New items, last 48 hours (26)
+## New items, last 48 hours (29)
 
 ### High priority sources
 
@@ -15,6 +15,9 @@ Last run: **2026-12-31T06:27:48Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-31 | CDO Magazine | [Artificial Intelligence Unframe Survey Finds 61% of Enterprises Struggle to Move AI Pilots Into Production](https://www.cdomagazine.tech/aiml/unframe-survey-finds-61-of-enterprises-struggle-to-move-ai-pilots-into-production) |
+| 2026-12-31 | CDO Magazine | [US Federal News Bureau Five Leading AI CEOs to Testify Before House Committee on February 9](https://www.cdomagazine.tech/us-federal-news-bureau/five-leading-ai-ceos-to-testify-before-house-committee-on-february-9) |
+| 2026-12-31 | DATAVERSITY | [The Exposure Nobody Owns: Why Unstructured Data Sits Outside Your Security Model](https://www.dataversity.net/articles/the-exposure-nobody-owns-why-unstructured-data-sits-outside-your-security-model/) |
 | 2026-12-30 | Alation Blog | [December 30, 2026 How to Grade Metadata for AI Readiness and Govern Critical Data Elements Across a Global Supply Chain Can AI agents trust your data? Learn how to grade metadata for AI readiness. Read More](https://www.alation.com/blog/grade-metadata-ai-readiness/) |
 | 2026-12-30 | CDO Magazine | [Leadership Moves This Week’s Leadership Moves: Yum! Brands, MetLife, and Zoetis](https://www.cdomagazine.tech/leadership-moves/this-weeks-leadership-moves-yum-brands-metlife-and-zoetis) |
 | 2026-12-30 | CDO Magazine | [Digital Transformation Let the Operating Model Set the Pace: James Guidry’s AI Leadership Perspective at InPwr](https://www.cdomagazine.tech/digital-transformation/let-the-operating-model-set-the-pace-james-guidrys-ai-leadership-perspective-at-inpwr) |
@@ -34,6 +37,8 @@ Last run: **2026-12-31T06:27:48Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-31 | Computer Weekly — IT security | [Top 10 investigations, surveillance, privacy and encryption stories of 2026](https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026) |
+| 2026-12-31 | Computer Weekly — IT security | [Top 10 data sovereignty stories of 2026](https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026) |
 | 2026-12-30 | AWS Big Data Blog | [Query Atlan metadata using catalog federation in AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/) |
 | 2026-12-30 | The Record (Recorded Future News) | [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) |
 | 2026-12-29 | The Record (Recorded Future News) | [Sony notifies players their data may be used for AI training, months after changing privacy policy](https://therecord.media/playstation-privacy-policy-ai) |
@@ -41,16 +46,18 @@ Last run: **2026-12-31T06:27:48Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-29 | The Record (Recorded Future News) | [Yale New Haven Health to pay $7 million for cybersecurity failings leading to 2025 breach](https://therecord.media/yale-new-haven-health-to-pay-7-million-for-breach) |
 | 2026-12-29 | The Record (Recorded Future News) | [Russia arrests cybersecurity executive suspected of spying for Ukraine](https://therecord.media/russia-ukraine-cyber-arrest-fsb) |
 | 2026-12-29 | MIT Technology Review | [Four predictions for cybersecurity in 2027](https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/) |
-| 2026-12-29 | Profisee Blog | [The Top Ten Trends in Data and Analytics for 2026](https://profisee.com/blog/data-analytics-trends/) |
 | 2026-12-29 | Computer Weekly — IT security | [Cisco targets secure AI infrastructure and agentic operations as GCC adoption accelerates](https://www.computerweekly.com/news/366656136/Cisco-targets-secure-AI-infrastructure-and-agentic-operations-as-GCC-adoption-accelerates) |
-| 2026-12-29 | Computer Weekly — IT security | [Top 10 European IT stories of 2026](https://www.computerweekly.com/news/366655785/Top-10-European-IT-stories-of-2026) |
 
 ## Source problems
 
+- **Autorité de protection des données (Belgium)** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='www.autoriteprotectiondonnees.be', port=443): Max retries exceeded with url: /citoyen/actualites (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.autoriteprotectiondonnees.be', port=443) at 0x7fd93828ac10>, 'Connection to www.autoriteprotectiondonne`
+- **AZOP — Croatian Personal Data Protection Agency** — failed 1× in a row: `ValueError: unreadable feed https://azop.hr/feed/: <unknown>:94:2: mismatched tag`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 191× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 87× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **International Data Spaces Association** — failed 1× in a row: `ConnectTimeout: HTTPSConnectionPool(host='internationaldataspaces.org', port=443): Max retries exceeded with url: /feed/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='internationaldataspaces.org', port=443) at 0x7fd93828bd90>, 'Connection to internationaldataspaces.org timed out. (connect ti`
+- **ISO — News** — failed 192× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **Monte Carlo Blog** — failed 1× in a row: `ValueError: unreadable feed https://www.montecarlodata.com/feed/: <unknown>:94:2: mismatched tag`
+- **POLITICO Europe — Technology** — failed 88× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

@@ -1,29 +1,29 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T06:28:03Z",
+ "updated": "2026-12-31T09:18:48Z",
  "portal": {
   "published_total": 322,
   "published_this_month": 142,
   "published_this_month_by_importance": {
-   "2": 17,
    "3": 92,
+   "2": 17,
    "4": 33
   },
   "sample_articles": 0
  },
  "pipeline": {
-  "items_collected": 816,
-  "runs": 318,
-  "runs_with_failed_sources": 215,
+  "items_collected": 821,
+  "runs": 319,
+  "runs_with_failed_sources": 216,
   "triage_decisions": {
-   "skipped": 621,
+   "skipped": 626,
    "drafted": 150,
    "failed": 24,
    "duplicate": 22
   },
-  "ai_spend_usd": 34.5514,
+  "ai_spend_usd": 34.5523,
   "sources_active": 81,
-  "sources_failing_now": 2
+  "sources_failing_now": 6
  },
  "editor": {
   "drafts_published": 141,
@@ -33,8 +33,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1220,
-  "visits": 1160,
+  "page_views": 1230,
+  "visits": 1170,
   "bots_excluded": true,
   "by_day": [
    {
@@ -179,8 +179,8 @@
    },
    {
     "date": "2026-12-31",
-    "page_views": 30,
-    "visits": 30
+    "page_views": 40,
+    "visits": 40
    }
   ],
   "top_pages": [
@@ -205,11 +205,11 @@
     "page_views": 40
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
     "page_views": 30
    },
    {
-    "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 30
    },
    {
@@ -217,25 +217,25 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 320
-   },
-   {
-    "countryName": "CN",
-    "page_views": 160
+    "page_views": 330
    },
    {
     "countryName": "SG",
+    "page_views": 160
+   },
+   {
+    "countryName": "CN",
     "page_views": 160
    },
    {
@@ -243,11 +243,11 @@
     "page_views": 50
    },
    {
-    "countryName": "DE",
+    "countryName": "AE",
     "page_views": 40
    },
    {
-    "countryName": "AE",
+    "countryName": "DE",
     "page_views": 40
    },
    {
@@ -270,7 +270,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 1140
+    "page_views": 1150
    },
    {
     "refererHost": "datagovernancesignal.com",

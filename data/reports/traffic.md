@@ -1,8 +1,8 @@
 # Traffic — 2026-12
 
-Updated 2026-12-31T06:28:03Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-31T09:18:48Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**1160 visits · 1220 page views** this month (bots excluded)
+**1170 visits · 1230 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
@@ -36,7 +36,7 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 | 2026-12-28 | 40 | 40 |
 | 2026-12-29 | 40 | 40 |
 | 2026-12-30 | 70 | 70 |
-| 2026-12-31 | 30 | 30 |
+| 2026-12-31 | 40 | 40 |
 
 ## Top pages
 
@@ -45,20 +45,20 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/ — 50
 - /review/2026-12/ — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
-- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
-- /news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/ — 20
+- /news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/ — 20
+- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 
 ## Countries
 
-- US — 320
-- CN — 160
+- US — 330
 - SG — 160
+- CN — 160
 - JP — 50
-- DE — 40
 - AE — 40
+- DE — 40
 - NL — 40
 - PE — 40
 - ID — 40
@@ -66,6 +66,6 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
 ## Referrers
 
-- (direct) — 1140
+- (direct) — 1150
 - datagovernancesignal.com — 60
 - www.aocr.org — 20
