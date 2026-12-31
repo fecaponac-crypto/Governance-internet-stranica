@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2026-12-31T12:17:41Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2026-12-31T15:17:46Z** · candidates 1 · scored 1 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$34.55** of $45 budget (661 calls)
+AI spend this month: **$34.55** of $45 budget (662 calls)
 
 ## This run
 
@@ -10,6 +10,7 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (1) How-to listicle on AI agent accuracy in analytics with no excerpt or concrete governance news; generic guidance at most 1-2.
 - (1) Interview-style thought piece on defensible data access with no concrete news event, decision or new guidance; generic commentary with no usable detail in the excerpt.
 - (1) Congressional hearing scheduling; no concrete governance consequence yet and not a formal legislative step.
 - (1) Year-end roundup of data sovereignty stories; no new development reported.
@@ -24,4 +25,3 @@ _No drafts this run._
 - (1) Vendor blog marketing for a governance framework with no concrete news; generic thought-leadership.
 - (2) Google adding Gemini safeguards against AI-assisted cryptography attacks; a product safeguard with some security relevance, but little governance detail in the title.
 - (1) Collibra vendor marketing/blog listicle on governing AI agents; not a genuine launch or research finding.
-- (2) Survey on AI taking greater decision authority in security incidents; has an AI governance angle but excerpt is empty and it is survey/vendor research with limited detail.

@@ -10094,6 +10094,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "741e1c67081fb7d4": {
+   "at": "2026-12-31T15:17:46Z",
+   "categories": [
+    "analytics"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "How-to listicle on AI agent accuracy in analytics with no excerpt or concrete governance news; generic guidance at most 1-2.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "742d17785c5cccb4": {
    "at": "2026-12-19T16:34:07Z",
    "categories": [
@@ -22609,8 +22620,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 661,
-   "usd": 34.553
+   "calls": 662,
+   "usd": 34.5537
   }
  }
 }

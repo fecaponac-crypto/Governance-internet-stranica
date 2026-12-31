@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-31T12:17:28Z** · sources checked: 81 · failed: 2 · new items this run: 1
+Last run: **2026-12-31T15:17:31Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (25)
+## New items, last 48 hours (26)
 
 ### High priority sources
 
@@ -15,6 +15,7 @@ Last run: **2026-12-31T12:17:28Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-31 | CDO Magazine | [Artificial Intelligence How To Improve AI Agent Accuracy in Data Analytics](https://www.cdomagazine.tech/aiml/how-to-improve-ai-agent-accuracy-in-data-analytics) |
 | 2026-12-31 | CDO Magazine | [Data Privacy & Ethics Defensible Data Access Takes More Than a BI Tool: CT.gov’s Gopichand Mannava on Evidence, Authority and Training](https://www.cdomagazine.tech/data-privacy/defensible-data-access-takes-more-than-a-bi-tool-ct-govs-gopichand-mannava-on-evidence-authority-and-training) |
 | 2026-12-31 | CDO Magazine | [Artificial Intelligence Unframe Survey Finds 61% of Enterprises Struggle to Move AI Pilots Into Production](https://www.cdomagazine.tech/aiml/unframe-survey-finds-61-of-enterprises-struggle-to-move-ai-pilots-into-production) |
 | 2026-12-31 | CDO Magazine | [US Federal News Bureau Five Leading AI CEOs to Testify Before House Committee on February 9](https://www.cdomagazine.tech/us-federal-news-bureau/five-leading-ai-ceos-to-testify-before-house-committee-on-february-9) |
@@ -48,8 +49,8 @@ Last run: **2026-12-31T12:17:28Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 193× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 89× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 194× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 90× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
