@@ -1,7 +1,7 @@
 Data Governance Signal — week 24 Dec – 30 Dec 2026
 
-Visits:      262  (-34% on the week before: 400)
-Page views:  262  (-38% on the week before: 420)
+Visits:      270  (-32% on the week before: 400)
+Page views:  270  (-36% on the week before: 420)
 
 Most read:
     29  /news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/

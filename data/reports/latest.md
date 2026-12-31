@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-31T18:17:30Z** · sources checked: 81 · failed: 2 · new items this run: 0
+Last run: **2026-12-31T21:17:33Z** · sources checked: 81 · failed: 2 · new items this run: 1
 
-## New items, last 48 hours (21)
+## New items, last 48 hours (22)
 
 ### High priority sources
 
@@ -30,6 +30,7 @@ Last run: **2026-12-31T18:17:30Z** · sources checked: 81 · failed: 2 · new it
 
 | Date | Source | Title |
 |---|---|---|
+| 2026-12-31 | Data Engineering Weekly | [DEW 2027 - Trends & Predictions](https://www.dataengineeringweekly.com/p/dew-2027-trends-and-predictions) |
 | 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [AI Assisted Attacks Will Continue in 2027](https://www.dataprivacyandsecurityinsider.com/2026/12/ai-assisted-attacks-will-continue-in-2027/) |
 | 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Before the First Keystroke: What Wiretap Litigation Means for 2027](https://www.dataprivacyandsecurityinsider.com/2026/12/before-the-first-keystroke-what-wiretap-litigation-means-for-2027/) |
 | 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [AI and PCI Compliance: What Businesses Should Review in 2027](https://www.dataprivacyandsecurityinsider.com/2026/12/ai-and-pci-compliance-what-businesses-should-review-in-2027/) |
@@ -44,8 +45,8 @@ Last run: **2026-12-31T18:17:30Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 197× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 93× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 198× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 94× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

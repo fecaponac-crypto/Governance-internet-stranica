@@ -12586,6 +12586,17 @@
    "relevant": false,
    "same_story_as": null
   },
+  "913a73787e279d94": {
+   "at": "2026-12-31T21:17:47Z",
+   "categories": [
+    "platforms"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Generic trend predictions roundup with no concrete governance development or news event.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "915cb9d26344ed48": {
    "at": "2026-12-24T15:17:50Z",
    "categories": [
@@ -22669,8 +22680,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 665,
-   "usd": 34.6555
+   "calls": 666,
+   "usd": 34.6562
   }
  }
 }
