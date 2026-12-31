@@ -12086,6 +12086,17 @@
    "relevant": true,
    "same_story_as": null
   },
+  "8b97b7fac973f289": {
+   "at": "2026-12-31T12:17:41Z",
+   "categories": [
+    "privacy"
+   ],
+   "decision": "skipped",
+   "importance": 1,
+   "reason": "Interview-style thought piece on defensible data access with no concrete news event, decision or new guidance; generic commentary with no usable detail in the excerpt.",
+   "relevant": false,
+   "same_story_as": null
+  },
   "8bcc6dca66b4f354": {
    "at": "2026-12-15T09:18:27Z",
    "categories": [
@@ -22598,8 +22609,8 @@
    "usd": 39.5932
   },
   "2026-12": {
-   "calls": 660,
-   "usd": 34.5523
+   "calls": 661,
+   "usd": 34.553
   }
  }
 }

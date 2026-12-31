@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-31T09:18:48Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-31T12:17:45Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **1170 visits · 1230 page views** this month (bots excluded)
 
@@ -54,11 +54,11 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 ## Countries
 
 - US — 330
-- SG — 160
 - CN — 160
+- SG — 160
 - JP — 50
-- AE — 40
 - DE — 40
+- AE — 40
 - NL — 40
 - PE — 40
 - ID — 40
