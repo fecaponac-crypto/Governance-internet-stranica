@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T00:17:37Z",
+ "updated": "2026-12-31T03:17:57Z",
  "portal": {
   "published_total": 322,
   "published_this_month": 142,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 816,
-  "runs": 315,
-  "runs_with_failed_sources": 212,
+  "runs": 316,
+  "runs_with_failed_sources": 213,
   "triage_decisions": {
    "skipped": 621,
    "drafted": 150,
@@ -33,151 +33,10 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1190,
-  "visits": 1130,
+  "page_views": 1000,
+  "visits": 900,
   "bots_excluded": true,
-  "by_day": [
-   {
-    "date": "2026-12-01",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-03",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-04",
-    "page_views": 60,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-05",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-06",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-07",
-    "page_views": 70,
-    "visits": 70
-   },
-   {
-    "date": "2026-12-08",
-    "page_views": 50,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-09",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-10",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-12",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-13",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-14",
-    "page_views": 80,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-15",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-16",
-    "page_views": 20,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-17",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-18",
-    "page_views": 50,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-19",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-20",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-21",
-    "page_views": 70,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-22",
-    "page_views": 60,
-    "visits": 50
-   },
-   {
-    "date": "2026-12-23",
-    "page_views": 150,
-    "visits": 150
-   },
-   {
-    "date": "2026-12-24",
-    "page_views": 60,
-    "visits": 60
-   },
-   {
-    "date": "2026-12-25",
-    "page_views": 20,
-    "visits": 20
-   },
-   {
-    "date": "2026-12-26",
-    "page_views": 30,
-    "visits": 30
-   },
-   {
-    "date": "2026-12-27",
-    "page_views": 10,
-    "visits": 10
-   },
-   {
-    "date": "2026-12-28",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-29",
-    "page_views": 40,
-    "visits": 40
-   },
-   {
-    "date": "2026-12-30",
-    "page_views": 70,
-    "visits": 70
-   }
-  ],
+  "by_day": [],
   "top_pages": [
    {
     "requestPath": "/",
@@ -212,18 +71,18 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/",
+    "requestPath": "/news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 310
+    "page_views": 320
    },
    {
     "countryName": "SG",
@@ -265,7 +124,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 1110
+    "page_views": 1120
    },
    {
     "refererHost": "datagovernancesignal.com",
