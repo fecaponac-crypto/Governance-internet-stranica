@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-30T23:39:51Z",
+ "updated": "2026-12-31T00:17:37Z",
  "portal": {
   "published_total": 322,
   "published_this_month": 142,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 816,
-  "runs": 314,
-  "runs_with_failed_sources": 211,
+  "runs": 315,
+  "runs_with_failed_sources": 212,
   "triage_decisions": {
    "skipped": 621,
    "drafted": 150,
@@ -200,6 +200,10 @@
     "page_views": 40
    },
    {
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
+   },
+   {
     "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
     "page_views": 30
    },
@@ -208,15 +212,11 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/garante-fines-four-firms-120-000-over-marketing-emails-sent-using-thir/",
+    "requestPath": "/news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/",
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    }
   ],
@@ -226,11 +226,11 @@
     "page_views": 310
    },
    {
-    "countryName": "CN",
+    "countryName": "SG",
     "page_views": 160
    },
    {
-    "countryName": "SG",
+    "countryName": "CN",
     "page_views": 160
    },
    {
