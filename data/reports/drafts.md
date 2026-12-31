@@ -1,18 +1,18 @@
 # Drafts report
 
-Last run: **2026-12-31T17:15:13Z** · candidates 4 · scored 4 · selected 1 · drafted 1 · failed 0 · queued for next run 0
+Last run: **2026-12-31T17:40:46Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$34.66** of $45 budget (665 calls)
 
 ## This run
 
-- ℹ️ not fact-checked **Google says attacker used employee credential to copy code of two Gemini 4 models from a test environment** — importance 3 · primary source found · https://github.com/fecaponac-crypto/Governance-internet-stranica/pull/359
+_No drafts this run._
 
 ## Recently skipped by triage
 
-- (1) Forward-looking blog prediction about AI-assisted attacks; generic commentary without a concrete new development.
-- (2) Law-firm analysis of wiretap/website tracking litigation with practical implications for privacy teams; mostly commentary but offers usable framing on consent and third-party data flows.
 - (1) Generic PCI DSS explainer and how-to on assessments; not news.
+- (2) Law-firm analysis of wiretap/website tracking litigation with practical implications for privacy teams; mostly commentary but offers usable framing on consent and third-party data flows.
+- (1) Forward-looking blog prediction about AI-assisted attacks; generic commentary without a concrete new development.
 - (1) How-to listicle on AI agent accuracy in analytics with no excerpt or concrete governance news; generic guidance at most 1-2.
 - (1) Interview-style thought piece on defensible data access with no concrete news event, decision or new guidance; generic commentary with no usable detail in the excerpt.
 - (1) Congressional hearing scheduling; no concrete governance consequence yet and not a formal legislative step.

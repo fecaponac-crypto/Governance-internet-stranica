@@ -1,20 +1,20 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T17:15:42Z",
+ "updated": "2026-12-31T17:40:48Z",
  "portal": {
-  "published_total": 322,
-  "published_this_month": 142,
+  "published_total": 323,
+  "published_this_month": 143,
   "published_this_month_by_importance": {
+   "2": 17,
    "3": 92,
-   "4": 33,
-   "2": 17
+   "4": 34
   },
   "sample_articles": 0
  },
  "pipeline": {
   "items_collected": 827,
-  "runs": 322,
-  "runs_with_failed_sources": 219,
+  "runs": 323,
+  "runs_with_failed_sources": 220,
   "triage_decisions": {
    "skipped": 631,
    "drafted": 151,
@@ -26,15 +26,15 @@
   "sources_failing_now": 2
  },
  "editor": {
-  "drafts_published": 141,
+  "drafts_published": 142,
   "drafts_rejected": 9
  },
  "newsletter": {
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1100,
-  "visits": 1000,
+  "page_views": 1230,
+  "visits": 1170,
   "bots_excluded": true,
   "by_day": [
    {
@@ -209,19 +209,19 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
-    "page_views": 30
-   },
-   {
     "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
     "page_views": 30
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/mexico-decree-requires-platforms-to-verify-age-set-strict-defaults-and/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/italy-s-garante-fines-trovanumeri-com-70-000-for-publishing-names-addr/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 20
    }
   ],

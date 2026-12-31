@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2026-12-31T17:15:00Z** · sources checked: 81 · failed: 2 · new items this run: 4
+Last run: **2026-12-31T17:40:33Z** · sources checked: 81 · failed: 2 · new items this run: 0
 
-## New items, last 48 hours (25)
+## New items, last 48 hours (21)
 
 ### High priority sources
 
@@ -25,10 +25,6 @@ Last run: **2026-12-31T17:15:00Z** · sources checked: 81 · failed: 2 · new it
 | 2026-12-30 | CDO Magazine | [Digital Transformation Let the Operating Model Set the Pace: James Guidry’s AI Leadership Perspective at InPwr](https://www.cdomagazine.tech/digital-transformation/let-the-operating-model-set-the-pace-james-guidrys-ai-leadership-perspective-at-inpwr) |
 | 2026-12-30 | DATAVERSITY | [Should Enterprises Be Allowing Their AI Agents to Act Without Human Intervention?](https://www.dataversity.net/articles/should-enterprises-be-allowing-their-ai-agents-to-act-without-human-intervention/) |
 | 2026-12-29 | Alation Blog | [December 29, 2026 AI Governance Best Practices: A Framework for Data Leaders [2027] Retrofitting AI governance leads to costly errors. Discover the framework mature enterprises use to outperform peers. Read More](https://www.alation.com/blog/ai-governance-best-practices-framework-data-leaders/) |
-| 2026-12-29 | CDO Magazine | [Artificial Intelligence Anomali Survey Finds AI Taking Greater Decision Authority in High-Impact Security Incidents](https://www.cdomagazine.tech/aiml/anomali-survey-finds-ai-taking-greater-decision-authority-in-high-impact-security-incidents) |
-| 2026-12-29 | CDO Magazine | [Artificial Intelligence Google Adds Gemini Safeguards to Prevent AI-Assisted Attacks on Cryptography](https://www.cdomagazine.tech/aiml/google-adds-gemini-safeguards-to-prevent-ai-assisted-attacks-on-cryptography) |
-| 2026-12-29 | CDO Magazine | [US Federal News Bureau Trump to Let AI Chip Export-Control Bill Become Law Without His Signature](https://www.cdomagazine.tech/us-federal-news-bureau/trump-to-let-ai-chip-export-control-bill-become-law-without-his-signature) |
-| 2026-12-29 | Collibra Blog | [Top 10 critical cross-industry requirements for governing AI agents in 2027](https://www.collibra.com/blog/top-10-critical-requirements-for-governing-ai-agents-across-industries-in-2027) |
 
 ### Low priority sources
 
@@ -48,8 +44,8 @@ Last run: **2026-12-31T17:15:00Z** · sources checked: 81 · failed: 2 · new it
 
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 195× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 91× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 196× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 92× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
