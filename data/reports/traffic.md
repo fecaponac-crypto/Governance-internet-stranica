@@ -1,6 +1,6 @@
 # Traffic — 2026-12
 
-Updated 2026-12-31T06:17:45Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-31T06:28:03Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
 **1160 visits · 1220 page views** this month (bots excluded)
 
@@ -45,20 +45,20 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/ — 50
 - /review/2026-12/ — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
-- /news/gartner-survey-finds-41-of-organisations-have-a-formal-ai-governance-f/ — 20
-- /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
+- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
+- /news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/ — 20
 
 ## Countries
 
 - US — 320
-- SG — 160
 - CN — 160
+- SG — 160
 - JP — 50
-- AE — 40
 - DE — 40
+- AE — 40
 - NL — 40
 - PE — 40
 - ID — 40

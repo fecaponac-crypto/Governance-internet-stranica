@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T06:17:45Z",
+ "updated": "2026-12-31T06:28:03Z",
  "portal": {
   "published_total": 322,
   "published_this_month": 142,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 816,
-  "runs": 317,
-  "runs_with_failed_sources": 214,
+  "runs": 318,
+  "runs_with_failed_sources": 215,
   "triage_decisions": {
    "skipped": 621,
    "drafted": 150,
@@ -205,6 +205,10 @@
     "page_views": 40
    },
    {
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
+   },
+   {
     "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
     "page_views": 30
    },
@@ -213,15 +217,11 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 30
-   },
-   {
-    "requestPath": "/news/gartner-survey-finds-41-of-organisations-have-a-formal-ai-governance-f/",
+    "requestPath": "/news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/",
     "page_views": 20
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/",
     "page_views": 20
    }
   ],
@@ -231,11 +231,11 @@
     "page_views": 320
    },
    {
-    "countryName": "SG",
+    "countryName": "CN",
     "page_views": 160
    },
    {
-    "countryName": "CN",
+    "countryName": "SG",
     "page_views": 160
    },
    {
@@ -243,11 +243,11 @@
     "page_views": 50
    },
    {
-    "countryName": "AE",
+    "countryName": "DE",
     "page_views": 40
    },
    {
-    "countryName": "DE",
+    "countryName": "AE",
     "page_views": 40
    },
    {
