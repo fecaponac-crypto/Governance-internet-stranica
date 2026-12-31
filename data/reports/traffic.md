@@ -1,10 +1,42 @@
 # Traffic — 2026-12
 
-Updated 2026-12-31T03:17:57Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2026-12-31T06:17:45Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**900 visits · 1000 page views** this month (bots excluded)
+**1160 visits · 1220 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
+
+| Day | Visits | Page views |
+|---|---:|---:|
+| 2026-12-01 | 40 | 40 |
+| 2026-12-03 | 20 | 20 |
+| 2026-12-04 | 60 | 60 |
+| 2026-12-05 | 20 | 20 |
+| 2026-12-06 | 20 | 20 |
+| 2026-12-07 | 70 | 70 |
+| 2026-12-08 | 50 | 50 |
+| 2026-12-09 | 30 | 30 |
+| 2026-12-10 | 20 | 20 |
+| 2026-12-12 | 20 | 20 |
+| 2026-12-13 | 20 | 20 |
+| 2026-12-14 | 50 | 80 |
+| 2026-12-15 | 30 | 30 |
+| 2026-12-16 | 10 | 20 |
+| 2026-12-17 | 40 | 40 |
+| 2026-12-18 | 50 | 50 |
+| 2026-12-19 | 20 | 20 |
+| 2026-12-20 | 30 | 30 |
+| 2026-12-21 | 60 | 70 |
+| 2026-12-22 | 50 | 60 |
+| 2026-12-23 | 150 | 150 |
+| 2026-12-24 | 60 | 60 |
+| 2026-12-25 | 20 | 20 |
+| 2026-12-26 | 30 | 30 |
+| 2026-12-27 | 10 | 10 |
+| 2026-12-28 | 40 | 40 |
+| 2026-12-29 | 40 | 40 |
+| 2026-12-30 | 70 | 70 |
+| 2026-12-31 | 30 | 30 |
 
 ## Top pages
 
@@ -13,10 +45,10 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - /news/ — 50
 - /review/2026-12/ — 40
 - /news/algorithmwatch-study-proposes-public-credit-data-pool-to-break-schufa/ — 40
-- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
 - /news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/ — 30
 - /news/microsoft-to-retire-purview-data-governance-ending-support-on-12-novem/ — 30
-- /news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/ — 20
+- /news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/ — 30
+- /news/gartner-survey-finds-41-of-organisations-have-a-formal-ai-governance-f/ — 20
 - /news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/ — 20
 
 ## Countries
@@ -25,15 +57,15 @@ _Cloudflare samples page loads, so figures are estimates rounded to tens._
 - SG — 160
 - CN — 160
 - JP — 50
+- AE — 40
 - DE — 40
 - NL — 40
-- FR — 40
 - PE — 40
-- ES — 30
-- BR — 30
+- ID — 40
+- FR — 40
 
 ## Referrers
 
-- (direct) — 1120
+- (direct) — 1140
 - datagovernancesignal.com — 60
 - www.aocr.org — 20

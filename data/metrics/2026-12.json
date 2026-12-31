@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "updated": "2026-12-31T03:17:57Z",
+ "updated": "2026-12-31T06:17:45Z",
  "portal": {
   "published_total": 322,
   "published_this_month": 142,
@@ -13,8 +13,8 @@
  },
  "pipeline": {
   "items_collected": 816,
-  "runs": 316,
-  "runs_with_failed_sources": 213,
+  "runs": 317,
+  "runs_with_failed_sources": 214,
   "triage_decisions": {
    "skipped": 621,
    "drafted": 150,
@@ -33,10 +33,156 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1000,
-  "visits": 900,
+  "page_views": 1220,
+  "visits": 1160,
   "bots_excluded": true,
-  "by_day": [],
+  "by_day": [
+   {
+    "date": "2026-12-01",
+    "page_views": 40,
+    "visits": 40
+   },
+   {
+    "date": "2026-12-03",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-04",
+    "page_views": 60,
+    "visits": 60
+   },
+   {
+    "date": "2026-12-05",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-06",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-07",
+    "page_views": 70,
+    "visits": 70
+   },
+   {
+    "date": "2026-12-08",
+    "page_views": 50,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-09",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-10",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-12",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-13",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-14",
+    "page_views": 80,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-15",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-16",
+    "page_views": 20,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-17",
+    "page_views": 40,
+    "visits": 40
+   },
+   {
+    "date": "2026-12-18",
+    "page_views": 50,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-19",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-20",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-21",
+    "page_views": 70,
+    "visits": 60
+   },
+   {
+    "date": "2026-12-22",
+    "page_views": 60,
+    "visits": 50
+   },
+   {
+    "date": "2026-12-23",
+    "page_views": 150,
+    "visits": 150
+   },
+   {
+    "date": "2026-12-24",
+    "page_views": 60,
+    "visits": 60
+   },
+   {
+    "date": "2026-12-25",
+    "page_views": 20,
+    "visits": 20
+   },
+   {
+    "date": "2026-12-26",
+    "page_views": 30,
+    "visits": 30
+   },
+   {
+    "date": "2026-12-27",
+    "page_views": 10,
+    "visits": 10
+   },
+   {
+    "date": "2026-12-28",
+    "page_views": 40,
+    "visits": 40
+   },
+   {
+    "date": "2026-12-29",
+    "page_views": 40,
+    "visits": 40
+   },
+   {
+    "date": "2026-12-30",
+    "page_views": 70,
+    "visits": 70
+   },
+   {
+    "date": "2026-12-31",
+    "page_views": 30,
+    "visits": 30
+   }
+  ],
   "top_pages": [
    {
     "requestPath": "/",
@@ -59,10 +205,6 @@
     "page_views": 40
    },
    {
-    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
-    "page_views": 30
-   },
-   {
     "requestPath": "/news/california-attorney-general-sues-openai-over-ai-agents-that-allegedly/",
     "page_views": 30
    },
@@ -71,7 +213,11 @@
     "page_views": 30
    },
    {
-    "requestPath": "/news/spain-s-aepd-sets-out-eight-security-measures-as-breach-notifications/",
+    "requestPath": "/news/spain-s-aepd-opens-more-than-13-500-decisions-and-legal-reports-for-bu/",
+    "page_views": 30
+   },
+   {
+    "requestPath": "/news/gartner-survey-finds-41-of-organisations-have-a-formal-ai-governance-f/",
     "page_views": 20
    },
    {
@@ -97,6 +243,10 @@
     "page_views": 50
    },
    {
+    "countryName": "AE",
+    "page_views": 40
+   },
+   {
     "countryName": "DE",
     "page_views": 40
    },
@@ -105,26 +255,22 @@
     "page_views": 40
    },
    {
-    "countryName": "FR",
-    "page_views": 40
-   },
-   {
     "countryName": "PE",
     "page_views": 40
    },
    {
-    "countryName": "ES",
-    "page_views": 30
+    "countryName": "ID",
+    "page_views": 40
    },
    {
-    "countryName": "BR",
-    "page_views": 30
+    "countryName": "FR",
+    "page_views": 40
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 1120
+    "page_views": 1140
    },
    {
     "refererHost": "datagovernancesignal.com",

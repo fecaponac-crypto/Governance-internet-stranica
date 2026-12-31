@@ -1,7 +1,27 @@
 Data Governance Signal — week 24 Dec – 30 Dec 2026
 
-Visits:      0  (-100% on the week before: 300)
-Page views:  0  (-100% on the week before: 320)
+Visits:      262  (-34% on the week before: 400)
+Page views:  262  (-38% on the week before: 420)
+
+Most read:
+    29  /news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/
+    19  /news/
+    16  /news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/
+    14  /
+    10  /news/yale-new-haven-health-to-pay-7m-to-three-us-states-after-mfa-lapse-led/
+
+Countries:
+    66  US
+    31  CN
+    28  SG
+    16  AE
+    12  CO
+
+Where visitors came from:
+   258  (direct)
+     2  chatgpt.com
+     1  go.bsky.app
+     1  www.perplexity.ai
 
 Published this week: 20 stories
   - AdvancedMD outage leaves US medical practices without patient records for days
