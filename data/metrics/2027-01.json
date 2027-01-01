@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T00:17:44Z",
+ "updated": "2027-01-01T03:17:37Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 0,
-  "runs": 1,
-  "runs_with_failed_sources": 1,
+  "runs": 2,
+  "runs_with_failed_sources": 2,
   "triage_decisions": {},
   "ai_spend_usd": 0.0,
   "sources_active": 81,
@@ -24,34 +24,42 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 1,
-  "visits": 1,
+  "page_views": 0,
+  "visits": 0,
   "bots_excluded": true,
-  "by_day": [
-   {
-    "date": "2027-01-01",
-    "page_views": 1,
-    "visits": 1
-   }
-  ],
+  "by_day": [],
   "top_pages": [
+   {
+    "requestPath": "/monday-signal/2026-12-21/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/category",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/calprivacy-raises-ccpa-revenue-threshold-to-28-49m-and-lifts-fines-for/",
+    "page_views": 1
+   },
    {
     "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
     "page_views": 1
-   }
-  ],
-  "countries": [
+   },
    {
-    "countryName": "HK",
+    "requestPath": "/institutions/datatilsynet-no/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/agledger-founder-argues-ai-act-omnibus-delayed-article-12-logging-duty/",
     "page_views": 1
    }
   ],
-  "referrers": [
-   {
-    "refererHost": "(direct)",
-    "page_views": 1
-   }
-  ]
+  "countries": [],
+  "referrers": []
  },
  "feedback": null
 }
