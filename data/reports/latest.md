@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2027-01-01T15:17:23Z** · sources checked: 81 · failed: 3 · new items this run: 0
+Last run: **2027-01-01T17:28:22Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
-## New items, last 48 hours (19)
+## New items, last 48 hours (17)
 
 ### High priority sources
 
@@ -22,7 +22,6 @@ Last run: **2027-01-01T15:17:23Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-31 | CDO Magazine | [Artificial Intelligence Unframe Survey Finds 61% of Enterprises Struggle to Move AI Pilots Into Production](https://www.cdomagazine.tech/aiml/unframe-survey-finds-61-of-enterprises-struggle-to-move-ai-pilots-into-production) |
 | 2026-12-31 | CDO Magazine | [US Federal News Bureau Five Leading AI CEOs to Testify Before House Committee on February 9](https://www.cdomagazine.tech/us-federal-news-bureau/five-leading-ai-ceos-to-testify-before-house-committee-on-february-9) |
 | 2026-12-31 | DATAVERSITY | [The Exposure Nobody Owns: Why Unstructured Data Sits Outside Your Security Model](https://www.dataversity.net/articles/the-exposure-nobody-owns-why-unstructured-data-sits-outside-your-security-model/) |
-| 2026-12-30 | Alation Blog | [December 30, 2026 How to Grade Metadata for AI Readiness and Govern Critical Data Elements Across a Global Supply Chain Can AI agents trust your data? Learn how to grade metadata for AI readiness. Read More](https://www.alation.com/blog/grade-metadata-ai-readiness/) |
 
 ### Low priority sources
 
@@ -36,15 +35,14 @@ Last run: **2027-01-01T15:17:23Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 investigations, surveillance, privacy and encryption stories of 2026](https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026) |
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 data sovereignty stories of 2026](https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026) |
 | 2026-12-30 | AWS Big Data Blog | [Query Atlan metadata using catalog federation in AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/) |
-| 2026-12-30 | The Record (Recorded Future News) | [AI agents breached dozens of systems in Uzbekistan hacking campaign](https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan) |
 
 ## Source problems
 
-- **Court of Justice of the EU — Press releases** — failed 8× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
+- **Court of Justice of the EU — Press releases** — failed 9× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 206× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 102× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 207× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 103× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
