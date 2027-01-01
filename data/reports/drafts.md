@@ -1,8 +1,8 @@
 # Drafts report
 
-Last run: **2027-01-01T06:59:15Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2027-01-01T09:17:40Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
-AI spend this month: **$0.00** of $45 budget (0 calls)
+AI spend this month: **$0.00** of $45 budget (1 calls)
 
 ## This run
 
@@ -10,6 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
+- (3) Same story as existing article on US cyber agencies urging faster post-quantum cryptography migration after frontier AI advances.
+- (2) Survey finding that AI governance lags enterprise adoption; relevant research with a governance angle, modest importance.
 - (1) Vendor product marketing for a cybersecurity model launch with no data governance angle; vendor blog promotion rather than a genuine governance-relevant launch.
 - (1) Generic trend predictions roundup with no concrete governance development or news event.
 - (1) Generic PCI DSS explainer and how-to on assessments; not news.
@@ -23,5 +25,3 @@ _No drafts this run._
 - (2) Survey on enterprises struggling to move AI pilots to production; governance-adjacent market research with limited practitioner action.
 - (2) Practical piece on governing unstructured data security; specialist media, but generic opinion with limited actionable guidance.
 - (2) AWS technical guidance on querying Atlan-registered metadata via Glue catalog federation; practical catalogue interoperability but largely vendor how-to content.
-- (1) Vendor blog post with how-to framing and marketing tone; not a genuine launch, acquisition or research finding.
-- (1) Executive hiring and leadership moves news with no data governance angle.
