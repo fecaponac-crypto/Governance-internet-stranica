@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T03:17:37Z",
+ "updated": "2027-01-01T06:17:35Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 0,
-  "runs": 2,
-  "runs_with_failed_sources": 2,
+  "runs": 3,
+  "runs_with_failed_sources": 3,
   "triage_decisions": {},
   "ai_spend_usd": 0.0,
   "sources_active": 81,
@@ -24,21 +24,35 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 0,
-  "visits": 0,
+  "page_views": 15,
+  "visits": 15,
   "bots_excluded": true,
-  "by_day": [],
+  "by_day": [
+   {
+    "date": "2027-01-01",
+    "page_views": 15,
+    "visits": 15
+   }
+  ],
   "top_pages": [
+   {
+    "requestPath": "/",
+    "page_views": 6
+   },
+   {
+    "requestPath": "/category",
+    "page_views": 2
+   },
    {
     "requestPath": "/monday-signal/2026-12-21/",
     "page_views": 1
    },
    {
-    "requestPath": "/category",
+    "requestPath": "/news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/",
     "page_views": 1
    },
    {
-    "requestPath": "/news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/",
+    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
     "page_views": 1
    },
    {
@@ -58,8 +72,46 @@
     "page_views": 1
    }
   ],
-  "countries": [],
-  "referrers": []
+  "countries": [
+   {
+    "countryName": "US",
+    "page_views": 7
+   },
+   {
+    "countryName": "CN",
+    "page_views": 2
+   },
+   {
+    "countryName": "GB",
+    "page_views": 1
+   },
+   {
+    "countryName": "BR",
+    "page_views": 1
+   },
+   {
+    "countryName": "HK",
+    "page_views": 1
+   },
+   {
+    "countryName": "AE",
+    "page_views": 1
+   },
+   {
+    "countryName": "SG",
+    "page_views": 1
+   },
+   {
+    "countryName": "NL",
+    "page_views": 1
+   }
+  ],
+  "referrers": [
+   {
+    "refererHost": "(direct)",
+    "page_views": 15
+   }
+  ]
  },
  "feedback": null
 }

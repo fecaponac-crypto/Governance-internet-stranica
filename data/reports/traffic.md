@@ -1,17 +1,38 @@
 # Traffic — 2027-01
 
-Updated 2027-01-01T03:17:37Z · source: Cloudflare Web Analytics (browsers only, no cookies)
+Updated 2027-01-01T06:17:35Z · source: Cloudflare Web Analytics (browsers only, no cookies)
 
-**0 visits · 0 page views** this month (bots excluded)
+**15 visits · 15 page views** this month (bots excluded)
 
 _Cloudflare samples page loads, so figures are estimates rounded to tens._
 
+| Day | Visits | Page views |
+|---|---:|---:|
+| 2027-01-01 | 15 | 15 |
+
 ## Top pages
 
+- / — 6
+- /category — 2
 - /monday-signal/2026-12-21/ — 1
-- /category — 1
 - /news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/ — 1
+- /news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/ — 1
 - /news/calprivacy-raises-ccpa-revenue-threshold-to-28-49m-and-lifts-fines-for/ — 1
 - /news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/ — 1
 - /institutions/datatilsynet-no/ — 1
 - /news/agledger-founder-argues-ai-act-omnibus-delayed-article-12-logging-duty/ — 1
+
+## Countries
+
+- US — 7
+- CN — 2
+- GB — 1
+- BR — 1
+- HK — 1
+- AE — 1
+- SG — 1
+- NL — 1
+
+## Referrers
+
+- (direct) — 15
