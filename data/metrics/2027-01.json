@@ -1,0 +1,57 @@
+{
+ "month": "2027-01",
+ "updated": "2027-01-01T00:17:44Z",
+ "portal": {
+  "published_total": 323,
+  "published_this_month": 0,
+  "published_this_month_by_importance": {},
+  "sample_articles": 0
+ },
+ "pipeline": {
+  "items_collected": 0,
+  "runs": 1,
+  "runs_with_failed_sources": 1,
+  "triage_decisions": {},
+  "ai_spend_usd": 0.0,
+  "sources_active": 81,
+  "sources_failing_now": 3
+ },
+ "editor": {
+  "drafts_published": 0,
+  "drafts_rejected": 0
+ },
+ "newsletter": {
+  "confirmed_subscribers": 1
+ },
+ "web": {
+  "page_views": 1,
+  "visits": 1,
+  "bots_excluded": true,
+  "by_day": [
+   {
+    "date": "2027-01-01",
+    "page_views": 1,
+    "visits": 1
+   }
+  ],
+  "top_pages": [
+   {
+    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
+    "page_views": 1
+   }
+  ],
+  "countries": [
+   {
+    "countryName": "HK",
+    "page_views": 1
+   }
+  ],
+  "referrers": [
+   {
+    "refererHost": "(direct)",
+    "page_views": 1
+   }
+  ]
+ },
+ "feedback": null
+}
