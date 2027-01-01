@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T18:17:41Z",
+ "updated": "2027-01-01T21:17:38Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 2,
-  "runs": 9,
-  "runs_with_failed_sources": 9,
+  "runs": 10,
+  "runs_with_failed_sources": 10,
   "triage_decisions": {
    "skipped": 2
   },
@@ -26,20 +26,20 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 35,
-  "visits": 35,
+  "page_views": 38,
+  "visits": 38,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2027-01-01",
-    "page_views": 35,
-    "visits": 35
+    "page_views": 38,
+    "visits": 38
    }
   ],
   "top_pages": [
    {
     "requestPath": "/",
-    "page_views": 16
+    "page_views": 17
    },
    {
     "requestPath": "/category",
@@ -50,11 +50,19 @@
     "page_views": 2
    },
    {
+    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
+    "page_views": 1
+   },
+   {
     "requestPath": "/news/agledger-founder-argues-ai-act-omnibus-delayed-article-12-logging-duty/",
     "page_views": 1
    },
    {
-    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
+    "requestPath": "/news/german-state-data-protection-authorities-comment-on-revised-draft-of-f/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/ftc-and-five-states-agree-27-5m-settlement-with-rocket-money-over-savi/",
     "page_views": 1
    },
    {
@@ -62,53 +70,45 @@
     "page_views": 1
    },
    {
-    "requestPath": "/news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/",
+    "requestPath": "/news/ai-developers-reportedly-work-with-white-house-on-industry-incident-re/",
     "page_views": 1
    },
    {
     "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/institutions/datatilsynet-no/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/ftc-and-five-states-agree-27-5m-settlement-with-rocket-money-over-savi/",
     "page_views": 1
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 16
+    "page_views": 17
    },
    {
     "countryName": "NL",
-    "page_views": 4
+    "page_views": 5
    },
    {
     "countryName": "SG",
     "page_views": 3
    },
    {
-    "countryName": "JP",
-    "page_views": 2
-   },
-   {
     "countryName": "CN",
-    "page_views": 2
+    "page_views": 3
    },
    {
     "countryName": "DE",
     "page_views": 2
    },
    {
-    "countryName": "BR",
+    "countryName": "JP",
+    "page_views": 2
+   },
+   {
+    "countryName": "GB",
     "page_views": 1
    },
    {
-    "countryName": "SE",
+    "countryName": "BR",
     "page_views": 1
    },
    {
@@ -123,7 +123,7 @@
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 35
+    "page_views": 38
    }
   ]
  },

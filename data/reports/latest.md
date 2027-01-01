@@ -1,14 +1,8 @@
 # Inflow report
 
-Last run: **2027-01-01T18:17:25Z** · sources checked: 81 · failed: 3 · new items this run: 0
+Last run: **2027-01-01T21:17:23Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
-## New items, last 48 hours (17)
-
-### High priority sources
-
-| Date | Source | Title |
-|---|---|---|
-| 2026-12-30 | Garante per la protezione dei dati personali (Italy) | [Impennata di data breach negli ultimi due mesi in Italia. Oltre 2.800 casi segnalati al Garante dal 1° novembre ad oggi](https://www.garanteprivacy.it/web/guest/home/docweb/-/docweb-display/docweb/10343681) |
+## New items, last 48 hours (15)
 
 ### Medium priority sources
 
@@ -34,15 +28,14 @@ Last run: **2027-01-01T18:17:25Z** · sources checked: 81 · failed: 3 · new it
 | 2026-12-31 | Data Privacy + Cybersecurity Insider (Robinson+Cole) | [Privacy Tip #522 – Google Gemini + Carbon Code Stolen by Hackers](https://www.dataprivacyandsecurityinsider.com/2026/12/privacy-tip-522-google-gemini-carbon-code-stolen-by-hackers/) |
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 investigations, surveillance, privacy and encryption stories of 2026](https://www.computerweekly.com/news/366655489/Top-10-investigations-surveillance-privacy-and-encryption-stories-of-2026) |
 | 2026-12-31 | Computer Weekly — IT security | [Top 10 data sovereignty stories of 2026](https://www.computerweekly.com/news/366655756/Top-10-data-sovereignty-stories-of-2026) |
-| 2026-12-30 | AWS Big Data Blog | [Query Atlan metadata using catalog federation in AWS Glue Data Catalog](https://aws.amazon.com/blogs/big-data/query-atlan-metadata-using-catalog-federation-in-aws-glue-data-catalog/) |
 
 ## Source problems
 
-- **Court of Justice of the EU — Press releases** — failed 10× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
+- **Court of Justice of the EU — Press releases** — failed 11× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 208× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 104× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 209× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 105× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 
