@@ -1,7 +1,7 @@
 Data Governance Signal — week 25 Dec – 31 Dec 2026
 
-Visits:      299  (-29% on the week before: 420)
-Page views:  301  (-32% on the week before: 440)
+Visits:      250  (-40% on the week before: 420)
+Page views:  250  (-43% on the week before: 440)
 
 Most read:
     37  /news/spain-s-aepd-sets-out-its-smart-glasses-position-after-amsterdam-court/
@@ -16,12 +16,6 @@ Countries:
     27  CN
     18  AE
     14  CO
-
-Where visitors came from:
-   296  (direct)
-     2  datagovernancesignal.com
-     2  chatgpt.com
-     1  go.bsky.app
 
 Published this week: 16 stories
   - Eight AI developers commit to minimum internal safety controls by 31 January 2027 under White House Accord

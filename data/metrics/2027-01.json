@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T09:17:45Z",
+ "updated": "2027-01-01T12:17:36Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 2,
-  "runs": 5,
-  "runs_with_failed_sources": 5,
+  "runs": 6,
+  "runs_with_failed_sources": 6,
   "triage_decisions": {
    "skipped": 2
   },
@@ -26,89 +26,57 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 22,
-  "visits": 22,
+  "page_views": 35,
+  "visits": 35,
   "bots_excluded": true,
   "by_day": [
    {
     "date": "2027-01-01",
-    "page_views": 22,
-    "visits": 22
+    "page_views": 35,
+    "visits": 35
    }
   ],
   "top_pages": [
    {
-    "requestPath": "/",
+    "requestPath": "/news/cnil-seeks-feedback-from-senders-and-vendors-on-its-email-tracking-pix/",
     "page_views": 10
    },
    {
-    "requestPath": "/category",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/agledger-founder-argues-ai-act-omnibus-delayed-article-12-logging-duty/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/institutions/datatilsynet-no/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/cnil-seeks-feedback-from-senders-and-vendors-on-its-email-tracking-pix/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/calprivacy-raises-ccpa-revenue-threshold-to-28-49m-and-lifts-fines-for/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/",
-    "page_views": 1
-   },
-   {
-    "requestPath": "/news/calprivacy-publishes-checklist-of-key-ccpa-risk-assessment-requirement/",
-    "page_views": 1
+    "requestPath": "/",
+    "page_views": 10
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 10
+    "page_views": 16
    },
    {
-    "countryName": "CN",
-    "page_views": 2
+    "countryName": "NL",
+    "page_views": 4
+   },
+   {
+    "countryName": "SG",
+    "page_views": 3
    },
    {
     "countryName": "JP",
     "page_views": 2
    },
    {
-    "countryName": "SG",
+    "countryName": "CN",
     "page_views": 2
    },
    {
     "countryName": "DE",
-    "page_views": 1
-   },
-   {
-    "countryName": "GB",
-    "page_views": 1
+    "page_views": 2
    },
    {
     "countryName": "BR",
     "page_views": 1
    },
    {
-    "countryName": "HK",
+    "countryName": "SE",
     "page_views": 1
    },
    {
@@ -116,14 +84,14 @@
     "page_views": 1
    },
    {
-    "countryName": "NL",
+    "countryName": "SY",
     "page_views": 1
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 22
+    "page_views": 35
    }
   ]
  },

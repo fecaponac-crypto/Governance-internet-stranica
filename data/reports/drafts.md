@@ -1,6 +1,6 @@
 # Drafts report
 
-Last run: **2027-01-01T09:17:40Z** · candidates 2 · scored 2 · selected 0 · drafted 0 · failed 0 · queued for next run 0
+Last run: **2027-01-01T12:17:35Z** · candidates 0 · scored 0 · selected 0 · drafted 0 · failed 0 · queued for next run 0
 
 AI spend this month: **$0.00** of $45 budget (1 calls)
 
@@ -10,8 +10,8 @@ _No drafts this run._
 
 ## Recently skipped by triage
 
-- (3) Same story as existing article on US cyber agencies urging faster post-quantum cryptography migration after frontier AI advances.
 - (2) Survey finding that AI governance lags enterprise adoption; relevant research with a governance angle, modest importance.
+- (3) Same story as existing article on US cyber agencies urging faster post-quantum cryptography migration after frontier AI advances.
 - (1) Vendor product marketing for a cybersecurity model launch with no data governance angle; vendor blog promotion rather than a genuine governance-relevant launch.
 - (1) Generic trend predictions roundup with no concrete governance development or news event.
 - (1) Generic PCI DSS explainer and how-to on assessments; not news.
