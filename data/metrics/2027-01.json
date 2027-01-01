@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T06:17:35Z",
+ "updated": "2027-01-01T06:59:17Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 0,
-  "runs": 3,
-  "runs_with_failed_sources": 3,
+  "runs": 4,
+  "runs_with_failed_sources": 4,
   "triage_decisions": {},
   "ai_spend_usd": 0.0,
   "sources_active": 81,
