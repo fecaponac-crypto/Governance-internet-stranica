@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-01T12:17:36Z",
+ "updated": "2027-01-01T15:17:37Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 2,
-  "runs": 6,
-  "runs_with_failed_sources": 6,
+  "runs": 7,
+  "runs_with_failed_sources": 7,
   "triage_decisions": {
    "skipped": 2
   },
@@ -38,12 +38,44 @@
   ],
   "top_pages": [
    {
-    "requestPath": "/news/cnil-seeks-feedback-from-senders-and-vendors-on-its-email-tracking-pix/",
-    "page_views": 10
+    "requestPath": "/",
+    "page_views": 16
    },
    {
-    "requestPath": "/",
-    "page_views": 10
+    "requestPath": "/category",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/review/2026-12/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/agledger-founder-argues-ai-act-omnibus-delayed-article-12-logging-duty/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/calprivacy-raises-ccpa-revenue-threshold-to-28-49m-and-lifts-fines-for/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/ai-firm-says-22-us-air-force-iron-bank-container-images-depend-on-code/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/institutions/datatilsynet-no/",
+    "page_views": 1
+   },
+   {
+    "requestPath": "/news/ftc-and-five-states-agree-27-5m-settlement-with-rocket-money-over-savi/",
+    "page_views": 1
    }
   ],
   "countries": [
