@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-02T15:17:40Z",
+ "updated": "2027-01-02T16:19:10Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 2,
-  "runs": 18,
-  "runs_with_failed_sources": 18,
+  "runs": 19,
+  "runs_with_failed_sources": 19,
   "triage_decisions": {
    "skipped": 2
   },
@@ -26,8 +26,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 77,
-  "visits": 77,
+  "page_views": 79,
+  "visits": 79,
   "bots_excluded": true,
   "by_day": [
    {
@@ -37,8 +37,8 @@
    },
    {
     "date": "2027-01-02",
-    "page_views": 34,
-    "visits": 34
+    "page_views": 36,
+    "visits": 36
    }
   ],
   "top_pages": [
@@ -47,15 +47,19 @@
     "page_views": 19
    },
    {
-    "requestPath": "/news/international-bancshares-discloses-theft-of-texas-bank-customers-socia/",
-    "page_views": 3
-   },
-   {
     "requestPath": "/news/meta-drops-challenge-to-garante-s-25m-gdpr-fine-over-2022-italian-elec/",
     "page_views": 3
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "requestPath": "/news/international-bancshares-discloses-theft-of-texas-bank-customers-socia/",
+    "page_views": 3
+   },
+   {
+    "requestPath": "/institutions/datatilsynet-no/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
     "page_views": 2
    },
    {
@@ -63,7 +67,7 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 2
    },
    {
@@ -75,11 +79,7 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/sweden-s-imy-opens-review-of-police-use-of-dna-based-genealogy-databas/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots/",
+    "requestPath": "/category",
     "page_views": 2
    }
   ],
@@ -90,7 +90,7 @@
    },
    {
     "countryName": "CN",
-    "page_views": 10
+    "page_views": 11
    },
    {
     "countryName": "SG",
@@ -105,11 +105,11 @@
     "page_views": 5
    },
    {
-    "countryName": "JP",
-    "page_views": 3
+    "countryName": "GB",
+    "page_views": 4
    },
    {
-    "countryName": "GB",
+    "countryName": "JP",
     "page_views": 3
    },
    {
@@ -125,7 +125,16 @@
     "page_views": 1
    }
   ],
-  "referrers": []
+  "referrers": [
+   {
+    "refererHost": "(direct)",
+    "page_views": 78
+   },
+   {
+    "refererHost": "go.bsky.app",
+    "page_views": 1
+   }
+  ]
  },
  "feedback": null
 }
