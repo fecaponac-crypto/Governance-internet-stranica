@@ -1,8 +1,8 @@
 # Inflow report
 
-Last run: **2027-01-02T12:17:24Z** · sources checked: 81 · failed: 3 · new items this run: 0
+Last run: **2027-01-02T15:17:24Z** · sources checked: 81 · failed: 3 · new items this run: 0
 
-## New items, last 48 hours (10)
+## New items, last 48 hours (9)
 
 ### Medium priority sources
 
@@ -12,7 +12,6 @@ Last run: **2027-01-02T12:17:24Z** · sources checked: 81 · failed: 3 · new it
 | 2027-01-01 | CDO Magazine | [Artificial Intelligence Progress Software Survey Finds AI Governance Lagging Behind Enterprise Adoption](https://www.cdomagazine.tech/aiml/progress-software-survey-finds-ai-governance-lagging-behind-enterprise-adoption) |
 | 2026-12-31 | Microsoft Security Blog (incl. Purview) | [Changing the economics of agentic cybersecurity with MAI Cyber 2 Flash](https://www.microsoft.com/en-us/security/blog/2026/12/31/changing-the-economics-of-agentic-cybersecurity-with-mai-cyber-2-flash/) |
 | 2026-12-31 | CDO Magazine | [Artificial Intelligence How To Improve AI Agent Accuracy in Data Analytics](https://www.cdomagazine.tech/aiml/how-to-improve-ai-agent-accuracy-in-data-analytics) |
-| 2026-12-31 | CDO Magazine | [Data Privacy & Ethics Defensible Data Access Takes More Than a BI Tool: CT.gov’s Gopichand Mannava on Evidence, Authority and Training](https://www.cdomagazine.tech/data-privacy/defensible-data-access-takes-more-than-a-bi-tool-ct-govs-gopichand-mannava-on-evidence-authority-and-training) |
 
 ### Low priority sources
 
@@ -26,11 +25,11 @@ Last run: **2027-01-02T12:17:24Z** · sources checked: 81 · failed: 3 · new it
 
 ## Source problems
 
-- **Court of Justice of the EU — Press releases** — failed 18× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
+- **Court of Justice of the EU — Press releases** — failed 19× in a row: `ValueError: no article links matched link_pattern — page layout may have changed`
 - **California Privacy Protection Agency (CalPrivacy)** — no new items for more than 45 days
 - **ENISA — EU Agency for Cybersecurity** — no new items for more than 45 days
-- **ISO — News** — failed 216× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
-- **POLITICO Europe — Technology** — failed 112× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
+- **ISO — News** — failed 217× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.iso.org/contents/news.rss`
+- **POLITICO Europe — Technology** — failed 113× in a row: `HTTPError: 403 Client Error: Forbidden for url: https://www.politico.eu/section/technology/feed/`
 
 ## Check manually (weekly)
 

@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-02T12:17:38Z",
+ "updated": "2027-01-02T15:17:40Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 2,
-  "runs": 17,
-  "runs_with_failed_sources": 17,
+  "runs": 18,
+  "runs_with_failed_sources": 18,
   "triage_decisions": {
    "skipped": 2
   },
@@ -26,8 +26,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 72,
-  "visits": 72,
+  "page_views": 77,
+  "visits": 77,
   "bots_excluded": true,
   "by_day": [
    {
@@ -37,8 +37,8 @@
    },
    {
     "date": "2027-01-02",
-    "page_views": 29,
-    "visits": 29
+    "page_views": 34,
+    "visits": 34
    }
   ],
   "top_pages": [
@@ -47,31 +47,19 @@
     "page_views": 19
    },
    {
-    "requestPath": "/news/meta-drops-challenge-to-garante-s-25m-gdpr-fine-over-2022-italian-elec/",
+    "requestPath": "/news/international-bancshares-discloses-theft-of-texas-bank-customers-socia/",
     "page_views": 3
    },
    {
-    "requestPath": "/news/ai-developers-reportedly-work-with-white-house-on-industry-incident-re/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/review/2026-12/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/institutions/datatilsynet-no/",
-    "page_views": 2
+    "requestPath": "/news/meta-drops-challenge-to-garante-s-25m-gdpr-fine-over-2022-italian-elec/",
+    "page_views": 3
    },
    {
     "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
     "page_views": 2
    },
    {
-    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots/",
+    "requestPath": "/news/ai-developers-reportedly-work-with-white-house-on-industry-incident-re/",
     "page_views": 2
    },
    {
@@ -79,22 +67,34 @@
     "page_views": 2
    },
    {
-    "requestPath": "/category",
+    "requestPath": "/review/2026-12/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/sweden-s-imy-opens-review-of-police-use-of-dna-based-genealogy-databas/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots/",
     "page_views": 2
    }
   ],
   "countries": [
    {
     "countryName": "US",
-    "page_views": 22
+    "page_views": 25
+   },
+   {
+    "countryName": "CN",
+    "page_views": 10
    },
    {
     "countryName": "SG",
     "page_views": 9
-   },
-   {
-    "countryName": "CN",
-    "page_views": 8
    },
    {
     "countryName": "HK",
@@ -125,16 +125,7 @@
     "page_views": 1
    }
   ],
-  "referrers": [
-   {
-    "refererHost": "(direct)",
-    "page_views": 71
-   },
-   {
-    "refererHost": "go.bsky.app",
-    "page_views": 1
-   }
-  ]
+  "referrers": []
  },
  "feedback": null
 }
