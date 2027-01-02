@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "updated": "2027-01-02T06:26:04Z",
+ "updated": "2027-01-02T09:17:52Z",
  "portal": {
   "published_total": 323,
   "published_this_month": 0,
@@ -9,8 +9,8 @@
  },
  "pipeline": {
   "items_collected": 2,
-  "runs": 15,
-  "runs_with_failed_sources": 15,
+  "runs": 16,
+  "runs_with_failed_sources": 16,
   "triage_decisions": {
    "skipped": 2
   },
@@ -26,8 +26,8 @@
   "confirmed_subscribers": 1
  },
  "web": {
-  "page_views": 60,
-  "visits": 60,
+  "page_views": 63,
+  "visits": 63,
   "bots_excluded": true,
   "by_day": [
    {
@@ -37,8 +37,8 @@
    },
    {
     "date": "2027-01-02",
-    "page_views": 17,
-    "visits": 17
+    "page_views": 20,
+    "visits": 20
    }
   ],
   "top_pages": [
@@ -51,22 +51,6 @@
     "page_views": 3
    },
    {
-    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/ai-developers-reportedly-work-with-white-house-on-industry-incident-re/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
-    "page_views": 2
-   },
-   {
-    "requestPath": "/review/2026-12/",
-    "page_views": 2
-   },
-   {
     "requestPath": "/news/databricks-raises-4bn-at-236bn-valuation-and-launches-unity-ontology-b/",
     "page_views": 2
    },
@@ -75,11 +59,27 @@
     "page_views": 2
    },
    {
-    "requestPath": "/news/fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots/",
+    "requestPath": "/news/dutch-ap-and-acm-consult-on-draft-chatbot-guidance-requiring-disclosur/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/ai-developers-reportedly-work-with-white-house-on-industry-incident-re/",
     "page_views": 2
    },
    {
     "requestPath": "/institutions/datatilsynet-no/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/sam-altman-proposes-federal-us-agency-to-set-capability-limits-for-the/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/news/fpf-counts-587-state-ai-bills-and-47-enactments-in-2026-with-chatbots/",
+    "page_views": 2
+   },
+   {
+    "requestPath": "/review/2026-12/",
     "page_views": 2
    }
   ],
@@ -89,11 +89,15 @@
     "page_views": 20
    },
    {
+    "countryName": "CN",
+    "page_views": 7
+   },
+   {
     "countryName": "SG",
     "page_views": 7
    },
    {
-    "countryName": "CN",
+    "countryName": "HK",
     "page_views": 6
    },
    {
@@ -101,11 +105,11 @@
     "page_views": 5
    },
    {
-    "countryName": "HK",
-    "page_views": 5
+    "countryName": "JP",
+    "page_views": 3
    },
    {
-    "countryName": "JP",
+    "countryName": "GB",
     "page_views": 3
    },
    {
@@ -117,18 +121,18 @@
     "page_views": 2
    },
    {
-    "countryName": "GB",
-    "page_views": 2
-   },
-   {
-    "countryName": "SY",
+    "countryName": "TH",
     "page_views": 1
    }
   ],
   "referrers": [
    {
     "refererHost": "(direct)",
-    "page_views": 60
+    "page_views": 62
+   },
+   {
+    "refererHost": "go.bsky.app",
+    "page_views": 1
    }
   ]
  },
